@@ -11321,7 +11321,8 @@
 "1830835",
 "1830839",
 "1830840",
-"1830841"
+"1830841",
+"1829305"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -11330,14 +11331,30 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1830237",
+"1829305",
 "1826066",
 "1828708",
-"1757766",
-"1828467",
-"1830841"
+"1757766"
 ]
 },
-"wachtrij": {},
+"wachtrij": {
+"1829305": {
+"melding": {
+"titel": "Ford Kuga (2024)",
+"bericht": "2.5 PHEV 236pk aut ST-Line X - 25dkm nap - 360cam - head up - stoelverw v+a - stuurverw - front + line + side assist\n€ 22.650 · 25.998 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/ford-kuga-2-5-phev-236pk-aut-st-line-x-25dkm-nap-360cam-head-up-stoelverw-v-a-stuurverw-front-line-side-assist/o/1829305",
+"foto": "https://www.schadeautos.nl/cache/picture/707/1829305/c5f6033cef2963d8c1ef3fcde37c0204~v195515918.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1795905323.7186975,
+"laatst": 1795905323.7186975,
+"keer": 0,
+"fout": ""
+}
+},
 "storing": {},
 "kanaal_storing": {
 "WhatsApp": {
