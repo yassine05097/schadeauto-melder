@@ -11344,38 +11344,24 @@
 "1830857",
 "1830859",
 "1830861",
-"1830860"
+"1830860",
+"1830862"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1830861,
+"hoogste_id": 1830862,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1830862",
 "1830624",
 "1830861",
 "1830860",
-"1698899",
-"1719742"
+"1698899"
 ]
 },
 "wachtrij": {
-"1828978": {
-"melding": {
-"titel": "Polestar 2 (2023)",
-"bericht": "POLESTAR 2 2023 78KW 170KW\nexportprijs € 22.900 · 3.742 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/polestar-2-polestar-2-2023-78kw-170kw/o/1828978",
-"foto": "https://www.schadeautos.nl/cache/picture/982/1828978/c551c477b1cd6d4c061bcc5e16c22f48~v195443005.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1795945531.61536,
-"laatst": 1795945531.61536,
-"keer": 0,
-"fout": ""
-},
 "1830851": {
 "melding": {
 "titel": "Tesla Model Y (2022)",
