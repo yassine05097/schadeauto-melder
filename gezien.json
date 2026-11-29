@@ -11357,21 +11357,6 @@
 ]
 },
 "wachtrij": {
-"1711198": {
-"melding": {
-"titel": "Opnieuw geplaatst: Renault Clio (2024)",
-"bericht": "Evolution Hybrid automatic\n€ 11.858 · 21.630 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-clio-evolution-hybrid-automatic/o/1711198",
-"foto": "https://www.schadeautos.nl/cache/picture/814/1711198/7c2801eb5be8439643d2a9bd9733ff69~v160453487.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1795943729.8870425,
-"laatst": 1795943729.8870425,
-"keer": 0,
-"fout": ""
-},
 "1728716": {
 "melding": {
 "titel": "Opnieuw geplaatst: Volkswagen ID.Buzz (2025)",
@@ -11383,9 +11368,9 @@
 "WhatsApp"
 ],
 "sinds": 1795944035.3300354,
-"laatst": 1795944035.3300354,
-"keer": 0,
-"fout": ""
+"laatst": 1795954534.59183,
+"keer": 1,
+"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
 },
 "1824310": {
 "melding": {
@@ -11497,7 +11482,7 @@
 "kanaal_storing": {
 "WhatsApp": {
 "sinds": 1791487272.8609586,
-"geprobeerd": 1795950930.289198
+"geprobeerd": 1795954531.0041006
 }
 },
 "zoekpagina_leeg": {
