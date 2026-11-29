@@ -11332,7 +11332,9 @@
 "1824310",
 "1649284",
 "1802188",
-"1630995"
+"1630995",
+"1828978",
+"1829602"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -11341,11 +11343,11 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1816398",
-"1802188",
-"1630995",
-"1808708",
-"1807051"
+"1828978",
+"1830134",
+"1830146",
+"1829864",
+"1829602"
 ]
 },
 "wachtrij": {
@@ -11451,6 +11453,21 @@
 ],
 "sinds": 1795944325.6289127,
 "laatst": 1795944325.6289127,
+"keer": 0,
+"fout": ""
+},
+"1828978": {
+"melding": {
+"titel": "Polestar 2 (2023)",
+"bericht": "POLESTAR 2 2023 78KW 170KW\nexportprijs € 22.900 · 3.742 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/polestar-2-polestar-2-2023-78kw-170kw/o/1828978",
+"foto": "https://www.schadeautos.nl/cache/picture/982/1828978/c551c477b1cd6d4c061bcc5e16c22f48~v195443005.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1795945531.61536,
+"laatst": 1795945531.61536,
 "keer": 0,
 "fout": ""
 }
