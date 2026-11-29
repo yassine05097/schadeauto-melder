@@ -11327,7 +11327,10 @@
 "1825802",
 "1830850",
 "1653785",
-"1711198"
+"1711198",
+"1728716",
+"1824310",
+"1649284"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -11336,11 +11339,11 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1711198",
-"1821621",
-"1788879",
-"1820225",
-"1820252"
+"1807051",
+"1728716",
+"1824310",
+"1819178",
+"1649284"
 ]
 },
 "wachtrij": {
@@ -11371,6 +11374,51 @@
 ],
 "sinds": 1795943729.8870425,
 "laatst": 1795943729.8870425,
+"keer": 0,
+"fout": ""
+},
+"1728716": {
+"melding": {
+"titel": "Opnieuw geplaatst: Volkswagen ID.Buzz (2025)",
+"bericht": "Bus 210 kW Pro\n€ 30.613 · 7.073 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-id-buzz-bus-210-kw-pro/o/1728716",
+"foto": "https://www.schadeautos.nl/cache/picture/814/1728716/752b5c22c2f4dfc72686138e7576daef~v165479211.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1795944035.3300354,
+"laatst": 1795944035.3300354,
+"keer": 0,
+"fout": ""
+},
+"1824310": {
+"melding": {
+"titel": "Opnieuw geplaatst: Volkswagen ID.3 (2024)",
+"bericht": "Pro Perf\n€ 15.488 · 18.553 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-id-3-pro-perf/o/1824310",
+"foto": "https://www.schadeautos.nl/cache/picture/814/1824310/7c6e07e9d8520595df8e2c88f40e2891~v194238647.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1795944035.3583803,
+"laatst": 1795944035.3583803,
+"keer": 0,
+"fout": ""
+},
+"1649284": {
+"melding": {
+"titel": "Opnieuw geplaatst: Volkswagen Golf (2022)",
+"bericht": "Life\n€ 7.865 · 32.747 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-golf-life/o/1649284",
+"foto": "https://www.schadeautos.nl/cache/picture/814/1649284/77c6fe450c145289ba69fdfd907dd346~v141866666.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1795944035.386068,
+"laatst": 1795944035.386068,
 "keer": 0,
 "fout": ""
 }
