@@ -11326,7 +11326,8 @@
 "1802044",
 "1825802",
 "1830850",
-"1653785"
+"1653785",
+"1711198"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -11335,11 +11336,11 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1653785",
-"1830850",
-"1827896",
-"1802044",
-"1826690"
+"1711198",
+"1821621",
+"1788879",
+"1820225",
+"1820252"
 ]
 },
 "wachtrij": {
@@ -11355,6 +11356,21 @@
 ],
 "sinds": 1795943430.2412956,
 "laatst": 1795943430.2412956,
+"keer": 0,
+"fout": ""
+},
+"1711198": {
+"melding": {
+"titel": "Opnieuw geplaatst: Renault Clio (2024)",
+"bericht": "Evolution Hybrid automatic\n€ 11.858 · 21.630 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-clio-evolution-hybrid-automatic/o/1711198",
+"foto": "https://www.schadeautos.nl/cache/picture/814/1711198/7c2801eb5be8439643d2a9bd9733ff69~v160453487.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1795943729.8870425,
+"laatst": 1795943729.8870425,
 "keer": 0,
 "fout": ""
 }
