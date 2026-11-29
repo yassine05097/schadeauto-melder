@@ -11334,20 +11334,21 @@
 "1802188",
 "1630995",
 "1828978",
-"1829602"
+"1829602",
+"1830851"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1830850,
+"hoogste_id": 1830851,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1830851",
 "1828978",
 "1830134",
 "1830146",
-"1829864",
-"1829602"
+"1829864"
 ]
 },
 "wachtrij": {
@@ -11468,6 +11469,21 @@
 ],
 "sinds": 1795945531.61536,
 "laatst": 1795945531.61536,
+"keer": 0,
+"fout": ""
+},
+"1830851": {
+"melding": {
+"titel": "Tesla Model Y (2022)",
+"bericht": "PERFORMANCE 75Kwh 462Pk Long Range AWD NAP Nederlandse Auto\n€ 25.750 · 78.342 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/tesla-model-y-performance-75kwh-462pk-long-range-awd-nap-nederlandse-auto/o/1830851",
+"foto": "https://www.schadeautos.nl/cache/picture/899/1830851/7fe7d5299c413b611ff1e017efe2f142~v195948187.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1795948240.0158868,
+"laatst": 1795948240.0158868,
 "keer": 0,
 "fout": ""
 }
