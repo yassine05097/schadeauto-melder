@@ -11330,7 +11330,9 @@
 "1711198",
 "1728716",
 "1824310",
-"1649284"
+"1649284",
+"1802188",
+"1630995"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -11339,11 +11341,11 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1807051",
-"1728716",
-"1824310",
-"1819178",
-"1649284"
+"1816398",
+"1802188",
+"1630995",
+"1808708",
+"1807051"
 ]
 },
 "wachtrij": {
@@ -11419,6 +11421,36 @@
 ],
 "sinds": 1795944035.386068,
 "laatst": 1795944035.386068,
+"keer": 0,
+"fout": ""
+},
+"1802188": {
+"melding": {
+"titel": "Opnieuw geplaatst: Volkswagen Taigo (2024)",
+"bericht": "Style\n€ 12.300 · 61.506 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-taigo-style/o/1802188",
+"foto": "https://www.schadeautos.nl/cache/picture/814/1802188/db8cd4e689cd33828bbc90f48a954773~v188185871.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1795944325.5877202,
+"laatst": 1795944325.5877202,
+"keer": 0,
+"fout": ""
+},
+"1630995": {
+"melding": {
+"titel": "Opnieuw geplaatst: Volkswagen Taigo (2022)",
+"bericht": "Life\n€ 10.285 · 68.140 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-taigo-life/o/1630995",
+"foto": "https://www.schadeautos.nl/cache/picture/814/1630995/989bcf988d8aec8f3bd0044f5aff2088~v136844091.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1795944325.6289127,
+"laatst": 1795944325.6289127,
 "keer": 0,
 "fout": ""
 }
