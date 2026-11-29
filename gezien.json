@@ -11325,7 +11325,8 @@
 "1829305",
 "1802044",
 "1825802",
-"1830850"
+"1830850",
+"1653785"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -11334,14 +11335,30 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1653785",
 "1830850",
 "1827896",
 "1802044",
-"1826690",
-"1825802"
+"1826690"
 ]
 },
-"wachtrij": {},
+"wachtrij": {
+"1653785": {
+"melding": {
+"titel": "Opnieuw geplaatst: Alfa Romeo Tonale (2024)",
+"bericht": "Hybrid\n€ 15.300 · 18.433 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/alfa-romeo-tonale-hybrid/o/1653785",
+"foto": "https://www.schadeautos.nl/cache/picture/814/1653785/b941767c490e02615d2af8bade473d0e~v143163073.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1795943430.2412956,
+"laatst": 1795943430.2412956,
+"keer": 0,
+"fout": ""
+}
+},
 "storing": {},
 "kanaal_storing": {
 "WhatsApp": {
