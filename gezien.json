@@ -11366,39 +11366,24 @@
 "1830878",
 "1830879",
 "1830880",
-"1830881"
+"1830881",
+"1830882"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1830881,
+"hoogste_id": 1830882,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1830882",
 "1830881",
 "1830880",
 "1830240",
-"1830879",
-"1830878"
+"1830879"
 ]
 },
-"wachtrij": {
-"1830875": {
-"melding": {
-"titel": "Renault Zoé (2024)",
-"bericht": "R135 52Kwh Evolution Nap Nederlandse Auto\n€ 9.500 · 90.341 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-zoe-r135-52kwh-evolution-nap-nederlandse-auto/o/1830875",
-"foto": "https://www.schadeautos.nl/cache/picture/899/1830875/00b9adec031595a84d06d7b7a1c45e40~v195963758.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1795963831.160458,
-"laatst": 1795963831.160458,
-"keer": 0,
-"fout": ""
-}
-},
+"wachtrij": {},
 "storing": {},
 "kanaal_storing": {
 "WhatsApp": {
