@@ -11342,20 +11342,22 @@
 "1830853",
 "1830856",
 "1830857",
-"1830859"
+"1830859",
+"1830861",
+"1830860"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1830859,
+"hoogste_id": 1830861,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1719742",
-"1830859",
-"1823916",
-"1830857",
-"1828705"
+"1830624",
+"1830861",
+"1830860",
+"1698899",
+"1719742"
 ]
 },
 "wachtrij": {
@@ -11401,6 +11403,21 @@
 ],
 "sinds": 1795951529.7841644,
 "laatst": 1795951529.7841644,
+"keer": 0,
+"fout": ""
+},
+"1830860": {
+"melding": {
+"titel": "Mercedes Vito (2022)",
+"bericht": "TOURER 114 CDI LANG AUTOM. 9 PERSONS. PKW AUTOM. KLIMA EURO6\n221.000 km · diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-vito-tourer-114-cdi-lang-autom-9-persons-pkw-autom-klima-euro6/o/1830860",
+"foto": "https://www.schadeautos.nl/cache/picture/33/1830860/e7bc61d6a0375e4f1f4a44ddc79ec0b7~v195955730.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1795956033.7799547,
+"laatst": 1795956033.7799547,
 "keer": 0,
 "fout": ""
 }
