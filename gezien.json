@@ -11602,38 +11602,25 @@
 "1831338",
 "1831337",
 "1831336",
-"1831334"
+"1831334",
+"1831344",
+"1831343"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1831340,
+"hoogste_id": 1831344,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1831344",
+"1831343",
 "1831340",
 "1831338",
-"1831337",
-"1831336",
-"1831334"
+"1831337"
 ]
 },
 "wachtrij": {
-"1831253": {
-"melding": {
-"titel": "Ford Focus (2023)",
-"bericht": "exportprijs € 6.800 · 62.297 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/ford-focus/o/1831253",
-"foto": "https://www.schadeautos.nl/cache/picture/819/1831253/5c8da249898978c015e4827c4d42c500~v196052054.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796052325.7890122,
-"laatst": 1796052325.7890122,
-"keer": 0,
-"fout": ""
-},
 "1831235": {
 "melding": {
 "titel": "Volkswagen Golf (2023)",
@@ -11871,6 +11858,21 @@
 ],
 "sinds": 1796062533.9184003,
 "laatst": 1796062533.9184003,
+"keer": 0,
+"fout": ""
+},
+"1831343": {
+"melding": {
+"titel": "BMW X1 (2024)",
+"bericht": "BMW X1 sDrive 20 i M Sport Ambiance Camera Trekhaak VOL\n€ 21.950 · 81.151 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-x1-bmw-x1-sdrive-20-i-m-sport-ambiance-camera-trekhaak-vol/o/1831343",
+"foto": "https://www.schadeautos.nl/cache/picture/1024/1831343/9f62ce802d83f7a1de7e9f5ba9192b4e~v196062601.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796063444.0318248,
+"laatst": 1796063444.0318248,
 "keer": 0,
 "fout": ""
 }
