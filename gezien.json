@@ -11393,7 +11393,8 @@
 "1712900",
 "1830909",
 "1829212",
-"1829204"
+"1829204",
+"1713374"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -11402,11 +11403,11 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1713374",
 "1829204",
 "1828669",
 "1824855",
-"1830862",
-"1830864"
+"1830862"
 ]
 },
 "wachtrij": {
@@ -11482,6 +11483,21 @@
 ],
 "sinds": 1796023524.561823,
 "laatst": 1796023524.561823,
+"keer": 0,
+"fout": ""
+},
+"1713374": {
+"melding": {
+"titel": "Opnieuw geplaatst: Opel Corsa (2022)",
+"bericht": "1.2 55kW Edition\n€ 5.700 · 76.067 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-corsa-1-2-55kw-edition/o/1713374",
+"foto": "https://www.schadeautos.nl/cache/picture/345/1713374/ca3a46b1cde7f500fdaaa67d85bd5053~v161117226.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796025926.7141938,
+"laatst": 1796025926.7141938,
 "keer": 0,
 "fout": ""
 }
