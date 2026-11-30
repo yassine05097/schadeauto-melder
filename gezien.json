@@ -11521,38 +11521,25 @@
 "1752832",
 "1830937",
 "1830375",
-"1831146"
+"1831146",
+"1831168",
+"1831165"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1831160,
+"hoogste_id": 1831168,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1830375",
 "1819128",
-"1822048",
-"1821732",
-"1831146"
+"1824983",
+"1831168",
+"1831165",
+"1830375"
 ]
 },
 "wachtrij": {
-"1831035": {
-"melding": {
-"titel": "Toyota Corolla Cross (2025)",
-"bericht": "Hybrid 200 Executive | Panoramadak | JBL Audio | Afn. Trekha\n€ 21.680 · 20.774 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/toyota-corolla-cross-hybrid-200-executive-panoramadak-jbl-audio-afn-trekha/o/1831035",
-"foto": "https://www.schadeautos.nl/cache/picture/375/1831035/ed7d8133004d6706f38fdd75aa876d9a~v196036347.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796036724.9493375,
-"laatst": 1796036724.9493375,
-"keer": 0,
-"fout": ""
-},
 "1831053": {
 "melding": {
 "titel": "DS Automobiles DS 4 (2023)",
@@ -11820,6 +11807,36 @@
 ],
 "sinds": 1796046633.817319,
 "laatst": 1796046633.817319,
+"keer": 0,
+"fout": ""
+},
+"1831168": {
+"melding": {
+"titel": "Volkswagen Arteon (2023)",
+"bericht": "VW ARTEON HYBRID R LINE 2023\n€ 21.150 · 95.835 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-arteon-vw-arteon-hybrid-r-line-2023/o/1831168",
+"foto": "https://www.schadeautos.nl/cache/picture/982/1831168/aa17d9972a387c7dd3beca89fd811fc6~v196047457.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796047526.4291172,
+"laatst": 1796047526.4291172,
+"keer": 0,
+"fout": ""
+},
+"1831165": {
+"melding": {
+"titel": "Porsche Cayenne (2026)",
+"bericht": "3.0 V6 Sportdesign\n€ 65.000 · 20 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/porsche-cayenne-3-0-v6-sportdesign/o/1831165",
+"foto": "https://www.schadeautos.nl/cache/picture/7/1831165/ef7ac8530d13c5c106a5ec4a0523da4e~v196047165.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796047526.536471,
+"laatst": 1796047526.536471,
 "keer": 0,
 "fout": ""
 }
