@@ -11567,20 +11567,23 @@
 "1831258",
 "1831259",
 "1831272",
-"1831267"
+"1831267",
+"1831276",
+"1831270",
+"1831211"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1831272,
+"hoogste_id": 1831276,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1831276",
+"1831270",
+"1831211",
 "1831272",
-"1828425",
-"1831267",
-"1816917",
-"1831235"
+"1828425"
 ]
 },
 "wachtrij": {
@@ -11911,6 +11914,36 @@
 ],
 "sinds": 1796053234.8541768,
 "laatst": 1796053234.8541768,
+"keer": 0,
+"fout": ""
+},
+"1831276": {
+"melding": {
+"titel": "Renault Clio (2025)",
+"bericht": "ESPRIT ALPINE\n45.000 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-clio-esprit-alpine/o/1831276",
+"foto": "https://www.schadeautos.nl/cache/picture/473/1831276/239131fa08541a3e5e0f3267a4c849c6~v196054434.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796054452.6321385,
+"laatst": 1796054452.6321385,
+"keer": 0,
+"fout": ""
+},
+"1831211": {
+"melding": {
+"titel": "Kia EV5 (2026)",
+"bericht": "GT-line Business Edition 81.4 kW\n€ 18.750 · 5.013 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-ev5-gt-line-business-edition-81-4-kw/o/1831211",
+"foto": "https://www.schadeautos.nl/cache/picture/8/1831211/6d3223c01b015dc6fe2eeb1262ae7765~v196054145.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796054452.7379358,
+"laatst": 1796054452.7379358,
 "keer": 0,
 "fout": ""
 }
