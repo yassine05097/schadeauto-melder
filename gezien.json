@@ -11439,20 +11439,25 @@
 "1831017",
 "1831015",
 "1831004",
-"1831007"
+"1831007",
+"1735955",
+"1831012",
+"1831029",
+"1831028",
+"1831027"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1831017,
+"hoogste_id": 1831029,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1831016",
-"1831017",
-"1831015",
-"1831004",
-"1831007"
+"1735955",
+"1831012",
+"1831029",
+"1831028",
+"1831027"
 ]
 },
 "wachtrij": {
@@ -11603,6 +11608,36 @@
 ],
 "sinds": 1796034650.1914709,
 "laatst": 1796034650.1914709,
+"keer": 0,
+"fout": ""
+},
+"1831012": {
+"melding": {
+"titel": "Ford Kuga (2025)",
+"bericht": "2.5 PHEV Active X\n€ 12.750 · 9.027 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/ford-kuga-2-5-phev-active-x/o/1831012",
+"foto": "https://www.schadeautos.nl/cache/picture/5/1831012/a1bf1e50f4a9a73d9b9b086a89f60ecd~v196034713.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796034926.9426022,
+"laatst": 1796034926.9426022,
+"keer": 0,
+"fout": ""
+},
+"1831028": {
+"melding": {
+"titel": "Volkswagen ID.4 (2025)",
+"bericht": "Pro Business 77 kWh ACC Navi Virtual Ergo Act. Memory SHZ LrHZ Apple/Android 360° PDC Clima\n€ 24.950 · 41.399 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-id-4-pro-business-77-kwh-acc-navi-virtual-ergo-act-memory-shz-lrhz-apple-android-360-pdc-clima/o/1831028",
+"foto": "https://www.schadeautos.nl/cache/picture/366/1831028/642e9116b771baccf66bcb8b95211898~v196034848.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796034927.137708,
+"laatst": 1796034927.137708,
 "keer": 0,
 "fout": ""
 }
