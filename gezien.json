@@ -11549,20 +11549,22 @@
 "1831207",
 "1831222",
 "1831221",
-"1829893"
+"1829893",
+"1831238",
+"1831228"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1831222,
+"hoogste_id": 1831238,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1831238",
 "1829893",
+"1831228",
 "1829493",
-"1829691",
-"1830368",
-"1831180"
+"1829691"
 ]
 },
 "wachtrij": {
@@ -11863,6 +11865,21 @@
 ],
 "sinds": 1796051126.7891867,
 "laatst": 1796051126.7891867,
+"keer": 0,
+"fout": ""
+},
+"1831238": {
+"melding": {
+"titel": "Fiat 500E (2023)",
+"bericht": "exportprijs € 4.500 · 44.173 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/fiat-500e/o/1831238",
+"foto": "https://www.schadeautos.nl/cache/picture/819/1831238/66f51e0e4966fa4c0eeb542ec7eff08b~v196051637.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796051742.2312272,
+"laatst": 1796051742.2312272,
 "keer": 0,
 "fout": ""
 }
