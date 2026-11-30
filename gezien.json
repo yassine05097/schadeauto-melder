@@ -11479,7 +11479,8 @@
 "1764556",
 "1831106",
 "1831105",
-"1831086"
+"1831086",
+"1829828"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -11488,11 +11489,11 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1829828",
 "1804702",
 "1831106",
 "1831105",
-"1831086",
-"1767937"
+"1831086"
 ]
 },
 "wachtrij": {
@@ -11793,6 +11794,21 @@
 ],
 "sinds": 1796040631.301729,
 "laatst": 1796040631.301729,
+"keer": 0,
+"fout": ""
+},
+"1829828": {
+"melding": {
+"titel": "Ford Focus (2022)",
+"bericht": "1.0 Ecoboost Hybrid Tytanium\n€ 7.750 · 101.060 km · hybride",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/ford-focus-1-0-ecoboost-hybrid-tytanium/o/1829828",
+"foto": "https://www.schadeautos.nl/cache/picture/7/1829828/9a98f24b927c453a1ec5fcff36e57826~v195612998.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796041232.5455024,
+"laatst": 1796041232.5455024,
 "keer": 0,
 "fout": ""
 }
