@@ -11390,20 +11390,21 @@
 "1810967",
 "1801909",
 "1830905",
-"1712900"
+"1712900",
+"1830909"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1830905,
+"hoogste_id": 1830909,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1830909",
 "1828886",
 "1712900",
-"1801909",
-"1818646",
-"1830903"
+"1830905",
+"1801909"
 ]
 },
 "wachtrij": {
@@ -11464,6 +11465,21 @@
 ],
 "sinds": 1796017231.9948573,
 "laatst": 1796017231.9948573,
+"keer": 0,
+"fout": ""
+},
+"1830909": {
+"melding": {
+"titel": "BMW M5 (2026)",
+"bericht": "Limousine 535KW M Carbon Performance\n€ 81.900 · 3.445 km · hybride",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-m5-limousine-535kw-m-carbon-performance/o/1830909",
+"foto": "https://www.schadeautos.nl/picture/998/m/1830909/qrb5s7m5iq757s9sebba1fmnlgqj0gqu~v196023505.jpeg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796023524.561823,
+"laatst": 1796023524.561823,
 "keer": 0,
 "fout": ""
 }
