@@ -11523,7 +11523,11 @@
 "1830375",
 "1831146",
 "1831168",
-"1831165"
+"1831165",
+"1751735",
+"1830377",
+"1830456",
+"1731364"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -11532,11 +11536,11 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1819128",
-"1824983",
-"1831168",
-"1831165",
-"1830375"
+"1751735",
+"1830377",
+"1830456",
+"1731364",
+"1819660"
 ]
 },
 "wachtrij": {
@@ -11837,6 +11841,21 @@
 ],
 "sinds": 1796047526.536471,
 "laatst": 1796047526.536471,
+"keer": 0,
+"fout": ""
+},
+"1731364": {
+"melding": {
+"titel": "Opnieuw geplaatst: Volkswagen Taigo (2022)",
+"bericht": "1.0 TSI R-Line Virtual Cockpit Nap Nederlandse Auto\n€ 13.500 · 149.371 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-taigo-1-0-tsi-r-line-virtual-cockpit-nap-nederlandse-auto/o/1731364",
+"foto": "https://www.schadeautos.nl/cache/picture/899/1731364/e91f66b23312546d03b5737d673b9010~v166398020.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796047835.021276,
+"laatst": 1796047835.021276,
 "keer": 0,
 "fout": ""
 }
