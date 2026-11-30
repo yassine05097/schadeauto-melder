@@ -11538,38 +11538,27 @@
 "1831180",
 "1830368",
 "1831193",
-"1831192"
+"1831192",
+"1831188",
+"1831200",
+"1831199",
+"1831198"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1831193,
+"hoogste_id": 1831200,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1830368",
-"1831193",
-"1831192",
-"1801520",
-"1831180"
+"1831188",
+"1831200",
+"1831199",
+"1828374",
+"1831198"
 ]
 },
 "wachtrij": {
-"1831061": {
-"melding": {
-"titel": "Seat Ibiza (2023)",
-"bericht": "1.0 EcoTSI 70KW FR Business Intense Clima Navi Led\n€ 5.950 · 245.940 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/seat-ibiza-1-0-ecotsi-70kw-fr-business-intense-clima-navi-led/o/1831061",
-"foto": "https://www.schadeautos.nl/cache/picture/585/1831061/4b8c38fd246d70201d39a5e2f52b09cc~v196039115.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796039131.5779257,
-"laatst": 1796049637.821229,
-"keer": 1,
-"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
-},
 "1831077": {
 "melding": {
 "titel": "Volkswagen ID.3 (2024)",
@@ -11867,6 +11856,36 @@
 ],
 "sinds": 1796049641.642367,
 "laatst": 1796049641.642367,
+"keer": 0,
+"fout": ""
+},
+"1831188": {
+"melding": {
+"titel": "Volkswagen Passat (2026)",
+"bericht": "2.0TDI Elegance HeadUp 2xMemory IQ-Light PRO-Navi Alcantara Sfeerverl. Trekhaak 110KW/150PK\n€ 15.488 · 25.000 km · diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-passat-2-0tdi-elegance-headup-2xmemory-iq-light-pro-navi-alcantara-sfeerverl-trekhaak-110kw-150pk/o/1831188",
+"foto": "https://www.schadeautos.nl/cache/picture/1013/1831188/a85f46368e4891ffc8abd56ea19d68ec~v196049875.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796050234.5393226,
+"laatst": 1796050234.5393226,
+"keer": 0,
+"fout": ""
+},
+"1831198": {
+"melding": {
+"titel": "Dacia Duster (2025)",
+"bericht": "€ 12.999 · 26.000 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/dacia-duster/o/1831198",
+"foto": "https://www.schadeautos.nl/cache/picture/987/1831198/9823efd3e2cbb15960f0b97913c40a5a~v196049974.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796050234.761339,
+"laatst": 1796050234.761339,
 "keer": 0,
 "fout": ""
 }
