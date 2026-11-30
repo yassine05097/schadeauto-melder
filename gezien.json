@@ -11465,20 +11465,21 @@
 "1831058",
 "1831059",
 "1748229",
-"1831060"
+"1831060",
+"1831061"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1831060,
+"hoogste_id": 1831061,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1831061",
 "1831059",
 "1748229",
 "1831060",
-"1831058",
-"1806690"
+"1831058"
 ]
 },
 "wachtrij": {
@@ -11719,6 +11720,21 @@
 ],
 "sinds": 1796037924.3989942,
 "laatst": 1796037924.3989942,
+"keer": 0,
+"fout": ""
+},
+"1831061": {
+"melding": {
+"titel": "Seat Ibiza (2023)",
+"bericht": "1.0 EcoTSI 70KW FR Business Intense Clima Navi Led\n€ 5.950 · 245.940 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/seat-ibiza-1-0-ecotsi-70kw-fr-business-intense-clima-navi-led/o/1831061",
+"foto": "https://www.schadeautos.nl/cache/picture/585/1831061/4b8c38fd246d70201d39a5e2f52b09cc~v196039115.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796039131.5779257,
+"laatst": 1796039131.5779257,
 "keer": 0,
 "fout": ""
 }
