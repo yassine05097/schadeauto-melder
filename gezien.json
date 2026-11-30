@@ -11450,20 +11450,22 @@
 "1831041",
 "1831036",
 "1753139",
-"1831043"
+"1831043",
+"1831045",
+"1831042"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1831043,
+"hoogste_id": 1831045,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1831045",
+"1698487",
+"1831042",
 "1734390",
-"1753139",
-"1825110",
-"1831043",
-"1829452"
+"1753139"
 ]
 },
 "wachtrij": {
@@ -11659,6 +11661,21 @@
 ],
 "sinds": 1796035831.6316702,
 "laatst": 1796035831.6316702,
+"keer": 0,
+"fout": ""
+},
+"1831045": {
+"melding": {
+"titel": "Volvo Xc-60 (2024)",
+"bericht": "2.0 T8 Plug-in Hybrid AWD\n€ 27.900 · 25.929 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volvo-xc-60-2-0-t8-plug-in-hybrid-awd/o/1831045",
+"foto": "https://www.schadeautos.nl/cache/picture/7/1831045/32e34bb6886848596588a885b873c967~v196036187.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796036454.0008335,
+"laatst": 1796036454.0008335,
 "keer": 0,
 "fout": ""
 }
