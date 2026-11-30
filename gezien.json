@@ -11510,7 +11510,8 @@
 "1822033",
 "1831150",
 "1811599",
-"1831151"
+"1831151",
+"1811117"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -11519,44 +11520,14 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1822040",
+"1811117",
 "1811599",
 "1831151",
-"1817127",
-"1822042",
-"1830134"
+"1817127"
 ]
 },
 "wachtrij": {
-"1831016": {
-"melding": {
-"titel": "Volkswagen Amarok (2023)",
-"bericht": "€ 30.855 · 79.000 km · diesel",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-amarok/o/1831016",
-"foto": "https://www.schadeautos.nl/cache/picture/987/1831016/6d9d4d669e141d715bb4349429d925ea~v196034615.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796034649.966592,
-"laatst": 1796034649.966592,
-"keer": 0,
-"fout": ""
-},
-"1831004": {
-"melding": {
-"titel": "Volkswagen ID.7 (2026)",
-"bericht": "Pro S 86 kWh Combi/o 4Dr Elektrisch 210kW (286pk) RWD\n€ 16.950 · 20.955 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-id-7-pro-s-86-kwh-combi-o-4dr-elektrisch-210kw-286pk-rwd/o/1831004",
-"foto": "https://www.schadeautos.nl/cache/picture/146/1831004/8daa6bb067c4f802338b5d5ebb015637~v196034419.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796034650.1914709,
-"laatst": 1796034650.1914709,
-"keer": 0,
-"fout": ""
-},
 "1831012": {
 "melding": {
 "titel": "Ford Kuga (2025)",
