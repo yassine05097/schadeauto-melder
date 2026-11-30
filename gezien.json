@@ -11513,38 +11513,26 @@
 "1831151",
 "1811117",
 "1830908",
-"1761326"
+"1761326",
+"1830932",
+"1831159",
+"1831160"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1831151,
+"hoogste_id": 1831160,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1810482",
-"1810371",
-"1822065",
-"1822068",
-"1802261"
+"1830932",
+"1831159",
+"1831160",
+"1809214",
+"1810482"
 ]
 },
 "wachtrij": {
-"1753139": {
-"melding": {
-"titel": "Opnieuw geplaatst: Hyundai I-30 (2024)",
-"bericht": "1.0 T-GDI MHEV\n€ 650 · 42.197 km · hybride",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/hyundai-i-30-1-0-t-gdi-mhev/o/1753139",
-"foto": "https://www.schadeautos.nl/cache/picture/7/1753139/1e2335c6f6dd5c87ea4156d254336977~v173125738.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796035831.6316702,
-"laatst": 1796046035.1030197,
-"keer": 1,
-"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
-},
 "1831045": {
 "melding": {
 "titel": "Volvo Xc-60 (2024)",
@@ -11827,6 +11815,21 @@
 ],
 "sinds": 1796046038.0726209,
 "laatst": 1796046038.0726209,
+"keer": 0,
+"fout": ""
+},
+"1831159": {
+"melding": {
+"titel": "Volkswagen ID.3 (2022)",
+"bericht": "Pro 58kWH\n€ 17.250 · 162.495 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-id-3-pro-58kwh/o/1831159",
+"foto": "https://www.schadeautos.nl/cache/picture/1063/1831159/4c85c2007a8c040439aadf2b6e6ee512~v196046404.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796046633.817319,
+"laatst": 1796046633.817319,
 "keer": 0,
 "fout": ""
 }
