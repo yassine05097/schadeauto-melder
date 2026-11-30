@@ -11617,20 +11617,21 @@
 "1828255",
 "1831265",
 "1831355",
-"1831359"
+"1831359",
+"1831360"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1831359,
+"hoogste_id": 1831360,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1831360",
 "1831359",
 "1831355",
 "1831265",
-"1828255",
-"1802962"
+"1828255"
 ]
 },
 "wachtrij": {
@@ -11751,6 +11752,21 @@
 ],
 "sinds": 1796073041.3448231,
 "laatst": 1796073041.3448231,
+"keer": 0,
+"fout": ""
+},
+"1831360": {
+"melding": {
+"titel": "Peugeot 308 (2026)",
+"bericht": "GT Hybride Pano Memory Led Alcantara Focal-Sound Camera Standkachel Stuurverw. 143KW/195PK\n€ 10.285 · 40.000 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/peugeot-308-gt-hybride-pano-memory-led-alcantara-focal-sound-camera-standkachel-stuurverw-143kw-195pk/o/1831360",
+"foto": "https://www.schadeautos.nl/cache/picture/1013/1831360/7913d3ba5d5dab3be58c97de41db252e~v196073021.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796073332.0555139,
+"laatst": 1796073332.0555139,
 "keer": 0,
 "fout": ""
 }
