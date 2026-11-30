@@ -11429,38 +11429,28 @@
 "1830998",
 "1830997",
 "1830999",
-"1828926"
+"1828926",
+"1828952",
+"1831008",
+"1831005",
+"1831003",
+"1831002"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1830999,
+"hoogste_id": 1831008,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1830999",
-"1822533",
-"1810539",
-"1828926",
-"1791382"
+"1828952",
+"1831008",
+"1831005",
+"1831003",
+"1831002"
 ]
 },
 "wachtrij": {
-"1830909": {
-"melding": {
-"titel": "BMW M5 (2026)",
-"bericht": "Limousine 535KW M Carbon Performance\n€ 81.900 · 3.445 km · hybride",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-m5-limousine-535kw-m-carbon-performance/o/1830909",
-"foto": "https://www.schadeautos.nl/picture/998/m/1830909/qrb5s7m5iq757s9sebba1fmnlgqj0gqu~v196023505.jpeg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796023524.561823,
-"laatst": 1796030730.2974746,
-"keer": 1,
-"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
-},
 "1713374": {
 "melding": {
 "titel": "Opnieuw geplaatst: Opel Corsa (2022)",
@@ -11548,6 +11538,36 @@
 ],
 "sinds": 1796033126.0388238,
 "laatst": 1796033126.0388238,
+"keer": 0,
+"fout": ""
+},
+"1828952": {
+"melding": {
+"titel": "Tesla Model 3 (2024)",
+"bericht": "78kWh Long Range AWD 366 Premium\n€ 31.950 · 67.172 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/tesla-model-3-78kwh-long-range-awd-366-premium/o/1828952",
+"foto": "https://www.schadeautos.nl/cache/picture/345/1828952/aca465ae4ea49ae93a37a0b9086e0909~v195439417.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796034326.6621544,
+"laatst": 1796034326.6621544,
+"keer": 0,
+"fout": ""
+},
+"1831002": {
+"melding": {
+"titel": "BMW X1 (2026)",
+"bericht": "xDrive25e M Sport Pano HUD ACC Massage 360° H/K AHK Memory\n€ 34.950 · 8.010 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-x1-xdrive25e-m-sport-pano-hud-acc-massage-360-h-k-ahk-memory/o/1831002",
+"foto": "https://www.schadeautos.nl/cache/picture/366/1831002/07f0b9d65df2e6c58ea4aee6394aaab2~v196034054.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796034326.7689474,
+"laatst": 1796034326.7689474,
 "keer": 0,
 "fout": ""
 }
