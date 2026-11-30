@@ -11452,20 +11452,22 @@
 "1753139",
 "1831043",
 "1831045",
-"1831042"
+"1831042",
+"1831048",
+"1831035"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1831045,
+"hoogste_id": 1831048,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1831048",
+"1831035",
 "1831045",
 "1698487",
-"1831042",
-"1734390",
-"1753139"
+"1831042"
 ]
 },
 "wachtrij": {
@@ -11676,6 +11678,21 @@
 ],
 "sinds": 1796036454.0008335,
 "laatst": 1796036454.0008335,
+"keer": 0,
+"fout": ""
+},
+"1831035": {
+"melding": {
+"titel": "Toyota Corolla Cross (2025)",
+"bericht": "Hybrid 200 Executive | Panoramadak | JBL Audio | Afn. Trekha\n€ 21.680 · 20.774 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/toyota-corolla-cross-hybrid-200-executive-panoramadak-jbl-audio-afn-trekha/o/1831035",
+"foto": "https://www.schadeautos.nl/cache/picture/375/1831035/ed7d8133004d6706f38fdd75aa876d9a~v196036347.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796036724.9493375,
+"laatst": 1796036724.9493375,
 "keer": 0,
 "fout": ""
 }
