@@ -11412,20 +11412,23 @@
 "1829001",
 "1830961",
 "1830965",
-"1830964"
+"1830964",
+"1830980",
+"1830963",
+"1755857"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1830965,
+"hoogste_id": 1830980,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1830775",
-"1830771",
-"1830785",
-"1830786",
-"1814602"
+"1830980",
+"1830963",
+"1809678",
+"1829116",
+"1755857"
 ]
 },
 "wachtrij": {
@@ -11486,6 +11489,36 @@
 ],
 "sinds": 1796029525.5457451,
 "laatst": 1796029525.5457451,
+"keer": 0,
+"fout": ""
+},
+"1830963": {
+"melding": {
+"titel": "Toyota Yaris (2022)",
+"bericht": "1.5 Hybrid 5-drs Navi Clima\n€ 13.450 · 28.223 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/toyota-yaris-1-5-hybrid-5-drs-navi-clima/o/1830963",
+"foto": "https://www.schadeautos.nl/cache/picture/309/1830963/f39e13888dcfedc7af2bdf58ab4a9233~v196030645.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796031044.1466887,
+"laatst": 1796031044.1466887,
+"keer": 0,
+"fout": ""
+},
+"1755857": {
+"melding": {
+"titel": "Opnieuw geplaatst: Suzuki Vitara (2023)",
+"bericht": "1.4Boosterjet Hybrid 95kW Camera\n€ 4.800 · 61.606 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/suzuki-vitara-1-4boosterjet-hybrid-95kw-camera/o/1755857",
+"foto": "https://www.schadeautos.nl/cache/picture/345/1755857/e0ead731257dcb6e78160b1e773e2518~v173844693.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796031044.2627409,
+"laatst": 1796031044.2627409,
 "keer": 0,
 "fout": ""
 }
