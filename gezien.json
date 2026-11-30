@@ -11508,53 +11508,25 @@
 "1831149",
 "1822042",
 "1822033",
-"1831150"
+"1831150",
+"1811599",
+"1831151"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1831150,
+"hoogste_id": 1831151,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1811599",
+"1831151",
+"1817127",
 "1822042",
-"1822033",
-"1814408",
-"1831150",
-"1830913"
+"1830134"
 ]
 },
 "wachtrij": {
-"1828952": {
-"melding": {
-"titel": "Tesla Model 3 (2024)",
-"bericht": "78kWh Long Range AWD 366 Premium\n€ 31.950 · 67.172 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/tesla-model-3-78kwh-long-range-awd-366-premium/o/1828952",
-"foto": "https://www.schadeautos.nl/cache/picture/345/1828952/aca465ae4ea49ae93a37a0b9086e0909~v195439417.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796034326.6621544,
-"laatst": 1796034326.6621544,
-"keer": 0,
-"fout": ""
-},
-"1831002": {
-"melding": {
-"titel": "BMW X1 (2026)",
-"bericht": "xDrive25e M Sport Pano HUD ACC Massage 360° H/K AHK Memory\n€ 34.950 · 8.010 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-x1-xdrive25e-m-sport-pano-hud-acc-massage-360-h-k-ahk-memory/o/1831002",
-"foto": "https://www.schadeautos.nl/cache/picture/366/1831002/07f0b9d65df2e6c58ea4aee6394aaab2~v196034054.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796034326.7689474,
-"laatst": 1796034326.7689474,
-"keer": 0,
-"fout": ""
-},
 "1831016": {
 "melding": {
 "titel": "Volkswagen Amarok (2023)",
@@ -11867,6 +11839,36 @@
 ],
 "sinds": 1796044233.178461,
 "laatst": 1796044233.178461,
+"keer": 0,
+"fout": ""
+},
+"1811599": {
+"melding": {
+"titel": "Opnieuw geplaatst: Kia Ceed (2022)",
+"bericht": "1.5 T-GDi Dynamic 160PK Camera Navi Cruise Clima\n€ 8.350 · 77.103 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-ceed-1-5-t-gdi-dynamic-160pk-camera-navi-cruise-clima/o/1811599",
+"foto": "https://www.schadeautos.nl/cache/picture/644/1811599/618ebb0824f936754bb93f23b6dc5e9c~v196045425.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796045448.4037194,
+"laatst": 1796045448.4037194,
+"keer": 0,
+"fout": ""
+},
+"1831151": {
+"melding": {
+"titel": "Toyota Yaris (2025)",
+"bericht": "1.5 Hybrid 115 Dynamic\n€ 7.950 · 36.002 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/toyota-yaris-1-5-hybrid-115-dynamic/o/1831151",
+"foto": "https://www.schadeautos.nl/cache/picture/7/1831151/05690da0a3cb8d21a915768610bf04b6~v196045153.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796045448.4341443,
+"laatst": 1796045448.4341443,
 "keer": 0,
 "fout": ""
 }
