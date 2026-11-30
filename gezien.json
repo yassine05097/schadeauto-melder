@@ -11456,20 +11456,21 @@
 "1831048",
 "1831035",
 "1745322",
-"1749638"
+"1749638",
+"1831053"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1831048,
+"hoogste_id": 1831053,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1831053",
 "1745322",
 "1749638",
 "1831048",
-"1831035",
-"1831045"
+"1831035"
 ]
 },
 "wachtrij": {
@@ -11680,6 +11681,21 @@
 ],
 "sinds": 1796036724.9493375,
 "laatst": 1796036724.9493375,
+"keer": 0,
+"fout": ""
+},
+"1831053": {
+"melding": {
+"titel": "DS Automobiles DS 4 (2023)",
+"bericht": "E-tense 1.6 Hybrid Automaat Performance line+\n€ 10.450 · 114.039 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/ds-automobiles-ds-4-e-tense-1-6-hybrid-automaat-performance-line/o/1831053",
+"foto": "https://www.schadeautos.nl/gfx/build-year.png"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796037633.1108909,
+"laatst": 1796037633.1108909,
 "keer": 0,
 "fout": ""
 }
