@@ -11457,38 +11457,26 @@
 "1831035",
 "1745322",
 "1749638",
-"1831053"
+"1831053",
+"1831056",
+"1831055",
+"1831052"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1831053,
+"hoogste_id": 1831056,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1831056",
+"1831055",
+"1831052",
 "1831053",
-"1745322",
-"1749638",
-"1831048",
-"1831035"
+"1745322"
 ]
 },
 "wachtrij": {
-"1830917": {
-"melding": {
-"titel": "Skoda Octavia (2023)",
-"bericht": "2.0D STYLE\n€ 12.300 · 89.200 km · diesel",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/skoda-octavia-2-0d-style/o/1830917",
-"foto": "https://www.schadeautos.nl/cache/picture/914/1830917/03241f1b200ab32a51c747bbf90e115a~v196026516.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796026843.1851354,
-"laatst": 1796026843.1851354,
-"keer": 0,
-"fout": ""
-},
 "1830112": {
 "melding": {
 "titel": "Mazda 3 (2023)",
@@ -11696,6 +11684,36 @@
 ],
 "sinds": 1796037633.1108909,
 "laatst": 1796037633.1108909,
+"keer": 0,
+"fout": ""
+},
+"1831055": {
+"melding": {
+"titel": "Skoda Octavia (2023)",
+"bericht": "Stationcar 1.0 TSI e-tec Automaat Business Edition\n€ 11.750 · 82.960 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/skoda-octavia-stationcar-1-0-tsi-e-tec-automaat-business-edition/o/1831055",
+"foto": "https://www.schadeautos.nl/gfx/build-year.png"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796037924.3671765,
+"laatst": 1796037924.3671765,
+"keer": 0,
+"fout": ""
+},
+"1831052": {
+"melding": {
+"titel": "Audi A7 (2025)",
+"bericht": "50 TFSI E S-Line 20.000 km Pano Heads UP Nightvision Softclose\n€ 37.500 · 20.684 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-a7-50-tfsi-e-s-line-20-000-km-pano-heads-up-nightvision-softclose/o/1831052",
+"foto": "https://www.schadeautos.nl/cache/picture/1038/1831052/780ebfc6efd9bb97cef481c21ef8bbd9~v196037632.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796037924.3989942,
+"laatst": 1796037924.3989942,
 "keer": 0,
 "fout": ""
 }
