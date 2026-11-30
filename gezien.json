@@ -11380,23 +11380,72 @@
 "1830895",
 "1830894",
 "1830896",
-"1830897"
+"1830897",
+"1830900",
+"1830899",
+"1830898"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1830897,
+"hoogste_id": 1830900,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1830900",
+"1830899",
+"1830898",
 "1818904",
-"1760025",
-"1830237",
-"1826066",
-"1828708"
+"1760025"
 ]
 },
-"wachtrij": {},
+"wachtrij": {
+"1830900": {
+"melding": {
+"titel": "Kia Ceed (2022)",
+"bericht": "1.0 T-GDi DynPlusL\n€ 5.750 · 90.930 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-ceed-1-0-t-gdi-dynplusl/o/1830900",
+"foto": "https://www.schadeautos.nl/cache/picture/861/1830900/c5283db18a1c48320c5496698c8eae8b~v196016841.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796016924.7740307,
+"laatst": 1796016924.7740307,
+"keer": 0,
+"fout": ""
+},
+"1830899": {
+"melding": {
+"titel": "Volkswagen e-Up! (2024)",
+"bericht": "Style Airco Stoelverw.\n€ 8.650 · 40.833 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-e-up-style-airco-stoelverw/o/1830899",
+"foto": "https://www.schadeautos.nl/cache/picture/861/1830899/4dc6227242d4384e98a44baa3ca9dbc5~v196016721.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796016924.9953265,
+"laatst": 1796016924.9953265,
+"keer": 0,
+"fout": ""
+},
+"1830898": {
+"melding": {
+"titel": "Hyundai Tucson (2022)",
+"bericht": "1.6 T-GDI PHEV AWD N-Line\n€ 12.950 · 107.164 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/hyundai-tucson-1-6-t-gdi-phev-awd-n-line/o/1830898",
+"foto": "https://www.schadeautos.nl/cache/picture/861/1830898/696289d87053e929ea55c8638e557e15~v196016624.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796016925.2284226,
+"laatst": 1796016925.2284226,
+"keer": 0,
+"fout": ""
+}
+},
 "storing": {},
 "kanaal_storing": {
 "WhatsApp": {
