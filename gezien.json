@@ -11620,38 +11620,24 @@
 "1831359",
 "1831360",
 "1831361",
-"1831363"
+"1831363",
+"1831364"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1831363,
+"hoogste_id": 1831364,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1831364",
 "1831363",
 "1831361",
 "1831360",
-"1831359",
-"1831355"
+"1831359"
 ]
 },
 "wachtrij": {
-"1831349": {
-"melding": {
-"titel": "Mercedes Cla-klasse (2022)",
-"bericht": "€ 23.950 · 67.255 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-cla-klasse/o/1831349",
-"foto": "https://www.schadeautos.nl/cache/picture/1024/1831349/39333a627d4ae48866bc1c70a5b8ec5f~v196065414.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796065833.0614088,
-"laatst": 1796065833.0614088,
-"keer": 0,
-"fout": ""
-},
 "1831354": {
 "melding": {
 "titel": "Mercedes Vito (2026)",
