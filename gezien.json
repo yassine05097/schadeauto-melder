@@ -11531,20 +11531,22 @@
 "1831167",
 "1831171",
 "1831172",
-"1696095"
+"1696095",
+"1831173",
+"1831182"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1831172,
+"hoogste_id": 1831182,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1831173",
+"1831182",
 "1801171",
 "1809134",
-"1696095",
-"1831171",
-"1831172"
+"1696095"
 ]
 },
 "wachtrij": {
@@ -11830,6 +11832,21 @@
 ],
 "sinds": 1796048434.3008876,
 "laatst": 1796048434.3008876,
+"keer": 0,
+"fout": ""
+},
+"1831182": {
+"melding": {
+"titel": "Dacia Sandero (2022)",
+"bericht": "AUTOMATIC\n€ 4.899 · 49.000 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/dacia-sandero-automatic/o/1831182",
+"foto": "https://www.schadeautos.nl/cache/picture/987/1831182/03da1aed13bc76f65e3fdc0942ee8508~v196049019.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796049327.2844822,
+"laatst": 1796049327.2844822,
 "keer": 0,
 "fout": ""
 }
