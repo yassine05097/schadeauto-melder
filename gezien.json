@@ -11604,20 +11604,21 @@
 "1831336",
 "1831334",
 "1831344",
-"1831343"
+"1831343",
+"1831348"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1831344,
+"hoogste_id": 1831348,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1831348",
 "1831344",
 "1831343",
 "1831340",
-"1831338",
-"1831337"
+"1831338"
 ]
 },
 "wachtrij": {
@@ -11843,6 +11844,21 @@
 ],
 "sinds": 1796063444.0318248,
 "laatst": 1796063444.0318248,
+"keer": 0,
+"fout": ""
+},
+"1831348": {
+"melding": {
+"titel": "Audi Q5 (2025)",
+"bericht": "AUDI Q5 55 TFSIe S tronic Quattro S line PANORAMA HUD VOL\n€ 29.700 · 27.038 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-q5-audi-q5-55-tfsie-s-tronic-quattro-s-line-panorama-hud-vol/o/1831348",
+"foto": "https://www.schadeautos.nl/cache/picture/1024/1831348/8788ba44b4a2c89580b93f28fc5e933b~v196064905.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796065251.867456,
+"laatst": 1796065251.867456,
 "keer": 0,
 "fout": ""
 }
