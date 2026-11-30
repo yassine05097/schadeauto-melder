@@ -11570,53 +11570,24 @@
 "1831267",
 "1831276",
 "1831270",
-"1831211"
+"1831211",
+"1831277"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1831276,
+"hoogste_id": 1831277,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1831277",
 "1831276",
 "1831270",
 "1831211",
-"1831272",
-"1828425"
+"1831272"
 ]
 },
 "wachtrij": {
-"1831139": {
-"melding": {
-"titel": "Peugeot 2008 (2023)",
-"bericht": "1.2 PureTech Allure Automaat\n€ 9.950 · 85.747 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/peugeot-2008-1-2-puretech-allure-automaat/o/1831139",
-"foto": "https://www.schadeautos.nl/gfx/build-year.png"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796043657.804748,
-"laatst": 1796043657.804748,
-"keer": 0,
-"fout": ""
-},
-"1831134": {
-"melding": {
-"titel": "Mercedes B-klasse (2023)",
-"bericht": "€ 8.900 · 190.000 km · diesel",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-b-klasse/o/1831134",
-"foto": "https://www.schadeautos.nl/cache/picture/173/1831134/7d5072b35eeba884c47f262a7f6e9006~v196043051.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796043657.883075,
-"laatst": 1796043657.883075,
-"keer": 0,
-"fout": ""
-},
 "1831147": {
 "melding": {
 "titel": "Opel Crossland (2022)",
