@@ -11571,7 +11571,8 @@
 "1831276",
 "1831270",
 "1831211",
-"1831277"
+"1831277",
+"1826693"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -11580,29 +11581,14 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1826693",
 "1831277",
 "1831276",
 "1831270",
-"1831211",
-"1831272"
+"1831211"
 ]
 },
 "wachtrij": {
-"1831147": {
-"melding": {
-"titel": "Opel Crossland (2022)",
-"bericht": "1.2 Edition\n€ 8.450 · 52.471 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-crossland-1-2-edition/o/1831147",
-"foto": "https://www.schadeautos.nl/gfx/build-year.png"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796044233.178461,
-"laatst": 1796044233.178461,
-"keer": 0,
-"fout": ""
-},
 "1811599": {
 "melding": {
 "titel": "Opnieuw geplaatst: Kia Ceed (2022)",
