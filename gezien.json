@@ -11396,7 +11396,9 @@
 "1829204",
 "1713374",
 "1830917",
-"1830925"
+"1830925",
+"1601705",
+"1679667"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -11405,59 +11407,14 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1601705",
+"1679667",
 "1823600",
 "1825934",
-"1830435",
-"1827546",
-"1816985"
+"1830435"
 ]
 },
 "wachtrij": {
-"1830900": {
-"melding": {
-"titel": "Kia Ceed (2022)",
-"bericht": "1.0 T-GDi DynPlusL\n€ 5.750 · 90.930 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-ceed-1-0-t-gdi-dynplusl/o/1830900",
-"foto": "https://www.schadeautos.nl/cache/picture/861/1830900/c5283db18a1c48320c5496698c8eae8b~v196016841.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796016924.7740307,
-"laatst": 1796026840.3416069,
-"keer": 3,
-"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
-},
-"1830899": {
-"melding": {
-"titel": "Volkswagen e-Up! (2024)",
-"bericht": "Style Airco Stoelverw.\n€ 8.650 · 40.833 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-e-up-style-airco-stoelverw/o/1830899",
-"foto": "https://www.schadeautos.nl/cache/picture/861/1830899/4dc6227242d4384e98a44baa3ca9dbc5~v196016721.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796016924.9953265,
-"laatst": 1796016924.9953265,
-"keer": 0,
-"fout": ""
-},
-"1830898": {
-"melding": {
-"titel": "Hyundai Tucson (2022)",
-"bericht": "1.6 T-GDI PHEV AWD N-Line\n€ 12.950 · 107.164 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/hyundai-tucson-1-6-t-gdi-phev-awd-n-line/o/1830898",
-"foto": "https://www.schadeautos.nl/cache/picture/861/1830898/696289d87053e929ea55c8638e557e15~v196016624.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796016925.2284226,
-"laatst": 1796016925.2284226,
-"keer": 0,
-"fout": ""
-},
 "1830901": {
 "melding": {
 "titel": "Citroën C3 Aircross (2026)",
