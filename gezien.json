@@ -11530,7 +11530,8 @@
 "1731364",
 "1831167",
 "1831171",
-"1831172"
+"1831172",
+"1696095"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -11539,29 +11540,14 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1696095",
 "1831171",
 "1831172",
 "1787470",
-"1831167",
-"1830664"
+"1831167"
 ]
 },
 "wachtrij": {
-"1831053": {
-"melding": {
-"titel": "DS Automobiles DS 4 (2023)",
-"bericht": "E-tense 1.6 Hybrid Automaat Performance line+\n€ 10.450 · 114.039 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/ds-automobiles-ds-4-e-tense-1-6-hybrid-automaat-performance-line/o/1831053",
-"foto": "https://www.schadeautos.nl/gfx/build-year.png"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796037633.1108909,
-"laatst": 1796037633.1108909,
-"keer": 0,
-"fout": ""
-},
 "1831055": {
 "melding": {
 "titel": "Skoda Octavia (2023)",
