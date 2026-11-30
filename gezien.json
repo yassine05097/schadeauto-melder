@@ -11593,38 +11593,26 @@
 "1827811",
 "1831301",
 "1831302",
-"1831309"
+"1831309",
+"1831327",
+"1831326",
+"1831325"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1831309,
+"hoogste_id": 1831327,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1831327",
+"1831326",
+"1831325",
 "1831309",
-"1831302",
-"1827811",
-"1831301",
-"1831299"
+"1831302"
 ]
 },
 "wachtrij": {
-"1831208": {
-"melding": {
-"titel": "Renault Kangoo (2023)",
-"bericht": "1.5 Blue dCi 75 Comfort L1\n€ 5.000 · 130.084 km · diesel",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-kangoo-1-5-blue-dci-75-comfort-l1/o/1831208",
-"foto": "https://www.schadeautos.nl/cache/picture/230/1831208/768a10b3978ba03f13fe31c35470150b~v196050689.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796050862.4984524,
-"laatst": 1796050862.4984524,
-"keer": 0,
-"fout": ""
-},
 "1831222": {
 "melding": {
 "titel": "Suzuki Swift (2025)",
@@ -11832,6 +11820,51 @@
 ],
 "sinds": 1796061323.898654,
 "laatst": 1796061323.898654,
+"keer": 0,
+"fout": ""
+},
+"1831327": {
+"melding": {
+"titel": "Peugeot 408 (2024)",
+"bericht": "GT\n€ 13.650 · 98.607 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/peugeot-408-gt/o/1831327",
+"foto": "https://www.schadeautos.nl/cache/picture/965/1831327/060a3f30c5dbcfbd374bd440fe0a202f~v196061711.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796061928.288128,
+"laatst": 1796061928.288128,
+"keer": 0,
+"fout": ""
+},
+"1831326": {
+"melding": {
+"titel": "BMW 8-serie (2024)",
+"bericht": "D XDRIVE M SPORT\n€ 38.500 · 53.277 km · diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-8-serie-d-xdrive-m-sport/o/1831326",
+"foto": "https://www.schadeautos.nl/cache/picture/965/1831326/8748d6c14cde61abb11b05fae4e267d4~v196061707.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796061928.3962352,
+"laatst": 1796061928.3962352,
+"keer": 0,
+"fout": ""
+},
+"1831325": {
+"melding": {
+"titel": "Volkswagen Golf (2023)",
+"bericht": "114.400 km · diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-golf/o/1831325",
+"foto": "https://www.schadeautos.nl/cache/picture/964/1831325/2ba310a5074f7b682b939d5e4477033a~v196061633.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796061928.513238,
+"laatst": 1796061928.513238,
 "keer": 0,
 "fout": ""
 }
