@@ -11707,20 +11707,24 @@
 "1765929",
 "1831493",
 "1831482",
-"1675749"
+"1675749",
+"1831499",
+"1717654",
+"1831497",
+"1831492"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1831493,
+"hoogste_id": 1831499,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1765929",
-"1831493",
-"1831482",
-"1820504",
-"1675749"
+"1748588",
+"1831499",
+"1717654",
+"1831497",
+"1831492"
 ]
 },
 "wachtrij": {
@@ -12021,6 +12025,21 @@
 ],
 "sinds": 1796121048.6041737,
 "laatst": 1796121048.6041737,
+"keer": 0,
+"fout": ""
+},
+"1717654": {
+"melding": {
+"titel": "Opnieuw geplaatst: Peugeot 308 (2023)",
+"bericht": "SW 1.6 Plug-in Hybrid 180 Navi Cruise Climate Trekh. PDC\n€ 8.450 · 26.748 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/peugeot-308-sw-1-6-plug-in-hybrid-180-navi-cruise-climate-trekh-pdc/o/1717654",
+"foto": "https://www.schadeautos.nl/cache/picture/644/1717654/861730cd8873e2856e39c95ea3c02d66~v196121251.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796121326.9336488,
+"laatst": 1796121326.9336488,
 "keer": 0,
 "fout": ""
 }
