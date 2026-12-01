@@ -11915,20 +11915,25 @@
 "1831843",
 "1831847",
 "1831850",
-"1831849"
+"1831849",
+"1831859",
+"1831858",
+"1831857",
+"1831852",
+"1831853"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1831850,
+"hoogste_id": 1831859,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1831847",
-"1831850",
-"1831849",
-"1831842",
-"1831845"
+"1831859",
+"1831858",
+"1831857",
+"1831852",
+"1831853"
 ]
 },
 "wachtrij": {
@@ -12439,6 +12444,51 @@
 ],
 "sinds": 1796139642.4772847,
 "laatst": 1796139642.4772847,
+"keer": 0,
+"fout": ""
+},
+"1831859": {
+"melding": {
+"titel": "Skoda Kodiaq (2023)",
+"bericht": "Ambition 2.0CRTDI\n€ 14.900 · 161.475 km · diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/skoda-kodiaq-ambition-2-0crtdi/o/1831859",
+"foto": "https://www.schadeautos.nl/gfx/build-year.png"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796139931.6292524,
+"laatst": 1796139931.6292524,
+"keer": 0,
+"fout": ""
+},
+"1831858": {
+"melding": {
+"titel": "Skoda Octavia (2023)",
+"bericht": "Combi Style 2.0TDI Clever+\n€ 11.900 · 117.013 km · diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/skoda-octavia-combi-style-2-0tdi-clever/o/1831858",
+"foto": "https://www.schadeautos.nl/gfx/build-year.png"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796139931.8468149,
+"laatst": 1796139931.8468149,
+"keer": 0,
+"fout": ""
+},
+"1831857": {
+"melding": {
+"titel": "Borgward (2024)",
+"bericht": "GS 102 PK SPORT NAVI CLIMA CAMERA VIRT DASHBOARD LED PDC B.J 2024\n€ 9.900 · 8.700 km",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/borgward-gs-102-pk-sport-navi-clima-camera-virt-dashboard-led-pdc-b-j-2024/o/1831857",
+"foto": "https://www.schadeautos.nl/gfx/build-year.png"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796139932.0671356,
+"laatst": 1796139932.0671356,
 "keer": 0,
 "fout": ""
 }
