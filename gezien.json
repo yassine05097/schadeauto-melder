@@ -11906,38 +11906,26 @@
 "1831836",
 "1831840",
 "1831839",
-"1831841"
+"1831841",
+"1831846",
+"1786389",
+"1831838"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1831841,
+"hoogste_id": 1831846,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1828825",
-"1831841",
-"1781540",
-"1831840",
-"1831839"
+"1831846",
+"1786389",
+"1787271",
+"1831838",
+"1828825"
 ]
 },
 "wachtrij": {
-"1829472": {
-"melding": {
-"titel": "Volkswagen Passat (2024)",
-"bericht": "Variant 2.0 TDI 90 kW Business\n€ 10.500 · 142.818 km · diesel",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-passat-variant-2-0-tdi-90-kw-business/o/1829472",
-"foto": "https://www.schadeautos.nl/cache/picture/323/1829472/1b8bd9edead9818c17761a6fffc8b082~v196128164.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796128241.5592546,
-"laatst": 1796128241.5592546,
-"keer": 0,
-"fout": ""
-},
 "1831683": {
 "melding": {
 "titel": "Volkswagen Polo (2026)",
@@ -12385,6 +12373,36 @@
 ],
 "sinds": 1796138432.233609,
 "laatst": 1796138432.233609,
+"keer": 0,
+"fout": ""
+},
+"1831846": {
+"melding": {
+"titel": "Mercedes EQA (2024)",
+"bericht": "250 +\n€ 20.147 · 68.817 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-eqa-250/o/1831846",
+"foto": "https://www.schadeautos.nl/cache/picture/965/1831846/ee60b522ba3979647b6ed2ee5d1e327a~v196139013.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796139047.4122121,
+"laatst": 1796139047.4122121,
+"keer": 0,
+"fout": ""
+},
+"1831838": {
+"melding": {
+"titel": "Volkswagen Touran (2024)",
+"bericht": "Vw Touran 15TSI DSG PANO SCHROEFWERK MOTOR LOOPT\n€ 9.800 · 21.000 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-touran-vw-touran-15tsi-dsg-pano-schroefwerk-motor-loopt/o/1831838",
+"foto": "https://www.schadeautos.nl/cache/picture/858/1831838/3dd8ec2d6836ac8b5d0c6a77970f169f~v196138743.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796139047.453824,
+"laatst": 1796139047.453824,
 "keer": 0,
 "fout": ""
 }
