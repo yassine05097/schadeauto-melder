@@ -11694,53 +11694,26 @@
 "1831450",
 "1828025",
 "1824027",
-"1831453"
+"1831453",
+"1831454",
+"1691988",
+"1831458"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1831453,
+"hoogste_id": 1831458,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1782551",
-"1828534",
-"1783379",
-"1831453",
-"1744293"
+"1831454",
+"1823525",
+"1691988",
+"1830627",
+"1831458"
 ]
 },
 "wachtrij": {
-"1829604": {
-"melding": {
-"titel": "Audi Q3 (2023)",
-"bericht": "45 TFSIe S LINE Sport 180KW Plug in\n€ 17.900 · 104.500 km · hybride",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-q3-45-tfsie-s-line-sport-180kw-plug-in/o/1829604",
-"foto": "https://www.schadeautos.nl/cache/picture/998/1829604/e19ca154e4ecd285fd659c3cc12b0bd9~v196108728.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796109031.005036,
-"laatst": 1796109031.005036,
-"keer": 0,
-"fout": ""
-},
-"1771838": {
-"melding": {
-"titel": "Opnieuw geplaatst: BMW X1 (2024)",
-"bericht": "18d sDrive Automatik Live Cockpit Plus NAVI+\n€ 16.900 · 61.364 km · diesel",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-x1-18d-sdrive-automatik-live-cockpit-plus-navi/o/1771838",
-"foto": "https://www.schadeautos.nl/cache/picture/998/1771838/8294a2457f88644986a18bdeae9b2b2c~v196108718.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796109031.0941942,
-"laatst": 1796109031.0941942,
-"keer": 0,
-"fout": ""
-},
 "1831383": {
 "melding": {
 "titel": "Volvo Xc-60 (2023)",
@@ -11993,6 +11966,21 @@
 ],
 "sinds": 1796119523.9773874,
 "laatst": 1796119523.9773874,
+"keer": 0,
+"fout": ""
+},
+"1831454": {
+"melding": {
+"titel": "BMW 1-serie (2023)",
+"bericht": "116 d Advantage\n€ 16.698 · 36.064 km · diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-1-serie-116-d-advantage/o/1831454",
+"foto": "https://www.schadeautos.nl/cache/picture/814/1831454/0ab8fa1275dd2414d279f74adb0544e6~v196119739.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796120129.215417,
+"laatst": 1796120129.215417,
 "keer": 0,
 "fout": ""
 }
