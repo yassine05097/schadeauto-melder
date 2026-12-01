@@ -11667,20 +11667,24 @@
 "1831417",
 "1831416",
 "1831421",
-"1773549"
+"1773549",
+"1797297",
+"1763170",
+"1831425",
+"1734448"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1831421,
+"hoogste_id": 1831425,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1831421",
-"1773549",
-"1831417",
-"1831416",
-"1689645"
+"1813025",
+"1797297",
+"1763170",
+"1831425",
+"1734448"
 ]
 },
 "wachtrij": {
@@ -11876,6 +11880,36 @@
 ],
 "sinds": 1796116526.1450417,
 "laatst": 1796116526.1450417,
+"keer": 0,
+"fout": ""
+},
+"1797297": {
+"melding": {
+"titel": "Opnieuw geplaatst: Kia Ceed (2022)",
+"bericht": "Sportwagon GT-Line, JBL, Stoel+stuurverw, Navi, Climate & Cruise\n€ 9.995 · 64.000 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-ceed-sportwagon-gt-line-jbl-stoel-stuurverw-navi-climate-cruise/o/1797297",
+"foto": "https://www.schadeautos.nl/cache/picture/344/1797297/da1ee148fdbef6e153b1b5ff1ee05233~v189203544.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796116841.5266578,
+"laatst": 1796116841.5266578,
+"keer": 0,
+"fout": ""
+},
+"1763170": {
+"melding": {
+"titel": "Opnieuw geplaatst: Hyundai I-30 (2023)",
+"bericht": "Stationwagon 88kw Hybride, Climate & Cruise, Navi, Laneassist\n€ 6.995 · 95.000 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/hyundai-i-30-stationwagon-88kw-hybride-climate-cruise-navi-laneassist/o/1763170",
+"foto": "https://www.schadeautos.nl/cache/picture/344/1763170/5b7b2b80748a6d546b8c52c25e2e00e7~v176085165.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796116841.63387,
+"laatst": 1796116841.63387,
 "keer": 0,
 "fout": ""
 }
