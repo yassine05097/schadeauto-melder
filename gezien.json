@@ -11827,7 +11827,10 @@
 "1831719",
 "1831717",
 "1831715",
-"1831716"
+"1831716",
+"1831414",
+"1831714",
+"1831705"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -11836,44 +11839,14 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1831414",
+"1831714",
+"1831705",
 "1831721",
-"1831719",
-"1831717",
-"1831715",
-"1831716"
+"1831719"
 ]
 },
 "wachtrij": {
-"1831446": {
-"melding": {
-"titel": "Volvo XC40 (2022)",
-"bericht": "1.5 T4 125KW Plug-in Hybrid Pano Clima Navi Led Ultimate Bright\n€ 10.950 · 24.032 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/volvo-xc40-1-5-t4-125kw-plug-in-hybrid-pano-clima-navi-led-ultimate-bright/o/1831446",
-"foto": "https://www.schadeautos.nl/cache/picture/585/1831446/554fcb0fa7e2dda78765b158ec048ea9~v196118886.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796118923.709502,
-"laatst": 1796118923.709502,
-"keer": 0,
-"fout": ""
-},
-"1831447": {
-"melding": {
-"titel": "Opel Astra (2024)",
-"bericht": "Sports Tourer GS 1.2 Turbo (96 kW/130 PS) AT-8 Start/Stop Matrix\n€ 14.500 · 25.313 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-astra-sports-tourer-gs-1-2-turbo-96-kw-130-ps-at-8-start-stop-matrix/o/1831447",
-"foto": "https://www.schadeautos.nl/cache/picture/323/1831447/6ed4dcdfc3dd181e0146d362e70b9cd9~v196118763.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796118923.8161561,
-"laatst": 1796118923.8161561,
-"keer": 0,
-"fout": ""
-},
 "1831450": {
 "melding": {
 "titel": "Tesla Model Y (2024)",
@@ -12246,6 +12219,36 @@
 ],
 "sinds": 1796129726.602951,
 "laatst": 1796129726.602951,
+"keer": 0,
+"fout": ""
+},
+"1831714": {
+"melding": {
+"titel": "Volkswagen Up! (2023)",
+"bericht": "1.0 airco\n€ 5.450 · 70.316 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-up-1-0-airco/o/1831714",
+"foto": "https://www.schadeautos.nl/cache/picture/440/1831714/552e9c2f90bd6de18a737d49ab04696f~v196129757.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796130055.679325,
+"laatst": 1796130055.679325,
+"keer": 0,
+"fout": ""
+},
+"1831705": {
+"melding": {
+"titel": "Volkswagen Golf (2023)",
+"bericht": "1.0 TSI\n€ 10.250 · 120.656 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-golf-1-0-tsi/o/1831705",
+"foto": "https://www.schadeautos.nl/cache/picture/285/1831705/d552b5c6e72f783d92b0f834f2ffd637~v196129693.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796130055.7091749,
+"laatst": 1796130055.7091749,
 "keer": 0,
 "fout": ""
 }
