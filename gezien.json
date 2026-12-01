@@ -11976,7 +11976,8 @@
 "1831936",
 "1798321",
 "1827733",
-"1692249"
+"1692249",
+"1828116"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -11985,11 +11986,11 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1821527",
-"1825726",
-"1812153",
-"1692249",
-"1813973"
+"1815215",
+"1817636",
+"1821666",
+"1828116",
+"1821527"
 ]
 },
 "wachtrij": {
@@ -12170,6 +12171,21 @@
 ],
 "sinds": 1796151653.6718984,
 "laatst": 1796151653.6718984,
+"keer": 0,
+"fout": ""
+},
+"1828116": {
+"melding": {
+"titel": "Mazda CX-30 (2024)",
+"bericht": "2.0 e-SkyActiv-G M Hybrid Homura\n€ 16.900 · 29.581 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mazda-cx-30-2-0-e-skyactiv-g-m-hybrid-homura/o/1828116",
+"foto": "https://www.schadeautos.nl/cache/picture/49/1828116/d89b3764407a20aa7ce5a375f7dee12d~v195162670.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796154032.1390333,
+"laatst": 1796154032.1390333,
 "keer": 0,
 "fout": ""
 }
