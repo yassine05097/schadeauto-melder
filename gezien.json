@@ -11642,53 +11642,24 @@
 "1831268",
 "1831385",
 "1831383",
-"1647967"
+"1647967",
+"1831389"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1831385,
+"hoogste_id": 1831389,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1831389",
 "1830962",
 "1830834",
 "1825006",
-"1830316",
-"1647967"
+"1830316"
 ]
 },
 "wachtrij": {
-"1831368": {
-"melding": {
-"titel": "Mercedes EQB (2025)",
-"bericht": "250+ Pano Led Stoelverw.\n€ 19.950 · 71.884 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-eqb-250-pano-led-stoelverw/o/1831368",
-"foto": "https://www.schadeautos.nl/cache/picture/861/1831368/865d47eaef8db1a0816683931861d6c5~v196101412.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796101528.5561378,
-"laatst": 1796101528.5561378,
-"keer": 0,
-"fout": ""
-},
-"1831367": {
-"melding": {
-"titel": "Volkswagen Polo (2025)",
-"bericht": "1.0 TSI Life Edition\n€ 12.850 · 22.238 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-polo-1-0-tsi-life-edition/o/1831367",
-"foto": "https://www.schadeautos.nl/cache/picture/861/1831367/d510b3b6940eec9333b7073f600a265d~v196101251.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796101528.7817736,
-"laatst": 1796101528.7817736,
-"keer": 0,
-"fout": ""
-},
 "1831369": {
 "melding": {
 "titel": "Mercedes Citan (2025)",
