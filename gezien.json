@@ -11925,53 +11925,25 @@
 "1831871",
 "1831869",
 "1831866",
-"1831867"
+"1831867",
+"1831870",
+"1831876"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1831871,
+"hoogste_id": 1831876,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1831871",
-"1831869",
-"1831866",
-"1831867",
-"1831864"
+"1816874",
+"1830033",
+"1831870",
+"1828425",
+"1831876"
 ]
 },
 "wachtrij": {
-"1831714": {
-"melding": {
-"titel": "Volkswagen Up! (2023)",
-"bericht": "1.0 airco\n€ 5.450 · 70.316 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-up-1-0-airco/o/1831714",
-"foto": "https://www.schadeautos.nl/cache/picture/440/1831714/552e9c2f90bd6de18a737d49ab04696f~v196129757.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796130055.679325,
-"laatst": 1796130055.679325,
-"keer": 0,
-"fout": ""
-},
-"1831705": {
-"melding": {
-"titel": "Volkswagen Golf (2023)",
-"bericht": "1.0 TSI\n€ 10.250 · 120.656 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-golf-1-0-tsi/o/1831705",
-"foto": "https://www.schadeautos.nl/cache/picture/285/1831705/d552b5c6e72f783d92b0f834f2ffd637~v196129693.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796130055.7091749,
-"laatst": 1796130055.7091749,
-"keer": 0,
-"fout": ""
-},
 "1831725": {
 "melding": {
 "titel": "Renault Symbioz (2025)",
@@ -12476,6 +12448,6 @@
 }
 },
 "zoekpagina_leeg": {
-"personenautos": 1796137253.7308424
+"personenautos": 1796141126.9347663
 }
 }
