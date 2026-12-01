@@ -11878,20 +11878,25 @@
 "1742665",
 "1831796",
 "1831797",
-"1831765"
+"1831765",
+"1831805",
+"1831804",
+"1831800",
+"1511801",
+"1761873"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1831797,
+"hoogste_id": 1831805,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1831797",
-"1831790",
-"1742665",
-"1831768",
-"1831752"
+"1831805",
+"1831804",
+"1831800",
+"1511801",
+"1761873"
 ]
 },
 "wachtrij": {
@@ -12267,6 +12272,21 @@
 ],
 "sinds": 1796133653.0706942,
 "laatst": 1796133653.0706942,
+"keer": 0,
+"fout": ""
+},
+"1831805": {
+"melding": {
+"titel": "Volkswagen Golf (2022)",
+"bericht": "8 TSI SPORT 110 PK NAVI CLIMA PDC CRUISE B.J 09-2022\n€ 11.750 · 48.000 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-golf-8-tsi-sport-110-pk-navi-clima-pdc-cruise-b-j-09-2022/o/1831805",
+"foto": "https://www.schadeautos.nl/gfx/build-year.png"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796135725.9529843,
+"laatst": 1796135725.9529843,
 "keer": 0,
 "fout": ""
 }
