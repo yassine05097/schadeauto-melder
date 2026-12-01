@@ -11774,38 +11774,28 @@
 "1831610",
 "1831609",
 "1831608",
-"1831607"
+"1831607",
+"1831618",
+"1831614",
+"1831602",
+"1831616",
+"1831612"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1831611,
+"hoogste_id": 1831618,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1831611",
-"1831610",
-"1831609",
-"1831608",
-"1831607"
+"1831618",
+"1831614",
+"1831602",
+"1831616",
+"1831612"
 ]
 },
 "wachtrij": {
-"1831413": {
-"melding": {
-"titel": "Hyundai I-10 (2022)",
-"bericht": "€ 6.400 · 36.140 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/hyundai-i-10/o/1831413",
-"foto": "https://www.schadeautos.nl/cache/picture/914/1831413/65457742733eaf2579665502d03a6b7d~v196115618.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796115652.7473798,
-"laatst": 1796115652.7473798,
-"keer": 0,
-"fout": ""
-},
 "1831417": {
 "melding": {
 "titel": "Volvo XC40 (2022)",
