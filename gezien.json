@@ -11722,20 +11722,23 @@
 "1831509",
 "1831520",
 "1831529",
-"1831527"
+"1831527",
+"1831531",
+"1831533",
+"1831535"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1831529,
+"hoogste_id": 1831535,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1767949",
-"1831520",
-"1831529",
-"1822424",
-"1831527"
+"1831531",
+"1831533",
+"1830637",
+"1636739",
+"1831535"
 ]
 },
 "wachtrij": {
@@ -12066,6 +12069,21 @@
 ],
 "sinds": 1796122233.053591,
 "laatst": 1796122233.053591,
+"keer": 0,
+"fout": ""
+},
+"1831533": {
+"melding": {
+"titel": "Dacia Spring (2025)",
+"bericht": "Expression 45 26.8kwh\n€ 9.750 · 1.656 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/dacia-spring-expression-45-26-8kwh/o/1831533",
+"foto": "https://www.schadeautos.nl/cache/picture/7/1831533/70091323de4613a3cb003e7f28415dcb~v196122432.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796122524.7982001,
+"laatst": 1796122524.7982001,
 "keer": 0,
 "fout": ""
 }
