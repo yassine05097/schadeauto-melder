@@ -11958,20 +11958,21 @@
 "1831916",
 "1831915",
 "1831919",
-"1831923"
+"1831923",
+"1831924"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1831923,
+"hoogste_id": 1831924,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1831924",
 "1831923",
 "1831919",
 "1831773",
-"1831918",
-"1831916"
+"1831918"
 ]
 },
 "wachtrij": {
@@ -12422,6 +12423,21 @@
 ],
 "sinds": 1796146240.7130022,
 "laatst": 1796146240.7130022,
+"keer": 0,
+"fout": ""
+},
+"1831924": {
+"melding": {
+"titel": "Audi RS Q8 (2022)",
+"bericht": "Audi RSQ8 4.0TFSI Quattro 600ps PANORAMA HUD Ambiance VOLL\n€ 68.950 · 153.688 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-rs-q8-audi-rsq8-4-0tfsi-quattro-600ps-panorama-hud-ambiance-voll/o/1831924",
+"foto": "https://www.schadeautos.nl/cache/picture/1024/1831924/8dba8813f0539eac4d3eb5445fa11fd1~v196146768.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796147130.883651,
+"laatst": 1796147130.883651,
 "keer": 0,
 "fout": ""
 }
