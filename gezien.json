@@ -11960,98 +11960,24 @@
 "1831919",
 "1831923",
 "1831924",
-"1831925"
+"1831925",
+"1831926"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1831925,
+"hoogste_id": 1831926,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1821883",
+"1815169",
+"1831926",
 "1831925",
-"1831924",
-"1831923",
-"1831919",
-"1831773"
+"1831924"
 ]
 },
 "wachtrij": {
-"1831817": {
-"melding": {
-"titel": "Volkswagen Tiguan (2024)",
-"bericht": "1.5 AUTOMAAT 150 PK NAVI CLIMA CAMERA VIR DASHBOARD LED TREKHAAK B.J 2024\n€ 19.500 · 51.000 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-tiguan-1-5-automaat-150-pk-navi-clima-camera-vir-dashboard-led-trekhaak-b-j-2024/o/1831817",
-"foto": "https://www.schadeautos.nl/gfx/build-year.png"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796136632.770466,
-"laatst": 1796147433.3702703,
-"keer": 1,
-"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
-},
-"1831809": {
-"melding": {
-"titel": "Kia Picanto (2026)",
-"bericht": "1.0 DPI Dynamicline 63pk Carplay\n€ 7.250 · 12.718 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-picanto-1-0-dpi-dynamicline-63pk-carplay/o/1831809",
-"foto": "https://www.schadeautos.nl/cache/picture/7/1831809/522e6c8d887048539068a6ed836af3e5~v196136473.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796136633.437977,
-"laatst": 1796136633.437977,
-"keer": 0,
-"fout": ""
-},
-"1829004": {
-"melding": {
-"titel": "Mini Cooper (2023)",
-"bericht": "1.5 Automaat Cooper Classic ( Camden Edition )\n€ 13.750 · 90.000 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/mini-cooper-1-5-automaat-cooper-classic-camden-edition/o/1829004",
-"foto": "https://www.schadeautos.nl/cache/picture/2/1829004/bc4d2687a2ace660e55f4259b9e5d5b7~v195451018.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796136633.5491707,
-"laatst": 1796136633.5491707,
-"keer": 0,
-"fout": ""
-},
-"1831822": {
-"melding": {
-"titel": "Toyota Corolla (2023)",
-"bericht": "Hybrid 140 Active\n€ 13.900 · 103.914 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/toyota-corolla-hybrid-140-active/o/1831822",
-"foto": "https://www.schadeautos.nl/cache/picture/49/1831822/b59d5a7ca538e3c5f3bd6478c8a36365~v196136831.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796136924.3717644,
-"laatst": 1796136924.3717644,
-"keer": 0,
-"fout": ""
-},
-"1831821": {
-"melding": {
-"titel": "Volkswagen T-Cross (2023)",
-"bericht": "AUTOMAAT NAVI CLIMA CAMERA CRUISE B.J 09-2023\n€ 11.950 · 57.000 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-t-cross-automaat-navi-clima-camera-cruise-b-j-09-2023/o/1831821",
-"foto": "https://www.schadeautos.nl/gfx/build-year.png"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796136924.5910535,
-"laatst": 1796136924.5910535,
-"keer": 0,
-"fout": ""
-},
 "1831824": {
 "melding": {
 "titel": "Dacia Jogger (2024)",
@@ -12439,6 +12365,21 @@
 ],
 "sinds": 1796147434.2891738,
 "laatst": 1796147434.2891738,
+"keer": 0,
+"fout": ""
+},
+"1831926": {
+"melding": {
+"titel": "Toyota Yaris (2024)",
+"bericht": "exportprijs € 7.500 · 65.841 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/toyota-yaris/o/1831926",
+"foto": "https://www.schadeautos.nl/cache/picture/819/1831926/0f56894a850de29a29c7cec73baa35b6~v196147525.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796147728.9646366,
+"laatst": 1796147728.9646366,
 "keer": 0,
 "fout": ""
 }
