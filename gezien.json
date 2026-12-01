@@ -11866,53 +11866,27 @@
 "1831771",
 "1831770",
 "1759697",
-"1831772"
+"1831772",
+"1831752",
+"1831782",
+"1831773",
+"1831778"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1831772,
+"hoogste_id": 1831782,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1831770",
-"1759697",
-"1831772",
-"1809088",
-"1812643"
+"1831752",
+"1831782",
+"1831773",
+"1831778",
+"1831770"
 ]
 },
 "wachtrij": {
-"1831520": {
-"melding": {
-"titel": "MG 3 (2026)",
-"bericht": "Hybrid+ 1.5 Standard\n€ 9.250 · 12.608 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/mg-3-hybrid-1-5-standard/o/1831520",
-"foto": "https://www.schadeautos.nl/cache/picture/7/1831520/776ab4a52710a8a679a682a73df7001f~v196122096.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796122233.053591,
-"laatst": 1796122233.053591,
-"keer": 0,
-"fout": ""
-},
-"1831533": {
-"melding": {
-"titel": "Dacia Spring (2025)",
-"bericht": "Expression 45 26.8kwh\n€ 9.750 · 1.656 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/dacia-spring-expression-45-26-8kwh/o/1831533",
-"foto": "https://www.schadeautos.nl/cache/picture/7/1831533/70091323de4613a3cb003e7f28415dcb~v196122432.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796122524.7982001,
-"laatst": 1796122524.7982001,
-"keer": 0,
-"fout": ""
-},
 "1831542": {
 "melding": {
 "titel": "Peugeot e-208 (2023)",
@@ -12317,6 +12291,21 @@
 "laatst": 1796132733.363663,
 "keer": 0,
 "fout": ""
+},
+"1831782": {
+"melding": {
+"titel": "Tesla Model 3 (2024)",
+"bericht": "RWD 60 kWh\n€ 18.000 · 55.499 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/tesla-model-3-rwd-60-kwh/o/1831782",
+"foto": "https://www.schadeautos.nl/cache/picture/49/1831782/995166b95f3036262ef00b8eb8929255~v196133240.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796133328.6981378,
+"laatst": 1796133328.6981378,
+"keer": 0,
+"fout": ""
 }
 },
 "storing": {},
@@ -12327,6 +12316,6 @@
 }
 },
 "zoekpagina_leeg": {
-"personenautos": 1796129723.6350937
+"personenautos": 1796133325.756153
 }
 }
