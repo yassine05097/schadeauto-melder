@@ -11625,20 +11625,21 @@
 "1831365",
 "1831366",
 "1831368",
-"1831367"
+"1831367",
+"1831369"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1831368,
+"hoogste_id": 1831369,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1831369",
 "1831368",
 "1831367",
 "1831366",
-"1824880",
-"1831365"
+"1824880"
 ]
 },
 "wachtrij": {
@@ -11684,6 +11685,21 @@
 ],
 "sinds": 1796101528.7817736,
 "laatst": 1796101528.7817736,
+"keer": 0,
+"fout": ""
+},
+"1831369": {
+"melding": {
+"titel": "Mercedes Citan (2025)",
+"bericht": "112 CDI Aut. Led Camera\nexportprijs € 10.350 · 10.853 km · diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-citan-112-cdi-aut-led-camera/o/1831369",
+"foto": "https://www.schadeautos.nl/cache/picture/861/1831369/2d62ef48bf14a4bf3c0ea56e4741e372~v196101538.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796101833.345282,
+"laatst": 1796101833.345282,
 "keer": 0,
 "fout": ""
 }
