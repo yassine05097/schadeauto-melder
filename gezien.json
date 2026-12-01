@@ -11719,20 +11719,23 @@
 "1831521",
 "1831513",
 "1831501",
-"1831509"
+"1831509",
+"1831520",
+"1831529",
+"1831527"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1831521,
+"hoogste_id": 1831529,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1831521",
-"1831513",
-"1782311",
-"1831501",
-"1831509"
+"1767949",
+"1831520",
+"1831529",
+"1822424",
+"1831527"
 ]
 },
 "wachtrij": {
@@ -12050,6 +12053,21 @@
 "laatst": 1796121326.9336488,
 "keer": 0,
 "fout": ""
+},
+"1831520": {
+"melding": {
+"titel": "MG 3 (2026)",
+"bericht": "Hybrid+ 1.5 Standard\n€ 9.250 · 12.608 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mg-3-hybrid-1-5-standard/o/1831520",
+"foto": "https://www.schadeautos.nl/cache/picture/7/1831520/776ab4a52710a8a679a682a73df7001f~v196122096.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796122233.053591,
+"laatst": 1796122233.053591,
+"keer": 0,
+"fout": ""
 }
 },
 "storing": {},
@@ -12060,6 +12078,6 @@
 }
 },
 "zoekpagina_leeg": {
-"personenautos": 1796118332.041554
+"personenautos": 1796122230.3676615
 }
 }
