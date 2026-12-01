@@ -11663,20 +11663,22 @@
 "1831413",
 "1831411",
 "1831406",
-"1689645"
+"1689645",
+"1831417",
+"1831416"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1831413,
+"hoogste_id": 1831417,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1831417",
+"1831416",
 "1689645",
 "1831413",
-"1831411",
-"1831406",
-"1831410"
+"1831411"
 ]
 },
 "wachtrij": {
@@ -11812,6 +11814,36 @@
 ],
 "sinds": 1796115652.7473798,
 "laatst": 1796115652.7473798,
+"keer": 0,
+"fout": ""
+},
+"1831417": {
+"melding": {
+"titel": "Volvo XC40 (2022)",
+"bericht": "XC 40\nexportprijs € 8.500 · 90.679 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volvo-xc40-xc-40/o/1831417",
+"foto": "https://www.schadeautos.nl/cache/picture/819/1831417/d5fbbd94cc8ad74b1d4927ffdbaf05a9~v196116046.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796116229.4090874,
+"laatst": 1796116229.4090874,
+"keer": 0,
+"fout": ""
+},
+"1831416": {
+"melding": {
+"titel": "Seat Leon (2023)",
+"bericht": "exportprijs € 10.900 · 67.211 km · diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/seat-leon/o/1831416",
+"foto": "https://www.schadeautos.nl/cache/picture/819/1831416/a0071aef42bd88dc7bf0528bfe525855~v196116012.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796116229.5172784,
+"laatst": 1796116229.5172784,
 "keer": 0,
 "fout": ""
 }
