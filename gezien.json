@@ -11862,20 +11862,21 @@
 "1831755",
 "1831753",
 "1831758",
-"1831764"
+"1831764",
+"1831771"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1831764,
+"hoogste_id": 1831771,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1831771",
+"1813633",
 "1831227",
 "1831764",
-"1829933",
-"1831762",
-"1831755"
+"1829933"
 ]
 },
 "wachtrij": {
@@ -12296,6 +12297,21 @@
 ],
 "sinds": 1796131840.9073575,
 "laatst": 1796131840.9073575,
+"keer": 0,
+"fout": ""
+},
+"1831771": {
+"melding": {
+"titel": "Hyundai I-20 (2024)",
+"bericht": "44.929 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/hyundai-i-20/o/1831771",
+"foto": "https://www.schadeautos.nl/cache/picture/926/1831771/d8932389cea56dfb0af55d80f6cf83e4~v196132710.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796132733.363663,
+"laatst": 1796132733.363663,
 "keer": 0,
 "fout": ""
 }
