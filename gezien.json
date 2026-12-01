@@ -11903,83 +11903,25 @@
 "1831827",
 "1831834",
 "1831837",
-"1831836"
+"1831836",
+"1831840",
+"1831839"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1831837,
+"hoogste_id": 1831840,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1831840",
+"1831839",
+"1831239",
 "1822496",
-"1827477",
-"1831834",
-"1831837",
-"1831836"
+"1827477"
 ]
 },
 "wachtrij": {
-"1831641": {
-"melding": {
-"titel": "Volvo Xc-90 (2022)",
-"bericht": "XC90\nexportprijs € 16.800 · 101.595 km · hybride",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/volvo-xc-90-xc90/o/1831641",
-"foto": "https://www.schadeautos.nl/cache/picture/819/1831641/5fdcfa7af34004ef498c22c2d6c1c7dc~v196127285.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796127333.3807182,
-"laatst": 1796127333.3807182,
-"keer": 0,
-"fout": ""
-},
-"1831640": {
-"melding": {
-"titel": "Volkswagen Amarok (2025)",
-"bericht": "exportprijs € 27.900 · 30.584 km · diesel",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-amarok/o/1831640",
-"foto": "https://www.schadeautos.nl/cache/picture/819/1831640/1b43efda0ee095636a45128c9499fa3a~v196127277.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796127333.4094548,
-"laatst": 1796127333.4094548,
-"keer": 0,
-"fout": ""
-},
-"1831637": {
-"melding": {
-"titel": "Fiat Scudo (2023)",
-"bericht": "exportprijs € 11.700 · 71.761 km · diesel",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/fiat-scudo/o/1831637",
-"foto": "https://www.schadeautos.nl/cache/picture/819/1831637/b8189bd73f9f8b618e76323e0204ae9c~v196127269.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796127333.4371777,
-"laatst": 1796127333.4371777,
-"keer": 0,
-"fout": ""
-},
-"1831636": {
-"melding": {
-"titel": "Volkswagen T-Roc (2024)",
-"bericht": "exportprijs € 6.500 · 24.674 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-t-roc/o/1831636",
-"foto": "https://www.schadeautos.nl/cache/picture/819/1831636/652d77039609e4cfe55e9318cb612e1e~v196127254.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796127333.4679878,
-"laatst": 1796127333.4679878,
-"keer": 0,
-"fout": ""
-},
 "1831642": {
 "melding": {
 "titel": "Leapmotor C10 (2026)",
@@ -12457,6 +12399,21 @@
 ],
 "sinds": 1796138131.7887037,
 "laatst": 1796138131.7887037,
+"keer": 0,
+"fout": ""
+},
+"1831840": {
+"melding": {
+"titel": "Hyundai I-20 (2024)",
+"bericht": "AUTOMAAT 100 PK PREMIUM SPORT BOSE NAVI CLIMA CAMERA LED B.J 12-2024\n€ 12.950 · 16.000 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/hyundai-i-20-automaat-100-pk-premium-sport-bose-navi-clima-camera-led-b-j-12-2024/o/1831840",
+"foto": "https://www.schadeautos.nl/cache/picture/947/1831840/6df17d12e403e7939b0e60bc00923d1a~v196138384.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796138432.233609,
+"laatst": 1796138432.233609,
 "keer": 0,
 "fout": ""
 }
