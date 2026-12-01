@@ -11819,7 +11819,10 @@
 "1831698",
 "1831696",
 "1831695",
-"1831694"
+"1831694",
+"1831697",
+"1728579",
+"1719015"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -11828,11 +11831,11 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1831699",
-"1831698",
-"1831696",
-"1831695",
-"1831694"
+"1831697",
+"1728579",
+"1719015",
+"1828925",
+"1831699"
 ]
 },
 "wachtrij": {
@@ -12208,6 +12211,21 @@
 ],
 "sinds": 1796128529.0510128,
 "laatst": 1796128529.0510128,
+"keer": 0,
+"fout": ""
+},
+"1719015": {
+"melding": {
+"titel": "Opnieuw geplaatst: Renault Mégane (2022)",
+"bericht": "Estate 1.0 TCe Business Zen\n€ 5.950 · 128.146 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-megane-estate-1-0-tce-business-zen/o/1719015",
+"foto": "https://www.schadeautos.nl/cache/picture/230/1719015/ae20e5c0de5e539e3d144a1baa5fabe7~v162780473.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796129431.477703,
+"laatst": 1796129431.477703,
 "keer": 0,
 "fout": ""
 }
