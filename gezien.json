@@ -11939,83 +11939,28 @@
 "1831897",
 "1831896",
 "1831895",
-"1831894"
+"1831894",
+"1831900",
+"1831899",
+"1831898",
+"1831856",
+"1831737"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1831897,
+"hoogste_id": 1831900,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1831897",
-"1831896",
-"1831895",
-"1831894",
-"1831851"
+"1831900",
+"1831899",
+"1831898",
+"1831856",
+"1831737"
 ]
 },
 "wachtrij": {
-"1831745": {
-"melding": {
-"titel": "BMW X3 (2022)",
-"bericht": "30E 293PK! LEDER Camera\n€ 21.900 · 170.366 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-x3-30e-293pk-leder-camera/o/1831745",
-"foto": "https://www.schadeautos.nl/cache/picture/1048/1831745/55ebc424514ae96fbf24a79a2e21f02c~v196131390.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796131526.1165953,
-"laatst": 1796131526.1165953,
-"keer": 0,
-"fout": ""
-},
-"1831740": {
-"melding": {
-"titel": "Skoda Roomster scout (2026)",
-"bericht": "1.0 TSI Buss Edition AUTOMAAT-PANO-NAVI-CAMERA-116 PK\n€ 14.950 · 20.006 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/skoda-roomster-scout-1-0-tsi-buss-edition-automaat-pano-navi-camera-116-pk/o/1831740",
-"foto": "https://www.schadeautos.nl/cache/picture/898/1831740/d9039a5f93cc4a76b58e2e84365007eb~v196131179.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796131526.2798803,
-"laatst": 1796131526.2798803,
-"keer": 0,
-"fout": ""
-},
-"1831748": {
-"melding": {
-"titel": "Skoda Fabia (2023)",
-"bericht": "1.0 TSI Ambition-AIRCO-95 PK\n€ 9.950 · 127.107 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/skoda-fabia-1-0-tsi-ambition-airco-95-pk/o/1831748",
-"foto": "https://www.schadeautos.nl/cache/picture/898/1831748/44d24a9e8fc59896d7b809689b278e4c~v196131602.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796131840.7230148,
-"laatst": 1796131840.7230148,
-"keer": 0,
-"fout": ""
-},
-"1831756": {
-"melding": {
-"titel": "Citroën C3 (2022)",
-"bericht": "€ 7.500 · 27.000 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/citroen-c3/o/1831756",
-"foto": "https://www.schadeautos.nl/gfx/build-year.png"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796131840.9073575,
-"laatst": 1796131840.9073575,
-"keer": 0,
-"fout": ""
-},
 "1831771": {
 "melding": {
 "titel": "Hyundai I-20 (2024)",
@@ -12448,6 +12393,21 @@
 ],
 "sinds": 1796142031.7601283,
 "laatst": 1796142031.7601283,
+"keer": 0,
+"fout": ""
+},
+"1831856": {
+"melding": {
+"titel": "Volvo Xc-90 (2025)",
+"bericht": "2.0 T8 Plug-in Hybrid AWD Ultra Dark NAP! BTW PANO\n€ 38.450 · 57.583 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volvo-xc-90-2-0-t8-plug-in-hybrid-awd-ultra-dark-nap-btw-pano/o/1831856",
+"foto": "https://www.schadeautos.nl/cache/picture/51/1831856/9b784ad9b86b677da73d596ca6d3ca60~v196142260.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796142642.332699,
+"laatst": 1796142642.332699,
 "keer": 0,
 "fout": ""
 }
