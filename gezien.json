@@ -11690,20 +11690,23 @@
 "1831446",
 "1831447",
 "1830930",
-"1831445"
+"1831445",
+"1831450",
+"1828025",
+"1824027"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1831447,
+"hoogste_id": 1831450,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1831436",
-"1831446",
-"1831447",
-"1830930",
-"1831445"
+"1744293",
+"1831450",
+"1825924",
+"1828025",
+"1824027"
 ]
 },
 "wachtrij": {
@@ -11974,6 +11977,21 @@
 ],
 "sinds": 1796118923.8161561,
 "laatst": 1796118923.8161561,
+"keer": 0,
+"fout": ""
+},
+"1831450": {
+"melding": {
+"titel": "Tesla Model Y (2024)",
+"bericht": "€ 23.595 · 81.968 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/tesla-model-y/o/1831450",
+"foto": "https://www.schadeautos.nl/cache/picture/814/1831450/a31780f0febc59ef2b39639404272b30~v196118990.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796119523.9773874,
+"laatst": 1796119523.9773874,
 "keer": 0,
 "fout": ""
 }
