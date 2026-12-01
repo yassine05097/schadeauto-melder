@@ -11921,38 +11921,27 @@
 "1831857",
 "1831852",
 "1831853",
-"1831864"
+"1831864",
+"1831871",
+"1831869",
+"1831866",
+"1831867"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1831864,
+"hoogste_id": 1831871,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1831864",
-"1758055",
-"1831859",
-"1831858",
-"1831857"
+"1831871",
+"1831869",
+"1831866",
+"1831867",
+"1831864"
 ]
 },
 "wachtrij": {
-"1831719": {
-"melding": {
-"titel": "Volvo EX30 (2024)",
-"bericht": "69 kWh Extended Range Core Camera LrHZ SHZ LED Apple/Android\n€ 16.950 · 34.410 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/volvo-ex30-69-kwh-extended-range-core-camera-lrhz-shz-led-apple-android/o/1831719",
-"foto": "https://www.schadeautos.nl/cache/picture/366/1831719/3bc4cfac6d4cb419582384ed47316aa8~v196129678.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796129726.602951,
-"laatst": 1796129726.602951,
-"keer": 0,
-"fout": ""
-},
 "1831714": {
 "melding": {
 "titel": "Volkswagen Up! (2023)",
