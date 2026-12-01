@@ -11629,20 +11629,23 @@
 "1831369",
 "1831370",
 "1810473",
-"1682957"
+"1682957",
+"1829604",
+"1771838",
+"1831371"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1831370,
+"hoogste_id": 1831371,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1829604",
+"1771838",
+"1831371",
 "1682957",
-"1826929",
-"1831369",
-"1831368",
-"1831367"
+"1826929"
 ]
 },
 "wachtrij": {
@@ -11718,6 +11721,36 @@
 ],
 "sinds": 1796107831.9784474,
 "laatst": 1796107831.9784474,
+"keer": 0,
+"fout": ""
+},
+"1829604": {
+"melding": {
+"titel": "Audi Q3 (2023)",
+"bericht": "45 TFSIe S LINE Sport 180KW Plug in\n€ 17.900 · 104.500 km · hybride",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-q3-45-tfsie-s-line-sport-180kw-plug-in/o/1829604",
+"foto": "https://www.schadeautos.nl/cache/picture/998/1829604/e19ca154e4ecd285fd659c3cc12b0bd9~v196108728.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796109031.005036,
+"laatst": 1796109031.005036,
+"keer": 0,
+"fout": ""
+},
+"1771838": {
+"melding": {
+"titel": "Opnieuw geplaatst: BMW X1 (2024)",
+"bericht": "18d sDrive Automatik Live Cockpit Plus NAVI+\n€ 16.900 · 61.364 km · diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-x1-18d-sdrive-automatik-live-cockpit-plus-navi/o/1771838",
+"foto": "https://www.schadeautos.nl/cache/picture/998/1771838/8294a2457f88644986a18bdeae9b2b2c~v196108718.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796109031.0941942,
+"laatst": 1796109031.0941942,
 "keer": 0,
 "fout": ""
 }
