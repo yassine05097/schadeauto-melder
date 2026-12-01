@@ -11983,38 +11983,24 @@
 "1829370",
 "1718365",
 "1829322",
-"1831944"
+"1831944",
+"1831946"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1831944,
+"hoogste_id": 1831946,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1831946",
 "1797188",
 "1831944",
 "1718365",
-"1829322",
-"1829370"
+"1829322"
 ]
 },
 "wachtrij": {
-"1831919": {
-"melding": {
-"titel": "Mercedes GLE (2023)",
-"bericht": "MERCEDES-BENZ GLE 350 de 4Matic AMG Panorama Trekhaak HUD Leder VOL\n€ 34.450 · 121.254 km · hybride diesel",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-gle-mercedes-benz-gle-350-de-4matic-amg-panorama-trekhaak-hud-leder-vol/o/1831919",
-"foto": "https://www.schadeautos.nl/cache/picture/1024/1831919/1eb23893956c6f508e34b90ff75c9b84~v196145616.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796146240.7130022,
-"laatst": 1796146240.7130022,
-"keer": 0,
-"fout": ""
-},
 "1831924": {
 "melding": {
 "titel": "Audi RS Q8 (2022)",
