@@ -11886,20 +11886,21 @@
 "1761873",
 "1831810",
 "1831808",
-"1831807"
+"1831807",
+"1831812"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1831810,
+"hoogste_id": 1831812,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1831812",
+"1828451",
 "1831810",
 "1831808",
-"1598610",
-"1831807",
-"1831805"
+"1598610"
 ]
 },
 "wachtrij": {
@@ -12305,6 +12306,21 @@
 ],
 "sinds": 1796136033.01257,
 "laatst": 1796136033.01257,
+"keer": 0,
+"fout": ""
+},
+"1831812": {
+"melding": {
+"titel": "Volkswagen Caddy (2025)",
+"bericht": "1.5 PERSOONS BENZINE 116 PK CLIMA CAMERA TREKHAAK B.J 05-2025\n€ 15.950 · 28.000 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-caddy-1-5-persoons-benzine-116-pk-clima-camera-trekhaak-b-j-05-2025/o/1831812",
+"foto": "https://www.schadeautos.nl/gfx/build-year.png"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796136340.6785738,
+"laatst": 1796136340.6785738,
 "keer": 0,
 "fout": ""
 }
