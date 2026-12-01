@@ -11838,7 +11838,12 @@
 "1831726",
 "1831728",
 "1831734",
-"1831729"
+"1831729",
+"1829318",
+"1798757",
+"1808615",
+"1831730",
+"1831731"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -11847,29 +11852,14 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1831728",
-"1831734",
-"1831729",
-"1831725",
-"1831724"
+"1829318",
+"1798757",
+"1808615",
+"1831730",
+"1831731"
 ]
 },
 "wachtrij": {
-"1831454": {
-"melding": {
-"titel": "BMW 1-serie (2023)",
-"bericht": "116 d Advantage\n€ 16.698 · 36.064 km · diesel",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-1-serie-116-d-advantage/o/1831454",
-"foto": "https://www.schadeautos.nl/cache/picture/814/1831454/0ab8fa1275dd2414d279f74adb0544e6~v196119739.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796120129.215417,
-"laatst": 1796120129.215417,
-"keer": 0,
-"fout": ""
-},
 "1765929": {
 "melding": {
 "titel": "Opnieuw geplaatst: Ford Fiesta (2022)",
