@@ -11991,51 +11991,6 @@
 ]
 },
 "wachtrij": {
-"1831859": {
-"melding": {
-"titel": "Skoda Kodiaq (2023)",
-"bericht": "Ambition 2.0CRTDI\n€ 14.900 · 161.475 km · diesel",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/skoda-kodiaq-ambition-2-0crtdi/o/1831859",
-"foto": "https://www.schadeautos.nl/gfx/build-year.png"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796139931.6292524,
-"laatst": 1796139931.6292524,
-"keer": 0,
-"fout": ""
-},
-"1831858": {
-"melding": {
-"titel": "Skoda Octavia (2023)",
-"bericht": "Combi Style 2.0TDI Clever+\n€ 11.900 · 117.013 km · diesel",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/skoda-octavia-combi-style-2-0tdi-clever/o/1831858",
-"foto": "https://www.schadeautos.nl/gfx/build-year.png"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796139931.8468149,
-"laatst": 1796139931.8468149,
-"keer": 0,
-"fout": ""
-},
-"1831857": {
-"melding": {
-"titel": "Borgward (2024)",
-"bericht": "GS 102 PK SPORT NAVI CLIMA CAMERA VIRT DASHBOARD LED PDC B.J 2024\n€ 9.900 · 8.700 km",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/borgward-gs-102-pk-sport-navi-clima-camera-virt-dashboard-led-pdc-b-j-2024/o/1831857",
-"foto": "https://www.schadeautos.nl/gfx/build-year.png"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796139932.0671356,
-"laatst": 1796139932.0671356,
-"keer": 0,
-"fout": ""
-},
 "1831879": {
 "melding": {
 "titel": "Skoda Fabia (2022)",
@@ -12047,9 +12002,9 @@
 "WhatsApp"
 ],
 "sinds": 1796141431.2444186,
-"laatst": 1796141431.2444186,
-"keer": 0,
-"fout": ""
+"laatst": 1796151034.540308,
+"keer": 1,
+"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
 },
 "1831851": {
 "melding": {
@@ -12266,7 +12221,7 @@
 "kanaal_storing": {
 "WhatsApp": {
 "sinds": 1791487272.8609586,
-"geprobeerd": 1796147429.782037
+"geprobeerd": 1796151031.0182333
 }
 },
 "zoekpagina_leeg": {
