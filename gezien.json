@@ -11895,20 +11895,25 @@
 "1831822",
 "1831821",
 "1831823",
-"1831824"
+"1831824",
+"1831828",
+"1831833",
+"1831830",
+"1831829",
+"1831827"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1831824,
+"hoogste_id": 1831833,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1829604",
-"1822494",
-"1822500",
-"1831824",
-"1827041"
+"1831828",
+"1831833",
+"1831830",
+"1831829",
+"1831827"
 ]
 },
 "wachtrij": {
@@ -12419,6 +12424,51 @@
 ],
 "sinds": 1796137533.7331347,
 "laatst": 1796137533.7331347,
+"keer": 0,
+"fout": ""
+},
+"1831828": {
+"melding": {
+"titel": "Porsche Taycan (2022)",
+"bericht": "GTS 93kwh\n€ 45.000 · 81.992 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/porsche-taycan-gts-93kwh/o/1831828",
+"foto": "https://www.schadeautos.nl/cache/picture/7/1831828/c8d9d8d6d870473cc54833eb97869d20~v196137729.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796137833.3356662,
+"laatst": 1796137833.3356662,
+"keer": 0,
+"fout": ""
+},
+"1831829": {
+"melding": {
+"titel": "Mazda CX-60 (2025)",
+"bericht": "exportprijs € 34.500 · 12.689 km · hybride",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mazda-cx-60/o/1831829",
+"foto": "https://www.schadeautos.nl/cache/picture/819/1831829/354c3c992d332c0b4d5027c0f584c436~v196137585.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796137833.5595047,
+"laatst": 1796137833.5595047,
+"keer": 0,
+"fout": ""
+},
+"1831827": {
+"melding": {
+"titel": "Volvo EX30 (2024)",
+"bericht": "Full Electric 200kw/272ps PLUS Climat Navi Camera Harman-Kardon Sound......\nexportprijs € 13.400 · 40.635 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volvo-ex30-full-electric-200kw-272ps-plus-climat-navi-camera-harman-kardon-sound/o/1831827",
+"foto": "https://www.schadeautos.nl/cache/picture/739/1831827/1dd899e759f05aaf8dc95d37bc2e8317~v196137456.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796137833.7723966,
+"laatst": 1796137833.7723966,
 "keer": 0,
 "fout": ""
 }
