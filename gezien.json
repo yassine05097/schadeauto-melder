@@ -11654,20 +11654,23 @@
 "1831401",
 "1831400",
 "1781907",
-"1831402"
+"1831402",
+"1811296",
+"1831407",
+"1829325"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1831402,
+"hoogste_id": 1831407,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1781907",
-"1831402",
-"1823544",
-"1831071",
-"1831401"
+"1811296",
+"1831407",
+"1829325",
+"1824491",
+"1781907"
 ]
 },
 "wachtrij": {
@@ -11743,6 +11746,21 @@
 ],
 "sinds": 1796112327.0895731,
 "laatst": 1796112327.0895731,
+"keer": 0,
+"fout": ""
+},
+"1811296": {
+"melding": {
+"titel": "Opnieuw geplaatst: Audi Q4 (2022)",
+"bericht": "Sportback e-tron 77kWh 204PK Stoelverwarming Navi Cruise\n€ 12.950 · 61.150 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-q4-sportback-e-tron-77kwh-204pk-stoelverwarming-navi-cruise/o/1811296",
+"foto": "https://www.schadeautos.nl/cache/picture/644/1811296/767e7ee3d9ae1e31cebb0460e7af96cd~v196114160.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796115039.1467366,
+"laatst": 1796115039.1467366,
 "keer": 0,
 "fout": ""
 }
