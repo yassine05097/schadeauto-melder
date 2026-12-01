@@ -11985,38 +11985,24 @@
 "1829322",
 "1831944",
 "1831946",
-"1831948"
+"1831948",
+"1831949"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1831948,
+"hoogste_id": 1831949,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1831949",
 "1831948",
 "1831946",
 "1797188",
-"1831944",
-"1718365"
+"1831944"
 ]
 },
 "wachtrij": {
-"1831924": {
-"melding": {
-"titel": "Audi RS Q8 (2022)",
-"bericht": "Audi RSQ8 4.0TFSI Quattro 600ps PANORAMA HUD Ambiance VOLL\n€ 68.950 · 153.688 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-rs-q8-audi-rsq8-4-0tfsi-quattro-600ps-panorama-hud-ambiance-voll/o/1831924",
-"foto": "https://www.schadeautos.nl/cache/picture/1024/1831924/8dba8813f0539eac4d3eb5445fa11fd1~v196146768.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796147130.883651,
-"laatst": 1796147130.883651,
-"keer": 0,
-"fout": ""
-},
 "1831925": {
 "melding": {
 "titel": "Citroën C3 (2022)",
@@ -12179,6 +12165,21 @@
 ],
 "sinds": 1796157928.8647048,
 "laatst": 1796157928.8647048,
+"keer": 0,
+"fout": ""
+},
+"1831949": {
+"melding": {
+"titel": "Hyundai Kona (2023)",
+"bericht": "N LINE SPORT 1.0 T-GDI CLIMA CAMERA APP LED B.J 04-2023\n€ 11.950 · 12.750 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/hyundai-kona-n-line-sport-1-0-t-gdi-clima-camera-app-led-b-j-04-2023/o/1831949",
+"foto": "https://www.schadeautos.nl/cache/picture/947/1831949/67e321787be9890c8afd6c2050b1e336~v196158045.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796158230.3413658,
+"laatst": 1796158230.3413658,
 "keer": 0,
 "fout": ""
 }
