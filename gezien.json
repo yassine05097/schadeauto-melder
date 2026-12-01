@@ -11789,20 +11789,25 @@
 "1831639",
 "1831640",
 "1831637",
-"1831636"
+"1831636",
+"1831648",
+"1831642",
+"1831647",
+"1831646",
+"1831638"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1831641,
+"hoogste_id": 1831648,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1831641",
-"1831639",
-"1831640",
-"1831637",
-"1831636"
+"1831648",
+"1831642",
+"1831647",
+"1831646",
+"1831638"
 ]
 },
 "wachtrij": {
@@ -12163,6 +12168,36 @@
 ],
 "sinds": 1796127333.4679878,
 "laatst": 1796127333.4679878,
+"keer": 0,
+"fout": ""
+},
+"1831642": {
+"melding": {
+"titel": "Leapmotor C10 (2026)",
+"bericht": "Design Pro Max 81.9 kwh\n€ 10.350 · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/leapmotor-c10-design-pro-max-81-9-kwh/o/1831642",
+"foto": "https://www.schadeautos.nl/cache/picture/5/1831642/9c201e3686810728b78a09fefa49106b~v196127505.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796127634.0904148,
+"laatst": 1796127634.0904148,
+"keer": 0,
+"fout": ""
+},
+"1831638": {
+"melding": {
+"titel": "Audi A1 (2024)",
+"bericht": "S LINE SPORT EDITION NAVI CLIMA LED CRUISE B.J 08/2024\n€ 15.950 · 48.000 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-a1-s-line-sport-edition-navi-clima-led-cruise-b-j-08-2024/o/1831638",
+"foto": "https://www.schadeautos.nl/cache/picture/947/1831638/371a983ec950f9f96eeea6542662f375~v196127569.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796127634.3103735,
+"laatst": 1796127634.3103735,
 "keer": 0,
 "fout": ""
 }
