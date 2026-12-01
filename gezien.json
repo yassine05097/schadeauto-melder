@@ -11887,20 +11887,24 @@
 "1831810",
 "1831808",
 "1831807",
-"1831812"
+"1831812",
+"1831817",
+"1831809",
+"1829004",
+"1829896"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1831812,
+"hoogste_id": 1831817,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1831812",
-"1828451",
-"1831810",
-"1831808",
-"1598610"
+"1831817",
+"1831809",
+"1829004",
+"1830240",
+"1829896"
 ]
 },
 "wachtrij": {
@@ -12321,6 +12325,51 @@
 ],
 "sinds": 1796136340.6785738,
 "laatst": 1796136340.6785738,
+"keer": 0,
+"fout": ""
+},
+"1831817": {
+"melding": {
+"titel": "Volkswagen Tiguan (2024)",
+"bericht": "1.5 AUTOMAAT 150 PK NAVI CLIMA CAMERA VIR DASHBOARD LED TREKHAAK B.J 2024\n€ 19.500 · 51.000 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-tiguan-1-5-automaat-150-pk-navi-clima-camera-vir-dashboard-led-trekhaak-b-j-2024/o/1831817",
+"foto": "https://www.schadeautos.nl/gfx/build-year.png"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796136632.770466,
+"laatst": 1796136632.770466,
+"keer": 0,
+"fout": ""
+},
+"1831809": {
+"melding": {
+"titel": "Kia Picanto (2026)",
+"bericht": "1.0 DPI Dynamicline 63pk Carplay\n€ 7.250 · 12.718 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-picanto-1-0-dpi-dynamicline-63pk-carplay/o/1831809",
+"foto": "https://www.schadeautos.nl/cache/picture/7/1831809/522e6c8d887048539068a6ed836af3e5~v196136473.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796136633.437977,
+"laatst": 1796136633.437977,
+"keer": 0,
+"fout": ""
+},
+"1829004": {
+"melding": {
+"titel": "Mini Cooper (2023)",
+"bericht": "1.5 Automaat Cooper Classic ( Camden Edition )\n€ 13.750 · 90.000 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mini-cooper-1-5-automaat-cooper-classic-camden-edition/o/1829004",
+"foto": "https://www.schadeautos.nl/cache/picture/2/1829004/bc4d2687a2ace660e55f4259b9e5d5b7~v195451018.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796136633.5491707,
+"laatst": 1796136633.5491707,
 "keer": 0,
 "fout": ""
 }
