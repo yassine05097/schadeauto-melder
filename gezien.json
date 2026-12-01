@@ -11725,20 +11725,25 @@
 "1831527",
 "1831531",
 "1831533",
-"1831535"
+"1831535",
+"1831542",
+"1831545",
+"1831543",
+"1831541",
+"1831540"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1831535,
+"hoogste_id": 1831545,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1831531",
-"1831533",
-"1830637",
-"1636739",
-"1831535"
+"1831542",
+"1831545",
+"1831543",
+"1831541",
+"1831540"
 ]
 },
 "wachtrij": {
@@ -12084,6 +12089,21 @@
 ],
 "sinds": 1796122524.7982001,
 "laatst": 1796122524.7982001,
+"keer": 0,
+"fout": ""
+},
+"1831542": {
+"melding": {
+"titel": "Peugeot e-208 (2023)",
+"bericht": "EV Active 50 kWh\n€ 10.700 · 114.528 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/peugeot-e-208-ev-active-50-kwh/o/1831542",
+"foto": "https://www.schadeautos.nl/cache/picture/49/1831542/a033c85995ce6139b76b63e7255286a7~v196122762.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796122852.3421524,
+"laatst": 1796122852.3421524,
 "keer": 0,
 "fout": ""
 }
