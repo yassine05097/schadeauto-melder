@@ -11927,53 +11927,25 @@
 "1831866",
 "1831867",
 "1831870",
-"1831876"
+"1831876",
+"1831879",
+"1831878"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1831876,
+"hoogste_id": 1831879,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1831879",
+"1831878",
 "1816874",
 "1830033",
-"1831870",
-"1828425",
-"1831876"
+"1831870"
 ]
 },
 "wachtrij": {
-"1831725": {
-"melding": {
-"titel": "Renault Symbioz (2025)",
-"bericht": "1.6 E-Tech full hybrid 145 iconic\n€ 9.200 · 38.448 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-symbioz-1-6-e-tech-full-hybrid-145-iconic/o/1831725",
-"foto": "https://www.schadeautos.nl/cache/picture/2/1831725/858b46284975fae03d7650d189a252d8~v196130174.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796130329.4131768,
-"laatst": 1796130329.4131768,
-"keer": 0,
-"fout": ""
-},
-"1831726": {
-"melding": {
-"titel": "Opel Corsa (2022)",
-"bericht": "GS Turbo\n€ 8.900 · 47.000 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-corsa-gs-turbo/o/1831726",
-"foto": "https://www.schadeautos.nl/gfx/build-year.png"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796130329.631394,
-"laatst": 1796130329.631394,
-"keer": 0,
-"fout": ""
-},
 "1831745": {
 "melding": {
 "titel": "BMW X3 (2022)",
@@ -12436,6 +12408,21 @@
 ],
 "sinds": 1796139932.0671356,
 "laatst": 1796139932.0671356,
+"keer": 0,
+"fout": ""
+},
+"1831879": {
+"melding": {
+"titel": "Skoda Fabia (2022)",
+"bericht": "Combi 1.0 TSI Business Edition\n€ 7.950 · 94.294 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/skoda-fabia-combi-1-0-tsi-business-edition/o/1831879",
+"foto": "https://www.schadeautos.nl/cache/picture/131/1831879/9329093088149b5a112d70ae1e6265bc~v196141277.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796141431.2444186,
+"laatst": 1796141431.2444186,
 "keer": 0,
 "fout": ""
 }
