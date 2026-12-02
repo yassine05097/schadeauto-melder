@@ -12200,20 +12200,21 @@
 "1831777",
 "1832347",
 "1832345",
-"1832344"
+"1832344",
+"1832348"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1832347,
+"hoogste_id": 1832348,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1823905",
+"1832348",
+"1832347",
 "1832344",
-"1831777",
-"1832277",
-"1831783",
-"1832227"
+"1831777"
 ]
 },
 "wachtrij": {
@@ -12424,6 +12425,21 @@
 ],
 "sinds": 1796231733.6702638,
 "laatst": 1796231733.6702638,
+"keer": 0,
+"fout": ""
+},
+"1832348": {
+"melding": {
+"titel": "Skoda Octavia (2023)",
+"bericht": "160.867 km · diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/skoda-octavia/o/1832348",
+"foto": "https://www.schadeautos.nl/cache/picture/964/1832348/325ec7c36f3a8fdce746bfa1882d03bb~v196232615.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796232925.571038,
+"laatst": 1796232925.571038,
 "keer": 0,
 "fout": ""
 }
