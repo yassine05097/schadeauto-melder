@@ -12157,53 +12157,27 @@
 "1832028",
 "1832020",
 "1832023",
-"1832018"
+"1832018",
+"1832301",
+"1832305",
+"1832304",
+"1832303"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1832292,
+"hoogste_id": 1832305,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1832028",
-"1832020",
-"1832023",
-"1832018",
-"1832027"
+"1815478",
+"1832301",
+"1832305",
+"1832304",
+"1832303"
 ]
 },
 "wachtrij": {
-"1832155": {
-"melding": {
-"titel": "Ford Kuga (2022)",
-"bericht": "ST Line 2.5 PHEV PANO!\n€ 9.950 · 83.475 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/ford-kuga-st-line-2-5-phev-pano/o/1832155",
-"foto": "https://www.schadeautos.nl/cache/picture/984/1832155/9ac3c9e4284a1a8a040cd2a4b9a60b63~v196212637.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796213128.4546475,
-"laatst": 1796213128.4546475,
-"keer": 0,
-"fout": ""
-},
-"1832158": {
-"melding": {
-"titel": "Kia Stonic (2024)",
-"bericht": "exportprijs € 6.950 · 24.000 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-stonic/o/1832158",
-"foto": "https://www.schadeautos.nl/cache/picture/819/1832158/a98955cf4c16055a054d9a27ce2b217e~v196213033.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796213128.6753256,
-"laatst": 1796213128.6753256,
-"keer": 0,
-"fout": ""
-},
 "1832164": {
 "melding": {
 "titel": "Peugeot 508 (2023)",
@@ -12531,6 +12505,36 @@
 ],
 "sinds": 1796222439.3949482,
 "laatst": 1796222439.3949482,
+"keer": 0,
+"fout": ""
+},
+"1832305": {
+"melding": {
+"titel": "Dacia Sandero (2023)",
+"bericht": "exportprijs € 3.400 · 12.037 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/dacia-sandero/o/1832305",
+"foto": "https://www.schadeautos.nl/cache/picture/819/1832305/72880959462adc36f08e1eeb3aff2e37~v196224005.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796224234.9951963,
+"laatst": 1796224234.9951963,
+"keer": 0,
+"fout": ""
+},
+"1832303": {
+"melding": {
+"titel": "Fiat Tipo (2022)",
+"bericht": "exportprijs € 5.350 · 50.358 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/fiat-tipo/o/1832303",
+"foto": "https://www.schadeautos.nl/cache/picture/819/1832303/092152bd205417d5c77c3d0bae50a9aa~v196223996.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796224235.1219919,
+"laatst": 1796224235.1219919,
 "keer": 0,
 "fout": ""
 }
