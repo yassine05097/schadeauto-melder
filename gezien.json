@@ -12105,38 +12105,25 @@
 "1832189",
 "1832196",
 "1832197",
-"1832195"
+"1832195",
+"1832200",
+"1832201"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1832197,
+"hoogste_id": 1832201,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1832200",
+"1832201",
 "1831674",
 "1830567",
-"1828374",
-"1830240",
-"1832196"
+"1828374"
 ]
 },
 "wachtrij": {
-"1832073": {
-"melding": {
-"titel": "Volkswagen T-Cross (2027)",
-"bericht": "AUTOMAAT 116 PK NAVI CLIMA CAMERA B.J 12-2024\n€ 15.750 · 19.000 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-t-cross-automaat-116-pk-navi-clima-camera-b-j-12-2024/o/1832073",
-"foto": "https://www.schadeautos.nl/gfx/build-year.png"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796205928.0160942,
-"laatst": 1796205928.0160942,
-"keer": 0,
-"fout": ""
-},
 "1832083": {
 "melding": {
 "titel": "Hyundai Bayon (2022)",
@@ -12449,6 +12436,21 @@
 ],
 "sinds": 1796216459.115558,
 "laatst": 1796216459.115558,
+"keer": 0,
+"fout": ""
+},
+"1832200": {
+"melding": {
+"titel": "Porsche Cayenne (2023)",
+"bericht": "S 4.0 V8 475pk Facelift\n€ 71.000 · 2.511 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/porsche-cayenne-s-4-0-v8-475pk-facelift/o/1832200",
+"foto": "https://www.schadeautos.nl/cache/picture/7/1832200/2c655eb7f22b232dc0b9ad856ba264e6~v196216817.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796217031.8368192,
+"laatst": 1796217031.8368192,
 "keer": 0,
 "fout": ""
 }
