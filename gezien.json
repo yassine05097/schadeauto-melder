@@ -12083,38 +12083,26 @@
 "1832151",
 "1832152",
 "1832155",
-"1832158"
+"1832158",
+"1832157",
+"1832164",
+"1832163"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1832158,
+"hoogste_id": 1832164,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1832155",
-"1832158",
-"1827101",
-"1832152",
-"1832151"
+"1814019",
+"1832157",
+"1745878",
+"1832164",
+"1832163"
 ]
 },
 "wachtrij": {
-"1832016": {
-"melding": {
-"titel": "Opel Corsa (2023)",
-"bericht": "exportprijs € 5.950 · 40.552 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-corsa/o/1832016",
-"foto": "https://www.schadeautos.nl/cache/picture/819/1832016/80c724fcb4ece9df812951d16b5c910d~v196202338.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796202631.7898803,
-"laatst": 1796202631.7898803,
-"keer": 0,
-"fout": ""
-},
 "1832030": {
 "melding": {
 "titel": "Citroën Jumpy (2023)",
@@ -12489,6 +12477,36 @@
 "laatst": 1796213128.6753256,
 "keer": 0,
 "fout": ""
+},
+"1832164": {
+"melding": {
+"titel": "Peugeot 508 (2023)",
+"bericht": "exportprijs € 8.950 · 34.138 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/peugeot-508/o/1832164",
+"foto": "https://www.schadeautos.nl/cache/picture/819/1832164/b7d57284dd81da379776d4e30a74742d~v196213218.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796213435.4958408,
+"laatst": 1796213435.4958408,
+"keer": 0,
+"fout": ""
+},
+"1832163": {
+"melding": {
+"titel": "Dacia Jogger (2025)",
+"bericht": "exportprijs € 8.950 · 40.216 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/dacia-jogger/o/1832163",
+"foto": "https://www.schadeautos.nl/cache/picture/819/1832163/fe86ddfc0ab21d189dd579d2b9769d42~v196213215.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796213435.6046753,
+"laatst": 1796213435.6046753,
+"keer": 0,
+"fout": ""
 }
 },
 "storing": {},
@@ -12499,6 +12517,6 @@
 }
 },
 "zoekpagina_leeg": {
-"personenautos": 1796209831.259838
+"personenautos": 1796213432.6626697
 }
 }
