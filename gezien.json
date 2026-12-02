@@ -12220,20 +12220,21 @@
 "1832373",
 "1832375",
 "1832376",
-"1832378"
+"1832378",
+"1832379"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1832378,
+"hoogste_id": 1832379,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1832379",
 "1832378",
 "1832376",
 "1832375",
-"1832373",
-"1803261"
+"1832373"
 ]
 },
 "wachtrij": {
@@ -12294,6 +12295,21 @@
 ],
 "sinds": 1796249131.0747683,
 "laatst": 1796249131.0747683,
+"keer": 0,
+"fout": ""
+},
+"1832379": {
+"melding": {
+"titel": "Volkswagen Tiguan (2025)",
+"bericht": "VW Tiguan 1.5 eTSI 110 kW R-Line Massage Ambiance\n€ 28.500 · 20.641 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-tiguan-vw-tiguan-1-5-etsi-110-kw-r-line-massage-ambiance/o/1832379",
+"foto": "https://www.schadeautos.nl/cache/picture/1024/1832379/1153bf9dbbc8221994583d373c708973~v196250144.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796250643.6582456,
+"laatst": 1796250643.6582456,
 "keer": 0,
 "fout": ""
 }
