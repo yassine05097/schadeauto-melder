@@ -12122,38 +12122,28 @@
 "1832222",
 "1832226",
 "1832224",
-"1760933"
+"1760933",
+"1832245",
+"1832242",
+"1832239",
+"1832238",
+"1832237"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1832226,
+"hoogste_id": 1832245,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1829116",
-"1832224",
-"1797368",
-"1760933",
-"1814902"
+"1832245",
+"1832242",
+"1832239",
+"1832238",
+"1832237"
 ]
 },
 "wachtrij": {
-"1832114": {
-"melding": {
-"titel": "BMW i5 (2025)",
-"bericht": "Touring 40 eDrive M Sport\n€ 34.485 · 11.786 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-i5-touring-40-edrive-m-sport/o/1832114",
-"foto": "https://www.schadeautos.nl/cache/picture/814/1832114/8e18265fdc4791f90ef6902774fe296f~v196208313.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796209253.8632853,
-"laatst": 1796209253.8632853,
-"keer": 0,
-"fout": ""
-},
 "1832130": {
 "melding": {
 "titel": "Hyundai ioniq 5 (2023)",
@@ -12481,6 +12471,36 @@
 ],
 "sinds": 1796219432.0044487,
 "laatst": 1796219432.0044487,
+"keer": 0,
+"fout": ""
+},
+"1832245": {
+"melding": {
+"titel": "Audi Q5 (2023)",
+"bericht": "Sportback 50 TFSI e Quattro Advanced edition Camera Clima Cruise Navi Apple/Android\n€ 21.450 · 77.478 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-q5-sportback-50-tfsi-e-quattro-advanced-edition-camera-clima-cruise-navi-apple-android/o/1832245",
+"foto": "https://www.schadeautos.nl/picture/366/m/1832245/1100576064~v196220025.jpeg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796220056.5441225,
+"laatst": 1796220056.5441225,
+"keer": 0,
+"fout": ""
+},
+"1832237": {
+"melding": {
+"titel": "Renault Twingo (2022)",
+"bericht": "R80 SoH 88% Intens Fahrbar Camera Clima Cruise Apple/Android LED\n€ 7.450 · 71.454 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-twingo-r80-soh-88-intens-fahrbar-camera-clima-cruise-apple-android-led/o/1832237",
+"foto": "https://www.schadeautos.nl/cache/picture/366/1832237/c99b6e38b1985a80ad3c5f8a9c5241a1~v196219876.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796220056.7256021,
+"laatst": 1796220056.7256021,
 "keer": 0,
 "fout": ""
 }
