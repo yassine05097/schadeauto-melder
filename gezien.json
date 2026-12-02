@@ -12057,20 +12057,23 @@
 "1832059",
 "1832060",
 "1784650",
-"1832073"
+"1832073",
+"1832086",
+"1832080",
+"1832083"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1832073,
+"hoogste_id": 1832086,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1831043",
+"1832086",
+"1832080",
 "1813990",
-"1561571",
-"1823063",
-"1715997"
+"1832083",
+"1827268"
 ]
 },
 "wachtrij": {
@@ -12386,6 +12389,21 @@
 ],
 "sinds": 1796205928.0160942,
 "laatst": 1796205928.0160942,
+"keer": 0,
+"fout": ""
+},
+"1832083": {
+"melding": {
+"titel": "Hyundai Bayon (2022)",
+"bericht": "1.0 T-GDI 82KW Comfort Clima Camera NAP\n€ 8.750 · 106.959 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/hyundai-bayon-1-0-t-gdi-82kw-comfort-clima-camera-nap/o/1832083",
+"foto": "https://www.schadeautos.nl/cache/picture/585/1832083/01bdee5a3e4e7bef8f3c3463346564de~v196206388.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796206532.8312194,
+"laatst": 1796206532.8312194,
 "keer": 0,
 "fout": ""
 }
