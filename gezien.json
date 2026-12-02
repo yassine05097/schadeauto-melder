@@ -12161,68 +12161,24 @@
 "1832301",
 "1832305",
 "1832304",
-"1832303"
+"1832303",
+"1832307"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1832305,
+"hoogste_id": 1832307,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1832307",
 "1815478",
 "1832301",
 "1832305",
-"1832304",
-"1832303"
+"1832304"
 ]
 },
 "wachtrij": {
-"1832164": {
-"melding": {
-"titel": "Peugeot 508 (2023)",
-"bericht": "exportprijs € 8.950 · 34.138 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/peugeot-508/o/1832164",
-"foto": "https://www.schadeautos.nl/cache/picture/819/1832164/b7d57284dd81da379776d4e30a74742d~v196213218.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796213435.4958408,
-"laatst": 1796213435.4958408,
-"keer": 0,
-"fout": ""
-},
-"1832163": {
-"melding": {
-"titel": "Dacia Jogger (2025)",
-"bericht": "exportprijs € 8.950 · 40.216 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/dacia-jogger/o/1832163",
-"foto": "https://www.schadeautos.nl/cache/picture/819/1832163/fe86ddfc0ab21d189dd579d2b9769d42~v196213215.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796213435.6046753,
-"laatst": 1796213435.6046753,
-"keer": 0,
-"fout": ""
-},
-"1832167": {
-"melding": {
-"titel": "Peugeot 508 (2024)",
-"bericht": "exportprijs € 6.950 · 54.496 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/peugeot-508/o/1832167",
-"foto": "https://www.schadeautos.nl/cache/picture/819/1832167/bc57dc9ac10c8472db7b710ee99c2a45~v196213565.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796213731.8213017,
-"laatst": 1796213731.8213017,
-"keer": 0,
-"fout": ""
-},
 "1831687": {
 "melding": {
 "titel": "Volkswagen T-Roc (2025)",
@@ -12547,6 +12503,6 @@
 }
 },
 "zoekpagina_leeg": {
-"personenautos": 1796220933.1469111
+"personenautos": 1796224545.9730892
 }
 }
