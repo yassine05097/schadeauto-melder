@@ -12175,7 +12175,8 @@
 "1812696",
 "1832320",
 "1832324",
-"1832318"
+"1832318",
+"1832323"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -12184,11 +12185,11 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1832323",
 "1832318",
 "1798509",
 "1780485",
-"1832320",
-"1832324"
+"1832320"
 ]
 },
 "wachtrij": {
@@ -12474,6 +12475,21 @@
 ],
 "sinds": 1796225448.8901658,
 "laatst": 1796225448.8901658,
+"keer": 0,
+"fout": ""
+},
+"1832323": {
+"melding": {
+"titel": "Nissan Qashqai (2022)",
+"bericht": "1.3 N-Design Hybride\n€ 10.800 · 143.515 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/nissan-qashqai-1-3-n-design-hybride/o/1832323",
+"foto": "https://www.schadeautos.nl/cache/picture/141/1832323/2726465b98223d79cdde2715cb92bdc3~v196226456.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796227253.9417746,
+"laatst": 1796227253.9417746,
 "keer": 0,
 "fout": ""
 }
