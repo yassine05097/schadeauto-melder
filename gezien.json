@@ -12185,7 +12185,8 @@
 "1810855",
 "1832329",
 "1832333",
-"1832336"
+"1832336",
+"1832267"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -12194,44 +12195,14 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1832267",
 "1832329",
 "1777402",
 "1832333",
-"1832336",
-"1815013"
+"1832336"
 ]
 },
 "wachtrij": {
-"1832205": {
-"melding": {
-"titel": "Renault Austral (2025)",
-"bericht": "Esprit Alpine\n€ 16.900 · 14.802 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-austral-esprit-alpine/o/1832205",
-"foto": "https://www.schadeautos.nl/cache/picture/323/1832205/2e46bdebecb3e6cca2eadc2d22dce466~v196217566.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796217634.7571566,
-"laatst": 1796217634.7571566,
-"keer": 0,
-"fout": ""
-},
-"1832204": {
-"melding": {
-"titel": "Porsche Cayenne (2023)",
-"bericht": "S 4.0 V8 Facelift 475pk\n€ 71.000 · 3.012 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/porsche-cayenne-s-4-0-v8-facelift-475pk/o/1832204",
-"foto": "https://www.schadeautos.nl/cache/picture/7/1832204/6ab42892ad997570af9ec7c662ea3388~v196217416.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796217634.9785388,
-"laatst": 1796217634.9785388,
-"keer": 0,
-"fout": ""
-},
 "1832214": {
 "melding": {
 "titel": "Polestar 3 (2025)",
