@@ -12163,20 +12163,24 @@
 "1832304",
 "1832303",
 "1832307",
-"1832312"
+"1832312",
+"1832316",
+"1832311",
+"1832315",
+"1832313"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1832312,
+"hoogste_id": 1832316,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1832312",
-"1832307",
-"1815478",
-"1832301",
-"1832305"
+"1832316",
+"1832311",
+"1832315",
+"1832313",
+"1832312"
 ]
 },
 "wachtrij": {
@@ -12507,6 +12511,21 @@
 ],
 "sinds": 1796225126.8984287,
 "laatst": 1796225126.8984287,
+"keer": 0,
+"fout": ""
+},
+"1832313": {
+"melding": {
+"titel": "Kia Picanto (2023)",
+"bericht": "1.0 DPi DynamicLine\n€ 6.450 · 100.114 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-picanto-1-0-dpi-dynamicline/o/1832313",
+"foto": "https://www.schadeautos.nl/cache/picture/2/1832313/b37feb90d6cb3149c62576342271d6d1~v196225084.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796225448.8901658,
+"laatst": 1796225448.8901658,
 "keer": 0,
 "fout": ""
 }
