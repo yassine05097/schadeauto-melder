@@ -12097,7 +12097,9 @@
 "1832188",
 "1831687",
 "1832187",
-"1832177"
+"1832177",
+"1832178",
+"1831674"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -12106,29 +12108,14 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1832178",
+"1831674",
 "1832188",
 "1815435",
-"1831687",
-"1832187",
-"1832177"
+"1831687"
 ]
 },
 "wachtrij": {
-"1808148": {
-"melding": {
-"titel": "Opnieuw geplaatst: Alfa Romeo Tonale (2024)",
-"bericht": "VELOCE PANORAMADAK LEER LED ACC\n€ 7.300 · 50.971 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/alfa-romeo-tonale-veloce-panoramadak-leer-led-acc/o/1808148",
-"foto": "https://www.schadeautos.nl/cache/picture/734/1808148/3422d07686df5f5f66169beadfd76fd4~v189982379.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796204729.724979,
-"laatst": 1796204729.724979,
-"keer": 0,
-"fout": ""
-},
 "1832046": {
 "melding": {
 "titel": "BMW 5-serie (2023)",
@@ -12456,6 +12443,21 @@
 ],
 "sinds": 1796215232.6533513,
 "laatst": 1796215232.6533513,
+"keer": 0,
+"fout": ""
+},
+"1832178": {
+"melding": {
+"titel": "Mercedes B-klasse (2023)",
+"bericht": "200d Automaat 150pk\n€ 6.650 · 158.965 km · diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-b-klasse-200d-automaat-150pk/o/1832178",
+"foto": "https://www.schadeautos.nl/cache/picture/7/1832178/d4be4c51ad489163141edcdd41ee2e30~v196215324.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796215534.155477,
+"laatst": 1796215534.155477,
 "keer": 0,
 "fout": ""
 }
