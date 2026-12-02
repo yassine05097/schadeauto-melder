@@ -12037,20 +12037,21 @@
 "1832017",
 "1832016",
 "1832030",
-"1810257"
+"1810257",
+"1832036"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1832030,
+"hoogste_id": 1832036,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1753618",
+"1829179",
+"1832036",
 "1824135",
-"1810257",
-"1832030",
-"1832029",
-"1832017"
+"1810257"
 ]
 },
 "wachtrij": {
@@ -12216,6 +12217,21 @@
 ],
 "sinds": 1796202938.8410347,
 "laatst": 1796202938.8410347,
+"keer": 0,
+"fout": ""
+},
+"1832036": {
+"melding": {
+"titel": "BMW M5 (2026)",
+"bericht": "Limousine PANO/HUD/360/B&W/NAVI\n€ 79.900 · 15.362 km · hybride",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-m5-limousine-pano-hud-360-b-w-navi/o/1832036",
+"foto": "https://www.schadeautos.nl/cache/picture/1018/1832036/607c3a917babd232feacb9c122aeb48a~v196203507.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796203841.3729262,
+"laatst": 1796203841.3729262,
 "keer": 0,
 "fout": ""
 }
