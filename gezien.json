@@ -12172,38 +12172,25 @@
 "1829705",
 "1825490",
 "1832317",
-"1812696"
+"1812696",
+"1832320",
+"1832324"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1832319,
+"hoogste_id": 1832324,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1779553",
-"1812696",
-"1825490",
-"1829705",
-"1832317"
+"1780485",
+"1832320",
+"1832324",
+"1818352",
+"1808862"
 ]
 },
 "wachtrij": {
-"1832178": {
-"melding": {
-"titel": "Mercedes B-klasse (2023)",
-"bericht": "200d Automaat 150pk\n€ 6.650 · 158.965 km · diesel",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-b-klasse-200d-automaat-150pk/o/1832178",
-"foto": "https://www.schadeautos.nl/cache/picture/7/1832178/d4be4c51ad489163141edcdd41ee2e30~v196215324.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796215534.155477,
-"laatst": 1796226039.5011907,
-"keer": 1,
-"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
-},
 "1832190": {
 "melding": {
 "titel": "Skoda Kodiaq (2025)",
