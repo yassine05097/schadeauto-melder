@@ -12196,7 +12196,8 @@
 "1832337",
 "1832341",
 "1832277",
-"1831783"
+"1831783",
+"1831777"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -12205,11 +12206,11 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1831777",
 "1832341",
 "1832277",
 "1831783",
-"1832227",
-"1832337"
+"1832227"
 ]
 },
 "wachtrij": {
@@ -12224,9 +12225,9 @@
 "WhatsApp"
 ],
 "sinds": 1796219138.3849726,
-"laatst": 1796219138.3849726,
-"keer": 0,
-"fout": ""
+"laatst": 1796229935.3260078,
+"keer": 1,
+"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
 },
 "1760933": {
 "melding": {
@@ -12497,13 +12498,28 @@
 "laatst": 1796229633.791453,
 "keer": 0,
 "fout": ""
+},
+"1831777": {
+"melding": {
+"titel": "Hyundai I-10 (2024)",
+"bericht": "1.0 Comfort | 32.358 km!!\n€ 9.250 · 32.358 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/hyundai-i-10-1-0-comfort-32-358-km/o/1831777",
+"foto": "https://www.schadeautos.nl/cache/picture/341/1831777/2103e07585f469999567f5de7d67b05a~v196229613.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796229936.4731991,
+"laatst": 1796229936.4731991,
+"keer": 0,
+"fout": ""
 }
 },
 "storing": {},
 "kanaal_storing": {
 "WhatsApp": {
 "sinds": 1791487272.8609586,
-"geprobeerd": 1796226035.8233597
+"geprobeerd": 1796229931.7180426
 }
 },
 "zoekpagina_leeg": {
