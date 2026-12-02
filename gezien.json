@@ -12025,20 +12025,22 @@
 "1831999",
 "1832001",
 "1832004",
-"1832005"
+"1832005",
+"1832010",
+"1823197"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1832005,
+"hoogste_id": 1832010,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1832005",
-"1827521",
-"1830445",
-"1827006",
-"1831071"
+"1827525",
+"1832010",
+"1823197",
+"1753555",
+"1832005"
 ]
 },
 "wachtrij": {
@@ -12159,6 +12161,36 @@
 ],
 "sinds": 1796200246.1200325,
 "laatst": 1796200246.1200325,
+"keer": 0,
+"fout": ""
+},
+"1832010": {
+"melding": {
+"titel": "Peugeot e-208 (2023)",
+"bericht": "exportprijs € 4.300 · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/peugeot-e-208/o/1832010",
+"foto": "https://www.schadeautos.nl/cache/picture/819/1832010/cdf237fead85a5fbf034009ce45fea65~v196201597.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796201725.7015517,
+"laatst": 1796201725.7015517,
+"keer": 0,
+"fout": ""
+},
+"1823197": {
+"melding": {
+"titel": "Opnieuw geplaatst: Opel Corsa (2024)",
+"bericht": "1.2 Turbo\n€ 6.250 · 44.787 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-corsa-1-2-turbo/o/1823197",
+"foto": "https://www.schadeautos.nl/cache/picture/230/1823197/90931dc85b59813a2b48c3e8abf4f65a~v196201497.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796201725.879113,
+"laatst": 1796201725.879113,
 "keer": 0,
 "fout": ""
 }
