@@ -12209,20 +12209,21 @@
 "1832357",
 "1832356",
 "1832359",
-"1829495"
+"1829495",
+"1832361"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1832359,
+"hoogste_id": 1832361,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1832361",
 "1829495",
 "1830345",
 "1832359",
-"1832352",
-"1830134"
+"1832352"
 ]
 },
 "wachtrij": {
@@ -12405,6 +12406,21 @@
 "laatst": 1796235332.9953344,
 "keer": 0,
 "fout": ""
+},
+"1832361": {
+"melding": {
+"titel": "Kia Rio (2023)",
+"bericht": "81.960 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-rio/o/1832361",
+"foto": "https://www.schadeautos.nl/cache/picture/964/1832361/e7ced53ab1dc0e14ced0444c475b69de~v196239818.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796239853.2649987,
+"laatst": 1796239853.2649987,
+"keer": 0,
+"fout": ""
 }
 },
 "storing": {},
@@ -12415,6 +12431,6 @@
 }
 },
 "zoekpagina_leeg": {
-"personenautos": 1796236245.4702692
+"personenautos": 1796239849.7802587
 }
 }
