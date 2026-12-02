@@ -12068,7 +12068,8 @@
 "1832101",
 "1699374",
 "1787582",
-"1829823"
+"1829823",
+"1824254"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -12077,11 +12078,11 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1768727",
-"1819794",
-"1826975",
-"1815707",
-"1824258"
+"1810205",
+"1824254",
+"1798651",
+"1819209",
+"1800712"
 ]
 },
 "wachtrij": {
@@ -12427,6 +12428,21 @@
 ],
 "sinds": 1796208332.972675,
 "laatst": 1796208332.972675,
+"keer": 0,
+"fout": ""
+},
+"1824254": {
+"melding": {
+"titel": "Opnieuw geplaatst: Opel Mokka (2022)",
+"bericht": "1.2 Edition5drs Navi 5drs\n€ 8.650 · 57.788 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-mokka-1-2-edition5drs-navi-5drs/o/1824254",
+"foto": "https://www.schadeautos.nl/cache/picture/7/1824254/0e0054b0c32dec6185c70259034f99f4~v194235057.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796208926.5208743,
+"laatst": 1796208926.5208743,
 "keer": 0,
 "fout": ""
 }
