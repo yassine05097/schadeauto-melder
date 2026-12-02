@@ -12127,20 +12127,25 @@
 "1832242",
 "1832239",
 "1832238",
-"1832237"
+"1832237",
+"1832243",
+"1832253",
+"1832252",
+"1832251",
+"1832250"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1832245,
+"hoogste_id": 1832253,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1832245",
-"1832242",
-"1832239",
-"1832238",
-"1832237"
+"1832243",
+"1832253",
+"1832252",
+"1832251",
+"1832250"
 ]
 },
 "wachtrij": {
@@ -12501,6 +12506,21 @@
 ],
 "sinds": 1796220056.7256021,
 "laatst": 1796220056.7256021,
+"keer": 0,
+"fout": ""
+},
+"1832252": {
+"melding": {
+"titel": "Hyundai I-10 (2024)",
+"bericht": "1.0 Comfort Smart Aut. Airco Cruise Virtual Apple/Android\n€ 8.250 · 95.439 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/hyundai-i-10-1-0-comfort-smart-aut-airco-cruise-virtual-apple-android/o/1832252",
+"foto": "https://www.schadeautos.nl/cache/picture/366/1832252/05f84d5848886f56c74b1ee9d81eb885~v196220187.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796220331.6936162,
+"laatst": 1796220331.6936162,
 "keer": 0,
 "fout": ""
 }
