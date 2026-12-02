@@ -12069,20 +12069,21 @@
 "1699374",
 "1787582",
 "1829823",
-"1824254"
+"1824254",
+"1832114"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1832101,
+"hoogste_id": 1832114,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1832114",
 "1810205",
 "1824254",
 "1798651",
-"1819209",
-"1800712"
+"1819209"
 ]
 },
 "wachtrij": {
@@ -12443,6 +12444,21 @@
 ],
 "sinds": 1796208926.5208743,
 "laatst": 1796208926.5208743,
+"keer": 0,
+"fout": ""
+},
+"1832114": {
+"melding": {
+"titel": "BMW i5 (2025)",
+"bericht": "Touring 40 eDrive M Sport\n€ 34.485 · 11.786 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-i5-touring-40-edrive-m-sport/o/1832114",
+"foto": "https://www.schadeautos.nl/cache/picture/814/1832114/8e18265fdc4791f90ef6902774fe296f~v196208313.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796209253.8632853,
+"laatst": 1796209253.8632853,
 "keer": 0,
 "fout": ""
 }
