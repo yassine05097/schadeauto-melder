@@ -11993,23 +11993,41 @@
 "1831955",
 "1831956",
 "1831959",
-"1831958"
+"1831958",
+"1831961",
+"1828101"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1831959,
+"hoogste_id": 1831961,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1831959",
-"1831958",
-"1831365",
-"1830892",
-"1830881"
+"1824881",
+"1831961",
+"1819755",
+"1819752",
+"1828101"
 ]
 },
-"wachtrij": {},
+"wachtrij": {
+"1831961": {
+"melding": {
+"titel": "BMW X2 (2023)",
+"bericht": "Sdrive 16d Aut. Navi Led Camera\n€ 13.950 · 143.332 km · diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-x2-sdrive-16d-aut-navi-led-camera/o/1831961",
+"foto": "https://www.schadeautos.nl/cache/picture/861/1831961/c96129a3158824a3f4375a81a6e5d800~v196190858.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796190926.682487,
+"laatst": 1796190926.682487,
+"keer": 0,
+"fout": ""
+}
+},
 "storing": {},
 "kanaal_storing": {
 "WhatsApp": {
@@ -12018,6 +12036,6 @@
 }
 },
 "zoekpagina_leeg": {
-"personenautos": 1796187029.1960154
+"personenautos": 1796190924.0518613
 }
 }
