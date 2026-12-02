@@ -12044,7 +12044,8 @@
 "1832037",
 "1832042",
 "1832039",
-"1827347"
+"1827347",
+"1808148"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -12053,10 +12054,10 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1807592",
-"1830289",
-"1832042",
-"1832039",
+"1819735",
+"1819923",
+"1816661",
+"1808148",
 "1827347"
 ]
 },
@@ -12298,6 +12299,21 @@
 ],
 "sinds": 1796204431.5671427,
 "laatst": 1796204431.5671427,
+"keer": 0,
+"fout": ""
+},
+"1808148": {
+"melding": {
+"titel": "Opnieuw geplaatst: Alfa Romeo Tonale (2024)",
+"bericht": "VELOCE PANORAMADAK LEER LED ACC\n€ 7.300 · 50.971 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/alfa-romeo-tonale-veloce-panoramadak-leer-led-acc/o/1808148",
+"foto": "https://www.schadeautos.nl/cache/picture/734/1808148/3422d07686df5f5f66169beadfd76fd4~v189982379.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796204729.724979,
+"laatst": 1796204729.724979,
 "keer": 0,
 "fout": ""
 }
