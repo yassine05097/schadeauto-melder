@@ -12107,38 +12107,26 @@
 "1832197",
 "1832195",
 "1832200",
-"1832201"
+"1832201",
+"1832205",
+"1832204",
+"1832203"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1832201,
+"hoogste_id": 1832205,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1832205",
+"1832204",
+"1832203",
 "1832200",
-"1832201",
-"1831674",
-"1830567",
-"1828374"
+"1832201"
 ]
 },
 "wachtrij": {
-"1832083": {
-"melding": {
-"titel": "Hyundai Bayon (2022)",
-"bericht": "1.0 T-GDI 82KW Comfort Clima Camera NAP\n€ 8.750 · 106.959 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/hyundai-bayon-1-0-t-gdi-82kw-comfort-clima-camera-nap/o/1832083",
-"foto": "https://www.schadeautos.nl/cache/picture/585/1832083/01bdee5a3e4e7bef8f3c3463346564de~v196206388.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796206532.8312194,
-"laatst": 1796206532.8312194,
-"keer": 0,
-"fout": ""
-},
 "1832099": {
 "melding": {
 "titel": "Dacia Sandero (2024)",
@@ -12451,6 +12439,36 @@
 ],
 "sinds": 1796217031.8368192,
 "laatst": 1796217031.8368192,
+"keer": 0,
+"fout": ""
+},
+"1832205": {
+"melding": {
+"titel": "Renault Austral (2025)",
+"bericht": "Esprit Alpine\n€ 16.900 · 14.802 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-austral-esprit-alpine/o/1832205",
+"foto": "https://www.schadeautos.nl/cache/picture/323/1832205/2e46bdebecb3e6cca2eadc2d22dce466~v196217566.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796217634.7571566,
+"laatst": 1796217634.7571566,
+"keer": 0,
+"fout": ""
+},
+"1832204": {
+"melding": {
+"titel": "Porsche Cayenne (2023)",
+"bericht": "S 4.0 V8 Facelift 475pk\n€ 71.000 · 3.012 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/porsche-cayenne-s-4-0-v8-facelift-475pk/o/1832204",
+"foto": "https://www.schadeautos.nl/cache/picture/7/1832204/6ab42892ad997570af9ec7c662ea3388~v196217416.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796217634.9785388,
+"laatst": 1796217634.9785388,
 "keer": 0,
 "fout": ""
 }
