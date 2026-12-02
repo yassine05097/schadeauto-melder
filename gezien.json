@@ -12038,20 +12038,23 @@
 "1832016",
 "1832030",
 "1810257",
-"1832036"
+"1832036",
+"1832038",
+"1832035",
+"1832037"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1832036,
+"hoogste_id": 1832038,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1832038",
+"1832035",
 "1753618",
-"1829179",
-"1832036",
-"1824135",
-"1810257"
+"1832037",
+"1829179"
 ]
 },
 "wachtrij": {
@@ -12232,6 +12235,36 @@
 ],
 "sinds": 1796203841.3729262,
 "laatst": 1796203841.3729262,
+"keer": 0,
+"fout": ""
+},
+"1832038": {
+"melding": {
+"titel": "Opel Astra (2026)",
+"bericht": "1.5 DCI Sports Tourer GS-Line\n€ 12.900 · 25.867 km · diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-astra-1-5-dci-sports-tourer-gs-line/o/1832038",
+"foto": "https://www.schadeautos.nl/gfx/build-year.png"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796204125.6419973,
+"laatst": 1796204125.6419973,
+"keer": 0,
+"fout": ""
+},
+"1832037": {
+"melding": {
+"titel": "Volkswagen Polo (2025)",
+"bericht": "KLIMATRONIK -- NAVI -- ALLU\nexportprijs € 9.400 · 24.501 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-polo-klimatronik-navi-allu/o/1832037",
+"foto": "https://www.schadeautos.nl/cache/picture/967/1832037/f91e70318e7f5d7ed999e3df537664e8~v196203772.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796204125.7525926,
+"laatst": 1796204125.7525926,
 "keer": 0,
 "fout": ""
 }
