@@ -12193,53 +12193,26 @@
 "1832279",
 "1831784",
 "1832227",
-"1832337"
+"1832337",
+"1832341",
+"1832277",
+"1831783"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1832339,
+"hoogste_id": 1832341,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1832341",
+"1832277",
+"1831783",
 "1832227",
-"1832337",
-"1832339",
-"1831875",
-"1832338"
+"1832337"
 ]
 },
 "wachtrij": {
-"1832214": {
-"melding": {
-"titel": "Polestar 3 (2025)",
-"bericht": "Long Range Motor 111 kWh | Pilot Pack 700KM RANGE\n€ 24.950 · 17.967 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/polestar-3-long-range-motor-111-kwh-pilot-pack-700km-range/o/1832214",
-"foto": "https://www.schadeautos.nl/cache/picture/104/1832214/7c809963aa6a96f44ea4f3635f239433~v196218463.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796218525.102368,
-"laatst": 1796218525.102368,
-"keer": 0,
-"fout": ""
-},
-"1832218": {
-"melding": {
-"titel": "BMW 3-serie (2022)",
-"bericht": "119.214 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-3-serie/o/1832218",
-"foto": "https://www.schadeautos.nl/cache/picture/964/1832218/66bdb05943d7ef2492725bb00588ad53~v196218231.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796218525.2755978,
-"laatst": 1796218525.2755978,
-"keer": 0,
-"fout": ""
-},
 "1832226": {
 "melding": {
 "titel": "Volkswagen Transporter (2025)",
@@ -12507,6 +12480,21 @@
 ],
 "sinds": 1796229325.7623851,
 "laatst": 1796229325.7623851,
+"keer": 0,
+"fout": ""
+},
+"1832277": {
+"melding": {
+"titel": "Hyundai I-20 (2023)",
+"bericht": "1.0 T-GDI Comfort\n€ 6.750 · 258.436 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/hyundai-i-20-1-0-t-gdi-comfort/o/1832277",
+"foto": "https://www.schadeautos.nl/cache/picture/341/1832277/feaeea04744cb0ed9853fa5c185d4863~v196229482.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796229633.791453,
+"laatst": 1796229633.791453,
 "keer": 0,
 "fout": ""
 }
