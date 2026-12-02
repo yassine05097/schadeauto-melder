@@ -12213,7 +12213,8 @@
 "1832361",
 "1832362",
 "1832363",
-"1797543"
+"1797543",
+"1831155"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -12222,11 +12223,11 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1797543",
-"1832362",
-"1832363",
-"1832361",
-"1829495"
+"1831155",
+"1814164",
+"1831159",
+"1831927",
+"1797543"
 ]
 },
 "wachtrij": {
@@ -12362,6 +12363,21 @@
 ],
 "sinds": 1796240128.8693151,
 "laatst": 1796240128.8693151,
+"keer": 0,
+"fout": ""
+},
+"1831155": {
+"melding": {
+"titel": "Volkswagen Touran (2023)",
+"bericht": "2.0 TDI DSG 143.600KM NAP\nexportprijs € 10.850 · 143.600 km · diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-touran-2-0-tdi-dsg-143-600km-nap/o/1831155",
+"foto": "https://www.schadeautos.nl/cache/picture/1063/1831155/1bc21a1bda779559f13bee840dc4903a~v196045967.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796243128.1678617,
+"laatst": 1796243128.1678617,
 "keer": 0,
 "fout": ""
 }
