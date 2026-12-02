@@ -12112,53 +12112,28 @@
 "1832204",
 "1832203",
 "1832208",
-"1832207"
+"1832207",
+"1832214",
+"1832215",
+"1832220",
+"1832219",
+"1832218"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1832208,
+"hoogste_id": 1832220,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1721224",
-"1832207",
-"1832208",
-"1831773",
-"1830152"
+"1832214",
+"1832215",
+"1832220",
+"1832219",
+"1832218"
 ]
 },
 "wachtrij": {
-"1832099": {
-"melding": {
-"titel": "Dacia Sandero (2024)",
-"bericht": "STEPWAY 110 PK EXTREEM NAVI CLIMA CAMERA LED B.J 2024\n€ 10.990 · 23.000 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/dacia-sandero-stepway-110-pk-extreem-navi-clima-camera-led-b-j-2024/o/1832099",
-"foto": "https://www.schadeautos.nl/cache/picture/947/1832099/e20be3f577dca7b58954dda8b8f8ac15~v196207263.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796207450.137472,
-"laatst": 1796207450.137472,
-"keer": 0,
-"fout": ""
-},
-"1832101": {
-"melding": {
-"titel": "Skoda Superb (2025)",
-"bericht": "Combi 2.0 TDI DSG Selection KAM/NAVI\n€ 19.900 · 22.349 km · diesel",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/skoda-superb-combi-2-0-tdi-dsg-selection-kam-navi/o/1832101",
-"foto": "https://www.schadeautos.nl/cache/picture/1018/1832101/4b6f233496cc158e199ad6ea1121a55c~v196207111.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796207450.3166947,
-"laatst": 1796207450.3166947,
-"keer": 0,
-"fout": ""
-},
 "1829823": {
 "melding": {
 "titel": "Hyundai I-10 (2025)",
@@ -12471,6 +12446,36 @@
 ],
 "sinds": 1796217634.9785388,
 "laatst": 1796217634.9785388,
+"keer": 0,
+"fout": ""
+},
+"1832214": {
+"melding": {
+"titel": "Polestar 3 (2025)",
+"bericht": "Long Range Motor 111 kWh | Pilot Pack 700KM RANGE\n€ 24.950 · 17.967 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/polestar-3-long-range-motor-111-kwh-pilot-pack-700km-range/o/1832214",
+"foto": "https://www.schadeautos.nl/cache/picture/104/1832214/7c809963aa6a96f44ea4f3635f239433~v196218463.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796218525.102368,
+"laatst": 1796218525.102368,
+"keer": 0,
+"fout": ""
+},
+"1832218": {
+"melding": {
+"titel": "BMW 3-serie (2022)",
+"bericht": "119.214 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-3-serie/o/1832218",
+"foto": "https://www.schadeautos.nl/cache/picture/964/1832218/66bdb05943d7ef2492725bb00588ad53~v196218231.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796218525.2755978,
+"laatst": 1796218525.2755978,
 "keer": 0,
 "fout": ""
 }
