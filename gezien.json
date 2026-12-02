@@ -12086,20 +12086,23 @@
 "1832158",
 "1832157",
 "1832164",
-"1832163"
+"1832163",
+"1832168",
+"1832167",
+"1832166"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1832164,
+"hoogste_id": 1832168,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1814019",
-"1832157",
-"1745878",
-"1832164",
-"1832163"
+"1801903",
+"1814025",
+"1832168",
+"1832167",
+"1832166"
 ]
 },
 "wachtrij": {
@@ -12505,6 +12508,21 @@
 ],
 "sinds": 1796213435.6046753,
 "laatst": 1796213435.6046753,
+"keer": 0,
+"fout": ""
+},
+"1832167": {
+"melding": {
+"titel": "Peugeot 508 (2024)",
+"bericht": "exportprijs € 6.950 · 54.496 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/peugeot-508/o/1832167",
+"foto": "https://www.schadeautos.nl/cache/picture/819/1832167/bc57dc9ac10c8472db7b710ee99c2a45~v196213565.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796213731.8213017,
+"laatst": 1796213731.8213017,
 "keer": 0,
 "fout": ""
 }
