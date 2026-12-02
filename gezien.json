@@ -12072,38 +12072,24 @@
 "1824254",
 "1832114",
 "1832125",
-"1832128"
+"1832128",
+"1832130"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1832128,
+"hoogste_id": 1832130,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1832130",
 "1819556",
 "1827977",
 "1832128",
-"1832125",
-"1832114"
+"1832125"
 ]
 },
 "wachtrij": {
-"1831855": {
-"melding": {
-"titel": "Mercedes A-klasse (2022)",
-"bericht": "180-d Advanced Premium Plus AMG-line 85.Kw\n€ 15.950 · 130.930 km · diesel",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-a-klasse-180-d-advanced-premium-plus-amg-line-85-kw/o/1831855",
-"foto": "https://www.schadeautos.nl/cache/picture/375/1831855/4a622caaf4c4dc283c7c3f44bafb6346~v196199006.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796199331.2780375,
-"laatst": 1796199331.2780375,
-"keer": 0,
-"fout": ""
-},
 "1830614": {
 "melding": {
 "titel": "Volkswagen ID.4 (2022)",
@@ -12461,6 +12447,21 @@
 ],
 "sinds": 1796209253.8632853,
 "laatst": 1796209253.8632853,
+"keer": 0,
+"fout": ""
+},
+"1832130": {
+"melding": {
+"titel": "Hyundai ioniq 5 (2023)",
+"bericht": "Core Elektro\n€ 23.595 · 29.802 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/hyundai-ioniq-5-core-elektro/o/1832130",
+"foto": "https://www.schadeautos.nl/cache/picture/814/1832130/c5f4ea84775fdd51f12579e4b3d7b041~v196209750.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796210132.5704079,
+"laatst": 1796210132.5704079,
 "keer": 0,
 "fout": ""
 }
