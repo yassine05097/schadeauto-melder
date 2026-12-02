@@ -12201,20 +12201,21 @@
 "1832347",
 "1832345",
 "1832344",
-"1832348"
+"1832348",
+"1832349"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1832348,
+"hoogste_id": 1832349,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1832349",
 "1823905",
 "1832348",
 "1832347",
-"1832344",
-"1831777"
+"1832344"
 ]
 },
 "wachtrij": {
@@ -12410,6 +12411,21 @@
 ],
 "sinds": 1796232925.571038,
 "laatst": 1796232925.571038,
+"keer": 0,
+"fout": ""
+},
+"1832349": {
+"melding": {
+"titel": "Renault Clio (2026)",
+"bericht": "1.8 Hybride 160 Techno Nieuwste Model\n€ 14.900 · 12.000 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-clio-1-8-hybride-160-techno-nieuwste-model/o/1832349",
+"foto": "https://www.schadeautos.nl/cache/picture/13/1832349/d3b04e7da4b0a4185492e224d0fc0300~v196233884.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796234129.1896102,
+"laatst": 1796234129.1896102,
 "keer": 0,
 "fout": ""
 }
