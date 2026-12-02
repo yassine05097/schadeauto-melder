@@ -12041,20 +12041,23 @@
 "1832036",
 "1832038",
 "1832035",
-"1832037"
+"1832037",
+"1832042",
+"1832039",
+"1827347"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1832038,
+"hoogste_id": 1832042,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1832038",
-"1832035",
-"1753618",
-"1832037",
-"1829179"
+"1807592",
+"1830289",
+"1832042",
+"1832039",
+"1827347"
 ]
 },
 "wachtrij": {
@@ -12265,6 +12268,36 @@
 ],
 "sinds": 1796204125.7525926,
 "laatst": 1796204125.7525926,
+"keer": 0,
+"fout": ""
+},
+"1832042": {
+"melding": {
+"titel": "Volkswagen Passat (2024)",
+"bericht": "DSG - NAVI - KLIMATRONIK\nexportprijs € 8.800 · 78.502 km · diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-passat-dsg-navi-klimatronik/o/1832042",
+"foto": "https://www.schadeautos.nl/cache/picture/967/1832042/c36d303e578784c13e550dea39c06b16~v196204398.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796204431.4511788,
+"laatst": 1796204431.4511788,
+"keer": 0,
+"fout": ""
+},
+"1827347": {
+"melding": {
+"titel": "Opel Astra (2025)",
+"bericht": "L Sports Tourer GS-Line Automaat\n€ 11.900 · 62.973 km · diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-astra-l-sports-tourer-gs-line-automaat/o/1827347",
+"foto": "https://www.schadeautos.nl/cache/picture/931/1827347/fbbbe269ecbb3a03b36502e52e6f8d0a~v194998606.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796204431.5671427,
+"laatst": 1796204431.5671427,
 "keer": 0,
 "fout": ""
 }
