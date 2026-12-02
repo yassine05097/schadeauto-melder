@@ -12179,20 +12179,23 @@
 "1832323",
 "1832328",
 "1805696",
-"1832331"
+"1832331",
+"1824216",
+"1832334",
+"1810855"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1832331,
+"hoogste_id": 1832334,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1805696",
-"1832331",
-"1814069",
-"1826482",
-"1828425"
+"1824216",
+"1832334",
+"1819378",
+"1810855",
+"1805696"
 ]
 },
 "wachtrij": {
@@ -12478,6 +12481,21 @@
 ],
 "sinds": 1796227841.361511,
 "laatst": 1796227841.361511,
+"keer": 0,
+"fout": ""
+},
+"1832334": {
+"melding": {
+"titel": "Skoda Karoq (2026)",
+"bericht": "1.0 TSI\n1.095 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/skoda-karoq-1-0-tsi/o/1832334",
+"foto": "https://www.schadeautos.nl/cache/picture/909/1832334/92f6a406cd24ef627c9b8edb21252c61~v196227967.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796228133.1778176,
+"laatst": 1796228133.1778176,
 "keer": 0,
 "fout": ""
 }
