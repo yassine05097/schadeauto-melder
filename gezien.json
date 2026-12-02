@@ -12067,7 +12067,8 @@
 "1832099",
 "1832101",
 "1699374",
-"1787582"
+"1787582",
+"1829823"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -12076,29 +12077,14 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1806192",
-"1788441",
-"1757299",
-"1797623",
-"1781833"
+"1828379",
+"1788427",
+"1818313",
+"1805042",
+"1829823"
 ]
 },
 "wachtrij": {
-"1831892": {
-"melding": {
-"titel": "Seat Ibiza (2026)",
-"bericht": "1.0 EcoTSI Style 5-drs Airco\n€ 12.450 · 3.185 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/seat-ibiza-1-0-ecotsi-style-5-drs-airco/o/1831892",
-"foto": "https://www.schadeautos.nl/cache/picture/309/1831892/8aa67aaa35596eef2b75638c94b472c6~v196142323.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796197529.9288855,
-"laatst": 1796197529.9288855,
-"keer": 0,
-"fout": ""
-},
 "1831855": {
 "melding": {
 "titel": "Mercedes A-klasse (2022)",
@@ -12426,6 +12412,21 @@
 ],
 "sinds": 1796207450.3166947,
 "laatst": 1796207450.3166947,
+"keer": 0,
+"fout": ""
+},
+"1829823": {
+"melding": {
+"titel": "Hyundai I-10 (2025)",
+"bericht": "1.0 Comfort Airco 5-drs\n€ 6.150 · 15.957 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/hyundai-i-10-1-0-comfort-airco-5-drs/o/1829823",
+"foto": "https://www.schadeautos.nl/cache/picture/7/1829823/a9ba8bea71dfa4e88e67a9a2a7bd6a64~v195612497.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796208332.972675,
+"laatst": 1796208332.972675,
 "keer": 0,
 "fout": ""
 }
