@@ -12168,7 +12168,10 @@
 "1832311",
 "1832315",
 "1832313",
-"1832319"
+"1832319",
+"1829705",
+"1825490",
+"1832317"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -12177,29 +12180,14 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1829705",
+"1825490",
+"1832317",
 "1766098",
-"1832319",
-"1811695",
-"1821513",
-"1799832"
+"1832319"
 ]
 },
 "wachtrij": {
-"1831687": {
-"melding": {
-"titel": "Volkswagen T-Roc (2025)",
-"bericht": "1.5 TSI 150PK DSG7 R-Line Black Edition PANO VOL!\n€ 22.990 · 11.181 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-t-roc-1-5-tsi-150pk-dsg7-r-line-black-edition-pano-vol/o/1831687",
-"foto": "https://www.schadeautos.nl/cache/picture/871/1831687/73e97eef1574b0c715ffa221c4ea9e90~v196214469.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796215232.6533513,
-"laatst": 1796215232.6533513,
-"keer": 0,
-"fout": ""
-},
 "1832178": {
 "melding": {
 "titel": "Mercedes B-klasse (2023)",
@@ -12211,9 +12199,9 @@
 "WhatsApp"
 ],
 "sinds": 1796215534.155477,
-"laatst": 1796215534.155477,
-"keer": 0,
-"fout": ""
+"laatst": 1796226039.5011907,
+"keer": 1,
+"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
 },
 "1832190": {
 "melding": {
@@ -12535,7 +12523,7 @@
 "kanaal_storing": {
 "WhatsApp": {
 "sinds": 1791487272.8609586,
-"geprobeerd": 1796222435.3332493
+"geprobeerd": 1796226035.8233597
 }
 },
 "zoekpagina_leeg": {
