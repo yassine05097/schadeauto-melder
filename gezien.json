@@ -12010,20 +12010,24 @@
 "1831988",
 "1831987",
 "1831970",
-"1831986"
+"1831986",
+"1831981",
+"1826443",
+"1831892",
+"1831989"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1831988,
+"hoogste_id": 1831989,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1831985",
-"1831988",
-"1831987",
-"1831970",
-"1831986"
+"1831981",
+"1826443",
+"1831892",
+"1831989",
+"1831985"
 ]
 },
 "wachtrij": {
@@ -12069,6 +12073,21 @@
 ],
 "sinds": 1796197229.37262,
 "laatst": 1796197229.37262,
+"keer": 0,
+"fout": ""
+},
+"1831892": {
+"melding": {
+"titel": "Seat Ibiza (2026)",
+"bericht": "1.0 EcoTSI Style 5-drs Airco\n€ 12.450 · 3.185 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/seat-ibiza-1-0-ecotsi-style-5-drs-airco/o/1831892",
+"foto": "https://www.schadeautos.nl/cache/picture/309/1831892/8aa67aaa35596eef2b75638c94b472c6~v196142323.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796197529.9288855,
+"laatst": 1796197529.9288855,
 "keer": 0,
 "fout": ""
 }
