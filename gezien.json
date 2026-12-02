@@ -12176,38 +12176,24 @@
 "1832320",
 "1832324",
 "1832318",
-"1832323"
+"1832323",
+"1832328"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1832324,
+"hoogste_id": 1832328,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1832328",
 "1832323",
 "1832318",
 "1798509",
-"1780485",
-"1832320"
+"1780485"
 ]
 },
 "wachtrij": {
-"1832196": {
-"melding": {
-"titel": "Peugeot 308 (2024)",
-"bericht": "1.6 Plug-in Hybrid 180 GT\n€ 6.950 · 71.131 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/peugeot-308-1-6-plug-in-hybrid-180-gt/o/1832196",
-"foto": "https://www.schadeautos.nl/cache/picture/7/1832196/62e30c3d7cec22f294b6e82e27e3777a~v196216343.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796216459.115558,
-"laatst": 1796216459.115558,
-"keer": 0,
-"fout": ""
-},
 "1832200": {
 "melding": {
 "titel": "Porsche Cayenne (2023)",
