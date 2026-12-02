@@ -12203,20 +12203,24 @@
 "1832344",
 "1832348",
 "1832349",
-"1832354"
+"1832354",
+"1832352",
+"1832358",
+"1832357",
+"1832356"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1832354,
+"hoogste_id": 1832358,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1832354",
-"1832349",
-"1823905",
-"1832348",
-"1832347"
+"1832352",
+"1830134",
+"1832358",
+"1832357",
+"1832356"
 ]
 },
 "wachtrij": {
@@ -12427,6 +12431,66 @@
 ],
 "sinds": 1796234129.1896102,
 "laatst": 1796234129.1896102,
+"keer": 0,
+"fout": ""
+},
+"1832352": {
+"melding": {
+"titel": "Volkswagen ID.4 (2025)",
+"bericht": "125 Kw / 55 Kw/h Limited Edition\n€ 21.000 · 29.624 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-id-4-125-kw-55-kw-h-limited-edition/o/1832352",
+"foto": "https://www.schadeautos.nl/cache/picture/13/1832352/e7d054a31540f87927cc61b9b0777469~v196234841.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796235032.930101,
+"laatst": 1796235032.930101,
+"keer": 0,
+"fout": ""
+},
+"1832358": {
+"melding": {
+"titel": "Hyundai I-10 (2023)",
+"bericht": "HYUNDAI I10 1.0 AUTOMAAT 2023\n€ 7.500 · 35.099 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/hyundai-i-10-hyundai-i10-1-0-automaat-2023/o/1832358",
+"foto": "https://www.schadeautos.nl/cache/picture/982/1832358/9e4fd73be38ff514b752bf30f1d3147c~v196234975.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796235033.1389759,
+"laatst": 1796235033.1389759,
+"keer": 0,
+"fout": ""
+},
+"1832357": {
+"melding": {
+"titel": "BMW 3-serie (2024)",
+"bericht": "320\nexportprijs € 9.500 · 38.070 km · hybride",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-3-serie-320/o/1832357",
+"foto": "https://www.schadeautos.nl/cache/picture/819/1832357/825edbe4be8440fc4ee2cdd2cb7e3921~v196234794.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796235033.3414953,
+"laatst": 1796235033.3414953,
+"keer": 0,
+"fout": ""
+},
+"1832356": {
+"melding": {
+"titel": "MG ZS (2026)",
+"bericht": "exportprijs € 9.400 · 446 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mg-zs/o/1832356",
+"foto": "https://www.schadeautos.nl/cache/picture/819/1832356/5ee2f85fb9dc11388812e52740bc7a1c~v196234789.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796235033.5439599,
+"laatst": 1796235033.5439599,
 "keer": 0,
 "fout": ""
 }
