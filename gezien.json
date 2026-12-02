@@ -12102,53 +12102,26 @@
 "1831674",
 "1832190",
 "1832191",
-"1832189"
+"1832189",
+"1832196",
+"1832197",
+"1832195"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1832191,
+"hoogste_id": 1832197,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1825032",
-"1828323",
-"1734491",
-"1823677",
-"1832190"
+"1832196",
+"1822999",
+"1832197",
+"1832195",
+"1762325"
 ]
 },
 "wachtrij": {
-"1832060": {
-"melding": {
-"titel": "Volkswagen T-Cross (2026)",
-"bericht": "1.0 TSI 85 kw Energy Automaat\n€ 16.900 · 439 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-t-cross-1-0-tsi-85-kw-energy-automaat/o/1832060",
-"foto": "https://www.schadeautos.nl/cache/picture/931/1832060/0eda2688af86b6c2d5fe7e9b4a300596~v196205511.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796205656.2531502,
-"laatst": 1796205656.2531502,
-"keer": 0,
-"fout": ""
-},
-"1784650": {
-"melding": {
-"titel": "Opnieuw geplaatst: Cupra Leon (2023)",
-"bericht": "€ 12.200 · 71.989 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/cupra-leon/o/1784650",
-"foto": "https://www.schadeautos.nl/cache/picture/734/1784650/9339a871af909554402ce235d9a3d0fd~v182382234.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796205656.2794194,
-"laatst": 1796205656.2794194,
-"keer": 0,
-"fout": ""
-},
 "1832073": {
 "melding": {
 "titel": "Volkswagen T-Cross (2027)",
@@ -12461,6 +12434,21 @@
 ],
 "sinds": 1796215832.5816398,
 "laatst": 1796215832.5816398,
+"keer": 0,
+"fout": ""
+},
+"1832196": {
+"melding": {
+"titel": "Peugeot 308 (2024)",
+"bericht": "1.6 Plug-in Hybrid 180 GT\n€ 6.950 · 71.131 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/peugeot-308-1-6-plug-in-hybrid-180-gt/o/1832196",
+"foto": "https://www.schadeautos.nl/cache/picture/7/1832196/62e30c3d7cec22f294b6e82e27e3777a~v196216343.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796216459.115558,
+"laatst": 1796216459.115558,
 "keer": 0,
 "fout": ""
 }
