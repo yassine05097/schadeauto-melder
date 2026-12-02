@@ -12035,20 +12035,21 @@
 "1832014",
 "1832029",
 "1832017",
-"1832016"
+"1832016",
+"1832030"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1832029,
+"hoogste_id": 1832030,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1832030",
 "1832029",
 "1832017",
 "1832016",
-"1832014",
-"1788306"
+"1832014"
 ]
 },
 "wachtrij": {
@@ -12199,6 +12200,21 @@
 ],
 "sinds": 1796202631.7898803,
 "laatst": 1796202631.7898803,
+"keer": 0,
+"fout": ""
+},
+"1832030": {
+"melding": {
+"titel": "Citroën Jumpy (2023)",
+"bericht": "exportprijs € 6.500 · 55.220 km · diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/citroen-jumpy/o/1832030",
+"foto": "https://www.schadeautos.nl/cache/picture/819/1832030/efd13f10dcb0e687a53510e000abe289~v196202661.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796202938.8410347,
+"laatst": 1796202938.8410347,
 "keer": 0,
 "fout": ""
 }
