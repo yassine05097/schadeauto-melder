@@ -12019,20 +12019,21 @@
 "1831855",
 "1830614",
 "1831996",
-"1782438"
+"1782438",
+"1831998"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1831996,
+"hoogste_id": 1831998,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1820719",
-"1782438",
-"1820838",
-"1830573",
-"1830614"
+"1831998",
+"1830645",
+"1776652",
+"1754285",
+"1827136"
 ]
 },
 "wachtrij": {
@@ -12138,6 +12139,21 @@
 ],
 "sinds": 1796199925.7307632,
 "laatst": 1796199925.7307632,
+"keer": 0,
+"fout": ""
+},
+"1831998": {
+"melding": {
+"titel": "BYD Dolphin (2024)",
+"bericht": "Comfort 60.4 kWh\n€ 14.750 · 84.575 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/byd-dolphin-comfort-60-4-kwh/o/1831998",
+"foto": "https://www.schadeautos.nl/cache/picture/2/1831998/5aaab7ac0f6194e7a558b249128755a6~v196200145.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796200246.1200325,
+"laatst": 1796200246.1200325,
 "keer": 0,
 "fout": ""
 }
