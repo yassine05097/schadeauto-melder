@@ -12119,38 +12119,24 @@
 "1832219",
 "1832218",
 "1832209",
-"1832222"
+"1832222",
+"1832226"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1832222,
+"hoogste_id": 1832226,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1832226",
 "1832209",
 "1830569",
 "1832222",
-"1832214",
-"1832215"
+"1832214"
 ]
 },
 "wachtrij": {
-"1829823": {
-"melding": {
-"titel": "Hyundai I-10 (2025)",
-"bericht": "1.0 Comfort Airco 5-drs\n€ 6.150 · 15.957 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/hyundai-i-10-1-0-comfort-airco-5-drs/o/1829823",
-"foto": "https://www.schadeautos.nl/cache/picture/7/1829823/a9ba8bea71dfa4e88e67a9a2a7bd6a64~v195612497.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796208332.972675,
-"laatst": 1796218835.5520215,
-"keer": 1,
-"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
-},
 "1824254": {
 "melding": {
 "titel": "Opnieuw geplaatst: Opel Mokka (2022)",
@@ -12478,6 +12464,21 @@
 ],
 "sinds": 1796218525.2755978,
 "laatst": 1796218525.2755978,
+"keer": 0,
+"fout": ""
+},
+"1832226": {
+"melding": {
+"titel": "Volkswagen Transporter (2025)",
+"bericht": "€ 32.900 · 42.910 km · diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-transporter/o/1832226",
+"foto": "https://www.schadeautos.nl/picture/1018/m/1832226/zkxyhalihho3g5hwmsk9wghc281tk9fx~v196219109.jpeg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796219138.3849726,
+"laatst": 1796219138.3849726,
 "keer": 0,
 "fout": ""
 }
