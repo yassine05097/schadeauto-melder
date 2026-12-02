@@ -12079,20 +12079,21 @@
 "1832141",
 "1831486",
 "1832144",
-"1832146"
+"1832146",
+"1832151"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1832146,
+"hoogste_id": 1832151,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1832151",
 "1812368",
 "1832146",
 "1831486",
-"1832144",
-"1832139"
+"1832144"
 ]
 },
 "wachtrij": {
@@ -12468,6 +12469,21 @@
 ],
 "sinds": 1796211327.996995,
 "laatst": 1796211327.996995,
+"keer": 0,
+"fout": ""
+},
+"1832151": {
+"melding": {
+"titel": "Renault Clio (2025)",
+"bericht": "exportprijs € 8.950 · 3.600 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-clio/o/1832151",
+"foto": "https://www.schadeautos.nl/cache/picture/819/1832151/6b798a3cabe319fed27d0b8b70140ccd~v196211852.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796211930.757876,
+"laatst": 1796211930.757876,
 "keer": 0,
 "fout": ""
 }
