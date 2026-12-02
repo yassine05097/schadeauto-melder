@@ -12208,7 +12208,8 @@
 "1832358",
 "1832357",
 "1832356",
-"1832359"
+"1832359",
+"1829495"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -12217,29 +12218,14 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1829495",
+"1830345",
 "1832359",
 "1832352",
-"1830134",
-"1832358",
-"1832357"
+"1830134"
 ]
 },
 "wachtrij": {
-"1832312": {
-"melding": {
-"titel": "Mercedes Sprinter (2026)",
-"bericht": "315CDI Tourer MAXI * 9 Persoons* Automaat* DakAirco* Camera* LED *\n€ 47.500 · 11.126 km · diesel",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-sprinter-315cdi-tourer-maxi-9-persoons-automaat-dakairco-camera-led/o/1832312",
-"foto": "https://www.schadeautos.nl/cache/picture/981/1832312/4f165ce41673b8c456a538efe3ce717c~v196224828.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796225126.8984287,
-"laatst": 1796225126.8984287,
-"keer": 0,
-"fout": ""
-},
 "1832313": {
 "melding": {
 "titel": "Kia Picanto (2023)",
@@ -12489,6 +12475,6 @@
 }
 },
 "zoekpagina_leeg": {
-"personenautos": 1796232327.463539
+"personenautos": 1796236245.4702692
 }
 }
