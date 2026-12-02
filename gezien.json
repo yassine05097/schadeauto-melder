@@ -12005,20 +12005,25 @@
 "1727092",
 "1793004",
 "1787143",
-"1831968"
+"1831968",
+"1831985",
+"1831988",
+"1831987",
+"1831970",
+"1831986"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1831968,
+"hoogste_id": 1831988,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1793004",
-"1787143",
-"1727092",
-"1764561",
-"1804529"
+"1831985",
+"1831988",
+"1831987",
+"1831970",
+"1831986"
 ]
 },
 "wachtrij": {
@@ -12049,6 +12054,21 @@
 ],
 "sinds": 1796194228.930062,
 "laatst": 1796194228.930062,
+"keer": 0,
+"fout": ""
+},
+"1831985": {
+"melding": {
+"titel": "Dacia Spring (2022)",
+"bericht": "€ 3.600 · 84.181 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/dacia-spring/o/1831985",
+"foto": "https://www.schadeautos.nl/cache/picture/1026/1831985/f075c86c9d6e12a4ef84cda028b44b85~v196197171.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796197229.37262,
+"laatst": 1796197229.37262,
 "keer": 0,
 "fout": ""
 }
