@@ -12074,38 +12074,25 @@
 "1832125",
 "1832128",
 "1832130",
-"1832120"
+"1832120",
+"1832139",
+"1832141"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1832130,
+"hoogste_id": 1832141,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1832139",
+"1832141",
 "1635964",
 "1827618",
-"1823915",
-"1827626",
-"1823363"
+"1823915"
 ]
 },
 "wachtrij": {
-"1782438": {
-"melding": {
-"titel": "Opnieuw geplaatst: Peugeot 208 (2023)",
-"bericht": "1.2 GT Puretech 101Pk *Navi/Clima/Camera\n€ 9.650 · 81.150 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/peugeot-208-1-2-gt-puretech-101pk-navi-clima-camera/o/1782438",
-"foto": "https://www.schadeautos.nl/cache/picture/711/1782438/76f5d52dc0fc9bed3b3c927f48160c9c~v181706971.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796199925.7307632,
-"laatst": 1796199925.7307632,
-"keer": 0,
-"fout": ""
-},
 "1831998": {
 "melding": {
 "titel": "BYD Dolphin (2024)",
@@ -12463,6 +12450,21 @@
 ],
 "sinds": 1796210432.6581476,
 "laatst": 1796210432.6581476,
+"keer": 0,
+"fout": ""
+},
+"1832141": {
+"melding": {
+"titel": "Kia Picanto (2024)",
+"bericht": "1.0 DPI 46KW Autom. Clima Navi Led Camera DynamicPlusLine NAP\n€ 11.250 · 31.024 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-picanto-1-0-dpi-46kw-autom-clima-navi-led-camera-dynamicplusline-nap/o/1832141",
+"foto": "https://www.schadeautos.nl/cache/picture/585/1832141/328740d177de2c00e654f4541a76e88a~v196210878.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796211039.191731,
+"laatst": 1796211039.191731,
 "keer": 0,
 "fout": ""
 }
