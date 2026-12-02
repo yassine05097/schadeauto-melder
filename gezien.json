@@ -12018,7 +12018,8 @@
 "1831991",
 "1831855",
 "1830614",
-"1831996"
+"1831996",
+"1782438"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -12027,11 +12028,11 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1830614",
-"1707834",
-"1766233",
-"1831996",
-"1679865"
+"1820719",
+"1782438",
+"1820838",
+"1830573",
+"1830614"
 ]
 },
 "wachtrij": {
@@ -12122,6 +12123,21 @@
 ],
 "sinds": 1796199637.7544296,
 "laatst": 1796199637.7544296,
+"keer": 0,
+"fout": ""
+},
+"1782438": {
+"melding": {
+"titel": "Opnieuw geplaatst: Peugeot 208 (2023)",
+"bericht": "1.2 GT Puretech 101Pk *Navi/Clima/Camera\n€ 9.650 · 81.150 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/peugeot-208-1-2-gt-puretech-101pk-navi-clima-camera/o/1782438",
+"foto": "https://www.schadeautos.nl/cache/picture/711/1782438/76f5d52dc0fc9bed3b3c927f48160c9c~v181706971.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796199925.7307632,
+"laatst": 1796199925.7307632,
 "keer": 0,
 "fout": ""
 }
