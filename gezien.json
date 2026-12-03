@@ -12227,23 +12227,40 @@
 "1832384",
 "1829143",
 "1832383",
-"1832382"
+"1832382",
+"1832385"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1832384,
+"hoogste_id": 1832385,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1832384",
-"1829143",
-"1832383",
-"1832382",
-"1817663"
+"1814772",
+"1814260",
+"1819695",
+"1832385",
+"1813803"
 ]
 },
-"wachtrij": {},
+"wachtrij": {
+"1832385": {
+"melding": {
+"titel": "BMW 1-serie (2022)",
+"bericht": "I\n€ 8.800 · 51.115 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-1-serie-i/o/1832385",
+"foto": "https://www.schadeautos.nl/cache/picture/914/1832385/876880beefc7e2a0732a93c4a1119cbc~v196277624.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796277923.7878551,
+"laatst": 1796277923.7878551,
+"keer": 0,
+"fout": ""
+}
+},
 "storing": {},
 "kanaal_storing": {
 "WhatsApp": {
