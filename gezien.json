@@ -12414,68 +12414,27 @@
 "1832722",
 "1832730",
 "1832733",
-"1832732"
+"1832732",
+"1832739",
+"1832738",
+"1832417",
+"1832735"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1832733,
+"hoogste_id": 1832739,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1832733",
-"1832732",
-"1803391",
-"1749142",
-"1832729"
+"1832739",
+"1832738",
+"1832417",
+"1832735",
+"1832733"
 ]
 },
 "wachtrij": {
-"1832603": {
-"melding": {
-"titel": "Volkswagen Golf (2026)",
-"bericht": "exportprijs € 11.350 · 1.073 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-golf/o/1832603",
-"foto": "https://www.schadeautos.nl/cache/picture/819/1832603/0c606c337248e16413876e947495d52c~v196299710.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796299838.9980152,
-"laatst": 1796309736.7308483,
-"keer": 1,
-"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
-},
-"1832602": {
-"melding": {
-"titel": "BYD Seal U (2025)",
-"bericht": "exportprijs € 10.600 · 36.930 km · hybride",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/byd-seal-u/o/1832602",
-"foto": "https://www.schadeautos.nl/cache/picture/819/1832602/3388fb9309fd103f2018a34bc7a44537~v196299648.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796299839.0265408,
-"laatst": 1796299839.0265408,
-"keer": 0,
-"fout": ""
-},
-"1832601": {
-"melding": {
-"titel": "Skoda Scala (2023)",
-"bericht": "exportprijs € 10.900 · 39.476 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/skoda-scala/o/1832601",
-"foto": "https://www.schadeautos.nl/cache/picture/819/1832601/05994dfabe3e16832826c223fcbc9074~v196299621.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796299839.0542126,
-"laatst": 1796299839.0542126,
-"keer": 0,
-"fout": ""
-},
 "1829570": {
 "melding": {
 "titel": "Fiat 500 (2023)",
@@ -12938,6 +12897,21 @@
 ],
 "sinds": 1796310637.4105134,
 "laatst": 1796310637.4105134,
+"keer": 0,
+"fout": ""
+},
+"1832738": {
+"melding": {
+"titel": "BMW X5 (2022)",
+"bericht": "45e xDrive 265KW Pano Clima Navi HUD Laser High Executive\n€ 29.750 · 99.535 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-x5-45e-xdrive-265kw-pano-clima-navi-hud-laser-high-executive/o/1832738",
+"foto": "https://www.schadeautos.nl/cache/picture/585/1832738/1bf67b8322c84c34241d47937b12732a~v196310829.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796310933.6656344,
+"laatst": 1796310933.6656344,
 "keer": 0,
 "fout": ""
 }
