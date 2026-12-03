@@ -12393,7 +12393,9 @@
 "1832700",
 "1832706",
 "1832707",
-"1832709"
+"1832709",
+"1832708",
+"1830228"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -12402,44 +12404,14 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1832708",
+"1830228",
 "1832706",
 "1832707",
-"1832709",
-"1832703",
-"1832698"
+"1832709"
 ]
 },
 "wachtrij": {
-"1832587": {
-"melding": {
-"titel": "Kia Ceed (2024)",
-"bericht": "GT Line Business DIESEL HYBRIDE PANO LEDER LED\n11.688 km · hybride diesel",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-ceed-gt-line-business-diesel-hybride-pano-leder-led/o/1832587",
-"foto": "https://www.schadeautos.nl/cache/picture/777/1832587/e5d372de9fce1cbdfaef5b1f2f42cfe2~v196297634.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796297727.3403587,
-"laatst": 1796297727.3403587,
-"keer": 0,
-"fout": ""
-},
-"1832589": {
-"melding": {
-"titel": "Volkswagen Tiguan (2025)",
-"bericht": "1.5 eHybrid 165KW R-Line Pano Clima Navi Iq Light HUD\n€ 35.950 · 47.007 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-tiguan-1-5-ehybrid-165kw-r-line-pano-clima-navi-iq-light-hud/o/1832589",
-"foto": "https://www.schadeautos.nl/cache/picture/585/1832589/fd89b265fb7159c8a0dfc8776255d0c3~v196297964.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796298037.7010224,
-"laatst": 1796298037.7010224,
-"keer": 0,
-"fout": ""
-},
 "1832592": {
 "melding": {
 "titel": "BMW M3 (2024)",
@@ -12829,6 +12801,21 @@
 "laatst": 1796308527.055516,
 "keer": 0,
 "fout": ""
+},
+"1830228": {
+"melding": {
+"titel": "Nissan Leaf (2022)",
+"bericht": "N-Connecta 40 kWh Winterpakket Navi 360 Camera Cruise\n€ 9.950 · 25.656 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/nissan-leaf-n-connecta-40-kwh-winterpakket-navi-360-camera-cruise/o/1830228",
+"foto": "https://www.schadeautos.nl/cache/picture/644/1830228/500d11cb637e7ca4ce4ab3e47202a646~v196308568.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796308844.162116,
+"laatst": 1796308844.162116,
+"keer": 0,
+"fout": ""
 }
 },
 "storing": {},
@@ -12839,6 +12826,6 @@
 }
 },
 "zoekpagina_leeg": {
-"personenautos": 1796304926.62302
+"personenautos": 1796308841.162291
 }
 }
