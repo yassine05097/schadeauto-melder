@@ -12246,20 +12246,21 @@
 "1781456",
 "1832398",
 "1811954",
-"1703770"
+"1703770",
+"1832413"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1832398,
+"hoogste_id": 1832413,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1830137",
-"1822207",
-"1815527",
-"1815849",
-"1825527"
+"1832413",
+"1820025",
+"1814415",
+"1814412",
+"1814409"
 ]
 },
 "wachtrij": {
@@ -12365,6 +12366,21 @@
 ],
 "sinds": 1796280330.0564055,
 "laatst": 1796280330.0564055,
+"keer": 0,
+"fout": ""
+},
+"1832413": {
+"melding": {
+"titel": "Audi Rs3 (2022)",
+"bericht": "2.5 TFSI 20V Quattro\n€ 21.950 · 56.164 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-rs3-2-5-tfsi-20v-quattro/o/1832413",
+"foto": "https://www.schadeautos.nl/cache/picture/1044/1832413/5063e9e03e088e2f366de592ea887aef~v196285071.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796285138.444847,
+"laatst": 1796285138.444847,
 "keer": 0,
 "fout": ""
 }
