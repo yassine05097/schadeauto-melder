@@ -12375,20 +12375,21 @@
 "1828819",
 "1832676",
 "1832679",
-"1832680"
+"1832680",
+"1832682"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1832680,
+"hoogste_id": 1832682,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1832679",
-"1832680",
-"1826066",
-"1832678",
-"1828819"
+"1806221",
+"1832324",
+"1831365",
+"1832682",
+"1749638"
 ]
 },
 "wachtrij": {
@@ -12839,6 +12840,21 @@
 ],
 "sinds": 1796305531.3223417,
 "laatst": 1796305531.3223417,
+"keer": 0,
+"fout": ""
+},
+"1832682": {
+"melding": {
+"titel": "Opel Corsa (2025)",
+"bericht": "GS line Automaat led stoelverwarming achteruitrijcamera\n25.000 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-corsa-gs-line-automaat-led-stoelverwarming-achteruitrijcamera/o/1832682",
+"foto": "https://www.schadeautos.nl/cache/picture/777/1832682/dfaabd237e41f5b788e36f29165748e8~v196305823.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796306126.5063925,
+"laatst": 1796306126.5063925,
 "keer": 0,
 "fout": ""
 }
