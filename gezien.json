@@ -12332,20 +12332,24 @@
 "1832603",
 "1832598",
 "1832602",
-"1832601"
+"1832601",
+"1829570",
+"1832609",
+"1832600",
+"1832608"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1832603,
+"hoogste_id": 1832609,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1832603",
-"1832598",
-"1832602",
-"1832601",
-"1832599"
+"1826538",
+"1829570",
+"1832609",
+"1832600",
+"1832608"
 ]
 },
 "wachtrij": {
@@ -12811,6 +12815,51 @@
 ],
 "sinds": 1796299839.0542126,
 "laatst": 1796299839.0542126,
+"keer": 0,
+"fout": ""
+},
+"1829570": {
+"melding": {
+"titel": "Fiat 500 (2023)",
+"bericht": "€ 4.400 · 60.500 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/fiat-500/o/1829570",
+"foto": "https://www.schadeautos.nl/cache/picture/932/1829570/4dfbdff4c113c00ddf5506db857693f8~v196300114.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796300133.6281168,
+"laatst": 1796300133.6281168,
+"keer": 0,
+"fout": ""
+},
+"1832600": {
+"melding": {
+"titel": "BMW i4 (2025)",
+"bericht": "Gran Coupe 35 eDrive\n€ 19.118 · 62.514 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-i4-gran-coupe-35-edrive/o/1832600",
+"foto": "https://www.schadeautos.nl/cache/picture/814/1832600/67e0b1aaf17e6e62ef91f3363dd8a595~v196299859.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796300133.866547,
+"laatst": 1796300133.866547,
+"keer": 0,
+"fout": ""
+},
+"1832608": {
+"melding": {
+"titel": "Volkswagen ID.3 (2023)",
+"bericht": "exportprijs € 6.500 · 125.592 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-id-3/o/1832608",
+"foto": "https://www.schadeautos.nl/cache/picture/819/1832608/7131f0aae4b79d7f73894a39f2e943bf~v196299979.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796300134.093361,
+"laatst": 1796300134.093361,
 "keer": 0,
 "fout": ""
 }
