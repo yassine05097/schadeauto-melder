@@ -12453,53 +12453,24 @@
 "1832785",
 "1832784",
 "1831448",
-"1832787"
+"1832787",
+"1832788"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1832787,
+"hoogste_id": 1832788,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1832788",
 "1832787",
 "1811940",
 "1831741",
-"1831448",
-"1828825"
+"1831448"
 ]
 },
 "wachtrij": {
-"1832706": {
-"melding": {
-"titel": "Audi A6 avant (2022)",
-"bericht": "€ 13.850 · 205.000 km · diesel",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-a6-avant/o/1832706",
-"foto": "https://www.schadeautos.nl/cache/picture/173/1832706/58a7b8143718e6d3a99f3b9d4f545a1e~v196308333.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796308527.0123246,
-"laatst": 1796308527.0123246,
-"keer": 0,
-"fout": ""
-},
-"1832709": {
-"melding": {
-"titel": "Audi Q3 (2024)",
-"bericht": "Sportback 45 TFSIe S-Line DSG Navi Clima Cruise\n€ 16.450 · 29.157 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-q3-sportback-45-tfsie-s-line-dsg-navi-clima-cruise/o/1832709",
-"foto": "https://www.schadeautos.nl/cache/picture/644/1832709/960595bb25366be0db0031d22eabb53e~v196308295.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796308527.055516,
-"laatst": 1796308527.055516,
-"keer": 0,
-"fout": ""
-},
 "1830228": {
 "melding": {
 "titel": "Nissan Leaf (2022)",
