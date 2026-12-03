@@ -12233,7 +12233,8 @@
 "1832391",
 "1832390",
 "1832389",
-"1832388"
+"1832388",
+"1717086"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -12242,11 +12243,11 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1773543",
-"1832391",
-"1832390",
-"1832389",
-"1832388"
+"1717086",
+"1832384",
+"1829143",
+"1832383",
+"1832382"
 ]
 },
 "wachtrij": {
@@ -12292,6 +12293,21 @@
 ],
 "sinds": 1796279129.0159442,
 "laatst": 1796279129.0159442,
+"keer": 0,
+"fout": ""
+},
+"1717086": {
+"melding": {
+"titel": "Opnieuw geplaatst: Mercedes GLC (2023)",
+"bericht": "300de 4Matic AMG Sport - Night paket\n€ 29.900 · 52.500 km · hybride diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-glc-300de-4matic-amg-sport-night-paket/o/1717086",
+"foto": "https://www.schadeautos.nl/cache/picture/998/1717086/33205d34bea9447215083d6f7780d450~v196279105.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796279441.5700717,
+"laatst": 1796279441.5700717,
 "keer": 0,
 "fout": ""
 }
