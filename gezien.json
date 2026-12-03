@@ -12404,7 +12404,12 @@
 "1832638",
 "1832321",
 "1832720",
-"1832724"
+"1832724",
+"1832494",
+"1832493",
+"1832497",
+"1832496",
+"1832487"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -12413,11 +12418,11 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1818258",
-"1832720",
-"1816890",
-"1832724",
-"1814423"
+"1832494",
+"1832493",
+"1832497",
+"1832496",
+"1832487"
 ]
 },
 "wachtrij": {
@@ -12838,6 +12843,36 @@
 ],
 "sinds": 1796309145.7096403,
 "laatst": 1796309145.7096403,
+"keer": 0,
+"fout": ""
+},
+"1832497": {
+"melding": {
+"titel": "MG ZS EV (2023)",
+"bericht": "70 kWh Long Range Navi Camera Clima Comfort\n€ 11.230 · 93.567 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mg-zs-ev-70-kwh-long-range-navi-camera-clima-comfort/o/1832497",
+"foto": "https://www.schadeautos.nl/cache/picture/66/1832497/e94274f5050b7b5be0a03c1806734287~v196293280.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796310054.2289348,
+"laatst": 1796310054.2289348,
+"keer": 0,
+"fout": ""
+},
+"1832487": {
+"melding": {
+"titel": "Peugeot 208 (2022)",
+"bericht": "1.2 PureTech Navi Camera Clima Blue Lease Allure\n€ 4.520 · 145.473 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/peugeot-208-1-2-puretech-navi-camera-clima-blue-lease-allure/o/1832487",
+"foto": "https://www.schadeautos.nl/cache/picture/66/1832487/1fb38e8cf92b088ccf5e292a7e6cf75f~v196291296.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796310054.272129,
+"laatst": 1796310054.272129,
 "keer": 0,
 "fout": ""
 }
