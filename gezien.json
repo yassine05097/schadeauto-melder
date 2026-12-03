@@ -12433,20 +12433,25 @@
 "1832742",
 "1832761",
 "1832752",
-"1832754"
+"1832754",
+"1832769",
+"1832770",
+"1832763",
+"1832765",
+"1832762"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1832761,
+"hoogste_id": 1832770,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1832754",
-"1711302",
-"1832755",
-"1832742",
-"1832758"
+"1832769",
+"1832770",
+"1832763",
+"1832765",
+"1832762"
 ]
 },
 "wachtrij": {
@@ -12461,9 +12466,9 @@
 "WhatsApp"
 ],
 "sinds": 1796302855.29949,
-"laatst": 1796302855.29949,
-"keer": 0,
-"fout": ""
+"laatst": 1796313658.1505244,
+"keer": 1,
+"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
 },
 "1832636": {
 "melding": {
@@ -12959,13 +12964,43 @@
 "laatst": 1796313033.815474,
 "keer": 0,
 "fout": ""
+},
+"1832763": {
+"melding": {
+"titel": "Mercedes B-klasse (2023)",
+"bericht": "€ 7.700 · 184 km · diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-b-klasse/o/1832763",
+"foto": "https://www.schadeautos.nl/cache/picture/173/1832763/194f6e758e1b061a928052df2a1af806~v196313449.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796313659.3418283,
+"laatst": 1796313659.3418283,
+"keer": 0,
+"fout": ""
+},
+"1832762": {
+"melding": {
+"titel": "Kia Picanto (2023)",
+"bericht": "1.0 DPI DYNAMICLINE -CAMERA-NAVI-AIRCO\n€ 5.750 · 124.500 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-picanto-1-0-dpi-dynamicline-camera-navi-airco/o/1832762",
+"foto": "https://www.schadeautos.nl/cache/picture/898/1832762/a42d48e8054f03f66f414784d1623161~v196313066.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796313659.5634975,
+"laatst": 1796313659.5634975,
+"keer": 0,
+"fout": ""
 }
 },
 "storing": {},
 "kanaal_storing": {
 "WhatsApp": {
 "sinds": 1791487272.8609586,
-"geprobeerd": 1796309733.0586853
+"geprobeerd": 1796313654.511538
 }
 },
 "zoekpagina_leeg": {
