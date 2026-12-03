@@ -12380,38 +12380,28 @@
 "1832670",
 "1829909",
 "1832689",
-"1832626"
+"1832626",
+"1832694",
+"1832692",
+"1832697",
+"1832696",
+"1832695"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1832689,
+"hoogste_id": 1832697,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1803791",
-"1756088",
-"1832689",
-"1821056",
-"1832626"
+"1832694",
+"1832692",
+"1832697",
+"1832696",
+"1832695"
 ]
 },
 "wachtrij": {
-"1832576": {
-"melding": {
-"titel": "Peugeot 308 (2023)",
-"bericht": "GT LINE AUTOMAAT 130 PK 5/DRS HB NAVI CLIMA CAMERA LED TREKH B.J 2023\n€ 10.750 · 61.000 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/peugeot-308-gt-line-automaat-130-pk-5-drs-hb-navi-clima-camera-led-trekh-b-j-2023/o/1832576",
-"foto": "https://www.schadeautos.nl/cache/picture/947/1832576/e296a334155bfc84b7cf4808cd8a3d45~v196296255.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796296532.9107325,
-"laatst": 1796296532.9107325,
-"keer": 0,
-"fout": ""
-},
 "1832577": {
 "melding": {
 "titel": "Volkswagen T-Cross (2026)",
@@ -12844,6 +12834,36 @@
 ],
 "sinds": 1796306126.5063925,
 "laatst": 1796306126.5063925,
+"keer": 0,
+"fout": ""
+},
+"1832692": {
+"melding": {
+"titel": "Kia Sportage (2026)",
+"bericht": "1.6 T-GDi Hybrid DynamicPlus PANORAMA NIEUW\n€ 26.500 · 17.829 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-sportage-1-6-t-gdi-hybrid-dynamicplus-panorama-nieuw/o/1832692",
+"foto": "https://www.schadeautos.nl/cache/picture/104/1832692/9fc372887d06e05c179f92ee4a8e0f73~v196307545.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796307632.6354527,
+"laatst": 1796307632.6354527,
+"keer": 0,
+"fout": ""
+},
+"1832695": {
+"melding": {
+"titel": "Audi Q2 (2025)",
+"bericht": "S-LINE\n13.777 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-q2-s-line/o/1832695",
+"foto": "https://www.schadeautos.nl/cache/picture/926/1832695/d75f59c08a344ebaf3171e00f23ac624~v196307314.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796307632.7258966,
+"laatst": 1796307632.7258966,
 "keer": 0,
 "fout": ""
 }
