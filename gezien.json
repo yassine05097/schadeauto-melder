@@ -12356,20 +12356,23 @@
 "1832635",
 "1832639",
 "1832640",
-"1832625"
+"1832625",
+"1832645",
+"1832647",
+"1832630"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1832640,
+"hoogste_id": 1832647,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1832639",
-"1832640",
-"1832625",
-"1832636",
-"1832633"
+"1832645",
+"1832647",
+"1813310",
+"1832630",
+"1686166"
 ]
 },
 "wachtrij": {
@@ -12835,6 +12838,21 @@
 ],
 "sinds": 1796303733.1065485,
 "laatst": 1796303733.1065485,
+"keer": 0,
+"fout": ""
+},
+"1832645": {
+"melding": {
+"titel": "Skoda Scala (2026)",
+"bericht": "TOUR 1.5 150Pk Automaat Stoelverwarming Achteruitrij camera\n15.500 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/skoda-scala-tour-1-5-150pk-automaat-stoelverwarming-achteruitrij-camera/o/1832645",
+"foto": "https://www.schadeautos.nl/cache/picture/777/1832645/f9ca91f51e94d3096ae6f39c3e78372e~v196303939.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796304033.9818997,
+"laatst": 1796304033.9818997,
 "keer": 0,
 "fout": ""
 }
