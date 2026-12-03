@@ -12283,20 +12283,22 @@
 "1832478",
 "1832490",
 "1832486",
-"1832485"
+"1832485",
+"1832508",
+"1746625"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1832490,
+"hoogste_id": 1832508,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1823559",
-"1832478",
-"1832490",
-"1832486",
-"1832485"
+"1807837",
+"1811641",
+"1832508",
+"1746625",
+"1823559"
 ]
 },
 "wachtrij": {
@@ -12432,6 +12434,36 @@
 ],
 "sinds": 1796290831.4238951,
 "laatst": 1796290831.4238951,
+"keer": 0,
+"fout": ""
+},
+"1832508": {
+"melding": {
+"titel": "Mercedes GLC (2026)",
+"bericht": "2.0 200d 16V 4-Matic SUV 2Dr Elektrisch Diesel 1.992cc 120kW (163pk) 4x4\n€ 27.450 · 5.623 km · diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-glc-2-0-200d-16v-4-matic-suv-2dr-elektrisch-diesel-1-992cc-120kw-163pk-4x4/o/1832508",
+"foto": "https://www.schadeautos.nl/cache/picture/146/1832508/83b26c6987cbb6536cd55b781e3204de~v196291324.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796291431.5756288,
+"laatst": 1796291431.5756288,
+"keer": 0,
+"fout": ""
+},
+"1746625": {
+"melding": {
+"titel": "Opnieuw geplaatst: Audi A5 (2024)",
+"bericht": "CABRIOLET 40TFSI 150kW Automaat S Edition\n€ 23.400 · 39.568 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-a5-cabriolet-40tfsi-150kw-automaat-s-edition/o/1746625",
+"foto": "https://www.schadeautos.nl/cache/picture/345/1746625/2e96aa8eaf3c8449d0195e7904de3f9c~v171403921.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796291431.6053865,
+"laatst": 1796291431.6053865,
 "keer": 0,
 "fout": ""
 }
