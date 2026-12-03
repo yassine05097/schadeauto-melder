@@ -12359,20 +12359,23 @@
 "1832625",
 "1832645",
 "1832647",
-"1832630"
+"1832630",
+"1832420",
+"1746077",
+"1832652"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1832647,
+"hoogste_id": 1832652,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1832645",
-"1832647",
-"1813310",
-"1832630",
-"1686166"
+"1814959",
+"1832420",
+"1814768",
+"1746077",
+"1832652"
 ]
 },
 "wachtrij": {
@@ -12853,6 +12856,21 @@
 ],
 "sinds": 1796304033.9818997,
 "laatst": 1796304033.9818997,
+"keer": 0,
+"fout": ""
+},
+"1832652": {
+"melding": {
+"titel": "BMW 1-serie (2023)",
+"bericht": "BMW 116D SPORT 2023 AUTOMAAT\n€ 12.000 · 139.360 km · diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-1-serie-bmw-116d-sport-2023-automaat/o/1832652",
+"foto": "https://www.schadeautos.nl/cache/picture/982/1832652/27c498a24fdeedade942ac368f064f5e~v196304215.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796304325.8168497,
+"laatst": 1796304325.8168497,
 "keer": 0,
 "fout": ""
 }
