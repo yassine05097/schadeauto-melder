@@ -12306,20 +12306,22 @@
 "1832555",
 "1832548",
 "1832553",
-"1832559"
+"1832559",
+"1832564",
+"1832563"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1832559,
+"hoogste_id": 1832564,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1831740",
+"1832564",
+"1832563",
 "1832553",
-"1832559",
-"1825636",
-"1723780",
-"1813522"
+"1832559"
 ]
 },
 "wachtrij": {
@@ -12590,6 +12592,36 @@
 ],
 "sinds": 1796294435.0919337,
 "laatst": 1796294435.0919337,
+"keer": 0,
+"fout": ""
+},
+"1832564": {
+"melding": {
+"titel": "Mercedes GLC (2025)",
+"bericht": "43 AMG PANO/HUD/NAVI/BURMESTER\n€ 53.900 · 31.528 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-glc-43-amg-pano-hud-navi-burmester/o/1832564",
+"foto": "https://www.schadeautos.nl/cache/picture/1018/1832564/15a999e3efd9b544582eaf1d13d1825b~v196294714.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796295031.8716326,
+"laatst": 1796295031.8716326,
+"keer": 0,
+"fout": ""
+},
+"1832563": {
+"melding": {
+"titel": "BMW X3 (2026)",
+"bericht": "M50 xDrive PANO/HUD/AHK/360/H&K/NAVI\n€ 58.900 · 6.654 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-x3-m50-xdrive-pano-hud-ahk-360-h-k-navi/o/1832563",
+"foto": "https://www.schadeautos.nl/cache/picture/1018/1832563/dbfb0d1ebbff0ca35a116667fbf6c74c~v196294709.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796295031.9161942,
+"laatst": 1796295031.9161942,
 "keer": 0,
 "fout": ""
 }
