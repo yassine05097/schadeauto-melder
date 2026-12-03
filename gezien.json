@@ -12272,38 +12272,27 @@
 "1832447",
 "1829454",
 "1832451",
-"1832453"
+"1832453",
+"1832459",
+"1832455",
+"1827216",
+"1832457"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1832453,
+"hoogste_id": 1832459,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1832453",
-"1832451",
-"1783569",
-"1832450",
-"1832447"
+"1832459",
+"1832455",
+"1827216",
+"1832457",
+"1794290"
 ]
 },
 "wachtrij": {
-"1717086": {
-"melding": {
-"titel": "Opnieuw geplaatst: Mercedes GLC (2023)",
-"bericht": "300de 4Matic AMG Sport - Night paket\n€ 29.900 · 52.500 km · hybride diesel",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-glc-300de-4matic-amg-sport-night-paket/o/1717086",
-"foto": "https://www.schadeautos.nl/cache/picture/998/1717086/33205d34bea9447215083d6f7780d450~v196279105.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796279441.5700717,
-"laatst": 1796279441.5700717,
-"keer": 0,
-"fout": ""
-},
 "1832394": {
 "melding": {
 "titel": "Opel Corsa (2022)",
@@ -12451,6 +12440,21 @@
 ],
 "sinds": 1796289631.5457242,
 "laatst": 1796289631.5457242,
+"keer": 0,
+"fout": ""
+},
+"1832459": {
+"melding": {
+"titel": "Opel Corsa-E (2024)",
+"bericht": "50 kWh ELECTRIC -CAMERA-LED-CRUISE-PDC\nexportprijs € 9.250 · 43.000 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-corsa-e-50-kwh-electric-camera-led-cruise-pdc/o/1832459",
+"foto": "https://www.schadeautos.nl/cache/picture/898/1832459/84e40361e70630d91ddd9d744560964c~v196290086.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796290243.7433999,
+"laatst": 1796290243.7433999,
 "keer": 0,
 "fout": ""
 }
