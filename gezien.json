@@ -12353,53 +12353,26 @@
 "1742822",
 "1832636",
 "1832633",
-"1832635"
+"1832635",
+"1832639",
+"1832640",
+"1832625"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1832636,
+"hoogste_id": 1832640,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1832639",
+"1832640",
+"1832625",
 "1832636",
-"1832633",
-"1832635",
-"1801970",
-"1726654"
+"1832633"
 ]
 },
 "wachtrij": {
-"1771560": {
-"melding": {
-"titel": "Opnieuw geplaatst: Volkswagen T-Roc (2022)",
-"bericht": "1.0 TSI Life Bns\n€ 9.250 · 96.121 km",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-t-roc-1-0-tsi-life-bns/o/1771560",
-"foto": "https://www.schadeautos.nl/cache/picture/230/1771560/014023aafd2ac1f021cb9b23cb863048~v178501385.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796292931.14572,
-"laatst": 1796292931.14572,
-"keer": 0,
-"fout": ""
-},
-"1720114": {
-"melding": {
-"titel": "Opnieuw geplaatst: Kia Ceed (2022)",
-"bericht": "Sportswagon 1.0 T-GDi DynamicLine\n€ 5.950 · 189.849 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-ceed-sportswagon-1-0-t-gdi-dynamicline/o/1720114",
-"foto": "https://www.schadeautos.nl/cache/picture/230/1720114/ad5f75214b395964101034a08e43b230~v163039968.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796292931.302651,
-"laatst": 1796292931.302651,
-"keer": 0,
-"fout": ""
-},
 "1832541": {
 "melding": {
 "titel": "Audi Rs3 (2025)",
@@ -12847,6 +12820,21 @@
 ],
 "sinds": 1796303440.4090319,
 "laatst": 1796303440.4090319,
+"keer": 0,
+"fout": ""
+},
+"1832639": {
+"melding": {
+"titel": "Skoda Kodiaq (2022)",
+"bericht": "4x4 WD 190pk Sportline 2.0 Pano led kuipstoelen Leder\n64.000 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/skoda-kodiaq-4x4-wd-190pk-sportline-2-0-pano-led-kuipstoelen-leder/o/1832639",
+"foto": "https://www.schadeautos.nl/cache/picture/777/1832639/e39396764158e26aea3dbe6de5b74858~v196303677.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796303733.1065485,
+"laatst": 1796303733.1065485,
 "keer": 0,
 "fout": ""
 }
