@@ -12251,7 +12251,10 @@
 "1725032",
 "1780739",
 "1832423",
-"1832419"
+"1832419",
+"1831795",
+"1796330",
+"1803230"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -12260,11 +12263,11 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1825549",
-"1832423",
-"1814403",
-"1832419",
-"1829338"
+"1826946",
+"1831795",
+"1830567",
+"1796330",
+"1803230"
 ]
 },
 "wachtrij": {
@@ -12385,6 +12388,21 @@
 ],
 "sinds": 1796285138.444847,
 "laatst": 1796285138.444847,
+"keer": 0,
+"fout": ""
+},
+"1803230": {
+"melding": {
+"titel": "Opnieuw geplaatst: DS Automobiles DS 7 Crossback (2025)",
+"bericht": "1.6 PHEV 300 4x4 Pallas\n€ 23.500 · 24.940 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/ds-automobiles-ds-7-crossback-1-6-phev-300-4x4-pallas/o/1803230",
+"foto": "https://www.schadeautos.nl/cache/picture/230/1803230/761623c4286449e3cd4d50619c2a0729~v188426181.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796286923.9737723,
+"laatst": 1796286923.9737723,
 "keer": 0,
 "fout": ""
 }
