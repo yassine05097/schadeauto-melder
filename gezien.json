@@ -12317,20 +12317,22 @@
 "1832579",
 "1832577",
 "1832578",
-"1832583"
+"1832583",
+"1832585",
+"1832584"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1832583,
+"hoogste_id": 1832585,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1832585",
+"1832584",
 "1832583",
 "1827477",
-"1832579",
-"1832577",
-"1832578"
+"1832579"
 ]
 },
 "wachtrij": {
@@ -12691,6 +12693,36 @@
 ],
 "sinds": 1796297126.6029327,
 "laatst": 1796297126.6029327,
+"keer": 0,
+"fout": ""
+},
+"1832585": {
+"melding": {
+"titel": "Audi Q2 (2025)",
+"bericht": "35 TFSI S line 150PK Automaat virtual cockpit\n59.000 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-q2-35-tfsi-s-line-150pk-automaat-virtual-cockpit/o/1832585",
+"foto": "https://www.schadeautos.nl/cache/picture/777/1832585/502a692951f9890652043075b6fe96ef~v196297433.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796297449.905711,
+"laatst": 1796297449.905711,
+"keer": 0,
+"fout": ""
+},
+"1832584": {
+"melding": {
+"titel": "Skoda Kamiq (2025)",
+"bericht": "Selection 1.0 116pk AUTOMAAT ACHTERUITRIJCAMERA STOELVERWARMING\n33.566 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/skoda-kamiq-selection-1-0-116pk-automaat-achteruitrijcamera-stoelverwarming/o/1832584",
+"foto": "https://www.schadeautos.nl/cache/picture/777/1832584/f24b9daf22091d54f9b03d2b2479ec16~v196297148.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796297450.1661515,
+"laatst": 1796297450.1661515,
 "keer": 0,
 "fout": ""
 }
