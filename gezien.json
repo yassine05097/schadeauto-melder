@@ -12267,20 +12267,23 @@
 "1832438",
 "1832439",
 "1832441",
-"1832440"
+"1832440",
+"1832450",
+"1832447",
+"1829454"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1832441,
+"hoogste_id": 1832450,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1832437",
-"1832438",
-"1832439",
-"1832441",
-"1832440"
+"1783569",
+"1832450",
+"1832447",
+"1829454",
+"1814777"
 ]
 },
 "wachtrij": {
@@ -12416,6 +12419,51 @@
 ],
 "sinds": 1796289031.5215955,
 "laatst": 1796289031.5215955,
+"keer": 0,
+"fout": ""
+},
+"1832450": {
+"melding": {
+"titel": "Hyundai Bayon (2025)",
+"bericht": "AUTOMAAT\n€ 5.800 · 9.710 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/hyundai-bayon-automaat/o/1832450",
+"foto": "https://www.schadeautos.nl/cache/picture/1026/1832450/34307a81085ab7d1f6ccec39630007af~v196289278.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796289338.2506068,
+"laatst": 1796289338.2506068,
+"keer": 0,
+"fout": ""
+},
+"1832447": {
+"melding": {
+"titel": "Seat Ibiza (2025)",
+"bericht": "1.0 TSI Eco Style AIRCO-PDC-CRUISE\nexportprijs € 9.750 · 41.942 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/seat-ibiza-1-0-tsi-eco-style-airco-pdc-cruise/o/1832447",
+"foto": "https://www.schadeautos.nl/cache/picture/898/1832447/470dbf67da9b4ee82d0f926f1e179109~v196289136.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796289338.276291,
+"laatst": 1796289338.276291,
+"keer": 0,
+"fout": ""
+},
+"1829454": {
+"melding": {
+"titel": "Fiat 500E (2025)",
+"bericht": "RED\n€ 4.400 · 8.300 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/fiat-500e-red/o/1829454",
+"foto": "https://www.schadeautos.nl/cache/picture/734/1829454/eb2912d12942ca30af9120f95131b803~v195533339.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796289338.3049963,
+"laatst": 1796289338.3049963,
 "keer": 0,
 "fout": ""
 }
