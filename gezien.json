@@ -12366,53 +12366,27 @@
 "1832654",
 "1832667",
 "1832666",
-"1832655"
+"1832655",
+"1802131",
+"1832665",
+"1806417",
+"1832669"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1832667,
+"hoogste_id": 1832669,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1806249",
-"1819640",
-"1832667",
-"1832666",
-"1832655"
+"1802131",
+"1832665",
+"1806417",
+"1822085",
+"1832669"
 ]
 },
 "wachtrij": {
-"1723780": {
-"melding": {
-"titel": "Opnieuw geplaatst: BMW 5-serie (2023)",
-"bericht": "530d 3.0 210kW Automaat X-Drive High Executive Schuifkantel\n€ 16.500 · 91.731 km · diesel",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-5-serie-530d-3-0-210kw-automaat-x-drive-high-executive-schuifkantel/o/1723780",
-"foto": "https://www.schadeautos.nl/cache/picture/345/1723780/46a26100750332676130146033720f35~v164148197.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796294434.914477,
-"laatst": 1796294434.914477,
-"keer": 0,
-"fout": ""
-},
-"1832548": {
-"melding": {
-"titel": "Opel Mokka (2023)",
-"bericht": "1.2 Turbo Business Elegance AUTOMAAT\n€ 10.650 · 58.567 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-mokka-1-2-turbo-business-elegance-automaat/o/1832548",
-"foto": "https://www.schadeautos.nl/cache/picture/2/1832548/814e447a40f2c05de54470423ad1d4fe~v196294140.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796294435.0919337,
-"laatst": 1796294435.0919337,
-"keer": 0,
-"fout": ""
-},
 "1832564": {
 "melding": {
 "titel": "Mercedes GLC (2025)",
@@ -12830,6 +12804,36 @@
 ],
 "sinds": 1796304325.8168497,
 "laatst": 1796304325.8168497,
+"keer": 0,
+"fout": ""
+},
+"1832665": {
+"melding": {
+"titel": "Peugeot e-2008 (2023)",
+"bericht": "EV Active Pack 50kWh\n€ 7.950 · 101.254 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/peugeot-e-2008-ev-active-pack-50kwh/o/1832665",
+"foto": "https://www.schadeautos.nl/cache/picture/7/1832665/4f5140da590e0ea7c4a71193c39f2043~v196304957.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796305237.435077,
+"laatst": 1796305237.435077,
+"keer": 0,
+"fout": ""
+},
+"1832669": {
+"melding": {
+"titel": "Seat Arona (2022)",
+"bericht": "1.0 110 pk Style\n79.309 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/seat-arona-1-0-110-pk-style/o/1832669",
+"foto": "https://www.schadeautos.nl/cache/picture/777/1832669/64d9264581f9a6afab3900545b3161db~v196304962.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796305237.4679372,
+"laatst": 1796305237.4679372,
 "keer": 0,
 "fout": ""
 }
