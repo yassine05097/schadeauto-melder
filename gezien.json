@@ -12362,38 +12362,24 @@
 "1832630",
 "1832420",
 "1746077",
-"1832652"
+"1832652",
+"1832654"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1832652,
+"hoogste_id": 1832654,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1813027",
+"1802836",
+"1832654",
 "1814959",
-"1832420",
-"1814768",
-"1746077",
-"1832652"
+"1832420"
 ]
 },
 "wachtrij": {
-"1832541": {
-"melding": {
-"titel": "Audi Rs3 (2025)",
-"bericht": "Sportback PANO/HUD/360/SONOS/NAVI\n€ 44.900 · 43.959 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-rs3-sportback-pano-hud-360-sonos-navi/o/1832541",
-"foto": "https://www.schadeautos.nl/picture/1018/m/1832541/mbvmvji6i90x8i5ucmuthfp1eh1mlrnf~v196293508.jpeg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796293525.1152272,
-"laatst": 1796293525.1152272,
-"keer": 0,
-"fout": ""
-},
 "1717534": {
 "melding": {
 "titel": "Opnieuw geplaatst: Volkswagen Polo (2022)",
