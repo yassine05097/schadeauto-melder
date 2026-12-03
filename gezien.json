@@ -12296,20 +12296,24 @@
 "1832541",
 "1829888",
 "1832531",
-"1737245"
+"1737245",
+"1832540",
+"1832546",
+"1717534",
+"1832542"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1832541,
+"hoogste_id": 1832546,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1832541",
-"1829888",
-"1832531",
-"1737245",
-"1771560"
+"1832540",
+"1832546",
+"1717534",
+"1832542",
+"1832541"
 ]
 },
 "wachtrij": {
@@ -12522,6 +12526,36 @@
 "laatst": 1796293525.1152272,
 "keer": 0,
 "fout": ""
+},
+"1717534": {
+"melding": {
+"titel": "Opnieuw geplaatst: Volkswagen Polo (2022)",
+"bericht": "1.0TSI 70kW Life\n€ 8.850 · 88.214 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-polo-1-0tsi-70kw-life/o/1717534",
+"foto": "https://www.schadeautos.nl/cache/picture/345/1717534/4979c2a8174f8ad70d027ceee01a140e~v162330005.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796293853.6298306,
+"laatst": 1796293853.6298306,
+"keer": 0,
+"fout": ""
+},
+"1832542": {
+"melding": {
+"titel": "BMW M4 (2026)",
+"bericht": "Competition xDrive Cabrio HUD/360/H&K/NAVI\n€ 61.900 · 14.467 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-m4-competition-xdrive-cabrio-hud-360-h-k-navi/o/1832542",
+"foto": "https://www.schadeautos.nl/cache/picture/1018/1832542/6822cd14a3b20df8e4fec65ef0940459~v196293514.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796293853.8897347,
+"laatst": 1796293853.8897347,
+"keer": 0,
+"fout": ""
 }
 },
 "storing": {},
@@ -12532,6 +12566,6 @@
 }
 },
 "zoekpagina_leeg": {
-"personenautos": 1796289931.029868
+"personenautos": 1796293850.601487
 }
 }
