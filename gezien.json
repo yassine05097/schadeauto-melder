@@ -12412,20 +12412,22 @@
 "1832487",
 "1832729",
 "1832722",
-"1832730"
+"1832730",
+"1832733",
+"1832732"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1832730,
+"hoogste_id": 1832733,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1832729",
-"1832722",
-"1832730",
-"1832494",
-"1832493"
+"1832733",
+"1832732",
+"1803391",
+"1749142",
+"1832729"
 ]
 },
 "wachtrij": {
@@ -12921,6 +12923,21 @@
 ],
 "sinds": 1796310331.0358112,
 "laatst": 1796310331.0358112,
+"keer": 0,
+"fout": ""
+},
+"1832733": {
+"melding": {
+"titel": "Opel Corsa (2025)",
+"bericht": "exportprijs € 3.700 · 21.586 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-corsa/o/1832733",
+"foto": "https://www.schadeautos.nl/cache/picture/819/1832733/5b580f1adf3cccac22e9a7043db4e088~v196310536.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796310637.4105134,
+"laatst": 1796310637.4105134,
 "keer": 0,
 "fout": ""
 }
