@@ -12455,38 +12455,25 @@
 "1831448",
 "1832787",
 "1832788",
-"468228"
+"468228",
+"1832795",
+"1832794"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1832788,
+"hoogste_id": 1832795,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1824916",
+"1832795",
+"1832794",
 "1832769",
-"1830851",
-"468228",
-"1830874",
-"1653173"
+"1830851"
 ]
 },
 "wachtrij": {
-"1832738": {
-"melding": {
-"titel": "BMW X5 (2022)",
-"bericht": "45e xDrive 265KW Pano Clima Navi HUD Laser High Executive\n€ 29.750 · 99.535 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-x5-45e-xdrive-265kw-pano-clima-navi-hud-laser-high-executive/o/1832738",
-"foto": "https://www.schadeautos.nl/cache/picture/585/1832738/1bf67b8322c84c34241d47937b12732a~v196310829.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796310933.6656344,
-"laatst": 1796310933.6656344,
-"keer": 0,
-"fout": ""
-},
 "1832744": {
 "melding": {
 "titel": "Citroën C3 (2023)",
@@ -12679,6 +12666,36 @@
 ],
 "sinds": 1796319325.6116462,
 "laatst": 1796319325.6116462,
+"keer": 0,
+"fout": ""
+},
+"1832795": {
+"melding": {
+"titel": "Volvo EX30 (2026)",
+"bericht": "exportprijs € 20.400 · 5.482 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volvo-ex30/o/1832795",
+"foto": "https://www.schadeautos.nl/cache/picture/819/1832795/da5ba3df5dc158b3af58616b3106bc7f~v196321749.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796322033.6040528,
+"laatst": 1796322033.6040528,
+"keer": 0,
+"fout": ""
+},
+"1832794": {
+"melding": {
+"titel": "Mercedes EQE (2023)",
+"bericht": "300 business edition 89 Kwh NAP!!!\nexportprijs € 23.900 · 63.923 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-eqe-300-business-edition-89-kwh-nap/o/1832794",
+"foto": "https://www.schadeautos.nl/cache/picture/984/1832794/2f5d136a241506fe60cd2a838e6866ee~v196321198.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796322033.8173754,
+"laatst": 1796322033.8173754,
 "keer": 0,
 "fout": ""
 }
