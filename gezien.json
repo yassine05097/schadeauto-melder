@@ -12350,20 +12350,23 @@
 "1832097",
 "1832627",
 "1832629",
-"1742822"
+"1742822",
+"1832636",
+"1832633",
+"1832635"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1832629,
+"hoogste_id": 1832636,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1832636",
+"1832633",
+"1832635",
 "1801970",
-"1726654",
-"1763327",
-"1766302",
-"1816658"
+"1726654"
 ]
 },
 "wachtrij": {
@@ -12799,6 +12802,51 @@
 ],
 "sinds": 1796302855.29949,
 "laatst": 1796302855.29949,
+"keer": 0,
+"fout": ""
+},
+"1832636": {
+"melding": {
+"titel": "BMW iX1 (2024)",
+"bericht": "67 kWh 225KW xDrive30 Pano Clima Navi M\n€ 26.750 · 26.293 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-ix1-67-kwh-225kw-xdrive30-pano-clima-navi-m/o/1832636",
+"foto": "https://www.schadeautos.nl/cache/picture/585/1832636/8672852dd4207cb0c6c869d6aa48be2f~v196303329.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796303440.3519552,
+"laatst": 1796303440.3519552,
+"keer": 0,
+"fout": ""
+},
+"1832633": {
+"melding": {
+"titel": "Opel Combo (2023)",
+"bericht": "Life E Ultimate Automaat Stoelverwarming 7 zits\n94.322 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-combo-life-e-ultimate-automaat-stoelverwarming-7-zits/o/1832633",
+"foto": "https://www.schadeautos.nl/cache/picture/777/1832633/e15ef4fff945b10debd634ca93ad9764~v196303184.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796303440.3795052,
+"laatst": 1796303440.3795052,
+"keer": 0,
+"fout": ""
+},
+"1832635": {
+"melding": {
+"titel": "Mercedes GLC (2025)",
+"bericht": "300e 4Matic Coupe AMG Sport\n€ 31.900 · 13.800 km · hybride",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-glc-300e-4matic-coupe-amg-sport/o/1832635",
+"foto": "https://www.schadeautos.nl/cache/picture/998/1832635/ae1235c555c3cfa4747865c819fed1d8~v196303108.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796303440.4090319,
+"laatst": 1796303440.4090319,
 "keer": 0,
 "fout": ""
 }
