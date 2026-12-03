@@ -12441,68 +12441,27 @@
 "1832762",
 "1832771",
 "1832772",
-"1832766"
+"1832766",
+"1832777",
+"1636944",
+"1832776",
+"1832775"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1832772,
+"hoogste_id": 1832777,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1826511",
-"1832766",
-"1832771",
-"1766535",
-"1832772"
+"1832777",
+"1636944",
+"1830240",
+"1832776",
+"1832775"
 ]
 },
 "wachtrij": {
-"1832636": {
-"melding": {
-"titel": "BMW iX1 (2024)",
-"bericht": "67 kWh 225KW xDrive30 Pano Clima Navi M\n€ 26.750 · 26.293 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-ix1-67-kwh-225kw-xdrive30-pano-clima-navi-m/o/1832636",
-"foto": "https://www.schadeautos.nl/cache/picture/585/1832636/8672852dd4207cb0c6c869d6aa48be2f~v196303329.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796303440.3519552,
-"laatst": 1796303440.3519552,
-"keer": 0,
-"fout": ""
-},
-"1832633": {
-"melding": {
-"titel": "Opel Combo (2023)",
-"bericht": "Life E Ultimate Automaat Stoelverwarming 7 zits\n94.322 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-combo-life-e-ultimate-automaat-stoelverwarming-7-zits/o/1832633",
-"foto": "https://www.schadeautos.nl/cache/picture/777/1832633/e15ef4fff945b10debd634ca93ad9764~v196303184.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796303440.3795052,
-"laatst": 1796303440.3795052,
-"keer": 0,
-"fout": ""
-},
-"1832635": {
-"melding": {
-"titel": "Mercedes GLC (2025)",
-"bericht": "300e 4Matic Coupe AMG Sport\n€ 31.900 · 13.800 km · hybride",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-glc-300e-4matic-coupe-amg-sport/o/1832635",
-"foto": "https://www.schadeautos.nl/cache/picture/998/1832635/ae1235c555c3cfa4747865c819fed1d8~v196303108.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796303440.4090319,
-"laatst": 1796303440.4090319,
-"keer": 0,
-"fout": ""
-},
 "1832639": {
 "melding": {
 "titel": "Skoda Kodiaq (2022)",
@@ -12995,6 +12954,21 @@
 ],
 "sinds": 1796313927.6354365,
 "laatst": 1796313927.6354365,
+"keer": 0,
+"fout": ""
+},
+"1832775": {
+"melding": {
+"titel": "Seat Arona (2024)",
+"bericht": "TSI NAVI CLIMA CAMERA CRUISE VIRT DASH B.J 2024\n€ 10.450 · 48.000 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/seat-arona-tsi-navi-clima-camera-cruise-virt-dash-b-j-2024/o/1832775",
+"foto": "https://www.schadeautos.nl/cache/picture/947/1832775/e191d93e3168f2255f38b53a865243a3~v196314228.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796314533.2776437,
+"laatst": 1796314533.2776437,
 "keer": 0,
 "fout": ""
 }
