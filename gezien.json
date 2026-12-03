@@ -12462,23 +12462,40 @@
 "1832798",
 "1832801",
 "1832804",
-"1831818"
+"1831818",
+"1832805"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1832804,
+"hoogste_id": 1832805,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1832805",
 "1818420",
 "1831818",
 "1832804",
-"1832801",
-"1830134"
+"1832801"
 ]
 },
-"wachtrij": {},
+"wachtrij": {
+"1832805": {
+"melding": {
+"titel": "Dacia Jogger (2023)",
+"bericht": "1.0 TCE AIRCO / CRUISE / PDC\n€ 9.950 · 129.414 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/dacia-jogger-1-0-tce-airco-cruise-pdc/o/1832805",
+"foto": "https://www.schadeautos.nl/cache/picture/302/1832805/1ba5d72d1b9d6fdaeb7837cf2f5a1599~v196336178.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796336432.0407882,
+"laatst": 1796336432.0407882,
+"keer": 0,
+"fout": ""
+}
+},
 "storing": {},
 "kanaal_storing": {
 "WhatsApp": {
