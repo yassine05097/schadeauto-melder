@@ -12426,20 +12426,24 @@
 "1832750",
 "1832758",
 "1832753",
-"1832751"
+"1832751",
+"1832756",
+"1832759",
+"1832755",
+"1832742"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1832758,
+"hoogste_id": 1832759,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1832758",
-"1832753",
-"1784682",
-"1819934",
-"1832751"
+"1832756",
+"1711302",
+"1832759",
+"1832755",
+"1832742"
 ]
 },
 "wachtrij": {
@@ -12922,6 +12926,36 @@
 "laatst": 1796312434.046135,
 "keer": 0,
 "fout": ""
+},
+"1832756": {
+"melding": {
+"titel": "Renault Captur (2025)",
+"bericht": "1.6 E-Tech Full Hybrid 145 Techno-CAMERA-NAVI-PDC-CRUISE\n€ 13.950 · 6.693.812 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-captur-1-6-e-tech-full-hybrid-145-techno-camera-navi-pdc-cruise/o/1832756",
+"foto": "https://www.schadeautos.nl/cache/picture/898/1832756/284d3fef30d16493cd0426043002c749~v196312474.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796312733.2194638,
+"laatst": 1796312733.2194638,
+"keer": 0,
+"fout": ""
+},
+"1832759": {
+"melding": {
+"titel": "Mercedes B-klasse (2023)",
+"bericht": "€ 8.450 · 190 km · diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-b-klasse/o/1832759",
+"foto": "https://www.schadeautos.nl/cache/picture/173/1832759/83b0755544e723e0a0d0a7f02686a338~v196312484.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796312733.3021007,
+"laatst": 1796312733.3021007,
+"keer": 0,
+"fout": ""
 }
 },
 "storing": {},
@@ -12932,6 +12966,6 @@
 }
 },
 "zoekpagina_leeg": {
-"personenautos": 1796308841.162291
+"personenautos": 1796312730.5965865
 }
 }
