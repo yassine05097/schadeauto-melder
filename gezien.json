@@ -12445,38 +12445,25 @@
 "1832777",
 "1636944",
 "1832776",
-"1832775"
+"1832775",
+"1832734",
+"1832778"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1832777,
+"hoogste_id": 1832778,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1832734",
+"1832778",
 "1832777",
 "1636944",
-"1830240",
-"1832776",
-"1832775"
+"1830240"
 ]
 },
 "wachtrij": {
-"1832639": {
-"melding": {
-"titel": "Skoda Kodiaq (2022)",
-"bericht": "4x4 WD 190pk Sportline 2.0 Pano led kuipstoelen Leder\n64.000 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/skoda-kodiaq-4x4-wd-190pk-sportline-2-0-pano-led-kuipstoelen-leder/o/1832639",
-"foto": "https://www.schadeautos.nl/cache/picture/777/1832639/e39396764158e26aea3dbe6de5b74858~v196303677.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796303733.1065485,
-"laatst": 1796303733.1065485,
-"keer": 0,
-"fout": ""
-},
 "1832645": {
 "melding": {
 "titel": "Skoda Scala (2026)",
