@@ -12238,38 +12238,7 @@
 "1832375"
 ]
 },
-"wachtrij": {
-"1832379": {
-"melding": {
-"titel": "Volkswagen Tiguan (2025)",
-"bericht": "VW Tiguan 1.5 eTSI 110 kW R-Line Massage Ambiance\n€ 28.500 · 20.641 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-tiguan-vw-tiguan-1-5-etsi-110-kw-r-line-massage-ambiance/o/1832379",
-"foto": "https://www.schadeautos.nl/cache/picture/1024/1832379/1153bf9dbbc8221994583d373c708973~v196250144.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796250643.6582456,
-"laatst": 1796260832.7849176,
-"keer": 1,
-"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
-},
-"1832380": {
-"melding": {
-"titel": "Land Rover Defender (2023)",
-"bericht": "Defender 110 X-Dynamic D300 HSE PANORAMA Camera Trekhaak VOLL\n€ 46.900 · 68.211 km · diesel",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/land-rover-defender-defender-110-x-dynamic-d300-hse-panorama-camera-trekhaak-voll/o/1832380",
-"foto": "https://www.schadeautos.nl/cache/picture/1024/1832380/83191a664b61da04c10e7d61988bedcb~v196250665.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796250923.286756,
-"laatst": 1796250923.286756,
-"keer": 0,
-"fout": ""
-}
-},
+"wachtrij": {},
 "storing": {},
 "kanaal_storing": {
 "WhatsApp": {
