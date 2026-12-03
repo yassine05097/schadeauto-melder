@@ -12276,38 +12276,26 @@
 "1832459",
 "1832455",
 "1827216",
-"1832457"
+"1832457",
+"1832480",
+"1832477",
+"1832475"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1832459,
+"hoogste_id": 1832480,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1832459",
-"1832455",
-"1827216",
-"1832457",
-"1794290"
+"1717911",
+"1832480",
+"1832477",
+"1832475",
+"1816742"
 ]
 },
 "wachtrij": {
-"1832394": {
-"melding": {
-"titel": "Opel Corsa (2022)",
-"bericht": "F\n€ 5.324 · 134.285 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-corsa-f/o/1832394",
-"foto": "https://www.schadeautos.nl/cache/picture/914/1832394/bfb74588b4028be5c8d88e05ab689211~v196279445.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796279724.5270727,
-"laatst": 1796279724.5270727,
-"keer": 0,
-"fout": ""
-},
 "1832396": {
 "melding": {
 "titel": "BMW 2-serie (2023)",
@@ -12319,9 +12307,9 @@
 "WhatsApp"
 ],
 "sinds": 1796280329.8461225,
-"laatst": 1796280329.8461225,
-"keer": 0,
-"fout": ""
+"laatst": 1796290528.317258,
+"keer": 1,
+"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
 },
 "1832395": {
 "melding": {
@@ -12463,7 +12451,7 @@
 "kanaal_storing": {
 "WhatsApp": {
 "sinds": 1791487272.8609586,
-"geprobeerd": 1796286644.4869418
+"geprobeerd": 1796290524.644023
 }
 },
 "zoekpagina_leeg": {
