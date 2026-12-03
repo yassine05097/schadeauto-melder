@@ -12423,38 +12423,26 @@
 "1832744",
 "1832743",
 "1829625",
-"1832750"
+"1832750",
+"1832758",
+"1832753",
+"1832751"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1832750,
+"hoogste_id": 1832758,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1832750",
-"1714140",
-"1829625",
-"1832419",
-"1832737"
+"1832758",
+"1832753",
+"1784682",
+"1819934",
+"1832751"
 ]
 },
 "wachtrij": {
-"1832617": {
-"melding": {
-"titel": "Dacia Duster (2025)",
-"bericht": "III TCe 130 Extreme\n€ 12.463 · 32.430 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/dacia-duster-iii-tce-130-extreme/o/1832617",
-"foto": "https://www.schadeautos.nl/cache/picture/814/1832617/f097f6158fe0c2787cb5f2b8957d1c63~v196301315.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796301632.214136,
-"laatst": 1796301632.214136,
-"keer": 0,
-"fout": ""
-},
 "1832613": {
 "melding": {
 "titel": "Hyundai I-30 (2023)",
@@ -12902,6 +12890,36 @@
 ],
 "sinds": 1796311843.8885672,
 "laatst": 1796311843.8885672,
+"keer": 0,
+"fout": ""
+},
+"1832753": {
+"melding": {
+"titel": "Mercedes B-klasse (2022)",
+"bericht": "€ 7.750 · 190 km · diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-b-klasse/o/1832753",
+"foto": "https://www.schadeautos.nl/cache/picture/173/1832753/02c1baa925b5015b6d1e1adc4668eaae~v196312256.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796312433.880725,
+"laatst": 1796312433.880725,
+"keer": 0,
+"fout": ""
+},
+"1832751": {
+"melding": {
+"titel": "Volkswagen Polo (2022)",
+"bericht": "FACELIFT GTI DSG PANORAMA IQ LIGHTS 30.000km!\n€ 17.900 · 30.759 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-polo-facelift-gti-dsg-panorama-iq-lights-30-000km/o/1832751",
+"foto": "https://www.schadeautos.nl/cache/picture/1048/1832751/ff2e8281c9e8a5d9fbf7b96e2f12af97~v196312052.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796312434.046135,
+"laatst": 1796312434.046135,
 "keer": 0,
 "fout": ""
 }
