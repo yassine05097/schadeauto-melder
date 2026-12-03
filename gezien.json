@@ -12321,20 +12321,21 @@
 "1832585",
 "1832584",
 "1832587",
-"1832589"
+"1832589",
+"1832592"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1832589,
+"hoogste_id": 1832592,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1832592",
 "1832589",
 "1832587",
 "1832585",
-"1832584",
-"1832583"
+"1832584"
 ]
 },
 "wachtrij": {
@@ -12740,6 +12741,21 @@
 ],
 "sinds": 1796298037.7010224,
 "laatst": 1796298037.7010224,
+"keer": 0,
+"fout": ""
+},
+"1832592": {
+"melding": {
+"titel": "BMW M3 (2024)",
+"bericht": "Touring xDrive 390KW Competition M Drive\n€ 65.900 · 28.334 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-m3-touring-xdrive-390kw-competition-m-drive/o/1832592",
+"foto": "https://www.schadeautos.nl/picture/998/m/1832592/7vfhzyt61ac1udypz6td9x7r4qz01b07~v196298308.jpeg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796298339.0675657,
+"laatst": 1796298339.0675657,
 "keer": 0,
 "fout": ""
 }
