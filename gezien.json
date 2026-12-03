@@ -12452,20 +12452,21 @@
 "1832782",
 "1832785",
 "1832784",
-"1831448"
+"1831448",
+"1832787"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1832785,
+"hoogste_id": 1832787,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1832787",
 "1811940",
 "1831741",
 "1831448",
-"1828825",
-"1832784"
+"1828825"
 ]
 },
 "wachtrij": {
@@ -12841,6 +12842,21 @@
 ],
 "sinds": 1796316334.025309,
 "laatst": 1796316334.025309,
+"keer": 0,
+"fout": ""
+},
+"1832787": {
+"melding": {
+"titel": "Volvo Xc-60 (2026)",
+"bericht": "€ 17.950 · 1.138 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volvo-xc-60/o/1832787",
+"foto": "https://www.schadeautos.nl/cache/picture/965/1832787/f00eeedc52fa56e67e01c3ea1879d183~v196319229.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796319325.6116462,
+"laatst": 1796319325.6116462,
 "keer": 0,
 "fout": ""
 }
