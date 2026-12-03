@@ -12463,44 +12463,14 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1832566",
 "1832788",
 "1832787",
 "1811940",
-"1831741",
-"1831448"
+"1831741"
 ]
 },
 "wachtrij": {
-"1832497": {
-"melding": {
-"titel": "MG ZS EV (2023)",
-"bericht": "70 kWh Long Range Navi Camera Clima Comfort\n€ 11.230 · 93.567 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/mg-zs-ev-70-kwh-long-range-navi-camera-clima-comfort/o/1832497",
-"foto": "https://www.schadeautos.nl/cache/picture/66/1832497/e94274f5050b7b5be0a03c1806734287~v196293280.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796310054.2289348,
-"laatst": 1796310054.2289348,
-"keer": 0,
-"fout": ""
-},
-"1832487": {
-"melding": {
-"titel": "Peugeot 208 (2022)",
-"bericht": "1.2 PureTech Navi Camera Clima Blue Lease Allure\n€ 4.520 · 145.473 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/peugeot-208-1-2-puretech-navi-camera-clima-blue-lease-allure/o/1832487",
-"foto": "https://www.schadeautos.nl/cache/picture/66/1832487/1fb38e8cf92b088ccf5e292a7e6cf75f~v196291296.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796310054.272129,
-"laatst": 1796310054.272129,
-"keer": 0,
-"fout": ""
-},
 "1832729": {
 "melding": {
 "titel": "Renault Mégane (2023)",
@@ -12512,9 +12482,9 @@
 "WhatsApp"
 ],
 "sinds": 1796310330.8051584,
-"laatst": 1796310330.8051584,
-"keer": 0,
-"fout": ""
+"laatst": 1796321129.146192,
+"keer": 1,
+"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
 },
 "1832722": {
 "melding": {
@@ -12776,7 +12746,7 @@
 "kanaal_storing": {
 "WhatsApp": {
 "sinds": 1791487272.8609586,
-"geprobeerd": 1796317255.0733438
+"geprobeerd": 1796321125.586407
 }
 },
 "zoekpagina_leeg": {
