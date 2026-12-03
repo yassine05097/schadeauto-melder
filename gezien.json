@@ -12234,20 +12234,21 @@
 "1832390",
 "1832389",
 "1832388",
-"1717086"
+"1717086",
+"1832394"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1832391,
+"hoogste_id": 1832394,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1832394",
 "1717086",
-"1832384",
-"1829143",
-"1832383",
-"1832382"
+"1773543",
+"1832391",
+"1832390"
 ]
 },
 "wachtrij": {
@@ -12308,6 +12309,21 @@
 ],
 "sinds": 1796279441.5700717,
 "laatst": 1796279441.5700717,
+"keer": 0,
+"fout": ""
+},
+"1832394": {
+"melding": {
+"titel": "Opel Corsa (2022)",
+"bericht": "F\n€ 5.324 · 134.285 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-corsa-f/o/1832394",
+"foto": "https://www.schadeautos.nl/cache/picture/914/1832394/bfb74588b4028be5c8d88e05ab689211~v196279445.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796279724.5270727,
+"laatst": 1796279724.5270727,
 "keer": 0,
 "fout": ""
 }
