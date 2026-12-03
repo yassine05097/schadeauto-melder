@@ -12348,20 +12348,22 @@
 "1832613",
 "1832621",
 "1832097",
-"1832627"
+"1832627",
+"1832629",
+"1742822"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1832627,
+"hoogste_id": 1832629,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1832629",
+"1742822",
+"1798027",
 "1778683",
-"1832097",
-"1832627",
-"1832621",
-"1832613"
+"1832097"
 ]
 },
 "wachtrij": {
@@ -12782,6 +12784,21 @@
 ],
 "sinds": 1796301935.8436816,
 "laatst": 1796301935.8436816,
+"keer": 0,
+"fout": ""
+},
+"1742822": {
+"melding": {
+"titel": "Opnieuw geplaatst: Ford Puma (2025)",
+"bericht": "1.0 EcoBoost Titanium Navi Clima\n€ 12.250 · 9.719 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/ford-puma-1-0-ecoboost-titanium-navi-clima/o/1742822",
+"foto": "https://www.schadeautos.nl/cache/picture/309/1742822/268abf1ee154ccf19005d7f117d32b24~v170296424.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796302855.29949,
+"laatst": 1796302855.29949,
 "keer": 0,
 "fout": ""
 }
