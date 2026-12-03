@@ -12311,20 +12311,22 @@
 "1832563",
 "1832566",
 "1832567",
-"1832574"
+"1832574",
+"1832576",
+"1832573"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1832574,
+"hoogste_id": 1832576,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1832576",
+"1797046",
+"1832573",
 "1832574",
-"1820839",
-"1832566",
-"1831740",
-"1832564"
+"1820839"
 ]
 },
 "wachtrij": {
@@ -12625,6 +12627,21 @@
 ],
 "sinds": 1796296234.1801648,
 "laatst": 1796296234.1801648,
+"keer": 0,
+"fout": ""
+},
+"1832576": {
+"melding": {
+"titel": "Peugeot 308 (2023)",
+"bericht": "GT LINE AUTOMAAT 130 PK 5/DRS HB NAVI CLIMA CAMERA LED TREKH B.J 2023\n€ 10.750 · 61.000 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/peugeot-308-gt-line-automaat-130-pk-5-drs-hb-navi-clima-camera-led-trekh-b-j-2023/o/1832576",
+"foto": "https://www.schadeautos.nl/cache/picture/947/1832576/e296a334155bfc84b7cf4808cd8a3d45~v196296255.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796296532.9107325,
+"laatst": 1796296532.9107325,
 "keer": 0,
 "fout": ""
 }
