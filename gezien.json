@@ -12532,20 +12532,21 @@
 "1832982",
 "1832987",
 "1766961",
-"1832983"
+"1832983",
+"1832993"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1832987,
+"hoogste_id": 1832993,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1832993",
 "1832987",
 "1766961",
 "1832983",
-"1832982",
-"1824904"
+"1832982"
 ]
 },
 "wachtrij": {
@@ -12666,6 +12667,21 @@
 ],
 "sinds": 1796382324.513455,
 "laatst": 1796382324.513455,
+"keer": 0,
+"fout": ""
+},
+"1832993": {
+"melding": {
+"titel": "Volvo XC40 (2024)",
+"bericht": "Twin Motor Performance AWD Plus Dark\n€ 16.940 · 56.215 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volvo-xc40-twin-motor-performance-awd-plus-dark/o/1832993",
+"foto": "https://www.schadeautos.nl/cache/picture/814/1832993/860a46ae0baf924f6a97bfb0e46a5f35~v196382717.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796382931.1607654,
+"laatst": 1796382931.1607654,
 "keer": 0,
 "fout": ""
 }
