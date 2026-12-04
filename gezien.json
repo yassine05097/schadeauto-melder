@@ -12521,20 +12521,24 @@
 "1832952",
 "1832958",
 "1832962",
-"1832963"
+"1832963",
+"1832656",
+"1832677",
+"1832961",
+"1832973"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1832963,
+"hoogste_id": 1832973,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1832962",
-"1802578",
-"1832963",
-"1792586",
-"1819673"
+"1832656",
+"1831368",
+"1832677",
+"1832961",
+"1832973"
 ]
 },
 "wachtrij": {
@@ -12625,6 +12629,21 @@
 ],
 "sinds": 1796380245.246443,
 "laatst": 1796380245.246443,
+"keer": 0,
+"fout": ""
+},
+"1832656": {
+"melding": {
+"titel": "Ford Puma (2022)",
+"bericht": "PUMA 2 PHASE 1 1.0i - 12V TURBO MHEV\n€ 5.250 · 91.160 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/ford-puma-puma-2-phase-1-1-0i-12v-turbo-mhev/o/1832656",
+"foto": "https://www.schadeautos.nl/cache/picture/1050/1832656/8bc1a416df88d040b79036c5c4484e4d~v196304386.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796380526.9298923,
+"laatst": 1796380526.9298923,
 "keer": 0,
 "fout": ""
 }
