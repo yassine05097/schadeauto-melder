@@ -12636,20 +12636,21 @@
 "1762629",
 "1833137",
 "1833143",
-"1833138"
+"1833138",
+"1833145"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833143,
+"hoogste_id": 1833145,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1833145",
 "1828282",
 "1833138",
 "1833143",
-"1762629",
-"1833137"
+"1762629"
 ]
 },
 "wachtrij": {
@@ -12935,6 +12936,21 @@
 ],
 "sinds": 1796397632.6650329,
 "laatst": 1796397632.6650329,
+"keer": 0,
+"fout": ""
+},
+"1833145": {
+"melding": {
+"titel": "Hyundai I-20 (2023)",
+"bericht": "1.2i 62kW E6 34000 km\n€ 12.195 · 34.216 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/hyundai-i-20-1-2i-62kw-e6-34000-km/o/1833145",
+"foto": "https://www.schadeautos.nl/cache/picture/447/1833145/e6f3c47e7fda670ba86e25b1a8fc75a0~v196400138.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796400326.0240958,
+"laatst": 1796400326.0240958,
 "keer": 0,
 "fout": ""
 }
