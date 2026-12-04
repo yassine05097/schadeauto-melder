@@ -12676,51 +12676,6 @@
 ]
 },
 "wachtrij": {
-"1833087": {
-"melding": {
-"titel": "Audi Q4 (2022)",
-"bericht": "40 S Edition 77Kwh 204Pk 3Fase *Navi/clima/Camera/Panorama/Stoelverwarming\n€ 21.350 · 192.430 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-q4-40-s-edition-77kwh-204pk-3fase-navi-clima-camera-panorama-stoelverwarming/o/1833087",
-"foto": "https://www.schadeautos.nl/cache/picture/711/1833087/b7c2d4d2b2eadc3d4111e56fd81da9f6~v196393180.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796393732.6029954,
-"laatst": 1796393732.6029954,
-"keer": 0,
-"fout": ""
-},
-"1828057": {
-"melding": {
-"titel": "Opnieuw geplaatst: Xpeng G9 (2024)",
-"bericht": "98kWh 230kW Long Range RWD Pano\n€ 31.400 · 102.833 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/xpeng-g9-98kwh-230kw-long-range-rwd-pano/o/1828057",
-"foto": "https://www.schadeautos.nl/cache/picture/345/1828057/c535d4d0e5e58b0b8a88bc942fd01c84~v195111511.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796393732.8309457,
-"laatst": 1796393732.8309457,
-"keer": 0,
-"fout": ""
-},
-"1833092": {
-"melding": {
-"titel": "Porsche 911 (2025)",
-"bericht": "4.0 GT3 RS Weissach PDLS+ PASM Chrono PTV Lift Bose Cruise Camera\n€ 244.950 · 5.610 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/porsche-911-4-0-gt3-rs-weissach-pdls-pasm-chrono-ptv-lift-bose-cruise-camera/o/1833092",
-"foto": "https://www.schadeautos.nl/cache/picture/366/1833092/012ad8df4ccd5039d5bf89473cb560e7~v196393443.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796393733.0623033,
-"laatst": 1796393733.0623033,
-"keer": 0,
-"fout": ""
-},
 "1833091": {
 "melding": {
 "titel": "Renault Mégane E-Tech (2023)",
@@ -12732,9 +12687,9 @@
 "WhatsApp"
 ],
 "sinds": 1796394643.911033,
-"laatst": 1796394643.911033,
-"keer": 0,
-"fout": ""
+"laatst": 1796404835.7282355,
+"keer": 1,
+"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
 },
 "1833103": {
 "melding": {
@@ -13011,7 +12966,7 @@
 "kanaal_storing": {
 "WhatsApp": {
 "sinds": 1791487272.8609586,
-"geprobeerd": 1796400942.8122885
+"geprobeerd": 1796404832.2272162
 }
 },
 "zoekpagina_leeg": {
