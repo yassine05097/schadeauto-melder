@@ -12477,20 +12477,23 @@
 "1831494",
 "1832820",
 "1832819",
-"1697725"
+"1697725",
+"1832825",
+"1832824",
+"1774038"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1832820,
+"hoogste_id": 1832825,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1697725",
-"1818420",
-"1831818",
-"1832804",
-"1832801"
+"1832825",
+"1824418",
+"1832824",
+"1825568",
+"1774038"
 ]
 },
 "wachtrij": {
@@ -12596,6 +12599,36 @@
 ],
 "sinds": 1796366125.0647478,
 "laatst": 1796366125.0647478,
+"keer": 0,
+"fout": ""
+},
+"1832825": {
+"melding": {
+"titel": "Alfa Romeo Tonale (2023)",
+"bericht": "Veloce Plug-In-Hybrid AWD Q4 206KW\n€ 10.900 · 141.233 km · hybride",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/alfa-romeo-tonale-veloce-plug-in-hybrid-awd-q4-206kw/o/1832825",
+"foto": "https://www.schadeautos.nl/cache/picture/998/1832825/d498fe48c0a20e53d91871738a28b4e4~v196366720.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796367033.2071207,
+"laatst": 1796367033.2071207,
+"keer": 0,
+"fout": ""
+},
+"1774038": {
+"melding": {
+"titel": "Opnieuw geplaatst: Mercedes EQA (2022)",
+"bericht": "250 AMG Sport Pano Burm Memory\n€ 11.900 · 82.491 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-eqa-250-amg-sport-pano-burm-memory/o/1774038",
+"foto": "https://www.schadeautos.nl/cache/picture/998/1774038/47ad5a97d01c1490f128bf6d91769458~v196366707.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796367033.3848293,
+"laatst": 1796367033.3848293,
 "keer": 0,
 "fout": ""
 }
