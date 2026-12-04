@@ -12646,20 +12646,21 @@
 "1833152",
 "1833153",
 "1833158",
-"1833160"
+"1833160",
+"1833164"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833160,
+"hoogste_id": 1833164,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1790222",
-"1833160",
-"1809933",
-"1771079",
-"1777869"
+"1833164",
+"1771016",
+"1659036",
+"1705443",
+"1756141"
 ]
 },
 "wachtrij": {
@@ -12945,6 +12946,21 @@
 ],
 "sinds": 1796402125.763189,
 "laatst": 1796402125.763189,
+"keer": 0,
+"fout": ""
+},
+"1833164": {
+"melding": {
+"titel": "Volkswagen Polo (2023)",
+"bericht": "LIFE MOVE 1.0 KLIMA | IQ Light | LICHTMETAAL | ROOD METALLIC\n€ 12.950 · 41.525 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-polo-life-move-1-0-klima-iq-light-lichtmetaal-rood-metallic/o/1833164",
+"foto": "https://www.schadeautos.nl/gfx/build-year.png"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796402432.5369766,
+"laatst": 1796402432.5369766,
 "keer": 0,
 "fout": ""
 }
