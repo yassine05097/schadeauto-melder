@@ -12643,7 +12643,8 @@
 "1833147",
 "1833150",
 "1833157",
-"1833152"
+"1833152",
+"1833153"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -12652,44 +12653,14 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1833153",
 "1833150",
 "1833157",
 "1825099",
-"1833152",
-"1833144"
+"1833152"
 ]
 },
 "wachtrij": {
-"1833066": {
-"melding": {
-"titel": "Kia Sportage (2022)",
-"bericht": "1.6 T-GDi MHEV DynamicLine\n€ 9.950 · 143.206 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-sportage-1-6-t-gdi-mhev-dynamicline/o/1833066",
-"foto": "https://www.schadeautos.nl/cache/picture/7/1833066/b9f3fc3d495faa3a56465eaf07913ddd~v196390176.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796390431.8575163,
-"laatst": 1796400946.4410613,
-"keer": 1,
-"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
-},
-"1829372": {
-"melding": {
-"titel": "Mercedes S-klasse (2023)",
-"bericht": "680 4-Matic Maybach 612pk V12\n€ 67.500 · 120.206 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-s-klasse-680-4-matic-maybach-612pk-v12/o/1829372",
-"foto": "https://www.schadeautos.nl/cache/picture/7/1829372/ee7e308a3eefeabe4606f65aa4c7f503~v195525500.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796390431.9043753,
-"laatst": 1796390431.9043753,
-"keer": 0,
-"fout": ""
-},
 "1833065": {
 "melding": {
 "titel": "Renault Clio (2026)",
