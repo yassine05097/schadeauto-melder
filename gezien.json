@@ -12661,20 +12661,21 @@
 "1833179",
 "1833178",
 "1833180",
-"1833181"
+"1833181",
+"1833182"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833181,
+"hoogste_id": 1833182,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1833182",
 "1833181",
 "1833180",
 "1827198",
-"1833179",
-"1833178"
+"1833179"
 ]
 },
 "wachtrij": {
@@ -12945,6 +12946,21 @@
 ],
 "sinds": 1796403925.6618488,
 "laatst": 1796403925.6618488,
+"keer": 0,
+"fout": ""
+},
+"1833182": {
+"melding": {
+"titel": "Tesla Model 3 (2024)",
+"bericht": "RWD\n€ 15.488 · 47.930 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/tesla-model-3-rwd/o/1833182",
+"foto": "https://www.schadeautos.nl/cache/picture/814/1833182/ef8507d3174974b42ddff61416f4e955~v196406050.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796406330.7702584,
+"laatst": 1796406330.7702584,
 "keer": 0,
 "fout": ""
 }
