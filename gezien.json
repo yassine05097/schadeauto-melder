@@ -12496,53 +12496,27 @@
 "1832853",
 "1832883",
 "1766608",
-"1832877"
+"1832877",
+"1832891",
+"1832890",
+"1832889",
+"1747737"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1832883,
+"hoogste_id": 1832891,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1832883",
-"1766608",
-"1832877",
-"1775245",
-"1825934"
+"1832891",
+"1832890",
+"1832889",
+"1800413",
+"1747737"
 ]
 },
 "wachtrij": {
-"1832814": {
-"melding": {
-"titel": "Mercedes Cla-klasse (2022)",
-"bericht": "250 E\n€ 13.000 · 99.443 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-cla-klasse-250-e/o/1832814",
-"foto": "https://www.schadeautos.nl/cache/picture/914/1832814/8df198f6f5762a63a824977e07f4d745~v196363131.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796363432.1723711,
-"laatst": 1796373936.2028334,
-"keer": 1,
-"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
-},
-"1832813": {
-"melding": {
-"titel": "BMW X1 (2026)",
-"bericht": "SDRIVE 20I\n€ 20.800 · 6.576 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-x1-sdrive-20i/o/1832813",
-"foto": "https://www.schadeautos.nl/cache/picture/914/1832813/188dcc1f5102e66666de5a2ea5c0f8fc~v196363128.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796363432.28286,
-"laatst": 1796363432.28286,
-"keer": 0,
-"fout": ""
-},
 "1832818": {
 "melding": {
 "titel": "Volkswagen Polo (2025)",
@@ -12645,6 +12619,21 @@
 ],
 "sinds": 1796374233.3117733,
 "laatst": 1796374233.3117733,
+"keer": 0,
+"fout": ""
+},
+"1832891": {
+"melding": {
+"titel": "Kia Picanto (2024)",
+"bericht": "1.0 DPI DynamicLine Cruise Navi Virtual Apple/Android Camera PDC Airco\n€ 10.750 · 21.937 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-picanto-1-0-dpi-dynamicline-cruise-navi-virtual-apple-android-camera-pdc-airco/o/1832891",
+"foto": "https://www.schadeautos.nl/cache/picture/366/1832891/504a8b2d686d228b31782e8a9681893e~v196374409.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796374525.0730565,
+"laatst": 1796374525.0730565,
 "keer": 0,
 "fout": ""
 }
