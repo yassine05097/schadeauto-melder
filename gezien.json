@@ -12509,20 +12509,21 @@
 "1832925",
 "1805368",
 "1747375",
-"1802070"
+"1802070",
+"1832928"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1832925,
+"hoogste_id": 1832928,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1805368",
-"1747375",
-"1802070",
-"1827099",
-"1832925"
+"1815706",
+"1832928",
+"1830572",
+"1829641",
+"1825110"
 ]
 },
 "wachtrij": {
@@ -12537,24 +12538,9 @@
 "WhatsApp"
 ],
 "sinds": 1796367033.2071207,
-"laatst": 1796367033.2071207,
-"keer": 0,
-"fout": ""
-},
-"1774038": {
-"melding": {
-"titel": "Opnieuw geplaatst: Mercedes EQA (2022)",
-"bericht": "250 AMG Sport Pano Burm Memory\n€ 11.900 · 82.491 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-eqa-250-amg-sport-pano-burm-memory/o/1774038",
-"foto": "https://www.schadeautos.nl/cache/picture/998/1774038/47ad5a97d01c1490f128bf6d91769458~v196366707.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796367033.3848293,
-"laatst": 1796367033.3848293,
-"keer": 0,
-"fout": ""
+"laatst": 1796377834.6867125,
+"keer": 1,
+"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
 },
 "1832877": {
 "melding": {
@@ -12621,7 +12607,7 @@
 "kanaal_storing": {
 "WhatsApp": {
 "sinds": 1791487272.8609586,
-"geprobeerd": 1796373932.5774298
+"geprobeerd": 1796377831.1486416
 }
 },
 "zoekpagina_leeg": {
