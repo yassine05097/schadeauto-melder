@@ -12597,20 +12597,23 @@
 "1833085",
 "1833081",
 "1832006",
-"1673095"
+"1673095",
+"1833087",
+"1828057",
+"1833092"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833085,
+"hoogste_id": 1833092,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1833087",
+"1828057",
+"1833092",
 "1831745",
-"1832654",
-"1832918",
-"1815931",
-"1673095"
+"1832654"
 ]
 },
 "wachtrij": {
@@ -12866,6 +12869,51 @@
 ],
 "sinds": 1796393436.2099638,
 "laatst": 1796393436.2099638,
+"keer": 0,
+"fout": ""
+},
+"1833087": {
+"melding": {
+"titel": "Audi Q4 (2022)",
+"bericht": "40 S Edition 77Kwh 204Pk 3Fase *Navi/clima/Camera/Panorama/Stoelverwarming\n€ 21.350 · 192.430 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-q4-40-s-edition-77kwh-204pk-3fase-navi-clima-camera-panorama-stoelverwarming/o/1833087",
+"foto": "https://www.schadeautos.nl/cache/picture/711/1833087/b7c2d4d2b2eadc3d4111e56fd81da9f6~v196393180.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796393732.6029954,
+"laatst": 1796393732.6029954,
+"keer": 0,
+"fout": ""
+},
+"1828057": {
+"melding": {
+"titel": "Opnieuw geplaatst: Xpeng G9 (2024)",
+"bericht": "98kWh 230kW Long Range RWD Pano\n€ 31.400 · 102.833 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/xpeng-g9-98kwh-230kw-long-range-rwd-pano/o/1828057",
+"foto": "https://www.schadeautos.nl/cache/picture/345/1828057/c535d4d0e5e58b0b8a88bc942fd01c84~v195111511.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796393732.8309457,
+"laatst": 1796393732.8309457,
+"keer": 0,
+"fout": ""
+},
+"1833092": {
+"melding": {
+"titel": "Porsche 911 (2025)",
+"bericht": "4.0 GT3 RS Weissach PDLS+ PASM Chrono PTV Lift Bose Cruise Camera\n€ 244.950 · 5.610 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/porsche-911-4-0-gt3-rs-weissach-pdls-pasm-chrono-ptv-lift-bose-cruise-camera/o/1833092",
+"foto": "https://www.schadeautos.nl/cache/picture/366/1833092/012ad8df4ccd5039d5bf89473cb560e7~v196393443.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796393733.0623033,
+"laatst": 1796393733.0623033,
 "keer": 0,
 "fout": ""
 }
