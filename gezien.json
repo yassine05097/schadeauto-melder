@@ -12675,29 +12675,14 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1833186",
-"1832769",
 "1831235",
 "1829691",
-"1833185"
+"1833182",
+"1833165",
+"1833151"
 ]
 },
 "wachtrij": {
-"1833152": {
-"melding": {
-"titel": "Skoda Fabia (2026)",
-"bericht": "Essence 1.0 MPI 2026 1898KM! ROOD METTALLIC !\n€ 12.950 · 1.898 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/skoda-fabia-essence-1-0-mpi-2026-1898km-rood-mettallic/o/1833152",
-"foto": "https://www.schadeautos.nl/cache/picture/1006/1833152/7868a594a7b324af4d9194989612a9c5~v196401037.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796401231.2428055,
-"laatst": 1796401231.2428055,
-"keer": 0,
-"fout": ""
-},
 "1833158": {
 "melding": {
 "titel": "BMW iX1 (2025)",
@@ -12709,9 +12694,9 @@
 "WhatsApp"
 ],
 "sinds": 1796401841.750571,
-"laatst": 1796401841.750571,
-"keer": 0,
-"fout": ""
+"laatst": 1796412336.2658112,
+"keer": 1,
+"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
 },
 "1833160": {
 "melding": {
@@ -12883,7 +12868,7 @@
 "kanaal_storing": {
 "WhatsApp": {
 "sinds": 1791487272.8609586,
-"geprobeerd": 1796408725.5385494
+"geprobeerd": 1796412332.6729856
 }
 },
 "zoekpagina_leeg": {
