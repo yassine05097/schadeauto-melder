@@ -12605,38 +12605,25 @@
 "1833091",
 "1833089",
 "1833105",
-"1833084"
+"1833084",
+"1833107",
+"1833103"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833105,
+"hoogste_id": 1833107,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1833107",
+"1826325",
+"1833103",
 "1833105",
-"1833084",
-"1833099",
-"1833091",
-"1833089"
+"1833084"
 ]
 },
 "wachtrij": {
-"1833005": {
-"melding": {
-"titel": "Renault Captur (2023)",
-"bericht": "1.3 TCe 140PK Intens Automaat\n€ 10.950 · 48.543 km · hybride",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-captur-1-3-tce-140pk-intens-automaat/o/1833005",
-"foto": "https://www.schadeautos.nl/cache/picture/181/1833005/16611c55eb7151a0448d7f2f6f665167~v196384677.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796384733.274013,
-"laatst": 1796384733.274013,
-"keer": 0,
-"fout": ""
-},
 "1833019": {
 "melding": {
 "titel": "Opel Astra (2022)",
@@ -12874,6 +12861,21 @@
 ],
 "sinds": 1796394643.911033,
 "laatst": 1796394643.911033,
+"keer": 0,
+"fout": ""
+},
+"1833103": {
+"melding": {
+"titel": "Land Rover Range Rover sport (2024)",
+"bericht": "P550e Autobiography Plug In Hybride* Panoramaschuifdak*LaserLicht*Leren stoelen Elektrische voor en achter met memory/massage/Airco/verwarming*HeadUp*4Wheel steering*Meridian Sound*Luchtvering*etc etc\n€ 68.900 · 38.000 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/land-rover-range-rover-sport-p550e-autobiography-plug-in-hybride-panoramaschuifdak-laserlicht-leren-stoelen-elektrische-voor-en-achter-met-memory-massage-airco-verwarming-headup-4wheel-steering-meridian-sound-luchtvering-etc-etc/o/1833103",
+"foto": "https://www.schadeautos.nl/cache/picture/981/1833103/a861b70ba08e8d163dd24d47f69fa379~v196395313.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796395541.793948,
+"laatst": 1796395541.793948,
 "keer": 0,
 "fout": ""
 }
