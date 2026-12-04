@@ -12670,20 +12670,21 @@
 "1833187",
 "1833188",
 "1833189",
-"1833190"
+"1833190",
+"1833191"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833190,
+"hoogste_id": 1833191,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1833191",
 "1830896",
 "1833189",
 "1833190",
-"1833188",
-"1833187"
+"1833188"
 ]
 },
 "wachtrij": {
@@ -12789,6 +12790,21 @@
 ],
 "sinds": 1796417140.492454,
 "laatst": 1796417140.492454,
+"keer": 0,
+"fout": ""
+},
+"1833191": {
+"melding": {
+"titel": "Audi Q3 (2024)",
+"bericht": "AUDI Q3 Sportback 45 TFSI e S line PANORAMA AMBIANCE\n€ 23.750 · 96.211 km",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-q3-audi-q3-sportback-45-tfsi-e-s-line-panorama-ambiance/o/1833191",
+"foto": "https://www.schadeautos.nl/cache/picture/1024/1833191/a7994e8d00fbe48f0f62a0281c6b9f19~v196417347.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796417723.9081712,
+"laatst": 1796417723.9081712,
 "keer": 0,
 "fout": ""
 }
