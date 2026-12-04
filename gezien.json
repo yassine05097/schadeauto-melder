@@ -12667,20 +12667,21 @@
 "1833184",
 "1833183",
 "1833186",
-"1833187"
+"1833187",
+"1833188"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833187,
+"hoogste_id": 1833188,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1833188",
 "1833187",
 "1833160",
 "1833186",
-"1832769",
-"1831235"
+"1832769"
 ]
 },
 "wachtrij": {
@@ -12771,6 +12772,21 @@
 ],
 "sinds": 1796415631.9286807,
 "laatst": 1796415631.9286807,
+"keer": 0,
+"fout": ""
+},
+"1833188": {
+"melding": {
+"titel": "Volkswagen ID.7 (2025)",
+"bericht": "ID.7 Tourer GTX 250 kW 4Motion 90kWh !! HUD Ambiance VOL\n€ 28.500 · 43.734 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-id-7-id-7-tourer-gtx-250-kw-4motion-90kwh-hud-ambiance-vol/o/1833188",
+"foto": "https://www.schadeautos.nl/cache/picture/1024/1833188/12c74bde8bacd6c32dad354cc395f745~v196415978.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796416524.9593325,
+"laatst": 1796416524.9593325,
 "keer": 0,
 "fout": ""
 }
