@@ -12600,20 +12600,23 @@
 "1673095",
 "1833087",
 "1828057",
-"1833092"
+"1833092",
+"1833099",
+"1833091",
+"1833089"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833092,
+"hoogste_id": 1833099,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1833099",
+"1833091",
+"1833089",
 "1818420",
-"1826511",
-"1820821",
-"1831818",
-"1831052"
+"1826511"
 ]
 },
 "wachtrij": {
@@ -12869,6 +12872,21 @@
 ],
 "sinds": 1796393733.0623033,
 "laatst": 1796393733.0623033,
+"keer": 0,
+"fout": ""
+},
+"1833091": {
+"melding": {
+"titel": "Renault Mégane E-Tech (2023)",
+"bericht": "60 kWh SUV Elektrisch 160kW (218pk) FWD\n€ 17.450 · 19.555 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-megane-e-tech-60-kwh-suv-elektrisch-160kw-218pk-fwd/o/1833091",
+"foto": "https://www.schadeautos.nl/cache/picture/146/1833091/8304a572589586bc0ceedeb174abc36a~v196394066.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796394643.911033,
+"laatst": 1796394643.911033,
 "keer": 0,
 "fout": ""
 }
