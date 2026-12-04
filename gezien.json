@@ -12568,20 +12568,24 @@
 "1832664",
 "1832615",
 "1833047",
-"1832634"
+"1832634",
+"1833049",
+"1833057",
+"1833054",
+"1833052"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833048,
+"hoogste_id": 1833057,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1832692",
-"1833047",
-"1832634",
-"1832632",
-"1833048"
+"1833049",
+"1833057",
+"1833054",
+"1833052",
+"1832692"
 ]
 },
 "wachtrij": {
@@ -12794,6 +12798,21 @@
 "laatst": 1796387725.846824,
 "keer": 0,
 "fout": ""
+},
+"1833057": {
+"melding": {
+"titel": "Peugeot 308 (2025)",
+"bericht": "SW GT 54 kWh\n€ 14.950 · 12.121 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/peugeot-308-sw-gt-54-kwh/o/1833057",
+"foto": "https://www.schadeautos.nl/cache/picture/2/1833057/f847462031a29d86ac681f7ad60e00c8~v196388526.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796388635.062345,
+"laatst": 1796388635.062345,
+"keer": 0,
+"fout": ""
 }
 },
 "storing": {},
@@ -12804,6 +12823,6 @@
 }
 },
 "zoekpagina_leeg": {
-"personenautos": 1796384730.4188287
+"personenautos": 1796388632.0190659
 }
 }
