@@ -12603,38 +12603,25 @@
 "1833092",
 "1833099",
 "1833091",
-"1833089"
+"1833089",
+"1833105",
+"1833084"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833099,
+"hoogste_id": 1833105,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1833105",
+"1833084",
 "1833099",
 "1833091",
-"1833089",
-"1818420",
-"1826511"
+"1833089"
 ]
 },
 "wachtrij": {
-"1832995": {
-"melding": {
-"titel": "Toyota Corolla Cross (2025)",
-"bericht": "1.8 Hybrid 20.000 KM\n€ 20.850 · 20.846 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/toyota-corolla-cross-1-8-hybrid-20-000-km/o/1832995",
-"foto": "https://www.schadeautos.nl/cache/picture/51/1832995/72356f67bb586c7ff7f899e23aa4f15e~v196382972.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796384430.691738,
-"laatst": 1796384430.691738,
-"keer": 0,
-"fout": ""
-},
 "1833005": {
 "melding": {
 "titel": "Renault Captur (2023)",
