@@ -12493,20 +12493,23 @@
 "1789519",
 "1832852",
 "1795105",
-"1832853"
+"1832853",
+"1832883",
+"1766608",
+"1832877"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1832853,
+"hoogste_id": 1832883,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1832883",
+"1766608",
+"1832877",
 "1775245",
-"1825934",
-"1831071",
-"1832853",
-"1831258"
+"1825934"
 ]
 },
 "wachtrij": {
@@ -12627,6 +12630,21 @@
 ],
 "sinds": 1796367033.3848293,
 "laatst": 1796367033.3848293,
+"keer": 0,
+"fout": ""
+},
+"1832877": {
+"melding": {
+"titel": "Peugeot 3008 (2026)",
+"bericht": "1.2 Hybrid 145 GT ACC Navi Virtual Apple/Android SHZ LrHZ Camera PDC Clima\n€ 22.950 · 1.976 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/peugeot-3008-1-2-hybrid-145-gt-acc-navi-virtual-apple-android-shz-lrhz-camera-pdc-clima/o/1832877",
+"foto": "https://www.schadeautos.nl/cache/picture/366/1832877/146f75cc8b45eb86a69f57d17a36171f~v196374066.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796374233.3117733,
+"laatst": 1796374233.3117733,
 "keer": 0,
 "fout": ""
 }
