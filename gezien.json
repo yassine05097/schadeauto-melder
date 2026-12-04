@@ -12665,20 +12665,21 @@
 "1833182",
 "1833185",
 "1833184",
-"1833183"
+"1833183",
+"1833186"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833185,
+"hoogste_id": 1833186,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1833186",
 "1832769",
 "1831235",
 "1829691",
-"1833185",
-"1833184"
+"1833185"
 ]
 },
 "wachtrij": {
@@ -12859,6 +12860,21 @@
 ],
 "sinds": 1796407831.4849992,
 "laatst": 1796407831.4849992,
+"keer": 0,
+"fout": ""
+},
+"1833186": {
+"melding": {
+"titel": "Dacia Bigster (2025)",
+"bericht": "EXPRESSION\n€ 6.950 · 15.643 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/dacia-bigster-expression/o/1833186",
+"foto": "https://www.schadeautos.nl/cache/picture/965/1833186/17aafb2f8c9cf22fe3941a6f1198bde8~v196411722.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796412030.0536246,
+"laatst": 1796412030.0536246,
 "keer": 0,
 "fout": ""
 }
