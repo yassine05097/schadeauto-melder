@@ -12501,7 +12501,8 @@
 "1832890",
 "1832889",
 "1747737",
-"1829619"
+"1829619",
+"1832872"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -12510,11 +12511,11 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1828467",
-"1698899",
-"1768881",
-"1820651",
-"1822049"
+"1832872",
+"1824938",
+"1829904",
+"1826066",
+"1825136"
 ]
 },
 "wachtrij": {
@@ -12590,6 +12591,21 @@
 ],
 "sinds": 1796374525.0730565,
 "laatst": 1796374525.0730565,
+"keer": 0,
+"fout": ""
+},
+"1832872": {
+"melding": {
+"titel": "Hyundai I-10 (2024)",
+"bericht": "1.0 Comfort Airco\n€ 4.450 · 54.208 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/hyundai-i-10-1-0-comfort-airco/o/1832872",
+"foto": "https://www.schadeautos.nl/cache/picture/309/1832872/a0a4a61bdb2539baa4b718d3a323a4de~v196375152.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796375731.6601005,
+"laatst": 1796375731.6601005,
 "keer": 0,
 "fout": ""
 }
