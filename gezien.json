@@ -12582,7 +12582,8 @@
 "1833050",
 "1833066",
 "1833062",
-"1829372"
+"1829372",
+"1833065"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -12591,11 +12592,11 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1833065",
+"1832222",
 "1833050",
 "1833066",
-"1821689",
-"1833062",
-"1829372"
+"1821689"
 ]
 },
 "wachtrij": {
@@ -12836,6 +12837,21 @@
 ],
 "sinds": 1796390431.9043753,
 "laatst": 1796390431.9043753,
+"keer": 0,
+"fout": ""
+},
+"1833065": {
+"melding": {
+"titel": "Renault Clio (2026)",
+"bericht": "1.8 Hybrid 160 evolution AUTOMAAT 192PK\n€ 16.900 · 12.511 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-clio-1-8-hybrid-160-evolution-automaat-192pk/o/1833065",
+"foto": "https://www.schadeautos.nl/cache/picture/104/1833065/98eae0fa9ed03a348cad28200b37c562~v196390468.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796390725.0292883,
+"laatst": 1796390725.0292883,
 "keer": 0,
 "fout": ""
 }
