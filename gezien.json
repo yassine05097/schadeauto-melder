@@ -12533,7 +12533,8 @@
 "1832987",
 "1766961",
 "1832983",
-"1832993"
+"1832993",
+"1832992"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -12542,11 +12543,11 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1832992",
 "1832993",
 "1832987",
 "1766961",
-"1832983",
-"1832982"
+"1832983"
 ]
 },
 "wachtrij": {
@@ -12682,6 +12683,21 @@
 ],
 "sinds": 1796382931.1607654,
 "laatst": 1796382931.1607654,
+"keer": 0,
+"fout": ""
+},
+"1832992": {
+"melding": {
+"titel": "Opel Corsa (2023)",
+"bericht": "1.2 TURBO 12V 4 DRS BENZ 1.199 CC 74 KW 101 PK\n€ 5.950 · 33.838 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-corsa-1-2-turbo-12v-4-drs-benz-1-199-cc-74-kw-101-pk/o/1832992",
+"foto": "https://www.schadeautos.nl/cache/picture/489/1832992/983bc20f9b9b2c339dfad6322bb610be~v196382849.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796383231.2470725,
+"laatst": 1796383231.2470725,
 "keer": 0,
 "fout": ""
 }
