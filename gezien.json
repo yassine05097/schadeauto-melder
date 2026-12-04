@@ -12463,23 +12463,43 @@
 "1832801",
 "1832804",
 "1831818",
-"1832805"
+"1832805",
+"1832812",
+"1832811",
+"1832810",
+"1832809"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1832805,
+"hoogste_id": 1832812,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1832805",
-"1818420",
-"1831818",
-"1832804",
-"1832801"
+"1832812",
+"1830642",
+"1832811",
+"1832810",
+"1832809"
 ]
 },
-"wachtrij": {},
+"wachtrij": {
+"1832812": {
+"melding": {
+"titel": "Renault Clio (2025)",
+"bericht": "V EVOLUTION\n€ 10.500 · 87.613 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-clio-v-evolution/o/1832812",
+"foto": "https://www.schadeautos.nl/picture/914/m/1832812/2h9z7twx2lgpzz115zlrk8hualkkhiow~v196363126.jpeg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796363130.6326506,
+"laatst": 1796363130.6326506,
+"keer": 0,
+"fout": ""
+}
+},
 "storing": {},
 "kanaal_storing": {
 "WhatsApp": {
