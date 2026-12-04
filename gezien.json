@@ -12534,20 +12534,22 @@
 "1766961",
 "1832983",
 "1832993",
-"1832992"
+"1832992",
+"1832996",
+"1832994"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1832993,
+"hoogste_id": 1832996,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1823976",
+"1832996",
+"1832994",
 "1832992",
-"1832993",
-"1832987",
-"1766961",
-"1832983"
+"1832993"
 ]
 },
 "wachtrij": {
@@ -12698,6 +12700,21 @@
 ],
 "sinds": 1796383231.2470725,
 "laatst": 1796383231.2470725,
+"keer": 0,
+"fout": ""
+},
+"1832994": {
+"melding": {
+"titel": "MG ZS EV (2023)",
+"bericht": "51.1 KWH / Panorama / Leer\n€ 10.850 · 18.543 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mg-zs-ev-51-1-kwh-panorama-leer/o/1832994",
+"foto": "https://www.schadeautos.nl/cache/picture/451/1832994/1df9772fd4ca95df145c3848148c4162~v196383106.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796383525.9775422,
+"laatst": 1796383525.9775422,
 "keer": 0,
 "fout": ""
 }
