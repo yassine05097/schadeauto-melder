@@ -12529,20 +12529,23 @@
 "1832675",
 "1832845",
 "1832979",
-"1832982"
+"1832982",
+"1832987",
+"1766961",
+"1832983"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1832982,
+"hoogste_id": 1832987,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1832987",
+"1766961",
+"1832983",
 "1832982",
-"1824904",
-"1805438",
-"1805419",
-"1816678"
+"1824904"
 ]
 },
 "wachtrij": {
@@ -12648,6 +12651,21 @@
 ],
 "sinds": 1796380526.9298923,
 "laatst": 1796380526.9298923,
+"keer": 0,
+"fout": ""
+},
+"1832987": {
+"melding": {
+"titel": "Volkswagen ID.3 (2023)",
+"bericht": "Pro 58/59 kWh Hatchback 4Dr Elektrisch 150kW (204pk) RWD\n€ 19.450 · 42.483 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-id-3-pro-58-59-kwh-hatchback-4dr-elektrisch-150kw-204pk-rwd/o/1832987",
+"foto": "https://www.schadeautos.nl/cache/picture/146/1832987/ac8cc0aa3bb103a9138d4097e930fd37~v196382141.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796382324.513455,
+"laatst": 1796382324.513455,
 "keer": 0,
 "fout": ""
 }
