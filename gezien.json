@@ -12467,20 +12467,23 @@
 "1832812",
 "1832811",
 "1832810",
-"1832809"
+"1832809",
+"1832815",
+"1832814",
+"1832813"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1832812,
+"hoogste_id": 1832815,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1832815",
+"1832814",
+"1832813",
 "1832812",
-"1830642",
-"1832811",
-"1832810",
-"1832809"
+"1830642"
 ]
 },
 "wachtrij": {
@@ -12496,6 +12499,36 @@
 ],
 "sinds": 1796363130.6326506,
 "laatst": 1796363130.6326506,
+"keer": 0,
+"fout": ""
+},
+"1832814": {
+"melding": {
+"titel": "Mercedes Cla-klasse (2022)",
+"bericht": "250 E\n€ 13.000 · 99.443 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-cla-klasse-250-e/o/1832814",
+"foto": "https://www.schadeautos.nl/cache/picture/914/1832814/8df198f6f5762a63a824977e07f4d745~v196363131.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796363432.1723711,
+"laatst": 1796363432.1723711,
+"keer": 0,
+"fout": ""
+},
+"1832813": {
+"melding": {
+"titel": "BMW X1 (2026)",
+"bericht": "SDRIVE 20I\n€ 20.800 · 6.576 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-x1-sdrive-20i/o/1832813",
+"foto": "https://www.schadeautos.nl/cache/picture/914/1832813/188dcc1f5102e66666de5a2ea5c0f8fc~v196363128.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796363432.28286,
+"laatst": 1796363432.28286,
 "keer": 0,
 "fout": ""
 }
