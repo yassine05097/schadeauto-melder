@@ -12502,29 +12502,14 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1775245",
 "1825934",
 "1831071",
 "1832853",
-"1831258",
-"1795105"
+"1831258"
 ]
 },
 "wachtrij": {
-"1832812": {
-"melding": {
-"titel": "Renault Clio (2025)",
-"bericht": "V EVOLUTION\n€ 10.500 · 87.613 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-clio-v-evolution/o/1832812",
-"foto": "https://www.schadeautos.nl/picture/914/m/1832812/2h9z7twx2lgpzz115zlrk8hualkkhiow~v196363126.jpeg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796363130.6326506,
-"laatst": 1796370332.862332,
-"keer": 2,
-"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
-},
 "1832814": {
 "melding": {
 "titel": "Mercedes Cla-klasse (2022)",
@@ -12536,9 +12521,9 @@
 "WhatsApp"
 ],
 "sinds": 1796363432.1723711,
-"laatst": 1796363432.1723711,
-"keer": 0,
-"fout": ""
+"laatst": 1796373936.2028334,
+"keer": 1,
+"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
 },
 "1832813": {
 "melding": {
@@ -12650,7 +12635,7 @@
 "kanaal_storing": {
 "WhatsApp": {
 "sinds": 1791487272.8609586,
-"geprobeerd": 1796370329.3121614
+"geprobeerd": 1796373932.5774298
 }
 },
 "zoekpagina_leeg": {
