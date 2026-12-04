@@ -12630,7 +12630,8 @@
 "1833131",
 "1833128",
 "1833136",
-"1833135"
+"1833135",
+"1833132"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -12639,44 +12640,14 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1833132",
 "1833136",
 "1833135",
 "1833131",
-"1833128",
-"1830435"
+"1833128"
 ]
 },
 "wachtrij": {
-"1832632": {
-"melding": {
-"titel": "Renault Clio (2023)",
-"bericht": "5 PHASE 1 1.5 BLUE DCI - 8V TURBO\n€ 4.950 · 67.859 km · diesel",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-clio-5-phase-1-1-5-blue-dci-8v-turbo/o/1832632",
-"foto": "https://www.schadeautos.nl/cache/picture/1050/1832632/41698c8c9e0b03fd2a799fbe8afccbeb~v196302812.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796387725.8043332,
-"laatst": 1796387725.8043332,
-"keer": 0,
-"fout": ""
-},
-"1832664": {
-"melding": {
-"titel": "Peugeot 208 (2023)",
-"bericht": "2 PHASE 1 1.2 PURETECH - 12V TURBO\n€ 4.250 · 32.392 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/peugeot-208-2-phase-1-1-2-puretech-12v-turbo/o/1832664",
-"foto": "https://www.schadeautos.nl/cache/picture/1050/1832664/2efdae40a7486b6a693e3d8def5af331~v196304860.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796387725.846824,
-"laatst": 1796387725.846824,
-"keer": 0,
-"fout": ""
-},
 "1833057": {
 "melding": {
 "titel": "Peugeot 308 (2025)",
