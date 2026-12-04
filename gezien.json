@@ -12549,20 +12549,21 @@
 "1833013",
 "1829778",
 "1833000",
-"1833017"
+"1833017",
+"1833019"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833017,
+"hoogste_id": 1833019,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1829778",
-"1833000",
-"1828299",
-"1833017",
-"1830165"
+"1823982",
+"1823979",
+"1823981",
+"1833019",
+"1819166"
 ]
 },
 "wachtrij": {
@@ -12728,6 +12729,21 @@
 ],
 "sinds": 1796384733.274013,
 "laatst": 1796384733.274013,
+"keer": 0,
+"fout": ""
+},
+"1833019": {
+"melding": {
+"titel": "Opel Astra (2022)",
+"bericht": "K Sports Tourer Design & Tech\n€ 3.700 · 108.880 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-astra-k-sports-tourer-design-tech/o/1833019",
+"foto": "https://www.schadeautos.nl/cache/picture/814/1833019/aa65a9a24190a445031ac7c01a7f30d3~v196386058.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796386231.5130734,
+"laatst": 1796386231.5130734,
 "keer": 0,
 "fout": ""
 }
