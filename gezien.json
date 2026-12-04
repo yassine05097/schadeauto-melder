@@ -12651,38 +12651,28 @@
 "1560857",
 "1833163",
 "1833161",
-"1833151"
+"1833151",
+"1833176",
+"1833165",
+"1833175",
+"1833174",
+"1833173"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833164,
+"hoogste_id": 1833176,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1560857",
-"1821012",
-"1833163",
-"1833161",
-"1833151"
+"1833176",
+"1833165",
+"1833175",
+"1833174",
+"1833173"
 ]
 },
 "wachtrij": {
-"1833077": {
-"melding": {
-"titel": "Mercedes B-klasse (2022)",
-"bericht": "B-klasse 200d automaat\n€ 5.950 · 224.000 km · diesel",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-b-klasse-b-klasse-200d-automaat/o/1833077",
-"foto": "https://www.schadeautos.nl/cache/picture/709/1833077/88b8c009925a7f1243903b15a7f8e9c8~v196391859.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796391931.9213789,
-"laatst": 1796391931.9213789,
-"keer": 0,
-"fout": ""
-},
 "1673095": {
 "melding": {
 "titel": "Opnieuw geplaatst: Polestar 2 (2023)",
@@ -12980,6 +12970,21 @@
 ],
 "sinds": 1796402729.8362744,
 "laatst": 1796402729.8362744,
+"keer": 0,
+"fout": ""
+},
+"1833174": {
+"melding": {
+"titel": "Peugeot 3008 (2023)",
+"bericht": "€ 8.107 · 109.608 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/peugeot-3008/o/1833174",
+"foto": "https://www.schadeautos.nl/cache/picture/914/1833174/718b416218ac5a5bb9f4970233a6db5c~v196402755.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796403031.3418202,
+"laatst": 1796403031.3418202,
 "keer": 0,
 "fout": ""
 }
