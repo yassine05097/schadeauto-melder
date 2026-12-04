@@ -12476,7 +12476,8 @@
 "1832816",
 "1831494",
 "1832820",
-"1832819"
+"1832819",
+"1697725"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -12485,11 +12486,11 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1697725",
 "1815078",
 "1831494",
 "1832820",
-"1832819",
-"1832818"
+"1832819"
 ]
 },
 "wachtrij": {
@@ -12580,6 +12581,21 @@
 ],
 "sinds": 1796364052.1626115,
 "laatst": 1796364052.1626115,
+"keer": 0,
+"fout": ""
+},
+"1697725": {
+"melding": {
+"titel": "Opnieuw geplaatst: Skoda Kamiq (2025)",
+"bericht": "1.0TSI 85kW Automaat Selection\n€ 8.950 · 9.172 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/skoda-kamiq-1-0tsi-85kw-automaat-selection/o/1697725",
+"foto": "https://www.schadeautos.nl/cache/picture/345/1697725/4b079460d8a57a01a4cab201033d92dd~v156739355.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796366125.0647478,
+"laatst": 1796366125.0647478,
 "keer": 0,
 "fout": ""
 }
