@@ -12640,20 +12640,23 @@
 "1833145",
 "1833144",
 "1833149",
-"1833147"
+"1833147",
+"1833150",
+"1833157",
+"1833152"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833149,
+"hoogste_id": 1833157,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1833144",
-"1833149",
-"1833147",
-"1833145",
-"1828282"
+"1833150",
+"1833157",
+"1825099",
+"1833152",
+"1833144"
 ]
 },
 "wachtrij": {
@@ -12954,6 +12957,21 @@
 ],
 "sinds": 1796400326.0240958,
 "laatst": 1796400326.0240958,
+"keer": 0,
+"fout": ""
+},
+"1833152": {
+"melding": {
+"titel": "Skoda Fabia (2026)",
+"bericht": "Essence 1.0 MPI 2026 1898KM! ROOD METTALLIC !\n€ 12.950 · 1.898 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/skoda-fabia-essence-1-0-mpi-2026-1898km-rood-mettallic/o/1833152",
+"foto": "https://www.schadeautos.nl/cache/picture/1006/1833152/7868a594a7b324af4d9194989612a9c5~v196401037.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796401231.2428055,
+"laatst": 1796401231.2428055,
 "keer": 0,
 "fout": ""
 }
