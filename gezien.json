@@ -12671,20 +12671,21 @@
 "1833188",
 "1833189",
 "1833190",
-"1833191"
+"1833191",
+"1833194"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833191,
+"hoogste_id": 1833194,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1831350",
+"1833194",
 "1833191",
 "1830896",
-"1833189",
-"1833190",
-"1833188"
+"1833189"
 ]
 },
 "wachtrij": {
@@ -12805,6 +12806,21 @@
 ],
 "sinds": 1796417723.9081712,
 "laatst": 1796417723.9081712,
+"keer": 0,
+"fout": ""
+},
+"1833194": {
+"melding": {
+"titel": "Kia Picanto (2025)",
+"bericht": "1.2 GT-Line Automaat Led Keyless Leder Camera Navi Lane-Assist 58KW / 79PK\n€ 8.400 · 11.000 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-picanto-1-2-gt-line-automaat-led-keyless-leder-camera-navi-lane-assist-58kw-79pk/o/1833194",
+"foto": "https://www.schadeautos.nl/cache/picture/1013/1833194/0b7704e7eb1c575d384834ec4f96267c~v196417747.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796418050.5447023,
+"laatst": 1796418050.5447023,
 "keer": 0,
 "fout": ""
 }
