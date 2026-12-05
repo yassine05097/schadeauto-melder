@@ -12719,20 +12719,23 @@
 "1833263",
 "1833243",
 "1833250",
-"1833262"
+"1833262",
+"1833267",
+"1833266",
+"1833261"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833265,
+"hoogste_id": 1833267,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1833263",
-"1833243",
-"1833250",
-"1833262",
-"1833265"
+"1825032",
+"1833267",
+"1833266",
+"1833261",
+"1833263"
 ]
 },
 "wachtrij": {
@@ -12823,6 +12826,36 @@
 ],
 "sinds": 1796476831.5114286,
 "laatst": 1796476831.5114286,
+"keer": 0,
+"fout": ""
+},
+"1833267": {
+"melding": {
+"titel": "Toyota Yaris Cross (2023)",
+"bericht": "AUTOMAAT HYBRIDE NAVI CLIMA CAMERA PDC B.J 06-2023\n€ 14.950 · 79.500 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/toyota-yaris-cross-automaat-hybride-navi-clima-camera-pdc-b-j-06-2023/o/1833267",
+"foto": "https://www.schadeautos.nl/cache/picture/947/1833267/1dad0c1660a2efb78a15cbf1ebc44647~v196477092.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796477128.5816882,
+"laatst": 1796477128.5816882,
+"keer": 0,
+"fout": ""
+},
+"1833261": {
+"melding": {
+"titel": "Volkswagen Golf (2024)",
+"bericht": "1.5 eTSI R-Line Automaat Pano Navi Clima NAP !\n€ 15.950 · 82.410 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-golf-1-5-etsi-r-line-automaat-pano-navi-clima-nap/o/1833261",
+"foto": "https://www.schadeautos.nl/cache/picture/364/1833261/679a1a5256af25124ed18b52b3959d93~v196474788.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796477128.6184444,
+"laatst": 1796477128.6184444,
 "keer": 0,
 "fout": ""
 }
