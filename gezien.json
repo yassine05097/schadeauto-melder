@@ -12715,7 +12715,11 @@
 "1833260",
 "1833259",
 "1264419",
-"1833265"
+"1833265",
+"1833263",
+"1833243",
+"1833250",
+"1833262"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -12724,11 +12728,11 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1833265",
-"1817294",
-"1264419",
-"1826041",
-"1833260"
+"1833263",
+"1833243",
+"1833250",
+"1833262",
+"1833265"
 ]
 },
 "wachtrij": {
@@ -12804,6 +12808,21 @@
 ],
 "sinds": 1796476540.6877313,
 "laatst": 1796476540.6877313,
+"keer": 0,
+"fout": ""
+},
+"1833262": {
+"melding": {
+"titel": "Opel Corsa (2022)",
+"bericht": "1.2 Edition Navi Airco 84020 Km NAP !\n€ 6.950 · 84.020 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-corsa-1-2-edition-navi-airco-84020-km-nap/o/1833262",
+"foto": "https://www.schadeautos.nl/cache/picture/364/1833262/187e8bd9555354233518abef2176dee2~v196475503.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796476831.5114286,
+"laatst": 1796476831.5114286,
 "keer": 0,
 "fout": ""
 }
