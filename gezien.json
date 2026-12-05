@@ -12760,36 +12760,6 @@
 ]
 },
 "wachtrij": {
-"1833265": {
-"melding": {
-"titel": "Peugeot 308 (2023)",
-"bericht": "GT LINE AUTOMAAT 130 PK 5/DRS HB NAVI CLIMA CAMERA LED TREKH B.J 2023\n€ 10.950 · 61.000 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/peugeot-308-gt-line-automaat-130-pk-5-drs-hb-navi-clima-camera-led-trekh-b-j-2023/o/1833265",
-"foto": "https://www.schadeautos.nl/cache/picture/947/1833265/10be62608a67fbcee9541d928794f1cd~v196476488.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796476540.6877313,
-"laatst": 1796484037.5039685,
-"keer": 1,
-"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
-},
-"1833262": {
-"melding": {
-"titel": "Opel Corsa (2022)",
-"bericht": "1.2 Edition Navi Airco 84020 Km NAP !\n€ 6.950 · 84.020 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-corsa-1-2-edition-navi-airco-84020-km-nap/o/1833262",
-"foto": "https://www.schadeautos.nl/cache/picture/364/1833262/187e8bd9555354233518abef2176dee2~v196475503.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796476831.5114286,
-"laatst": 1796476831.5114286,
-"keer": 0,
-"fout": ""
-},
 "1833267": {
 "melding": {
 "titel": "Toyota Yaris Cross (2023)",
@@ -12801,9 +12771,9 @@
 "WhatsApp"
 ],
 "sinds": 1796477128.5816882,
-"laatst": 1796477128.5816882,
-"keer": 0,
-"fout": ""
+"laatst": 1796487637.9028285,
+"keer": 1,
+"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
 },
 "1833261": {
 "melding": {
@@ -12975,7 +12945,7 @@
 "kanaal_storing": {
 "WhatsApp": {
 "sinds": 1791487272.8609586,
-"geprobeerd": 1796484034.1238475
+"geprobeerd": 1796487634.2842596
 }
 },
 "zoekpagina_leeg": {
