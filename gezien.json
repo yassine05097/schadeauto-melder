@@ -12682,20 +12682,21 @@
 "1762984",
 "1833207",
 "1833208",
-"1833209"
+"1833209",
+"1833210"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833209,
+"hoogste_id": 1833210,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1833210",
 "1833209",
 "1828152",
 "1831714",
-"1833208",
-"1829778"
+"1833208"
 ]
 },
 "wachtrij": {
@@ -12756,6 +12757,21 @@
 ],
 "sinds": 1796458531.526105,
 "laatst": 1796458531.526105,
+"keer": 0,
+"fout": ""
+},
+"1833210": {
+"melding": {
+"titel": "Opel Corsa (2026)",
+"bericht": "Corsa GS. Hybrid 81 kW eDCT ACC\n€ 13.900 · 896 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-corsa-corsa-gs-hybrid-81-kw-edct-acc/o/1833210",
+"foto": "https://www.schadeautos.nl/cache/picture/323/1833210/b8b231fa33fb6df2976c393b7cccc757~v196458702.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796458832.4536552,
+"laatst": 1796458832.4536552,
 "keer": 0,
 "fout": ""
 }
