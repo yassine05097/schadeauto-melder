@@ -12734,20 +12734,23 @@
 "1833276",
 "1771728",
 "1833277",
-"1833279"
+"1833279",
+"1833280",
+"1748010",
+"1832418"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833279,
+"hoogste_id": 1833280,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1833279",
-"1627561",
-"1798032",
-"1771728",
-"1833277"
+"1828451",
+"1833280",
+"1748010",
+"1832418",
+"1833279"
 ]
 },
 "wachtrij": {
@@ -12928,6 +12931,21 @@
 ],
 "sinds": 1796479530.4066467,
 "laatst": 1796479530.4066467,
+"keer": 0,
+"fout": ""
+},
+"1832418": {
+"melding": {
+"titel": "Mercedes Sprinter (2022)",
+"bericht": "315 1.9 CDI L3 -AUTOMAAT-NAVI-CLIMA 150 PK\nexportprijs € 11.950 · 237.873 km · diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-sprinter-315-1-9-cdi-l3-automaat-navi-clima-150-pk/o/1832418",
+"foto": "https://www.schadeautos.nl/cache/picture/898/1832418/681679e061f975c27166c9e3faa76f80~v196285942.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796479830.5134735,
+"laatst": 1796479830.5134735,
 "keer": 0,
 "fout": ""
 }
