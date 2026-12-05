@@ -12677,20 +12677,23 @@
 "1833031",
 "1833203",
 "1833205",
-"1833204"
+"1833204",
+"1827222",
+"1762984",
+"1833207"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833205,
+"hoogste_id": 1833207,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1833205",
-"1824465",
-"1833204",
-"1833203",
-"1826304"
+"1830463",
+"1827222",
+"1762984",
+"1833207",
+"1833205"
 ]
 },
 "wachtrij": {
@@ -12706,6 +12709,21 @@
 ],
 "sinds": 1796457031.9102883,
 "laatst": 1796457031.9102883,
+"keer": 0,
+"fout": ""
+},
+"1833207": {
+"melding": {
+"titel": "Opel Corsa (2026)",
+"bericht": "Edition. Hybrid 81 kW(110 PS). 6-Gang-Doppelkupplungsgetriebe (eDCT)\n€ 8.900 · 6.664 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-corsa-edition-hybrid-81-kw-110-ps-6-gang-doppelkupplungsgetriebe-edct/o/1833207",
+"foto": "https://www.schadeautos.nl/cache/picture/323/1833207/2ada20a5d9523414d114b85efc496e71~v196457415.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796457652.9224637,
+"laatst": 1796457652.9224637,
 "keer": 0,
 "fout": ""
 }
