@@ -12737,20 +12737,21 @@
 "1833279",
 "1833280",
 "1748010",
-"1832418"
+"1832418",
+"1833281"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833280,
+"hoogste_id": 1833281,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1833281",
 "1828451",
 "1833280",
 "1748010",
-"1832418",
-"1833279"
+"1832418"
 ]
 },
 "wachtrij": {
@@ -12946,6 +12947,21 @@
 ],
 "sinds": 1796479830.5134735,
 "laatst": 1796479830.5134735,
+"keer": 0,
+"fout": ""
+},
+"1833281": {
+"melding": {
+"titel": "Toyota Yaris (2024)",
+"bericht": "1.5 HYBRID 141 PK -CAMERA-CRUISE-NAVI-PDC\n€ 11.750 · 55.000 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/toyota-yaris-1-5-hybrid-141-pk-camera-cruise-navi-pdc/o/1833281",
+"foto": "https://www.schadeautos.nl/cache/picture/898/1833281/d2182831c23a451e9a44d38383e6fa26~v196479920.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796480129.3363898,
+"laatst": 1796480129.3363898,
 "keer": 0,
 "fout": ""
 }
