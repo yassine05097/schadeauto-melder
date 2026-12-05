@@ -12699,20 +12699,21 @@
 "1744853",
 "1457151",
 "1666798",
-"1795398"
+"1795398",
+"1833241"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833240,
+"hoogste_id": 1833241,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1833241",
 "1829188",
 "1457151",
 "1666798",
-"1795398",
-"1830700"
+"1795398"
 ]
 },
 "wachtrij": {
@@ -12848,6 +12849,21 @@
 ],
 "sinds": 1796466932.1047041,
 "laatst": 1796466932.1047041,
+"keer": 0,
+"fout": ""
+},
+"1833241": {
+"melding": {
+"titel": "MG 3 (2024)",
+"bericht": "MG3 1.5i Hybrid+ 75kw Airco, Navi, Adaptive cruise\n€ 5.980 · 19.000 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mg-3-mg3-1-5i-hybrid-75kw-airco-navi-adaptive-cruise/o/1833241",
+"foto": "https://www.schadeautos.nl/cache/picture/344/1833241/e243e2209afbf9b761fd877702751421~v196466836.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796467231.4429033,
+"laatst": 1796467231.4429033,
 "keer": 0,
 "fout": ""
 }
