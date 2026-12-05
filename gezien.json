@@ -12675,23 +12675,41 @@
 "1833194",
 "1833195",
 "1833031",
-"1833203"
+"1833203",
+"1833205",
+"1833204"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833203,
+"hoogste_id": 1833205,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1833205",
 "1824465",
-"1833191",
-"1830896",
-"1833190",
-"1833188"
+"1833204",
+"1833203",
+"1826304"
 ]
 },
-"wachtrij": {},
+"wachtrij": {
+"1833204": {
+"melding": {
+"titel": "Ford Focus (2024)",
+"bericht": "1.0 hybrid titanium\n€ 8.850 · 119.384 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/ford-focus-1-0-hybrid-titanium/o/1833204",
+"foto": "https://www.schadeautos.nl/cache/picture/205/1833204/1f986ed81d2646e74aac63470bd25be4~v196456543.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796457031.9102883,
+"laatst": 1796457031.9102883,
+"keer": 0,
+"fout": ""
+}
+},
 "storing": {},
 "kanaal_storing": {
 "WhatsApp": {
