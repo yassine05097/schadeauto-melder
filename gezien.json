@@ -12738,20 +12738,21 @@
 "1833280",
 "1748010",
 "1832418",
-"1833281"
+"1833281",
+"1833282"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833281,
+"hoogste_id": 1833282,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1833282",
 "1833281",
 "1828451",
 "1833280",
-"1748010",
-"1832418"
+"1748010"
 ]
 },
 "wachtrij": {
@@ -12962,6 +12963,21 @@
 ],
 "sinds": 1796480129.3363898,
 "laatst": 1796480129.3363898,
+"keer": 0,
+"fout": ""
+},
+"1833282": {
+"melding": {
+"titel": "Volkswagen Golf (2023)",
+"bericht": "TSI 110 PK NAVI CLIMA CAMERA LED PDC PRIVACY GLASS B.J 04-2023\n€ 11.990 · 51.000 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-golf-tsi-110-pk-navi-clima-camera-led-pdc-privacy-glass-b-j-04-2023/o/1833282",
+"foto": "https://www.schadeautos.nl/gfx/build-year.png"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796480729.4307973,
+"laatst": 1796480729.4307973,
 "keer": 0,
 "fout": ""
 }
