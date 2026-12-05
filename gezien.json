@@ -12689,7 +12689,8 @@
 "1833212",
 "1833214",
 "1833215",
-"1831865"
+"1831865",
+"1831382"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -12698,11 +12699,11 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1831446",
+"1831382",
 "1830225",
 "1827335",
-"1825668",
-"1831865",
-"1641446"
+"1825668"
 ]
 },
 "wachtrij": {
@@ -12808,6 +12809,21 @@
 ],
 "sinds": 1796460631.4965491,
 "laatst": 1796460631.4965491,
+"keer": 0,
+"fout": ""
+},
+"1831382": {
+"melding": {
+"titel": "BMW 3-serie (2022)",
+"bericht": "330e 190KW Pano Clima Navi Led Xenon NAP\n€ 17.950 · 128.193 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-3-serie-330e-190kw-pano-clima-navi-led-xenon-nap/o/1831382",
+"foto": "https://www.schadeautos.nl/cache/picture/585/1831382/9dc3ea129edf2290f93b5ae8ef93511d~v196111804.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796462723.4557145,
+"laatst": 1796462723.4557145,
 "keer": 0,
 "fout": ""
 }
