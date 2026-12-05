@@ -12686,20 +12686,21 @@
 "1833210",
 "1833211",
 "1651584",
-"1833212"
+"1833212",
+"1833214"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833212,
+"hoogste_id": 1833214,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1833214",
 "1651584",
 "1833212",
 "1833211",
-"1827164",
-"1829549"
+"1827164"
 ]
 },
 "wachtrij": {
@@ -12790,6 +12791,21 @@
 ],
 "sinds": 1796459723.6586852,
 "laatst": 1796459723.6586852,
+"keer": 0,
+"fout": ""
+},
+"1833214": {
+"melding": {
+"titel": "Ford Puma (2026)",
+"bericht": "ST-Line Automatik\n€ 15.900 · 14.694 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/ford-puma-st-line-automatik/o/1833214",
+"foto": "https://www.schadeautos.nl/cache/picture/323/1833214/ea71af8d218132727b30ff3fdc502ab0~v196460442.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796460631.4965491,
+"laatst": 1796460631.4965491,
 "keer": 0,
 "fout": ""
 }
