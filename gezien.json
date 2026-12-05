@@ -12744,23 +12744,40 @@
 "1833286",
 "1833285",
 "1833287",
-"1762396"
+"1762396",
+"1833290"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833287,
+"hoogste_id": 1833290,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1833290",
 "1809678",
 "1762396",
 "1833287",
-"1833285",
-"1833284"
+"1833285"
 ]
 },
-"wachtrij": {},
+"wachtrij": {
+"1833290": {
+"melding": {
+"titel": "BMW X5 (2022)",
+"bericht": "BMW X5 xDrive 45e M Sport PANORAMA AHK HUD Ambiance\n€ 35.700 · 107.236 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-x5-bmw-x5-xdrive-45e-m-sport-panorama-ahk-hud-ambiance/o/1833290",
+"foto": "https://www.schadeautos.nl/cache/picture/1024/1833290/81c8053324ec109fa3d217f24cf37fe9~v196497365.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796497522.5848737,
+"laatst": 1796497522.5848737,
+"keer": 0,
+"fout": ""
+}
+},
 "storing": {},
 "kanaal_storing": {
 "WhatsApp": {
