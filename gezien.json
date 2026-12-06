@@ -12766,20 +12766,21 @@
 "1833307",
 "1833308",
 "1833309",
-"1833310"
+"1833310",
+"1833311"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833310,
+"hoogste_id": 1833311,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1833311",
 "1833310",
 "1833309",
 "1833308",
-"1833307",
-"1833268"
+"1833307"
 ]
 },
 "wachtrij": {
@@ -12840,6 +12841,21 @@
 ],
 "sinds": 1796561431.4502187,
 "laatst": 1796561431.4502187,
+"keer": 0,
+"fout": ""
+},
+"1833311": {
+"melding": {
+"titel": "Hyundai Kona (2023)",
+"bericht": "N LINE SPORT 1.0 T-GDI CLIMA CAMERA APP LED B.J 04-2023\n€ 11.950 · 12.500 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/hyundai-kona-n-line-sport-1-0-t-gdi-clima-camera-app-led-b-j-04-2023/o/1833311",
+"foto": "https://www.schadeautos.nl/cache/picture/947/1833311/909fe268cb336d7f8a19d98fada5713f~v196561962.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796562049.1771264,
+"laatst": 1796562049.1771264,
 "keer": 0,
 "fout": ""
 }
