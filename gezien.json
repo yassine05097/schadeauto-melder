@@ -12756,23 +12756,41 @@
 "1833296",
 "1796444",
 "1833299",
-"1833300"
+"1833300",
+"1833298",
+"1833301"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833300,
+"hoogste_id": 1833301,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1833298",
+"1833301",
 "1833300",
 "1830345",
-"1833299",
-"1796444",
-"1833297"
+"1833299"
 ]
 },
-"wachtrij": {},
+"wachtrij": {
+"1833298": {
+"melding": {
+"titel": "Volkswagen Polo (2025)",
+"bericht": "1.0 CLIMA - CRUISE - CARPLAY\n€ 13.250 · 4.507 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-polo-1-0-clima-cruise-carplay/o/1833298",
+"foto": "https://www.schadeautos.nl/cache/picture/302/1833298/1c7fc0639d213130cb9ae41d1176790c~v196553575.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796553927.9030032,
+"laatst": 1796553927.9030032,
+"keer": 0,
+"fout": ""
+}
+},
 "storing": {},
 "kanaal_storing": {
 "WhatsApp": {
