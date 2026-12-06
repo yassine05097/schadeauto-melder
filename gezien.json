@@ -12781,20 +12781,21 @@
 "1761205",
 "1757878",
 "1833323",
-"1833326"
+"1833326",
+"1833328"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833326,
+"hoogste_id": 1833328,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1833328",
 "1833326",
 "1833323",
 "1761205",
-"1757878",
-"1810940"
+"1757878"
 ]
 },
 "wachtrij": {
@@ -12810,6 +12811,21 @@
 ],
 "sinds": 1796563840.2141485,
 "laatst": 1796563840.2141485,
+"keer": 0,
+"fout": ""
+},
+"1833328": {
+"melding": {
+"titel": "Dacia Sandero (2025)",
+"bericht": "1.0 BENZ\n21.831 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/dacia-sandero-1-0-benz/o/1833328",
+"foto": "https://www.schadeautos.nl/cache/picture/1061/1833328/7b95d546bd6314c8ce37ac62c83d2194~v196573715.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796574031.4544353,
+"laatst": 1796574031.4544353,
 "keer": 0,
 "fout": ""
 }
