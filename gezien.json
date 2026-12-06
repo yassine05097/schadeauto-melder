@@ -12799,21 +12799,6 @@
 ]
 },
 "wachtrij": {
-"1833313": {
-"melding": {
-"titel": "Hyundai Bayon (2025)",
-"bericht": "AUTOMAAT NAVI AIRCO CAMERA 102 PK B.J 11-2025\n€ 12.750 · 1.800 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/hyundai-bayon-automaat-navi-airco-camera-102-pk-b-j-11-2025/o/1833313",
-"foto": "https://www.schadeautos.nl/cache/picture/947/1833313/172eadb7c935e913a1eb0831700985a3~v196563790.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796563840.2141485,
-"laatst": 1796563840.2141485,
-"keer": 0,
-"fout": ""
-},
 "1833328": {
 "melding": {
 "titel": "Dacia Sandero (2025)",
@@ -12825,16 +12810,16 @@
 "WhatsApp"
 ],
 "sinds": 1796574031.4544353,
-"laatst": 1796574031.4544353,
-"keer": 0,
-"fout": ""
+"laatst": 1796574644.1926465,
+"keer": 1,
+"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
 }
 },
 "storing": {},
 "kanaal_storing": {
 "WhatsApp": {
 "sinds": 1791487272.8609586,
-"geprobeerd": 1796571037.468363
+"geprobeerd": 1796574640.56181
 }
 },
 "zoekpagina_leeg": {
