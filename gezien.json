@@ -12975,38 +12975,24 @@
 "1833639",
 "1833656",
 "1833659",
-"1833655"
+"1833655",
+"1833667"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833659,
+"hoogste_id": 1833667,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1833667",
 "1812798",
 "1833659",
 "1833655",
-"1833656",
-"1832073"
+"1833656"
 ]
 },
 "wachtrij": {
-"1832399": {
-"melding": {
-"titel": "Volvo Xc-60 (2024)",
-"bericht": "2.0T6 186kW Plug-in Hybrid Automaat AWD Ultimate Bright Luchtvering\n€ 22.800 · 42.791 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/volvo-xc-60-2-0t6-186kw-plug-in-hybrid-automaat-awd-ultimate-bright-luchtvering/o/1832399",
-"foto": "https://www.schadeautos.nl/cache/picture/345/1832399/5a550011ce101a519bb6827762cad43d~v196283376.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796647233.3087635,
-"laatst": 1796647233.3087635,
-"keer": 0,
-"fout": ""
-},
 "1833559": {
 "melding": {
 "titel": "Volkswagen ID.7 (2025)",
