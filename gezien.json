@@ -12857,20 +12857,23 @@
 "1833419",
 "1833455",
 "1833456",
-"1833457"
+"1833457",
+"1833459",
+"1824636",
+"1824648"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833457,
+"hoogste_id": 1833459,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1716558",
-"1791602",
-"1833455",
-"1833456",
-"1833457"
+"1833459",
+"1831235",
+"1829493",
+"1824636",
+"1824648"
 ]
 },
 "wachtrij": {
@@ -13216,6 +13219,21 @@
 ],
 "sinds": 1796637654.7880871,
 "laatst": 1796637654.7880871,
+"keer": 0,
+"fout": ""
+},
+"1833459": {
+"melding": {
+"titel": "Hyundai Inster (2026)",
+"bericht": "Clima Camera B.J 2026\n€ 13.950 · 4.500 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/hyundai-inster-clima-camera-b-j-2026/o/1833459",
+"foto": "https://www.schadeautos.nl/gfx/build-year.png"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796637936.5624557,
+"laatst": 1796637936.5624557,
 "keer": 0,
 "fout": ""
 }
