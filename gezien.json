@@ -12900,7 +12900,9 @@
 "1833525",
 "1833524",
 "1833523",
-"1833529"
+"1833529",
+"1830127",
+"1833528"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -12909,29 +12911,14 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1830127",
+"1813580",
+"1833528",
 "1813575",
-"1833529",
-"1805183",
-"1833526",
-"1833525"
+"1833529"
 ]
 },
 "wachtrij": {
-"1833416": {
-"melding": {
-"titel": "MG 5 (2026)",
-"bericht": "S5 64 KWH Long Range\n€ 19.850 · 3.915 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/mg-5-s5-64-kwh-long-range/o/1833416",
-"foto": "https://www.schadeautos.nl/cache/picture/451/1833416/bbdffd7e0274dac404621a1c3db4b0b1~v196634751.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796635231.8692331,
-"laatst": 1796635231.8692331,
-"keer": 0,
-"fout": ""
-},
 "1833452": {
 "melding": {
 "titel": "Seat Arona (2024)",
@@ -13154,6 +13141,21 @@
 ],
 "sinds": 1796645431.0508797,
 "laatst": 1796645431.0508797,
+"keer": 0,
+"fout": ""
+},
+"1833528": {
+"melding": {
+"titel": "Tesla Model 3 (2023)",
+"bericht": "Long Range AWD 75 kWh\n€ 17.750 · 167.564 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/tesla-model-3-long-range-awd-75-kwh/o/1833528",
+"foto": "https://www.schadeautos.nl/cache/picture/257/1833528/f6861f368d5e3c916593d905f2d04496~v196646062.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796646327.6548946,
+"laatst": 1796646327.6548946,
 "keer": 0,
 "fout": ""
 }
