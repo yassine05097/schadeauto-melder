@@ -13010,7 +13010,9 @@
 "1833722",
 "1833721",
 "1833730",
-"1833726"
+"1833726",
+"1833729",
+"1833727"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -13020,10 +13022,10 @@
 "vorige_top": {
 "personenautos": [
 "1833730",
+"1833729",
 "1833726",
-"1833714",
-"1806690",
-"1833691"
+"1833727",
+"1833725"
 ]
 },
 "wachtrij": {
@@ -13339,6 +13341,21 @@
 ],
 "sinds": 1796664643.2146633,
 "laatst": 1796664643.2146633,
+"keer": 0,
+"fout": ""
+},
+"1833727": {
+"melding": {
+"titel": "Mazda MX-30 (2024)",
+"bericht": "1.7 e-SKYACTIV\n€ 11.200 · 22.515 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mazda-mx-30-1-7-e-skyactiv/o/1833727",
+"foto": "https://www.schadeautos.nl/cache/picture/909/1833727/0fc1f805dcf30bcb4226ad332ee26864~v196664243.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796664924.4828064,
+"laatst": 1796664924.4828064,
 "keer": 0,
 "fout": ""
 }
