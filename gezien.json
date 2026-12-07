@@ -12993,38 +12993,25 @@
 "1777983",
 "1833683",
 "1833684",
-"1833682"
+"1833682",
+"1833691",
+"1833689"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833684,
+"hoogste_id": 1833691,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1833691",
+"1833689",
 "1833511",
 "1788901",
-"1818862",
-"1833682",
-"1833284"
+"1818862"
 ]
 },
 "wachtrij": {
-"1833577": {
-"melding": {
-"titel": "Leapmotor (2026)",
-"bericht": "T03 70kw Elektro, Climate & Cruise, Navi, Camera\n€ 3.470 · 80 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/leapmotor-t03-70kw-elektro-climate-cruise-navi-camera/o/1833577",
-"foto": "https://www.schadeautos.nl/cache/picture/344/1833577/9e0e647ded9c1230b5f95c8950d74937~v196649883.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796650250.0731523,
-"laatst": 1796650250.0731523,
-"keer": 0,
-"fout": ""
-},
 "1833588": {
 "melding": {
 "titel": "Toyota Yaris (2025)",
@@ -13307,6 +13294,21 @@
 ],
 "sinds": 1796660132.7264435,
 "laatst": 1796660132.7264435,
+"keer": 0,
+"fout": ""
+},
+"1833689": {
+"melding": {
+"titel": "Nissan Juke (2026)",
+"bericht": "ACENTA\n€ 7.450 · 6.428 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/nissan-juke-acenta/o/1833689",
+"foto": "https://www.schadeautos.nl/cache/picture/965/1833689/b51fa5c7ddca2ef0dc22888f404ef4f4~v196661020.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796661325.3090076,
+"laatst": 1796661325.3090076,
 "keer": 0,
 "fout": ""
 }
