@@ -12868,7 +12868,8 @@
 "1466789",
 "1833467",
 "1833464",
-"1833462"
+"1833462",
+"1833466"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -12877,11 +12878,11 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1833465",
-"1466789",
-"1833467",
-"1833464",
-"1833462"
+"1833466",
+"1776756",
+"1809908",
+"1813201",
+"1833465"
 ]
 },
 "wachtrij": {
@@ -13257,6 +13258,21 @@
 ],
 "sinds": 1796638236.6041028,
 "laatst": 1796638236.6041028,
+"keer": 0,
+"fout": ""
+},
+"1833466": {
+"melding": {
+"titel": "Kia Stonic (2023)",
+"bericht": "1.0 T-GDi GT-Line Automaat\n€ 10.950 · 169.000 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-stonic-1-0-t-gdi-gt-line-automaat/o/1833466",
+"foto": "https://www.schadeautos.nl/cache/picture/173/1833466/c01cbb0e1dc94bedcf2968746ae036f9~v196638574.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796638832.7829792,
+"laatst": 1796638832.7829792,
 "keer": 0,
 "fout": ""
 }
