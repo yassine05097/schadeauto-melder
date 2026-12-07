@@ -12990,38 +12990,24 @@
 "1806129",
 "1778474",
 "1781239",
-"1777983"
+"1777983",
+"1833683"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833679,
+"hoogste_id": 1833683,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1833683",
 "1804437",
 "1806129",
 "1778474",
-"1781239",
-"1777983"
+"1781239"
 ]
 },
 "wachtrij": {
-"1833568": {
-"melding": {
-"titel": "Audi Q6 (2025)",
-"bericht": "Q6 e-tron Performance 225kW PANORAMA 360view VOL\n€ 34.950 · 42.213 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-q6-q6-e-tron-performance-225kw-panorama-360view-vol/o/1833568",
-"foto": "https://www.schadeautos.nl/cache/picture/1024/1833568/aafcb8c1e20502e1f70b9913665138f4~v196649217.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796649330.956117,
-"laatst": 1796649330.956117,
-"keer": 0,
-"fout": ""
-},
 "1833576": {
 "melding": {
 "titel": "Mercedes GLA (2022)",
