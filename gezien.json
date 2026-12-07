@@ -12893,83 +12893,25 @@
 "1833513",
 "1833517",
 "1833515",
-"1833516"
+"1833516",
+"1833490",
+"1833519"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833517,
+"hoogste_id": 1833519,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1833490",
+"1833519",
 "1753507",
 "1828323",
-"1753198",
-"1822027",
-"1833513"
+"1753198"
 ]
 },
 "wachtrij": {
-"1833423": {
-"melding": {
-"titel": "Kia Cee d (2022)",
-"bericht": "cee'd\nexportprijs € 6.500 · 60.721 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-cee-d-ceed/o/1833423",
-"foto": "https://www.schadeautos.nl/cache/picture/819/1833423/c3c88976ce055910cd65a07a86b904c4~v196634109.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796634323.8574116,
-"laatst": 1796634323.8574116,
-"keer": 0,
-"fout": ""
-},
-"1833422": {
-"melding": {
-"titel": "Hyundai I-30 (2024)",
-"bericht": "i30\nexportprijs € 6.500 · 35.246 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/hyundai-i-30-i30/o/1833422",
-"foto": "https://www.schadeautos.nl/cache/picture/819/1833422/a888d7d4dafbdc95a226116253eb70b9~v196634101.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796634323.9645176,
-"laatst": 1796634323.9645176,
-"keer": 0,
-"fout": ""
-},
-"1833421": {
-"melding": {
-"titel": "Citroën C3 (2022)",
-"bericht": "exportprijs € 5.500 · 68.692 km · diesel",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/citroen-c3/o/1833421",
-"foto": "https://www.schadeautos.nl/cache/picture/819/1833421/8e311ae1393e774f4a77808914253d58~v196634084.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796634324.0652466,
-"laatst": 1796634324.0652466,
-"keer": 0,
-"fout": ""
-},
-"1833420": {
-"melding": {
-"titel": "Dacia Duster (2025)",
-"bericht": "€ 12.899 · 28.000 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/dacia-duster/o/1833420",
-"foto": "https://www.schadeautos.nl/cache/picture/987/1833420/2fb158232c5938cc48da7f64020d30cd~v196634024.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796634324.1803572,
-"laatst": 1796634324.1803572,
-"keer": 0,
-"fout": ""
-},
 "1833425": {
 "melding": {
 "titel": "Mercedes EQT (2026)",
