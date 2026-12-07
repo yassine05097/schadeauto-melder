@@ -12812,20 +12812,25 @@
 "1833370",
 "1833369",
 "1833368",
-"1826398"
+"1826398",
+"1833382",
+"1833381",
+"1833379",
+"1833377",
+"1833376"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833371,
+"hoogste_id": 1833382,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1833371",
-"1833370",
-"1833369",
-"1833368",
-"1826398"
+"1833382",
+"1833381",
+"1833379",
+"1833377",
+"1833376"
 ]
 },
 "wachtrij": {
@@ -12871,6 +12876,21 @@
 ],
 "sinds": 1796627430.8358958,
 "laatst": 1796627430.8358958,
+"keer": 0,
+"fout": ""
+},
+"1833377": {
+"melding": {
+"titel": "Citroën C3 (2023)",
+"bericht": "1.2 PureTech Feel Edition Cruise Apple/Android Camera Clima\n€ 5.950 · 45.195 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/citroen-c3-1-2-puretech-feel-edition-cruise-apple-android-camera-clima/o/1833377",
+"foto": "https://www.schadeautos.nl/cache/picture/366/1833377/904e35b7382dd34ed47e2afe4cb31d26~v196628196.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796628324.3837335,
+"laatst": 1796628324.3837335,
 "keer": 0,
 "fout": ""
 }
