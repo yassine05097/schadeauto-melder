@@ -12983,38 +12983,25 @@
 "1833674",
 "1833658",
 "1833675",
-"1833673"
+"1833673",
+"1833679",
+"1833678"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833675,
+"hoogste_id": 1833679,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1833679",
+"1821659",
+"1833678",
 "1826445",
-"1833675",
-"1833673",
-"1833674",
-"1833658"
+"1833675"
 ]
 },
 "wachtrij": {
-"1833563": {
-"melding": {
-"titel": "Renault Clio (2023)",
-"bericht": "1.0 TCe 90 GPF evolution 91 PK\n€ 5.850 · 56.265 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-clio-1-0-tce-90-gpf-evolution-91-pk/o/1833563",
-"foto": "https://www.schadeautos.nl/cache/picture/104/1833563/3f45da6e95236ba33eed9103202c0d72~v196648820.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796649031.850241,
-"laatst": 1796649031.850241,
-"keer": 0,
-"fout": ""
-},
 "1833568": {
 "melding": {
 "titel": "Audi Q6 (2025)",
