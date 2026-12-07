@@ -12848,33 +12848,18 @@
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833425,
+"hoogste_id": 1833431,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1833431",
+"1833427",
+"1833428",
 "1833425",
-"1833424",
-"1833262",
-"1833261",
-"1833263"
+"1833424"
 ]
 },
 "wachtrij": {
-"1833347": {
-"melding": {
-"titel": "Volkswagen Polo (2024)",
-"bericht": "1.0 TSI DSG Navi Camera Led\n€ 11.950 · 27.830 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-polo-1-0-tsi-dsg-navi-camera-led/o/1833347",
-"foto": "https://www.schadeautos.nl/cache/picture/861/1833347/b0eaf2cf645bde87023f7c87fa3361f3~v196623771.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796623836.4056878,
-"laatst": 1796634632.6445086,
-"keer": 3,
-"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
-},
 "1833351": {
 "melding": {
 "titel": "Volkswagen e-Up! (2024)",
@@ -13142,6 +13127,54 @@
 ],
 "sinds": 1796634633.587334,
 "laatst": 1796634633.587334,
+"keer": 0,
+"fout": ""
+},
+"1833431": {
+"melding": {
+"titel": "BMW (2026)",
+"bericht": "",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw/o/1833431",
+"foto": "https://www.schadeautos.nl/cache/picture/7/1833431/b0603cd70578d23495851ac07ef33987~v196634863.jpg"
+},
+"kanalen": [
+"WhatsApp",
+"ntfy"
+],
+"sinds": 1796634941.5354767,
+"laatst": 1796634941.5354767,
+"keer": 1,
+"fout": "HTTP Error 429: Too Many Requests"
+},
+"1833427": {
+"melding": {
+"titel": "Toyota Yaris Cross (2023)",
+"bericht": "1.5 Hybrid Glasdak\n€ 14.500 · 24.242 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/toyota-yaris-cross-1-5-hybrid-glasdak/o/1833427",
+"foto": "https://www.schadeautos.nl/cache/picture/899/1833427/bfd93be33a97fe1d000fe04866ab17c5~v196634715.jpg"
+},
+"kanalen": [
+"WhatsApp",
+"ntfy"
+],
+"sinds": 1796634941.538125,
+"laatst": 1796634941.538125,
+"keer": 0,
+"fout": ""
+},
+"1833428": {
+"melding": {
+"titel": "Volkswagen Polo (2023)",
+"bericht": "exportprijs € 2.800 · 106.442 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-polo/o/1833428",
+"foto": "https://www.schadeautos.nl/cache/picture/819/1833428/ad9eff95fc639d61f15c780cc0727fb4~v196634660.jpg"
+},
+"kanalen": [
+"WhatsApp",
+"ntfy"
+],
+"sinds": 1796634941.5404308,
+"laatst": 1796634941.5404308,
 "keer": 0,
 "fout": ""
 }
