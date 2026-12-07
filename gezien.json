@@ -12795,23 +12795,41 @@
 "1833342",
 "1833343",
 "1833344",
-"1833345"
+"1833345",
+"1833347",
+"1833346"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833345,
+"hoogste_id": 1833347,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1833347",
+"1833346",
 "1833345",
 "1833344",
-"1833128",
-"1833343",
-"1833342"
+"1833128"
 ]
 },
-"wachtrij": {},
+"wachtrij": {
+"1833347": {
+"melding": {
+"titel": "Volkswagen Polo (2024)",
+"bericht": "1.0 TSI DSG Navi Camera Led\n€ 11.950 · 27.830 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-polo-1-0-tsi-dsg-navi-camera-led/o/1833347",
+"foto": "https://www.schadeautos.nl/cache/picture/861/1833347/b0eaf2cf645bde87023f7c87fa3361f3~v196623771.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796623836.4056878,
+"laatst": 1796623836.4056878,
+"keer": 0,
+"fout": ""
+}
+},
 "storing": {},
 "kanaal_storing": {
 "WhatsApp": {
