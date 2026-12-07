@@ -13003,20 +13003,25 @@
 "1833716",
 "1833715",
 "1833719",
-"1833718"
+"1833718",
+"1833725",
+"1833724",
+"1833723",
+"1833722",
+"1833721"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833719,
+"hoogste_id": 1833725,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1833719",
-"1833718",
-"1833714",
-"1806690",
-"1833716"
+"1833725",
+"1833724",
+"1833723",
+"1833722",
+"1833721"
 ]
 },
 "wachtrij": {
@@ -13302,6 +13307,21 @@
 ],
 "sinds": 1796663433.2554,
 "laatst": 1796663433.2554,
+"keer": 0,
+"fout": ""
+},
+"1833725": {
+"melding": {
+"titel": "Volkswagen Golf (2022)",
+"bericht": "VARIANT LIFE\n€ 7.865 · 95.658 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-golf-variant-life/o/1833725",
+"foto": "https://www.schadeautos.nl/cache/picture/914/1833725/63a37270dbf30a90f7138df57697020c~v196663740.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796664044.642262,
+"laatst": 1796664044.642262,
 "keer": 0,
 "fout": ""
 }
