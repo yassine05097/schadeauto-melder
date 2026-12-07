@@ -12958,7 +12958,10 @@
 "1833441",
 "1833622",
 "1824187",
-"1833621"
+"1833621",
+"1833618",
+"1833597",
+"1833565"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -12967,59 +12970,14 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1833622",
-"1824187",
-"1833621",
-"1830316",
-"1833442"
+"1831434",
+"1831437",
+"1833618",
+"1833597",
+"1833565"
 ]
 },
 "wachtrij": {
-"1833526": {
-"melding": {
-"titel": "Audi A3 (2023)",
-"bericht": "exportprijs € 6.500 · 43.861 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-a3/o/1833526",
-"foto": "https://www.schadeautos.nl/cache/picture/819/1833526/41741f071f03d7b9d687f1220d825260~v196645289.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796645430.741839,
-"laatst": 1796645430.741839,
-"keer": 0,
-"fout": ""
-},
-"1833524": {
-"melding": {
-"titel": "Volkswagen Tiguan (2023)",
-"bericht": "exportprijs € 12.600 · 81.473 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-tiguan/o/1833524",
-"foto": "https://www.schadeautos.nl/cache/picture/819/1833524/0ccc4f4a70d1205fda095e8563cf901f~v196645279.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796645430.8925302,
-"laatst": 1796645430.8925302,
-"keer": 0,
-"fout": ""
-},
-"1833523": {
-"melding": {
-"titel": "Skoda Kamiq (2024)",
-"bericht": "exportprijs € 11.500 · 39.372 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/skoda-kamiq/o/1833523",
-"foto": "https://www.schadeautos.nl/cache/picture/819/1833523/5b079fd5959d73799c8588c22cfae5f9~v196645276.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796645431.0508797,
-"laatst": 1796645431.0508797,
-"keer": 0,
-"fout": ""
-},
 "1833528": {
 "melding": {
 "titel": "Tesla Model 3 (2023)",
@@ -13257,6 +13215,21 @@
 ],
 "sinds": 1796655652.5653656,
 "laatst": 1796655652.5653656,
+"keer": 0,
+"fout": ""
+},
+"1833565": {
+"melding": {
+"titel": "Kia Picanto (2023)",
+"bericht": "1.0 DPi ComfortLine 5p\n€ 6.950 · 74.355 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-picanto-1-0-dpi-comfortline-5p/o/1833565",
+"foto": "https://www.schadeautos.nl/cache/picture/2/1833565/36f5300ab9f79cb6d2418bb844e8a4ea~v196655801.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796656232.1035497,
+"laatst": 1796656232.1035497,
 "keer": 0,
 "fout": ""
 }
