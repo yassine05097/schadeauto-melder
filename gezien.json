@@ -12852,20 +12852,22 @@
 "1781368",
 "1588523",
 "1833447",
-"1833450"
+"1833450",
+"1833452",
+"1833419"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833450,
+"hoogste_id": 1833452,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1833452",
+"1833419",
 "1826797",
 "1833450",
-"1815363",
-"1815356",
-"1833447"
+"1815363"
 ]
 },
 "wachtrij": {
@@ -13181,6 +13183,21 @@
 ],
 "sinds": 1796635231.8692331,
 "laatst": 1796635231.8692331,
+"keer": 0,
+"fout": ""
+},
+"1833452": {
+"melding": {
+"titel": "Seat Arona (2024)",
+"bericht": "TSI NAVI CLIMA CAMERA CRUISE VIRT DASH B.J 2024\n€ 10.500 · 48.000 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/seat-arona-tsi-navi-clima-camera-cruise-virt-dash-b-j-2024/o/1833452",
+"foto": "https://www.schadeautos.nl/gfx/build-year.png"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796637041.9239788,
+"laatst": 1796637041.9239788,
 "keer": 0,
 "fout": ""
 }
