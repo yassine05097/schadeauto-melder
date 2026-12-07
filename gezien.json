@@ -12869,38 +12869,27 @@
 "1833467",
 "1833464",
 "1833462",
-"1833466"
+"1833466",
+"1833475",
+"1833469",
+"1823004",
+"1833474"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833467,
+"hoogste_id": 1833475,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1814160",
-"1806845",
-"1801519",
-"1822439",
-"1822438"
+"1833475",
+"1763489",
+"1833469",
+"1823004",
+"1833474"
 ]
 },
 "wachtrij": {
-"1833377": {
-"melding": {
-"titel": "Citroën C3 (2023)",
-"bericht": "1.2 PureTech Feel Edition Cruise Apple/Android Camera Clima\n€ 5.950 · 45.195 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/citroen-c3-1-2-puretech-feel-edition-cruise-apple-android-camera-clima/o/1833377",
-"foto": "https://www.schadeautos.nl/cache/picture/366/1833377/904e35b7382dd34ed47e2afe4cb31d26~v196628196.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796628324.3837335,
-"laatst": 1796638235.2873988,
-"keer": 1,
-"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
-},
 "1833385": {
 "melding": {
 "titel": "Volkswagen ID.4 (2022)",
@@ -13275,6 +13264,51 @@
 "laatst": 1796638832.7829792,
 "keer": 0,
 "fout": ""
+},
+"1833469": {
+"melding": {
+"titel": "Dacia Sandero (2024)",
+"bericht": "1.0 TCe 100 ECO-G Expression\n€ 7.350 · 23.692 km · lpg",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/dacia-sandero-1-0-tce-100-eco-g-expression/o/1833469",
+"foto": "https://www.schadeautos.nl/cache/picture/2/1833469/6e1906ff79cf9cea75fd673e134f96c2~v196639227.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796639443.3439605,
+"laatst": 1796639443.3439605,
+"keer": 0,
+"fout": ""
+},
+"1823004": {
+"melding": {
+"titel": "Opnieuw geplaatst: Dacia Spring (2024)",
+"bericht": "27kWh 33kW Essential\n€ 8.350 · 28.588 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/dacia-spring-27kwh-33kw-essential/o/1823004",
+"foto": "https://www.schadeautos.nl/cache/picture/345/1823004/c17ec5cb4b77bd09ee9fe3b7ed4e57f8~v193881860.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796639443.5657804,
+"laatst": 1796639443.5657804,
+"keer": 0,
+"fout": ""
+},
+"1833474": {
+"melding": {
+"titel": "Jeep Wrangler (2025)",
+"bericht": "Unlimited Plug-In Hybrid Rubicon\n€ 24.200 · 15.000 km · hybride",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/jeep-wrangler-unlimited-plug-in-hybrid-rubicon/o/1833474",
+"foto": "https://www.schadeautos.nl/gfx/build-year.png"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796639443.7926574,
+"laatst": 1796639443.7926574,
+"keer": 0,
+"fout": ""
 }
 },
 "storing": {},
@@ -13285,6 +13319,6 @@
 }
 },
 "zoekpagina_leeg": {
-"personenautos": 1796635526.5095377
+"personenautos": 1796639440.3105118
 }
 }
