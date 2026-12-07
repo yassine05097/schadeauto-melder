@@ -12821,20 +12821,22 @@
 "1833385",
 "1829347",
 "1833384",
-"1833383"
+"1833383",
+"1833386",
+"1798564"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833385,
+"hoogste_id": 1833386,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1833386",
+"1735073",
+"1832315",
 "1833385",
-"1833384",
-"1833383",
-"1833382",
-"1833381"
+"1798564"
 ]
 },
 "wachtrij": {
@@ -12925,6 +12927,21 @@
 ],
 "sinds": 1796628931.5752933,
 "laatst": 1796628931.5752933,
+"keer": 0,
+"fout": ""
+},
+"1833386": {
+"melding": {
+"titel": "Volkswagen ID.3 (2025)",
+"bericht": "Limited Edition 52kWh\n€ 20.500 · 23.478 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-id-3-limited-edition-52kwh/o/1833386",
+"foto": "https://www.schadeautos.nl/gfx/build-year.png"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796629229.8928773,
+"laatst": 1796629229.8928773,
 "keer": 0,
 "fout": ""
 }
