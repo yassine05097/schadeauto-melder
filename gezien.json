@@ -12917,53 +12917,26 @@
 "1833547",
 "1799133",
 "1755772",
-"1833563"
+"1833563",
+"1833568",
+"1833569",
+"1833567"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833563,
+"hoogste_id": 1833569,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1755772",
-"1833563",
-"1826011",
-"1826051",
-"1818420"
+"1833568",
+"1833569",
+"1833567",
+"1833071",
+"1755772"
 ]
 },
 "wachtrij": {
-"1824666": {
-"melding": {
-"titel": "Opnieuw geplaatst: Volvo EX40 (2026)",
-"bericht": "Single Motor Extended Range Europa 82 kWh Pano Memory H/K LrHZ ACC SHZ 360°\n€ 33.950 · 691 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/volvo-ex40-single-motor-extended-range-europa-82-kwh-pano-memory-h-k-lrhz-acc-shz-360/o/1824666",
-"foto": "https://www.schadeautos.nl/cache/picture/366/1824666/a89e327efc017c991de60619f63aff92~v196638116.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796638236.4023104,
-"laatst": 1796638236.4023104,
-"keer": 0,
-"fout": ""
-},
-"1750396": {
-"melding": {
-"titel": "Opnieuw geplaatst: Land Rover Range Rover Evoque (2022)",
-"bericht": "R-Dynamic SE P300e\n€ 15.900 · 39.667 km · hybride",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/land-rover-range-rover-evoque-r-dynamic-se-p300e/o/1750396",
-"foto": "https://www.schadeautos.nl/cache/picture/998/1750396/187cb52b46553b38e36302fea3018aa4~v196637917.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796638236.6041028,
-"laatst": 1796638236.6041028,
-"keer": 0,
-"fout": ""
-},
 "1833466": {
 "melding": {
 "titel": "Kia Stonic (2023)",
@@ -13201,6 +13174,21 @@
 ],
 "sinds": 1796649031.850241,
 "laatst": 1796649031.850241,
+"keer": 0,
+"fout": ""
+},
+"1833568": {
+"melding": {
+"titel": "Audi Q6 (2025)",
+"bericht": "Q6 e-tron Performance 225kW PANORAMA 360view VOL\n€ 34.950 · 42.213 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-q6-q6-e-tron-performance-225kw-panorama-360view-vol/o/1833568",
+"foto": "https://www.schadeautos.nl/cache/picture/1024/1833568/aafcb8c1e20502e1f70b9913665138f4~v196649217.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796649330.956117,
+"laatst": 1796649330.956117,
 "keer": 0,
 "fout": ""
 }
