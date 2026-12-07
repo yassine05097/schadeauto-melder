@@ -12991,20 +12991,21 @@
 "1778474",
 "1781239",
 "1777983",
-"1833683"
+"1833683",
+"1833684"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833683,
+"hoogste_id": 1833684,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1833684",
 "1833683",
 "1804437",
 "1806129",
-"1778474",
-"1781239"
+"1778474"
 ]
 },
 "wachtrij": {
@@ -13019,9 +13020,9 @@
 "WhatsApp"
 ],
 "sinds": 1796649925.124977,
-"laatst": 1796649925.124977,
-"keer": 0,
-"fout": ""
+"laatst": 1796660728.4392679,
+"keer": 1,
+"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
 },
 "1833577": {
 "melding": {
@@ -13328,7 +13329,7 @@
 "kanaal_storing": {
 "WhatsApp": {
 "sinds": 1791487272.8609586,
-"geprobeerd": 1796657124.314691
+"geprobeerd": 1796660724.7481582
 }
 },
 "zoekpagina_leeg": {
