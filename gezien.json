@@ -12799,20 +12799,22 @@
 "1833347",
 "1833346",
 "1833349",
-"1833348"
+"1833348",
+"1833351",
+"1833350"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833349,
+"hoogste_id": 1833351,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1833351",
+"1833350",
 "1833349",
 "1833348",
-"1833347",
-"1833346",
-"1833345"
+"1833347"
 ]
 },
 "wachtrij": {
@@ -12828,6 +12830,21 @@
 ],
 "sinds": 1796623836.4056878,
 "laatst": 1796623836.4056878,
+"keer": 0,
+"fout": ""
+},
+"1833351": {
+"melding": {
+"titel": "Volkswagen e-Up! (2024)",
+"bericht": "Style Airco Stoelverw.\n€ 8.650 · 40.833 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-e-up-style-airco-stoelverw/o/1833351",
+"foto": "https://www.schadeautos.nl/cache/picture/861/1833351/841ff167f9aeff72b57ea18f09950723~v196624286.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796624429.4894762,
+"laatst": 1796624429.4894762,
 "keer": 0,
 "fout": ""
 }
