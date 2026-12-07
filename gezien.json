@@ -12922,38 +12922,25 @@
 "1833569",
 "1833567",
 "1833575",
-"1833570"
+"1833570",
+"1833578",
+"1833576"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833575,
+"hoogste_id": 1833578,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1833578",
+"1831968",
+"1833576",
 "1833575",
-"1818584",
-"1833570",
-"1830639",
-"1833568"
+"1818584"
 ]
 },
 "wachtrij": {
-"1833466": {
-"melding": {
-"titel": "Kia Stonic (2023)",
-"bericht": "1.0 T-GDi GT-Line Automaat\n€ 10.950 · 169.000 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-stonic-1-0-t-gdi-gt-line-automaat/o/1833466",
-"foto": "https://www.schadeautos.nl/cache/picture/173/1833466/c01cbb0e1dc94bedcf2968746ae036f9~v196638574.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796638832.7829792,
-"laatst": 1796649634.6750374,
-"keer": 1,
-"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
-},
 "1833469": {
 "melding": {
 "titel": "Dacia Sandero (2024)",
@@ -13191,6 +13178,21 @@
 ],
 "sinds": 1796649330.956117,
 "laatst": 1796649330.956117,
+"keer": 0,
+"fout": ""
+},
+"1833576": {
+"melding": {
+"titel": "Mercedes GLA (2022)",
+"bericht": "Gla 250e Amg pakket weinig km!!\n€ 14.950 · 50.969 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-gla-gla-250e-amg-pakket-weinig-km/o/1833576",
+"foto": "https://www.schadeautos.nl/cache/picture/450/1833576/77a1fbad62d0aa3d59eb000093b1b3b1~v196649604.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796649925.124977,
+"laatst": 1796649925.124977,
 "keer": 0,
 "fout": ""
 }
