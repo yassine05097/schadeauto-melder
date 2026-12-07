@@ -12931,38 +12931,25 @@
 "1833585",
 "1833583",
 "1833324",
-"1833325"
+"1833325",
+"1833589",
+"1833587"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833585,
+"hoogste_id": 1833589,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1833589",
+"1833587",
 "1833585",
 "1833583",
-"1833324",
-"1833325",
-"1830263"
+"1833324"
 ]
 },
 "wachtrij": {
-"1827916": {
-"melding": {
-"titel": "Opnieuw geplaatst: Jeep Avenger (2023)",
-"bericht": "54kWh 115kW 1ST Edition\n€ 15.800 · 82.142 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/jeep-avenger-54kwh-115kw-1st-edition/o/1827916",
-"foto": "https://www.schadeautos.nl/cache/picture/345/1827916/0212ff6b27fa687ad8d7b98fb8e057a5~v195093981.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796640030.7097666,
-"laatst": 1796640030.7097666,
-"keer": 0,
-"fout": ""
-},
 "1833484": {
 "melding": {
 "titel": "Audi Q5 (2023)",
