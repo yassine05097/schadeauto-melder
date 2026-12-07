@@ -13001,38 +13001,25 @@
 "1833710",
 "1833714",
 "1833716",
-"1833715"
+"1833715",
+"1833719",
+"1833718"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833716,
+"hoogste_id": 1833719,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1833719",
+"1833718",
 "1833714",
 "1806690",
-"1833716",
-"1833715",
-"1833711"
+"1833716"
 ]
 },
 "wachtrij": {
-"1831794": {
-"melding": {
-"titel": "Tesla Model 3 (2025)",
-"bericht": "60kWh 208kW RWD\n€ 22.950 · 34.562 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/tesla-model-3-60kwh-208kw-rwd/o/1831794",
-"foto": "https://www.schadeautos.nl/cache/picture/345/1831794/f9dcea5cb319cba6e6b37394e8de2ce8~v196135444.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796652935.5019226,
-"laatst": 1796652935.5019226,
-"keer": 0,
-"fout": ""
-},
 "1833595": {
 "melding": {
 "titel": "BMW X2 (2025)",
