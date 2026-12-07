@@ -12985,7 +12985,12 @@
 "1833675",
 "1833673",
 "1833679",
-"1833678"
+"1833678",
+"1804437",
+"1806129",
+"1778474",
+"1781239",
+"1777983"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -12994,11 +12999,11 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1833679",
-"1821659",
-"1833678",
-"1826445",
-"1833675"
+"1804437",
+"1806129",
+"1778474",
+"1781239",
+"1777983"
 ]
 },
 "wachtrij": {
@@ -13314,6 +13319,21 @@
 ],
 "sinds": 1796659527.94033,
 "laatst": 1796659527.94033,
+"keer": 0,
+"fout": ""
+},
+"1804437": {
+"melding": {
+"titel": "Opnieuw geplaatst: Volkswagen Polo (2023)",
+"bericht": "1.0 TSI Automaat Digi Dash Navi Carplay Life\n€ 8.960 · 75.175 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-polo-1-0-tsi-automaat-digi-dash-navi-carplay-life/o/1804437",
+"foto": "https://www.schadeautos.nl/cache/picture/66/1804437/b2b32ce8d9ba9041bbe807fe0a6dc94a~v188854539.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796660132.7264435,
+"laatst": 1796660132.7264435,
 "keer": 0,
 "fout": ""
 }
