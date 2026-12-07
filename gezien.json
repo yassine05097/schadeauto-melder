@@ -12973,38 +12973,25 @@
 "1833644",
 "1833630",
 "1833639",
-"1833656"
+"1833656",
+"1833659",
+"1833655"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833656,
+"hoogste_id": 1833659,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1812798",
+"1833659",
+"1833655",
 "1833656",
-"1832073",
-"1833637",
-"1833644",
-"1833630"
+"1832073"
 ]
 },
 "wachtrij": {
-"1833540": {
-"melding": {
-"titel": "Volkswagen Golf (2024)",
-"bericht": "37.630 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-golf/o/1833540",
-"foto": "https://www.schadeautos.nl/cache/picture/964/1833540/4b556df5dc2db7bb6879f972195c8bb7~v196646623.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796646930.675808,
-"laatst": 1796646930.675808,
-"keer": 0,
-"fout": ""
-},
 "1832399": {
 "melding": {
 "titel": "Volvo Xc-60 (2024)",
@@ -13289,6 +13276,36 @@
 "laatst": 1796657444.1656249,
 "keer": 0,
 "fout": ""
+},
+"1833659": {
+"melding": {
+"titel": "Hyundai Inster (2026)",
+"bericht": "NAVI CLIMA CAMERA LED AUTOMAAT KEYLESS B.J 05-2026\n€ 13.990 · 4.500 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/hyundai-inster-navi-clima-camera-led-automaat-keyless-b-j-05-2026/o/1833659",
+"foto": "https://www.schadeautos.nl/gfx/build-year.png"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796658035.7086809,
+"laatst": 1796658035.7086809,
+"keer": 0,
+"fout": ""
+},
+"1833655": {
+"melding": {
+"titel": "BMW iX1 (2025)",
+"bericht": "eDrive 67KWH M-Sport Edition Pano Harmann Kardon Leer\n€ 24.950 · 28.935 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-ix1-edrive-67kwh-m-sport-edition-pano-harmann-kardon-leer/o/1833655",
+"foto": "https://www.schadeautos.nl/cache/picture/1038/1833655/e24dec9c4e3b61284e34c5626b44d330~v196657747.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796658035.9290452,
+"laatst": 1796658035.9290452,
+"keer": 0,
+"fout": ""
 }
 },
 "storing": {},
@@ -13299,6 +13316,6 @@
 }
 },
 "zoekpagina_leeg": {
-"personenautos": 1796654431.9720793
+"personenautos": 1796658032.7632737
 }
 }
