@@ -12976,20 +12976,23 @@
 "1833656",
 "1833659",
 "1833655",
-"1833667"
+"1833667",
+"1833670",
+"1833671",
+"1833672"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833667,
+"hoogste_id": 1833672,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1833670",
+"1833671",
+"1833672",
 "1833667",
-"1812798",
-"1833659",
-"1833655",
-"1833656"
+"1812798"
 ]
 },
 "wachtrij": {
@@ -13290,6 +13293,36 @@
 ],
 "sinds": 1796658035.9290452,
 "laatst": 1796658035.9290452,
+"keer": 0,
+"fout": ""
+},
+"1833670": {
+"melding": {
+"titel": "Mini Cooper (2022)",
+"bericht": "CABRIO NAVI CLIMA LEER LED SIDEWALK B.J 04-2022\n€ 12.950 · 74.000 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mini-cooper-cabrio-navi-clima-leer-led-sidewalk-b-j-04-2022/o/1833670",
+"foto": "https://www.schadeautos.nl/gfx/build-year.png"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796658634.5686796,
+"laatst": 1796658634.5686796,
+"keer": 0,
+"fout": ""
+},
+"1833671": {
+"melding": {
+"titel": "Lynk & Co 01 (2022)",
+"bericht": "1.5\n€ 7.850 · 76.198 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/lynk-co-01-1-5/o/1833671",
+"foto": "https://www.schadeautos.nl/cache/picture/257/1833671/531ae52a990f97341d846091029f392a~v196658585.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796658634.7699919,
+"laatst": 1796658634.7699919,
 "keer": 0,
 "fout": ""
 }
