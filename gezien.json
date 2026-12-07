@@ -12933,38 +12933,26 @@
 "1833324",
 "1833325",
 "1833589",
-"1833587"
+"1833587",
+"1833592",
+"1833586",
+"1833588"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833589,
+"hoogste_id": 1833592,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1833592",
+"1833586",
+"1833588",
 "1833589",
-"1833587",
-"1833585",
-"1833583",
-"1833324"
+"1833587"
 ]
 },
 "wachtrij": {
-"1833484": {
-"melding": {
-"titel": "Audi Q5 (2023)",
-"bericht": "Sportback 55 TFSIe Quattro S line COMPETITION\n€ 23.900 · 121.436 km · hybride",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-q5-sportback-55-tfsie-quattro-s-line-competition/o/1833484",
-"foto": "https://www.schadeautos.nl/gfx/build-year.png"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796640331.713419,
-"laatst": 1796640331.713419,
-"keer": 0,
-"fout": ""
-},
 "1833493": {
 "melding": {
 "titel": "Hyundai I-10 (2023)",
@@ -13157,6 +13145,21 @@
 ],
 "sinds": 1796650250.0731523,
 "laatst": 1796650250.0731523,
+"keer": 0,
+"fout": ""
+},
+"1833588": {
+"melding": {
+"titel": "Toyota Yaris (2025)",
+"bericht": "1.5 Hybrid 115 Comfort\n€ 10.900 · 29.967 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/toyota-yaris-1-5-hybrid-115-comfort/o/1833588",
+"foto": "https://www.schadeautos.nl/cache/picture/270/1833588/9381ba0e61d8207c6df81d969cc7e970~v196651014.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796651442.4828782,
+"laatst": 1796651442.4828782,
 "keer": 0,
 "fout": ""
 }
