@@ -12968,38 +12968,27 @@
 "1833633",
 "1833638",
 "1833623",
-"1833624"
+"1833624",
+"1833637",
+"1833644",
+"1833630",
+"1833639"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833638,
+"hoogste_id": 1833644,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1833624",
-"1829116",
-"1833638",
-"1833623",
-"1811641"
+"1833637",
+"1833644",
+"1833630",
+"1822590",
+"1833639"
 ]
 },
 "wachtrij": {
-"1833528": {
-"melding": {
-"titel": "Tesla Model 3 (2023)",
-"bericht": "Long Range AWD 75 kWh\n€ 17.750 · 167.564 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/tesla-model-3-long-range-awd-75-kwh/o/1833528",
-"foto": "https://www.schadeautos.nl/cache/picture/257/1833528/f6861f368d5e3c916593d905f2d04496~v196646062.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796646327.6548946,
-"laatst": 1796657127.8403604,
-"keer": 1,
-"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
-},
 "1833540": {
 "melding": {
 "titel": "Volkswagen Golf (2024)",
@@ -13282,6 +13271,21 @@
 ],
 "sinds": 1796656833.1495116,
 "laatst": 1796656833.1495116,
+"keer": 0,
+"fout": ""
+},
+"1833639": {
+"melding": {
+"titel": "Tesla Model Y (2024)",
+"bericht": "79 KWH 514 PK LONG RANGE DUAL\n€ 17.950 · 128.500 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/tesla-model-y-79-kwh-514-pk-long-range-dual/o/1833639",
+"foto": "https://www.schadeautos.nl/cache/picture/104/1833639/720dc6bf472a5f720097081e367e4332~v196657067.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796657444.1656249,
+"laatst": 1796657444.1656249,
 "keer": 0,
 "fout": ""
 }
