@@ -12854,20 +12854,23 @@
 "1833447",
 "1833450",
 "1833452",
-"1833419"
+"1833419",
+"1833455",
+"1833456",
+"1833457"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833452,
+"hoogste_id": 1833457,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1815331",
-"1815327",
-"1826797",
-"1815363",
-"1815356"
+"1716558",
+"1791602",
+"1833455",
+"1833456",
+"1833457"
 ]
 },
 "wachtrij": {
@@ -13198,6 +13201,21 @@
 ],
 "sinds": 1796637041.9239788,
 "laatst": 1796637041.9239788,
+"keer": 0,
+"fout": ""
+},
+"1833456": {
+"melding": {
+"titel": "Audi A6 Limousine (2022)",
+"bericht": "40 TFSI S edition 204PK AUTOMAAT\n€ 24.500 · 124.998 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-a6-limousine-40-tfsi-s-edition-204pk-automaat/o/1833456",
+"foto": "https://www.schadeautos.nl/cache/picture/2/1833456/c8aa07148484d31ff14823937da48940~v196637445.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796637654.7880871,
+"laatst": 1796637654.7880871,
 "keer": 0,
 "fout": ""
 }
