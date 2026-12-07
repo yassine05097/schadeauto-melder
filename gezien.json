@@ -12825,20 +12825,21 @@
 "1833386",
 "1798564",
 "1749521",
-"1833387"
+"1833387",
+"1833388"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833387,
+"hoogste_id": 1833388,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1828528",
+"1833388",
+"1832352",
 "1831395",
-"1832396",
-"1749521",
-"1833387",
-"1833386"
+"1832396"
 ]
 },
 "wachtrij": {
@@ -12974,6 +12975,21 @@
 ],
 "sinds": 1796629533.453065,
 "laatst": 1796629533.453065,
+"keer": 0,
+"fout": ""
+},
+"1833388": {
+"melding": {
+"titel": "Jeep Compass (2026)",
+"bericht": "1.6 e-Hybrid Plug-In First Edition ( 13 KM gelopen ) nw prijs 51000,00\n€ 25.750 · 13 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/jeep-compass-1-6-e-hybrid-plug-in-first-edition-13-km-gelopen-nw-prijs-51000-00/o/1833388",
+"foto": "https://www.schadeautos.nl/gfx/build-year.png"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796630127.367752,
+"laatst": 1796630127.367752,
 "keer": 0,
 "fout": ""
 }
