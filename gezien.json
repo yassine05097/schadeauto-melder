@@ -12905,7 +12905,9 @@
 "1833528",
 "1833538",
 "1833539",
-"1833540"
+"1833540",
+"1812917",
+"1832399"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -12914,11 +12916,11 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1833539",
-"1833540",
-"1824422",
-"1813578",
-"1833538"
+"1831843",
+"1812917",
+"1815230",
+"1818313",
+"1832399"
 ]
 },
 "wachtrij": {
@@ -13174,6 +13176,21 @@
 ],
 "sinds": 1796646930.675808,
 "laatst": 1796646930.675808,
+"keer": 0,
+"fout": ""
+},
+"1832399": {
+"melding": {
+"titel": "Volvo Xc-60 (2024)",
+"bericht": "2.0T6 186kW Plug-in Hybrid Automaat AWD Ultimate Bright Luchtvering\n€ 22.800 · 42.791 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volvo-xc-60-2-0t6-186kw-plug-in-hybrid-automaat-awd-ultimate-bright-luchtvering/o/1832399",
+"foto": "https://www.schadeautos.nl/cache/picture/345/1832399/5a550011ce101a519bb6827762cad43d~v196283376.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796647233.3087635,
+"laatst": 1796647233.3087635,
 "keer": 0,
 "fout": ""
 }
