@@ -12965,20 +12965,22 @@
 "1833636",
 "1833635",
 "1833634",
-"1833633"
+"1833633",
+"1833638",
+"1833623"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833636,
+"hoogste_id": 1833638,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1829116",
+"1833638",
+"1833623",
 "1811641",
-"1833636",
-"1833635",
-"1833634",
-"1833633"
+"1833636"
 ]
 },
 "wachtrij": {
@@ -13264,6 +13266,21 @@
 ],
 "sinds": 1796656530.2203636,
 "laatst": 1796656530.2203636,
+"keer": 0,
+"fout": ""
+},
+"1833638": {
+"melding": {
+"titel": "BYD SEAL (2024)",
+"bericht": "exportprijs € 18.900 · 40.458 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/byd-seal/o/1833638",
+"foto": "https://www.schadeautos.nl/cache/picture/819/1833638/c8e6c2b7c38ea82bf3de71592c21d41b~v196656647.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796656833.1495116,
+"laatst": 1796656833.1495116,
 "keer": 0,
 "fout": ""
 }
