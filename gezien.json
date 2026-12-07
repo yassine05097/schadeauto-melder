@@ -12979,38 +12979,25 @@
 "1833667",
 "1833670",
 "1833671",
-"1833672"
+"1833672",
+"1833674",
+"1833658"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833672,
+"hoogste_id": 1833674,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1833674",
+"1833658",
 "1833670",
 "1833671",
-"1833672",
-"1833667",
-"1812798"
+"1833672"
 ]
 },
 "wachtrij": {
-"1833559": {
-"melding": {
-"titel": "Volkswagen ID.7 (2025)",
-"bericht": "VW ID.7 Tourer Pro 210 kW HUD AHK Ambiance VOL\n€ 22.950 · 30.304 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-id-7-vw-id-7-tourer-pro-210-kw-hud-ahk-ambiance-vol/o/1833559",
-"foto": "https://www.schadeautos.nl/cache/picture/1024/1833559/fa9c63649aa61eaea5467d56effbcacc~v196647961.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796648125.5828736,
-"laatst": 1796648125.5828736,
-"keer": 0,
-"fout": ""
-},
 "1833558": {
 "melding": {
 "titel": "Peugeot 308 (2024)",
@@ -13323,6 +13310,21 @@
 ],
 "sinds": 1796658634.7699919,
 "laatst": 1796658634.7699919,
+"keer": 0,
+"fout": ""
+},
+"1833658": {
+"melding": {
+"titel": "Volkswagen T-Roc (2022)",
+"bericht": "FACELIFT! 1.5 TSI 150PK DSG7 R-Line PANO VOL!\n€ 16.950 · 34.490 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-t-roc-facelift-1-5-tsi-150pk-dsg7-r-line-pano-vol/o/1833658",
+"foto": "https://www.schadeautos.nl/cache/picture/871/1833658/506e77449bcf83af54a7b61c642583fe~v196658256.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796659252.2602208,
+"laatst": 1796659252.2602208,
 "keer": 0,
 "fout": ""
 }
