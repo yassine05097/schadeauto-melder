@@ -12961,20 +12961,24 @@
 "1833621",
 "1833618",
 "1833597",
-"1833565"
+"1833565",
+"1833636",
+"1833635",
+"1833634",
+"1833633"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833622,
+"hoogste_id": 1833636,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1831434",
-"1831437",
-"1833618",
-"1833597",
-"1833565"
+"1811641",
+"1833636",
+"1833635",
+"1833634",
+"1833633"
 ]
 },
 "wachtrij": {
@@ -13230,6 +13234,36 @@
 ],
 "sinds": 1796656232.1035497,
 "laatst": 1796656232.1035497,
+"keer": 0,
+"fout": ""
+},
+"1833636": {
+"melding": {
+"titel": "Seat Arona (2023)",
+"bericht": "exportprijs € 7.500 · 54.848 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/seat-arona/o/1833636",
+"foto": "https://www.schadeautos.nl/cache/picture/819/1833636/8a913ce8e37242a2e3ccc004ffbe048d~v196656314.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796656530.1795356,
+"laatst": 1796656530.1795356,
+"keer": 0,
+"fout": ""
+},
+"1833634": {
+"melding": {
+"titel": "Dacia Duster (2025)",
+"bericht": "exportprijs € 11.600 · 14.962 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/dacia-duster/o/1833634",
+"foto": "https://www.schadeautos.nl/cache/picture/819/1833634/e08c27410ccc4aa65170bd1c010d26f4~v196656304.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796656530.2203636,
+"laatst": 1796656530.2203636,
 "keer": 0,
 "fout": ""
 }
