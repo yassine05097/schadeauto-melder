@@ -12843,7 +12843,11 @@
 "1833421",
 "1833420",
 "1833425",
-"1833424"
+"1833424",
+"1833431",
+"1833427",
+"1833428",
+"1833416"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -12852,29 +12856,14 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1833416",
+"1814883",
 "1833431",
 "1833427",
-"1833428",
-"1833425",
-"1833424"
+"1833428"
 ]
 },
 "wachtrij": {
-"1833351": {
-"melding": {
-"titel": "Volkswagen e-Up! (2024)",
-"bericht": "Style Airco Stoelverw.\n€ 8.650 · 40.833 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-e-up-style-airco-stoelverw/o/1833351",
-"foto": "https://www.schadeautos.nl/cache/picture/861/1833351/841ff167f9aeff72b57ea18f09950723~v196624286.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796624429.4894762,
-"laatst": 1796624429.4894762,
-"keer": 0,
-"fout": ""
-},
 "1833363": {
 "melding": {
 "titel": "Volkswagen ID.4 (2023)",
@@ -13138,8 +13127,7 @@
 "foto": "https://www.schadeautos.nl/cache/picture/7/1833431/b0603cd70578d23495851ac07ef33987~v196634863.jpg"
 },
 "kanalen": [
-"WhatsApp",
-"ntfy"
+"WhatsApp"
 ],
 "sinds": 1796634941.5354767,
 "laatst": 1796634941.5354767,
@@ -13154,8 +13142,7 @@
 "foto": "https://www.schadeautos.nl/cache/picture/899/1833427/bfd93be33a97fe1d000fe04866ab17c5~v196634715.jpg"
 },
 "kanalen": [
-"WhatsApp",
-"ntfy"
+"WhatsApp"
 ],
 "sinds": 1796634941.538125,
 "laatst": 1796634941.538125,
@@ -13170,11 +13157,25 @@
 "foto": "https://www.schadeautos.nl/cache/picture/819/1833428/ad9eff95fc639d61f15c780cc0727fb4~v196634660.jpg"
 },
 "kanalen": [
-"WhatsApp",
-"ntfy"
+"WhatsApp"
 ],
 "sinds": 1796634941.5404308,
 "laatst": 1796634941.5404308,
+"keer": 0,
+"fout": ""
+},
+"1833416": {
+"melding": {
+"titel": "MG 5 (2026)",
+"bericht": "S5 64 KWH Long Range\n€ 19.850 · 3.915 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mg-5-s5-64-kwh-long-range/o/1833416",
+"foto": "https://www.schadeautos.nl/cache/picture/451/1833416/bbdffd7e0274dac404621a1c3db4b0b1~v196634751.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796635231.8692331,
+"laatst": 1796635231.8692331,
 "keer": 0,
 "fout": ""
 }
