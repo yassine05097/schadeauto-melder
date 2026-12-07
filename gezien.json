@@ -12804,20 +12804,23 @@
 "1833350",
 "1775941",
 "1833359",
-"1833360"
+"1833360",
+"1833363",
+"1833362",
+"1655262"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833360,
+"hoogste_id": 1833363,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1833360",
-"1833359",
-"1816942",
-"1775941",
-"1815940"
+"1833363",
+"1828425",
+"1833362",
+"1655262",
+"1833360"
 ]
 },
 "wachtrij": {
@@ -12848,6 +12851,21 @@
 ],
 "sinds": 1796624429.4894762,
 "laatst": 1796624429.4894762,
+"keer": 0,
+"fout": ""
+},
+"1833363": {
+"melding": {
+"titel": "Volkswagen ID.4 (2023)",
+"bericht": "Pro 150 KW 77 kWh\n€ 12.250 · 156.823 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-id-4-pro-150-kw-77-kwh/o/1833363",
+"foto": "https://www.schadeautos.nl/gfx/build-year.png"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796627430.8358958,
+"laatst": 1796627430.8358958,
 "keer": 0,
 "fout": ""
 }
