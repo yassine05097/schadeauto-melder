@@ -12835,20 +12835,21 @@
 "1802923",
 "1833410",
 "1833405",
-"1833409"
+"1833409",
+"1833414"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833410,
+"hoogste_id": 1833414,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1796926",
-"1827977",
-"1814077",
-"1832083",
-"1766750"
+"1810381",
+"1824572",
+"1830240",
+"1828374",
+"1833414"
 ]
 },
 "wachtrij": {
@@ -13044,6 +13045,21 @@
 ],
 "sinds": 1796632525.1093879,
 "laatst": 1796632525.1093879,
+"keer": 0,
+"fout": ""
+},
+"1833414": {
+"melding": {
+"titel": "Mercedes GLE (2023)",
+"bericht": "400e Automaat 280-KW 4-MATIC AMG Panoramadak\nexportprijs € 29.700 · 118.000 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-gle-400e-automaat-280-kw-4-matic-amg-panoramadak/o/1833414",
+"foto": "https://www.schadeautos.nl/cache/picture/28/1833414/822c4499423747cb85b287a960edd277~v196633090.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796633437.466024,
+"laatst": 1796633437.466024,
 "keer": 0,
 "fout": ""
 }
