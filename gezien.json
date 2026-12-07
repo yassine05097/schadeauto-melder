@@ -12823,20 +12823,22 @@
 "1833384",
 "1833383",
 "1833386",
-"1798564"
+"1798564",
+"1749521",
+"1833387"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833386,
+"hoogste_id": 1833387,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1832396",
+"1749521",
+"1833387",
 "1833386",
-"1735073",
-"1832315",
-"1833385",
-"1798564"
+"1735073"
 ]
 },
 "wachtrij": {
@@ -12942,6 +12944,36 @@
 ],
 "sinds": 1796629229.8928773,
 "laatst": 1796629229.8928773,
+"keer": 0,
+"fout": ""
+},
+"1749521": {
+"melding": {
+"titel": "Opnieuw geplaatst: Mercedes E-klasse (2024)",
+"bericht": "300d Avantgard Advancd NW MODL\n€ 29.900 · 41.767 km · hybride diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-e-klasse-300d-avantgard-advancd-nw-modl/o/1749521",
+"foto": "https://www.schadeautos.nl/cache/picture/998/1749521/bcb3a8f630161bbd91ea58755a70c5d6~v196629512.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796629533.3629172,
+"laatst": 1796629533.3629172,
+"keer": 0,
+"fout": ""
+},
+"1833387": {
+"melding": {
+"titel": "Volkswagen T-Roc (2026)",
+"bericht": "1.5 eTSI Life First Edition Automaat ( Nieuwste Model ) nw prijs 42000,00\n€ 25.250 · 15.590 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-t-roc-1-5-etsi-life-first-edition-automaat-nieuwste-model-nw-prijs-42000-00/o/1833387",
+"foto": "https://www.schadeautos.nl/gfx/build-year.png"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796629533.453065,
+"laatst": 1796629533.453065,
 "keer": 0,
 "fout": ""
 }
