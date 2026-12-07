@@ -12899,38 +12899,24 @@
 "1833526",
 "1833525",
 "1833524",
-"1833523"
+"1833523",
+"1833529"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833526,
+"hoogste_id": 1833529,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1833529",
+"1805183",
 "1833526",
 "1833525",
-"1833524",
-"1833523",
-"1833490"
+"1833524"
 ]
 },
 "wachtrij": {
-"1833425": {
-"melding": {
-"titel": "Mercedes EQT (2026)",
-"bericht": "Tourer 5Persoons 45Kwh\n€ 12.950 · 13.231 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-eqt-tourer-5persoons-45kwh/o/1833425",
-"foto": "https://www.schadeautos.nl/cache/picture/899/1833425/82fc25a29dbea6fc4142f0b4e96921f9~v196634373.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796634633.587334,
-"laatst": 1796634633.587334,
-"keer": 0,
-"fout": ""
-},
 "1833431": {
 "melding": {
 "titel": "BMW (2026)",
@@ -12942,9 +12928,9 @@
 "WhatsApp"
 ],
 "sinds": 1796634941.5354767,
-"laatst": 1796634941.5354767,
-"keer": 1,
-"fout": "HTTP Error 429: Too Many Requests"
+"laatst": 1796645735.5091746,
+"keer": 2,
+"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
 },
 "1833427": {
 "melding": {
@@ -13221,7 +13207,7 @@
 "kanaal_storing": {
 "WhatsApp": {
 "sinds": 1791487272.8609586,
-"geprobeerd": 1796642127.637619
+"geprobeerd": 1796645732.114329
 }
 },
 "zoekpagina_leeg": {
