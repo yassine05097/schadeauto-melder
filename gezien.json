@@ -12908,38 +12908,26 @@
 "1833540",
 "1812917",
 "1832399",
-"1812915"
+"1812915",
+"1833559",
+"1833555",
+"1833557"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833540,
+"hoogste_id": 1833559,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1808726",
-"1812915",
-"1753466",
-"1831843",
-"1812917"
+"1821516",
+"1833559",
+"1833555",
+"1833557",
+"1808726"
 ]
 },
 "wachtrij": {
-"1833452": {
-"melding": {
-"titel": "Seat Arona (2024)",
-"bericht": "TSI NAVI CLIMA CAMERA CRUISE VIRT DASH B.J 2024\n€ 10.500 · 48.000 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/seat-arona-tsi-navi-clima-camera-cruise-virt-dash-b-j-2024/o/1833452",
-"foto": "https://www.schadeautos.nl/gfx/build-year.png"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796637041.9239788,
-"laatst": 1796637041.9239788,
-"keer": 0,
-"fout": ""
-},
 "1833456": {
 "melding": {
 "titel": "Audi A6 Limousine (2022)",
@@ -13192,6 +13180,21 @@
 ],
 "sinds": 1796647233.3087635,
 "laatst": 1796647233.3087635,
+"keer": 0,
+"fout": ""
+},
+"1833559": {
+"melding": {
+"titel": "Volkswagen ID.7 (2025)",
+"bericht": "VW ID.7 Tourer Pro 210 kW HUD AHK Ambiance VOL\n€ 22.950 · 30.304 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-id-7-vw-id-7-tourer-pro-210-kw-hud-ahk-ambiance-vol/o/1833559",
+"foto": "https://www.schadeautos.nl/cache/picture/1024/1833559/fa9c63649aa61eaea5467d56effbcacc~v196647961.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796648125.5828736,
+"laatst": 1796648125.5828736,
 "keer": 0,
 "fout": ""
 }
