@@ -12911,38 +12911,26 @@
 "1812915",
 "1833559",
 "1833555",
-"1833557"
+"1833557",
+"1833561",
+"1833558",
+"1833547"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833559,
+"hoogste_id": 1833561,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1821516",
-"1833559",
-"1833555",
-"1833557",
-"1808726"
+"1821585",
+"1832814",
+"1833561",
+"1833558",
+"1833547"
 ]
 },
 "wachtrij": {
-"1833456": {
-"melding": {
-"titel": "Audi A6 Limousine (2022)",
-"bericht": "40 TFSI S edition 204PK AUTOMAAT\n€ 24.500 · 124.998 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-a6-limousine-40-tfsi-s-edition-204pk-automaat/o/1833456",
-"foto": "https://www.schadeautos.nl/cache/picture/2/1833456/c8aa07148484d31ff14823937da48940~v196637445.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796637654.7880871,
-"laatst": 1796637654.7880871,
-"keer": 0,
-"fout": ""
-},
 "1833459": {
 "melding": {
 "titel": "Hyundai Inster (2026)",
@@ -13195,6 +13183,21 @@
 ],
 "sinds": 1796648125.5828736,
 "laatst": 1796648125.5828736,
+"keer": 0,
+"fout": ""
+},
+"1833558": {
+"melding": {
+"titel": "Peugeot 308 (2024)",
+"bericht": "SW ALLURE LED AUTOMAAT\n€ 12.300 · 24.801 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/peugeot-308-sw-allure-led-automaat/o/1833558",
+"foto": "https://www.schadeautos.nl/cache/picture/734/1833558/c650a6c76b174763a65b98fc3c96c27c~v196648086.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796648456.135799,
+"laatst": 1796648456.135799,
 "keer": 0,
 "fout": ""
 }
