@@ -12924,68 +12924,25 @@
 "1833575",
 "1833570",
 "1833578",
-"1833576"
+"1833576",
+"1833581",
+"1833577"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833578,
+"hoogste_id": 1833581,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1833581",
+"1833577",
 "1833578",
 "1831968",
-"1833576",
-"1833575",
-"1818584"
+"1833576"
 ]
 },
 "wachtrij": {
-"1833469": {
-"melding": {
-"titel": "Dacia Sandero (2024)",
-"bericht": "1.0 TCe 100 ECO-G Expression\n€ 7.350 · 23.692 km · lpg",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/dacia-sandero-1-0-tce-100-eco-g-expression/o/1833469",
-"foto": "https://www.schadeautos.nl/cache/picture/2/1833469/6e1906ff79cf9cea75fd673e134f96c2~v196639227.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796639443.3439605,
-"laatst": 1796639443.3439605,
-"keer": 0,
-"fout": ""
-},
-"1823004": {
-"melding": {
-"titel": "Opnieuw geplaatst: Dacia Spring (2024)",
-"bericht": "27kWh 33kW Essential\n€ 8.350 · 28.588 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/dacia-spring-27kwh-33kw-essential/o/1823004",
-"foto": "https://www.schadeautos.nl/cache/picture/345/1823004/c17ec5cb4b77bd09ee9fe3b7ed4e57f8~v193881860.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796639443.5657804,
-"laatst": 1796639443.5657804,
-"keer": 0,
-"fout": ""
-},
-"1833474": {
-"melding": {
-"titel": "Jeep Wrangler (2025)",
-"bericht": "Unlimited Plug-In Hybrid Rubicon\n€ 24.200 · 15.000 km · hybride",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/jeep-wrangler-unlimited-plug-in-hybrid-rubicon/o/1833474",
-"foto": "https://www.schadeautos.nl/gfx/build-year.png"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796639443.7926574,
-"laatst": 1796639443.7926574,
-"keer": 0,
-"fout": ""
-},
 "1827916": {
 "melding": {
 "titel": "Opnieuw geplaatst: Jeep Avenger (2023)",
@@ -13193,6 +13150,21 @@
 ],
 "sinds": 1796649925.124977,
 "laatst": 1796649925.124977,
+"keer": 0,
+"fout": ""
+},
+"1833577": {
+"melding": {
+"titel": "Leapmotor (2026)",
+"bericht": "T03 70kw Elektro, Climate & Cruise, Navi, Camera\n€ 3.470 · 80 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/leapmotor-t03-70kw-elektro-climate-cruise-navi-camera/o/1833577",
+"foto": "https://www.schadeautos.nl/cache/picture/344/1833577/9e0e647ded9c1230b5f95c8950d74937~v196649883.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796650250.0731523,
+"laatst": 1796650250.0731523,
 "keer": 0,
 "fout": ""
 }
