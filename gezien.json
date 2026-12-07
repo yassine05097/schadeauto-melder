@@ -12820,7 +12820,8 @@
 "1833376",
 "1833385",
 "1829347",
-"1833384"
+"1833384",
+"1833383"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -12830,10 +12831,10 @@
 "vorige_top": {
 "personenautos": [
 "1833385",
-"1829347",
-"1830442",
-"1828773",
-"1833384"
+"1833384",
+"1833383",
+"1833382",
+"1833381"
 ]
 },
 "wachtrij": {
@@ -12909,6 +12910,21 @@
 ],
 "sinds": 1796628639.7951663,
 "laatst": 1796628639.7951663,
+"keer": 0,
+"fout": ""
+},
+"1833383": {
+"melding": {
+"titel": "BMW 4-serie (2026)",
+"bericht": "Gran Coupé 420i M-Sport Schuifdak ACC H/K HUD 360° SHZ LRHZ\n€ 27.950 · 10.220 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-4-serie-gran-coupe-420i-m-sport-schuifdak-acc-h-k-hud-360-shz-lrhz/o/1833383",
+"foto": "https://www.schadeautos.nl/cache/picture/366/1833383/45e5aa6558465a209f03b467f43524c6~v196628322.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796628931.5752933,
+"laatst": 1796628931.5752933,
 "keer": 0,
 "fout": ""
 }
