@@ -12945,7 +12945,9 @@
 "1833603",
 "1833595",
 "1833606",
-"1833604"
+"1833604",
+"1833601",
+"1781830"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -12954,11 +12956,11 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1833601",
+"1781830",
 "1833606",
 "1833604",
-"1833603",
-"1833595",
-"1833599"
+"1833603"
 ]
 },
 "wachtrij": {
@@ -13199,6 +13201,21 @@
 ],
 "sinds": 1796653527.6802154,
 "laatst": 1796653527.6802154,
+"keer": 0,
+"fout": ""
+},
+"1781830": {
+"melding": {
+"titel": "Opnieuw geplaatst: Opel Frontera (2025)",
+"bericht": "Opel FRONTERA 1.2 Turbo Hybrid GS\n€ 11.000 · 1.683 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-frontera-opel-frontera-1-2-turbo-hybrid-gs/o/1781830",
+"foto": "https://www.schadeautos.nl/cache/picture/10/1781830/4683dc145091106a377c3c022cb6f450~v181613401.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796654126.5861423,
+"laatst": 1796654126.5861423,
 "keer": 0,
 "fout": ""
 }
