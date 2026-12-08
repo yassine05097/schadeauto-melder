@@ -13294,98 +13294,25 @@
 "1834170",
 "1834169",
 "1834172",
-"1833781"
+"1833781",
+"1834174",
+"1834173"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834172,
+"hoogste_id": 1834174,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1833781",
-"1834172",
-"1833931",
-"1834171",
-"1834170"
+"1830759",
+"1822878",
+"1834174",
+"1834173",
+"1833781"
 ]
 },
 "wachtrij": {
-"1834087": {
-"melding": {
-"titel": "Volkswagen Polo (2025)",
-"bericht": "1.0 TSI Life Edition\n€ 14.250 · 8.214 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-polo-1-0-tsi-life-edition/o/1834087",
-"foto": "https://www.schadeautos.nl/cache/picture/230/1834087/558cc10b690be854d463d26101709c3a~v196741431.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796742329.221177,
-"laatst": 1796742329.221177,
-"keer": 0,
-"fout": ""
-},
-"1832110": {
-"melding": {
-"titel": "Hyundai ioniq 5 (2023)",
-"bericht": "77.4kWh 168kW Automaat Connect+\n€ 18.950 · 74.363 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/hyundai-ioniq-5-77-4kwh-168kw-automaat-connect/o/1832110",
-"foto": "https://www.schadeautos.nl/cache/picture/345/1832110/e1e203c264296bfeb02ba0c30f35366f~v196207694.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796742329.4507692,
-"laatst": 1796742329.4507692,
-"keer": 0,
-"fout": ""
-},
-"1834096": {
-"melding": {
-"titel": "Mercedes B-klasse (2023)",
-"bericht": "€ 8.100 · 200.000 km · diesel",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-b-klasse/o/1834096",
-"foto": "https://www.schadeautos.nl/cache/picture/173/1834096/6be56b26dcbdfcce1a81c8f2c0c9d90b~v196742049.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796742329.6726816,
-"laatst": 1796742329.6726816,
-"keer": 0,
-"fout": ""
-},
-"1834099": {
-"melding": {
-"titel": "Tesla Model 3 (2024)",
-"bericht": "Premium Long Range AWD 78 kWh 498PK\nexportprijs € 18.950 · 72.000 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/tesla-model-3-premium-long-range-awd-78-kwh-498pk/o/1834099",
-"foto": "https://www.schadeautos.nl/cache/picture/898/1834099/59c2af47972688f2391e5d5fc650886d~v196742345.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796742630.2316384,
-"laatst": 1796742630.2316384,
-"keer": 0,
-"fout": ""
-},
-"1834098": {
-"melding": {
-"titel": "Peugeot e-208 (2022)",
-"bericht": "ALLURE PACK\n€ 12.900 · 84.901 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/peugeot-e-208-allure-pack/o/1834098",
-"foto": "https://www.schadeautos.nl/cache/picture/734/1834098/375703bb288bca77f2b9a7c48de6b28f~v196742182.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796742630.2624905,
-"laatst": 1796742630.2624905,
-"keer": 0,
-"fout": ""
-},
 "1834113": {
 "melding": {
 "titel": "Volkswagen T-Cross (2023)",
@@ -13685,6 +13612,36 @@
 "laatst": 1796751324.505316,
 "keer": 0,
 "fout": ""
+},
+"1834174": {
+"melding": {
+"titel": "Citroën C3 (2023)",
+"bericht": "exportprijs € 4.650 · 32.170 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/citroen-c3/o/1834174",
+"foto": "https://www.schadeautos.nl/cache/picture/819/1834174/7e3d79cac7c0f16b227c4da46622ff5f~v196753183.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796753441.118967,
+"laatst": 1796753441.118967,
+"keer": 0,
+"fout": ""
+},
+"1834173": {
+"melding": {
+"titel": "Volkswagen Golf (2023)",
+"bericht": "exportprijs € 5.500 · 60.280 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-golf/o/1834173",
+"foto": "https://www.schadeautos.nl/cache/picture/819/1834173/4519c6ad266272b66a7ea2de03ef0e5c~v196753180.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796753441.148804,
+"laatst": 1796753441.148804,
+"keer": 0,
+"fout": ""
 }
 },
 "storing": {},
@@ -13695,6 +13652,6 @@
 }
 },
 "zoekpagina_leeg": {
-"personenautos": 1796749830.517124
+"personenautos": 1796753438.5966713
 }
 }
