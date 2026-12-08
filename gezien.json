@@ -13109,20 +13109,25 @@
 "1833881",
 "1833877",
 "1823315",
-"1833883"
+"1833883",
+"1833891",
+"1833890",
+"1833889",
+"1833888",
+"1833887"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833883,
+"hoogste_id": 1833891,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1823315",
-"1833883",
-"1833876",
-"1833881",
-"1833877"
+"1833891",
+"1833890",
+"1833889",
+"1833888",
+"1833887"
 ]
 },
 "wachtrij": {
@@ -13333,6 +13338,51 @@
 ],
 "sinds": 1796726432.7756197,
 "laatst": 1796726432.7756197,
+"keer": 0,
+"fout": ""
+},
+"1833891": {
+"melding": {
+"titel": "Kia Picanto (2025)",
+"bericht": "1.0 DPI DynamicLine\n€ 11.250 · 48.740 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-picanto-1-0-dpi-dynamicline/o/1833891",
+"foto": "https://www.schadeautos.nl/cache/picture/2/1833891/0bbbdf21d4d26ae9d4b36e9271ff0b78~v196726861.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796727031.7495265,
+"laatst": 1796727031.7495265,
+"keer": 0,
+"fout": ""
+},
+"1833890": {
+"melding": {
+"titel": "BMW 5-serie (2024)",
+"bericht": "Touring 530e\n€ 23.850 · 84.623 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-5-serie-touring-530e/o/1833890",
+"foto": "https://www.schadeautos.nl/cache/picture/69/1833890/4eeb61c3ca1dbe5afd623f0154d8ccf9~v196726815.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796727031.7950943,
+"laatst": 1796727031.7950943,
+"keer": 0,
+"fout": ""
+},
+"1833887": {
+"melding": {
+"titel": "Seat Leon (2022)",
+"bericht": "1.5 eTSI FR Launch Edition\n€ 8.850 · 78.689 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/seat-leon-1-5-etsi-fr-launch-edition/o/1833887",
+"foto": "https://www.schadeautos.nl/cache/picture/69/1833887/a8dd361de9da5648c3a577eab97e1c6a~v196726687.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796727031.8418202,
+"laatst": 1796727031.8418202,
 "keer": 0,
 "fout": ""
 }
