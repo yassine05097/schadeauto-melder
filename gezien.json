@@ -13259,53 +13259,27 @@
 "1834116",
 "1834114",
 "1834118",
-"1827401"
+"1827401",
+"1834124",
+"1834126",
+"1834120",
+"1834125"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834119,
+"hoogste_id": 1834126,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1834118",
-"1818207",
-"1827401",
-"1816559",
-"1823443"
+"1834124",
+"1834126",
+"1834120",
+"1834125",
+"1818207"
 ]
 },
 "wachtrij": {
-"1833968": {
-"melding": {
-"titel": "Ford Puma (2025)",
-"bericht": "1.0 EB Hyb. Titanium\n€ 7.950 · 100.972 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/ford-puma-1-0-eb-hyb-titanium/o/1833968",
-"foto": "https://www.schadeautos.nl/cache/picture/230/1833968/8962b69d4d43e69a80f997b644d6a403~v196732952.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796733044.7624516,
-"laatst": 1796743233.7106035,
-"keer": 1,
-"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
-},
-"1833965": {
-"melding": {
-"titel": "Dacia Spring (2022)",
-"bericht": "Comfort 27 kWh\n€ 6.650 · 35.928 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/dacia-spring-comfort-27-kwh/o/1833965",
-"foto": "https://www.schadeautos.nl/cache/picture/49/1833965/c9c57e1674ce764b3b85dc89287b72ca~v196732800.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796733044.796502,
-"laatst": 1796733044.796502,
-"keer": 0,
-"fout": ""
-},
 "1833980": {
 "melding": {
 "titel": "Opel Corsa (2022)",
@@ -13723,6 +13697,36 @@
 ],
 "sinds": 1796743525.876892,
 "laatst": 1796743525.876892,
+"keer": 0,
+"fout": ""
+},
+"1834126": {
+"melding": {
+"titel": "Suzuki Vitara (2023)",
+"bericht": "60.375 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/suzuki-vitara/o/1834126",
+"foto": "https://www.schadeautos.nl/cache/picture/964/1834126/e236886f6be85cddd2120847e79e494a~v196743958.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796744124.8229432,
+"laatst": 1796744124.8229432,
+"keer": 0,
+"fout": ""
+},
+"1834125": {
+"melding": {
+"titel": "Citroën Jumpy (2023)",
+"bericht": "1.5 HDI\n73.000 km · diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/citroen-jumpy-1-5-hdi/o/1834125",
+"foto": "https://www.schadeautos.nl/cache/picture/909/1834125/27d3874b0c75c5417cc37e808c8989f7~v196743884.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796744124.8553116,
+"laatst": 1796744124.8553116,
 "keer": 0,
 "fout": ""
 }
