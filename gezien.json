@@ -13283,20 +13283,25 @@
 "1833786",
 "1834157",
 "1834160",
-"1834158"
+"1834158",
+"1834167",
+"1834166",
+"1834165",
+"1834164",
+"1834163"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834160,
+"hoogste_id": 1834167,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1834160",
-"1834158",
-"1795114",
-"1824418",
-"1824916"
+"1834167",
+"1834166",
+"1834165",
+"1834164",
+"1834163"
 ]
 },
 "wachtrij": {
@@ -13672,6 +13677,36 @@
 ],
 "sinds": 1796750130.4438646,
 "laatst": 1796750130.4438646,
+"keer": 0,
+"fout": ""
+},
+"1834167": {
+"melding": {
+"titel": "Opel Combo (2023)",
+"bericht": "1.5D E\n€ 8.470 · 60.452 km · diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-combo-1-5d-e/o/1834167",
+"foto": "https://www.schadeautos.nl/cache/picture/914/1834167/9ffd5ed4462f9ac8a8323e0b16b048e4~v196750140.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796750430.567774,
+"laatst": 1796750430.567774,
+"keer": 0,
+"fout": ""
+},
+"1834166": {
+"melding": {
+"titel": "Hyundai Inster (2025)",
+"bericht": "€ 13.310 · 24.010 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/hyundai-inster/o/1834166",
+"foto": "https://www.schadeautos.nl/cache/picture/914/1834166/f1514dd63752de85a41d7847fd86fbe4~v196750138.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796750430.671446,
+"laatst": 1796750430.671446,
 "keer": 0,
 "fout": ""
 }
