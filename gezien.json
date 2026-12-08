@@ -13253,20 +13253,24 @@
 "1834110",
 "1834109",
 "1834103",
-"1834105"
+"1834105",
+"1834106",
+"1834119",
+"1834116",
+"1834114"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834113,
+"hoogste_id": 1834119,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1834103",
-"1821511",
-"1834105",
-"1831850",
-"1834113"
+"1834106",
+"1834119",
+"1834116",
+"1834114",
+"1834103"
 ]
 },
 "wachtrij": {
@@ -13687,6 +13691,36 @@
 ],
 "sinds": 1796742929.2802837,
 "laatst": 1796742929.2802837,
+"keer": 0,
+"fout": ""
+},
+"1834119": {
+"melding": {
+"titel": "Volkswagen Caddy (2027)",
+"bericht": "1.5 PERSOONS BENZINE 116 PK CLIMA CAMERA TREKHAAK B.J 05-2025\n€ 15.950 · 28.000 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-caddy-1-5-persoons-benzine-116-pk-clima-camera-trekhaak-b-j-05-2025/o/1834119",
+"foto": "https://www.schadeautos.nl/cache/picture/947/1834119/66facbb2eaba82231d317791d0c67870~v196743479.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796743525.6480358,
+"laatst": 1796743525.6480358,
+"keer": 0,
+"fout": ""
+},
+"1834116": {
+"melding": {
+"titel": "Renault Mégane (2022)",
+"bericht": "Megane estate 1.0 Tce Business Zen\n€ 6.950 · 129.684 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-megane-megane-estate-1-0-tce-business-zen/o/1834116",
+"foto": "https://www.schadeautos.nl/cache/picture/1008/1834116/b8a16e97ec7bb888a190eacb748d51b5~v196743248.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796743525.876892,
+"laatst": 1796743525.876892,
 "keer": 0,
 "fout": ""
 }
