@@ -13138,20 +13138,23 @@
 "1833921",
 "1833927",
 "1833923",
-"1833925"
+"1833925",
+"1833932",
+"1832945",
+"1833930"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833927,
+"hoogste_id": 1833932,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1833927",
-"1833923",
-"1793119",
-"1833925",
-"1832956"
+"1833932",
+"1832945",
+"1826495",
+"1796452",
+"1833930"
 ]
 },
 "wachtrij": {
@@ -13452,6 +13455,21 @@
 ],
 "sinds": 1796730030.980344,
 "laatst": 1796730030.980344,
+"keer": 0,
+"fout": ""
+},
+"1833932": {
+"melding": {
+"titel": "Jeep Avenger (2026)",
+"bericht": "Avenger 54 kWh\n€ 16.950 · 3.433 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/jeep-avenger-avenger-54-kwh/o/1833932",
+"foto": "https://www.schadeautos.nl/cache/picture/230/1833932/319f2d68c932272666c3ad361d0a9ab2~v196730831.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796730923.2514021,
+"laatst": 1796730923.2514021,
 "keer": 0,
 "fout": ""
 }
