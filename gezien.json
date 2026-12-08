@@ -13083,20 +13083,25 @@
 "1833853",
 "1833851",
 "1705557",
-"1833845"
+"1833845",
+"1833863",
+"1833856",
+"1833862",
+"1833858",
+"1833857"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833853,
+"hoogste_id": 1833863,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1705557",
-"1833845",
-"1833835",
-"1780303",
-"1826487"
+"1833863",
+"1833856",
+"1833862",
+"1833858",
+"1833857"
 ]
 },
 "wachtrij": {
@@ -13247,6 +13252,21 @@
 ],
 "sinds": 1796722244.2278845,
 "laatst": 1796722244.2278845,
+"keer": 0,
+"fout": ""
+},
+"1833862": {
+"melding": {
+"titel": "BMW 1-serie (2022)",
+"bericht": "1 serie (F40) Hatchback 120i 2.0 TwinPower 16V (B48-A20F) [131kW] (11= -2020/...)\n€ 13.250 · 90.007 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-1-serie-1-serie-f40-hatchback-120i-2-0-twinpower-16v-b48-a20f-131kw-11-2020/o/1833862",
+"foto": "https://www.schadeautos.nl/cache/picture/693/1833862/f2e0817f5542e09dea7b87ef7b90ca83~v196723088.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796723432.5325155,
+"laatst": 1796723432.5325155,
 "keer": 0,
 "fout": ""
 }
