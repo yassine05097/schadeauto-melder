@@ -13278,38 +13278,25 @@
 "1834147",
 "1834151",
 "1834150",
-"1834149"
+"1834149",
+"1834152",
+"1833786"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834151,
+"hoogste_id": 1834152,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1834152",
+"1833786",
 "1811407",
 "1834149",
-"1834151",
-"1834150",
-"1830033"
+"1834151"
 ]
 },
 "wachtrij": {
-"1834027": {
-"melding": {
-"titel": "Seat Ibiza (2024)",
-"bericht": "1.0 TSI 95PS FR\n€ 8.250 · 18.173 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/seat-ibiza-1-0-tsi-95ps-fr/o/1834027",
-"foto": "https://www.schadeautos.nl/cache/picture/125/1834027/0f330ffb45f677953b7d5b733f51fb70~v196737699.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796737835.142276,
-"laatst": 1796737835.142276,
-"keer": 0,
-"fout": ""
-},
 "1834033": {
 "melding": {
 "titel": "Renault Scenic (2026)",
