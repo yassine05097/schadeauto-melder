@@ -13274,38 +13274,24 @@
 "1834135",
 "1832422",
 "1834141",
-"1834146"
+"1834146",
+"1834147"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834146,
+"hoogste_id": 1834147,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1834147",
 "1834146",
 "1834141",
 "1827968",
-"1832422",
-"1834138"
+"1832422"
 ]
 },
 "wachtrij": {
-"1834003": {
-"melding": {
-"titel": "Mini Cooper (2022)",
-"bericht": "CABRIO NAVI CLIMA LEER LED SIDEWALK B.J 04-2022\n€ 12.500 · 74.000 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/mini-cooper-cabrio-navi-clima-leer-led-sidewalk-b-j-04-2022/o/1834003",
-"foto": "https://www.schadeautos.nl/gfx/build-year.png"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796736033.4650493,
-"laatst": 1796746835.4750876,
-"keer": 1,
-"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
-},
 "1834010": {
 "melding": {
 "titel": "Tesla Model 3 (2022)",
@@ -13753,6 +13739,21 @@
 ],
 "sinds": 1796745325.2238991,
 "laatst": 1796745325.2238991,
+"keer": 0,
+"fout": ""
+},
+"1834147": {
+"melding": {
+"titel": "BMW 8-serie (2024)",
+"bericht": "M850i xDrive Twin Turbo V8 32V Sedan 4Dr Benzine 4.395cc 390kW (530pk) 4x4 2019-07 (GV81; GV82; GV83) N63B44D\n€ 59.500 · 25.415 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-8-serie-m850i-xdrive-twin-turbo-v8-32v-sedan-4dr-benzine-4-395cc-390kw-530pk-4x4-2019-07-gv81-gv82-gv83-n63b44d/o/1834147",
+"foto": "https://www.schadeautos.nl/cache/picture/146/1834147/0edceeb0d0d570c7ceba143c6df82981~v196746852.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796747123.98153,
+"laatst": 1796747123.98153,
 "keer": 0,
 "fout": ""
 }
