@@ -13207,38 +13207,28 @@
 "1834054",
 "1834040",
 "1832797",
-"1834049"
+"1834049",
+"1834063",
+"1834060",
+"1834062",
+"1834057",
+"1834061"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834054,
+"hoogste_id": 1834063,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1834050",
-"1834054",
-"1834040",
-"1832797",
-"1834049"
+"1834063",
+"1834060",
+"1834062",
+"1834057",
+"1834061"
 ]
 },
 "wachtrij": {
-"1833911": {
-"melding": {
-"titel": "Volkswagen Up! (2024)",
-"bericht": "1.0 Blue Motion move up! 5Drs. Airco\n€ 8.750 · 44.787 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-up-1-0-blue-motion-move-up-5drs-airco/o/1833911",
-"foto": "https://www.schadeautos.nl/gfx/build-year.png"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796728530.8882825,
-"laatst": 1796728530.8882825,
-"keer": 0,
-"fout": ""
-},
 "1833916": {
 "melding": {
 "titel": "Hyundai Kona (2024)",
@@ -13250,9 +13240,9 @@
 "WhatsApp"
 ],
 "sinds": 1796729725.7362142,
-"laatst": 1796729725.7362142,
-"keer": 0,
-"fout": ""
+"laatst": 1796739338.4902556,
+"keer": 1,
+"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
 },
 "1833920": {
 "melding": {
@@ -13589,7 +13579,7 @@
 "kanaal_storing": {
 "WhatsApp": {
 "sinds": 1791487272.8609586,
-"geprobeerd": 1796735731.2847443
+"geprobeerd": 1796739334.9166784
 }
 },
 "zoekpagina_leeg": {
