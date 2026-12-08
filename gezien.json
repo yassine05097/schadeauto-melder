@@ -13236,7 +13236,12 @@
 "1833819",
 "1834095",
 "1755355",
-"1834094"
+"1834094",
+"1834087",
+"1834093",
+"1832110",
+"1834096",
+"1833807"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -13245,29 +13250,14 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1834097",
-"1833819",
-"1834095",
-"1755355",
-"1834094"
+"1834087",
+"1834093",
+"1832110",
+"1834096",
+"1833807"
 ]
 },
 "wachtrij": {
-"1833934": {
-"melding": {
-"titel": "Ford Puma (2022)",
-"bericht": "1.0 EcoBoost Hybrid Titanium X\n€ 5.500 · 53.103 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/ford-puma-1-0-ecoboost-hybrid-titanium-x/o/1833934",
-"foto": "https://www.schadeautos.nl/cache/picture/49/1833934/55553bf34e6259cfe0f18f886c7cad13~v196730961.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796731255.0253766,
-"laatst": 1796731255.0253766,
-"keer": 0,
-"fout": ""
-},
 "1833937": {
 "melding": {
 "titel": "Mazda 2 (2025)",
@@ -13597,6 +13587,51 @@
 "laatst": 1796742054.7787879,
 "keer": 0,
 "fout": ""
+},
+"1834087": {
+"melding": {
+"titel": "Volkswagen Polo (2025)",
+"bericht": "1.0 TSI Life Edition\n€ 14.250 · 8.214 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-polo-1-0-tsi-life-edition/o/1834087",
+"foto": "https://www.schadeautos.nl/cache/picture/230/1834087/558cc10b690be854d463d26101709c3a~v196741431.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796742329.221177,
+"laatst": 1796742329.221177,
+"keer": 0,
+"fout": ""
+},
+"1832110": {
+"melding": {
+"titel": "Hyundai ioniq 5 (2023)",
+"bericht": "77.4kWh 168kW Automaat Connect+\n€ 18.950 · 74.363 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/hyundai-ioniq-5-77-4kwh-168kw-automaat-connect/o/1832110",
+"foto": "https://www.schadeautos.nl/cache/picture/345/1832110/e1e203c264296bfeb02ba0c30f35366f~v196207694.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796742329.4507692,
+"laatst": 1796742329.4507692,
+"keer": 0,
+"fout": ""
+},
+"1834096": {
+"melding": {
+"titel": "Mercedes B-klasse (2023)",
+"bericht": "€ 8.100 · 200.000 km · diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-b-klasse/o/1834096",
+"foto": "https://www.schadeautos.nl/cache/picture/173/1834096/6be56b26dcbdfcce1a81c8f2c0c9d90b~v196742049.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796742329.6726816,
+"laatst": 1796742329.6726816,
+"keer": 0,
+"fout": ""
 }
 },
 "storing": {},
@@ -13607,6 +13642,6 @@
 }
 },
 "zoekpagina_leeg": {
-"personenautos": 1796738455.137512
+"personenautos": 1796742326.1438978
 }
 }
