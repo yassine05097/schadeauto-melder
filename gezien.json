@@ -13038,20 +13038,21 @@
 "1809237",
 "1833754",
 "1833755",
-"1833757"
+"1833757",
+"1833761"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833757,
+"hoogste_id": 1833761,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1831235",
+"1833714",
+"1833761",
 "1833757",
-"1833755",
-"1833754",
-"1831368",
-"1793522"
+"1833755"
 ]
 },
 "wachtrij": {
@@ -13127,6 +13128,21 @@
 ],
 "sinds": 1796712034.2763088,
 "laatst": 1796712034.2763088,
+"keer": 0,
+"fout": ""
+},
+"1833761": {
+"melding": {
+"titel": "Land Rover Discovery Sport (2025)",
+"bericht": "S AWD 120kW\n€ 20.900 · 66.829 km · diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/land-rover-discovery-sport-s-awd-120kw/o/1833761",
+"foto": "https://www.schadeautos.nl/cache/picture/998/1833761/30e7ffe1056a5f260982de60f34c90d6~v196712312.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796712632.5467381,
+"laatst": 1796712632.5467381,
 "keer": 0,
 "fout": ""
 }
