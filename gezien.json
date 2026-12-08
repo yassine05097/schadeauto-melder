@@ -13241,38 +13241,28 @@
 "1834093",
 "1832110",
 "1834096",
-"1833807"
+"1833807",
+"1834108",
+"1834107",
+"1834099",
+"1834104",
+"1834098"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834097,
+"hoogste_id": 1834108,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1834087",
-"1834093",
-"1832110",
-"1834096",
-"1833807"
+"1834108",
+"1834107",
+"1834099",
+"1834104",
+"1834098"
 ]
 },
 "wachtrij": {
-"1833937": {
-"melding": {
-"titel": "Mazda 2 (2025)",
-"bericht": "Hybrid 1.5 AUTOMAAT Homura\n€ 8.950 · 16.007 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/mazda-2-hybrid-1-5-automaat-homura/o/1833937",
-"foto": "https://www.schadeautos.nl/cache/picture/49/1833937/8d92beaa0cd7dd5445bacd23e3512c76~v196731345.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796731526.1742668,
-"laatst": 1796731526.1742668,
-"keer": 0,
-"fout": ""
-},
 "1833955": {
 "melding": {
 "titel": "Fiat Ducato (2022)",
@@ -13630,6 +13620,36 @@
 ],
 "sinds": 1796742329.6726816,
 "laatst": 1796742329.6726816,
+"keer": 0,
+"fout": ""
+},
+"1834099": {
+"melding": {
+"titel": "Tesla Model 3 (2024)",
+"bericht": "Premium Long Range AWD 78 kWh 498PK\nexportprijs € 18.950 · 72.000 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/tesla-model-3-premium-long-range-awd-78-kwh-498pk/o/1834099",
+"foto": "https://www.schadeautos.nl/cache/picture/898/1834099/59c2af47972688f2391e5d5fc650886d~v196742345.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796742630.2316384,
+"laatst": 1796742630.2316384,
+"keer": 0,
+"fout": ""
+},
+"1834098": {
+"melding": {
+"titel": "Peugeot e-208 (2022)",
+"bericht": "ALLURE PACK\n€ 12.900 · 84.901 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/peugeot-e-208-allure-pack/o/1834098",
+"foto": "https://www.schadeautos.nl/cache/picture/734/1834098/375703bb288bca77f2b9a7c48de6b28f~v196742182.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796742630.2624905,
+"laatst": 1796742630.2624905,
 "keer": 0,
 "fout": ""
 }
