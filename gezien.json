@@ -13307,20 +13307,22 @@
 "1834184",
 "1834186",
 "1834185",
-"1834187"
+"1834187",
+"1834190",
+"1834188"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834187,
+"hoogste_id": 1834190,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1834190",
+"1834188",
 "1834187",
 "1834186",
-"1834185",
-"1834184",
-"1834183"
+"1834185"
 ]
 },
 "wachtrij": {
@@ -13366,6 +13368,21 @@
 ],
 "sinds": 1796761848.7350664,
 "laatst": 1796761848.7350664,
+"keer": 0,
+"fout": ""
+},
+"1834190": {
+"melding": {
+"titel": "Alpina (2023)",
+"bericht": "TSI 110 PK NAVI CLIMA CAMERA LED PDC PRIVACY GLASS B.J 04-2023\n€ 12.450 · 51.000 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/alpina-tsi-110-pk-navi-clima-camera-led-pdc-privacy-glass-b-j-04-2023/o/1834190",
+"foto": "https://www.schadeautos.nl/gfx/build-year.png"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796765440.8741996,
+"laatst": 1796765440.8741996,
 "keer": 0,
 "fout": ""
 }
