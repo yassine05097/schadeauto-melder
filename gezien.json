@@ -13131,38 +13131,27 @@
 "1833908",
 "1833916",
 "1833920",
-"1801395"
+"1801395",
+"1832956",
+"1833922",
+"1832847",
+"1833921"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833920,
+"hoogste_id": 1833922,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1833920",
-"1825626",
-"1830936",
-"1801395",
-"1771493"
+"1832956",
+"1833922",
+"1832847",
+"1833921",
+"1833920"
 ]
 },
 "wachtrij": {
-"1819906": {
-"melding": {
-"titel": "Opnieuw geplaatst: Volkswagen ID.Buzz (2024)",
-"bericht": "Cargo 19.000KM nap 2024 Elektrisch VoL optie Navigatie Clma 2024-07\n€ 10.000 · 19.971 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-id-buzz-cargo-19-000km-nap-2024-elektrisch-vol-optie-navigatie-clma-2024-07/o/1819906",
-"foto": "https://www.schadeautos.nl/cache/picture/360/1819906/ef00277f97e24871cb87840743433952~v195690647.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796719530.2016716,
-"laatst": 1796719530.2016716,
-"keer": 0,
-"fout": ""
-},
 "1745981": {
 "melding": {
 "titel": "Opnieuw geplaatst: Peugeot 408 (2023)",
