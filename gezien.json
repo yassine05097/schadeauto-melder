@@ -13220,7 +13220,9 @@
 "1834064",
 "1755830",
 "1832793",
-"1834069"
+"1834069",
+"1755013",
+"1834047"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -13229,29 +13231,14 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1816481",
-"1816479",
-"1834069",
-"1755830",
-"1815669"
+"1755013",
+"1834047",
+"1789451",
+"1787745",
+"1747997"
 ]
 },
 "wachtrij": {
-"1833920": {
-"melding": {
-"titel": "BMW i4 (2024)",
-"bericht": "eDrive35 70 kWh\n€ 24.100 · 130.129 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-i4-edrive35-70-kwh/o/1833920",
-"foto": "https://www.schadeautos.nl/cache/picture/49/1833920/d1c42c89d02fe29c80ed9602995aefb6~v196729963.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796730030.980344,
-"laatst": 1796730030.980344,
-"keer": 0,
-"fout": ""
-},
 "1833932": {
 "melding": {
 "titel": "Jeep Avenger (2026)",
@@ -13564,6 +13551,21 @@
 ],
 "sinds": 1796739032.9976788,
 "laatst": 1796739032.9976788,
+"keer": 0,
+"fout": ""
+},
+"1834047": {
+"melding": {
+"titel": "Opel Corsa (2022)",
+"bericht": "1.2 Edition\n€ 6.750 · 35.731 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-corsa-1-2-edition/o/1834047",
+"foto": "https://www.schadeautos.nl/cache/picture/230/1834047/5aed6d447ba32270666eca4f6df8fffc~v196738703.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796740832.5105004,
+"laatst": 1796740832.5105004,
 "keer": 0,
 "fout": ""
 }
