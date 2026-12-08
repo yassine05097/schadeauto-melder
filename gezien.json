@@ -13296,20 +13296,21 @@
 "1834172",
 "1833781",
 "1834174",
-"1834173"
+"1834173",
+"1834175"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834174,
+"hoogste_id": 1834175,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1834175",
 "1830759",
 "1822878",
 "1834174",
-"1834173",
-"1833781"
+"1834173"
 ]
 },
 "wachtrij": {
@@ -13535,6 +13536,21 @@
 ],
 "sinds": 1796753441.148804,
 "laatst": 1796753441.148804,
+"keer": 0,
+"fout": ""
+},
+"1834175": {
+"melding": {
+"titel": "Toyota ProAce (2026)",
+"bericht": "COMFORT\n€ 12.887 · 33.629 km · diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/toyota-proace-comfort/o/1834175",
+"foto": "https://www.schadeautos.nl/cache/picture/965/1834175/e3095279505e43261e8bc3c8dd440669~v196754627.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796754923.8993828,
+"laatst": 1796754923.8993828,
 "keer": 0,
 "fout": ""
 }
