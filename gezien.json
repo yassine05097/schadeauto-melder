@@ -13187,20 +13187,24 @@
 "1834014",
 "1834012",
 "1834017",
-"1834016"
+"1834016",
+"1834020",
+"1834019",
+"1834021",
+"1824253"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834017,
+"hoogste_id": 1834021,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1834017",
-"1830567",
-"1834016",
-"1834015",
-"1834014"
+"1834020",
+"1834019",
+"1834021",
+"1824253",
+"1834017"
 ]
 },
 "wachtrij": {
@@ -13576,6 +13580,21 @@
 ],
 "sinds": 1796736926.9749823,
 "laatst": 1796736926.9749823,
+"keer": 0,
+"fout": ""
+},
+"1834020": {
+"melding": {
+"titel": "Toyota Yaris Cross (2023)",
+"bericht": "AUTOMAAT HYBRIDE NAVI CLIMA CAMERA PDC B.J 06-2023\n€ 14.950 · 78.000 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/toyota-yaris-cross-automaat-hybride-navi-clima-camera-pdc-b-j-06-2023/o/1834020",
+"foto": "https://www.schadeautos.nl/gfx/build-year.png"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796737233.39657,
+"laatst": 1796737233.39657,
 "keer": 0,
 "fout": ""
 }
