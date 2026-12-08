@@ -13123,20 +13123,22 @@
 "1833907",
 "1833901",
 "1833902",
-"1781635"
+"1781635",
+"1833911",
+"1689500"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833907,
+"hoogste_id": 1833911,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1833911",
+"1689500",
+"1833324",
 "1781635",
-"1833900",
-"1833907",
-"1833901",
-"1833902"
+"1833900"
 ]
 },
 "wachtrij": {
@@ -13422,6 +13424,21 @@
 ],
 "sinds": 1796727930.556747,
 "laatst": 1796727930.556747,
+"keer": 0,
+"fout": ""
+},
+"1833911": {
+"melding": {
+"titel": "Volkswagen Up! (2024)",
+"bericht": "1.0 Blue Motion move up! 5Drs. Airco\n€ 8.750 · 44.787 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-up-1-0-blue-motion-move-up-5drs-airco/o/1833911",
+"foto": "https://www.schadeautos.nl/gfx/build-year.png"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796728530.8882825,
+"laatst": 1796728530.8882825,
 "keer": 0,
 "fout": ""
 }
