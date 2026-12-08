@@ -13129,20 +13129,22 @@
 "1833913",
 "1786792",
 "1833908",
-"1833916"
+"1833916",
+"1833920",
+"1801395"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833916,
+"hoogste_id": 1833920,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1771493",
-"1833916",
-"1832996",
-"1827334",
-"1833547"
+"1833920",
+"1825626",
+"1830936",
+"1801395",
+"1771493"
 ]
 },
 "wachtrij": {
@@ -13443,6 +13445,21 @@
 ],
 "sinds": 1796729725.7362142,
 "laatst": 1796729725.7362142,
+"keer": 0,
+"fout": ""
+},
+"1833920": {
+"melding": {
+"titel": "BMW i4 (2024)",
+"bericht": "eDrive35 70 kWh\n€ 24.100 · 130.129 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-i4-edrive35-70-kwh/o/1833920",
+"foto": "https://www.schadeautos.nl/cache/picture/49/1833920/d1c42c89d02fe29c80ed9602995aefb6~v196729963.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796730030.980344,
+"laatst": 1796730030.980344,
 "keer": 0,
 "fout": ""
 }
