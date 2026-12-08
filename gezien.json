@@ -13074,38 +13074,25 @@
 "1833833",
 "1826487",
 "1833834",
-"1833835"
+"1833835",
+"1833839",
+"1833837"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833835,
+"hoogste_id": 1833839,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1833839",
+"1833837",
 "1833671",
 "1820680",
-"1819209",
-"1820068",
-"1833835"
+"1819209"
 ]
 },
 "wachtrij": {
-"1833754": {
-"melding": {
-"titel": "Hyundai Tucson (2023)",
-"bericht": "1.6 T-GDI Aut. MHEV Leder Stoeverw Navi Led\n€ 13.950 · 31.833 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/hyundai-tucson-1-6-t-gdi-aut-mhev-leder-stoeverw-navi-led/o/1833754",
-"foto": "https://www.schadeautos.nl/cache/picture/861/1833754/e910cd264d5243b89a79ee6627249ac5~v196711361.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796711438.7906272,
-"laatst": 1796711438.7906272,
-"keer": 0,
-"fout": ""
-},
 "1833755": {
 "melding": {
 "titel": "Skoda Superb (2023)",
@@ -13253,6 +13240,36 @@
 ],
 "sinds": 1796721037.512955,
 "laatst": 1796721037.512955,
+"keer": 0,
+"fout": ""
+},
+"1833839": {
+"melding": {
+"titel": "Renault Grand-scenic (2023)",
+"bericht": "Grand Scenic\nexportprijs € 7.500 · 78.183 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-grand-scenic-grand-scenic/o/1833839",
+"foto": "https://www.schadeautos.nl/cache/picture/819/1833839/055ff13c86a37e657e5ddac75028a02b~v196722048.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796722244.0086775,
+"laatst": 1796722244.0086775,
+"keer": 0,
+"fout": ""
+},
+"1833837": {
+"melding": {
+"titel": "Citroën C3 (2023)",
+"bericht": "exportprijs € 5.400 · 6.681 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/citroen-c3/o/1833837",
+"foto": "https://www.schadeautos.nl/cache/picture/819/1833837/48f09ece76ecbf811c6d74a8c5e0c581~v196721909.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796722244.2278845,
+"laatst": 1796722244.2278845,
 "keer": 0,
 "fout": ""
 }
