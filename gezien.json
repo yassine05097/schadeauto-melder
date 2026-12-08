@@ -13062,20 +13062,24 @@
 "1819906",
 "1833814",
 "1833811",
-"1833822"
+"1833822",
+"1833825",
+"1745981",
+"1770268",
+"1833821"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833822,
+"hoogste_id": 1833825,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1832697",
-"1796049",
-"1827249",
-"1833822",
-"1832589"
+"1833825",
+"1745981",
+"1770268",
+"1833821",
+"1832697"
 ]
 },
 "wachtrij": {
@@ -13211,6 +13215,36 @@
 ],
 "sinds": 1796719530.2016716,
 "laatst": 1796719530.2016716,
+"keer": 0,
+"fout": ""
+},
+"1745981": {
+"melding": {
+"titel": "Opnieuw geplaatst: Peugeot 408 (2023)",
+"bericht": "1.2PureTech 96kW Automaat Allure Pack EAT8\n€ 11.250 · 121.054 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/peugeot-408-1-2puretech-96kw-automaat-allure-pack-eat8/o/1745981",
+"foto": "https://www.schadeautos.nl/cache/picture/345/1745981/82cd4da5f14c2286a723bcdbd8904a56~v171248668.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796720125.23198,
+"laatst": 1796720125.23198,
+"keer": 0,
+"fout": ""
+},
+"1770268": {
+"melding": {
+"titel": "Opnieuw geplaatst: Skoda Karoq (2023)",
+"bericht": "1.0 TSI Business Ed.\n€ 8.650 · 91.555 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/skoda-karoq-1-0-tsi-business-ed/o/1770268",
+"foto": "https://www.schadeautos.nl/cache/picture/230/1770268/a6fcc7ad45ae5c80e137d11a0f87ec8a~v178077850.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796720125.3913515,
+"laatst": 1796720125.3913515,
 "keer": 0,
 "fout": ""
 }
