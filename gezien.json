@@ -13251,7 +13251,9 @@
 "1834112",
 "1834111",
 "1834110",
-"1834109"
+"1834109",
+"1834103",
+"1834105"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -13260,29 +13262,14 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1834113",
-"1834112",
-"1834111",
-"1834110",
-"1834109"
+"1834103",
+"1821511",
+"1834105",
+"1831850",
+"1834113"
 ]
 },
 "wachtrij": {
-"1833962": {
-"melding": {
-"titel": "BMW 1-serie (2022)",
-"bericht": "118\nexportprijs € 8.700 · 75.273 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-1-serie-118/o/1833962",
-"foto": "https://www.schadeautos.nl/cache/picture/819/1833962/118544bdad948df4da644ed74bb7fd15~v196731939.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796732135.1971622,
-"laatst": 1796732135.1971622,
-"keer": 0,
-"fout": ""
-},
 "1833968": {
 "melding": {
 "titel": "Ford Puma (2025)",
@@ -13294,9 +13281,9 @@
 "WhatsApp"
 ],
 "sinds": 1796733044.7624516,
-"laatst": 1796733044.7624516,
-"keer": 0,
-"fout": ""
+"laatst": 1796743233.7106035,
+"keer": 1,
+"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
 },
 "1833965": {
 "melding": {
@@ -13708,7 +13695,7 @@
 "kanaal_storing": {
 "WhatsApp": {
 "sinds": 1791487272.8609586,
-"geprobeerd": 1796739334.9166784
+"geprobeerd": 1796743230.1682396
 }
 },
 "zoekpagina_leeg": {
