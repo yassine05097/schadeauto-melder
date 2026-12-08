@@ -13297,7 +13297,8 @@
 "1833781",
 "1834174",
 "1834173",
-"1834175"
+"1834175",
+"1833986"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -13306,11 +13307,11 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1833986",
+"1834175",
+"1830759",
 "1822878",
-"1834174",
-"1834173",
-"1833781",
-"1834172"
+"1834174"
 ]
 },
 "wachtrij": {
@@ -13506,6 +13507,21 @@
 ],
 "sinds": 1796754923.8993828,
 "laatst": 1796754923.8993828,
+"keer": 0,
+"fout": ""
+},
+"1833986": {
+"melding": {
+"titel": "Kia EV4 (2025)",
+"bericht": "81.4kWh 150kW GT-Line Business Edition\n€ 26.450 · 44.472 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-ev4-81-4kwh-150kw-gt-line-business-edition/o/1833986",
+"foto": "https://www.schadeautos.nl/cache/picture/345/1833986/8dcd66d551e6455781ad1b1e6775bac8~v196734700.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796755831.7540493,
+"laatst": 1796755831.7540493,
 "keer": 0,
 "fout": ""
 }
