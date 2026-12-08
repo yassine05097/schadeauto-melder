@@ -13263,20 +13263,23 @@
 "1834124",
 "1834126",
 "1834120",
-"1834125"
+"1834125",
+"1834131",
+"1834122",
+"1834129"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834126,
+"hoogste_id": 1834131,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1834131",
+"1834122",
+"1834129",
 "1834124",
-"1834120",
-"1818207",
-"1827401",
-"1816559"
+"1834126"
 ]
 },
 "wachtrij": {
@@ -13727,6 +13730,21 @@
 ],
 "sinds": 1796744124.8553116,
 "laatst": 1796744124.8553116,
+"keer": 0,
+"fout": ""
+},
+"1834122": {
+"melding": {
+"titel": "Volkswagen Transporter (2022)",
+"bericht": "2.0 Tdi L2H1 4Motion 9Personen 150Pk *Airco/Stoelverwarming\n€ 24.950 · 96.572 km · diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-transporter-2-0-tdi-l2h1-4motion-9personen-150pk-airco-stoelverwarming/o/1834122",
+"foto": "https://www.schadeautos.nl/cache/picture/711/1834122/40cd6feed0569ef34aa8937c524127b2~v196744429.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796744731.8964643,
+"laatst": 1796744731.8964643,
 "keer": 0,
 "fout": ""
 }
