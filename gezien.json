@@ -13037,20 +13037,21 @@
 "1833753",
 "1809237",
 "1833754",
-"1833755"
+"1833755",
+"1833757"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833755,
+"hoogste_id": 1833757,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1833757",
 "1833755",
 "1833754",
 "1831368",
-"1793522",
-"1814243"
+"1793522"
 ]
 },
 "wachtrij": {
@@ -13113,6 +13114,21 @@
 "laatst": 1796711724.6400054,
 "keer": 0,
 "fout": ""
+},
+"1833757": {
+"melding": {
+"titel": "Opel Corsa (2023)",
+"bericht": "1.5 D Elegance Navi Airco\n€ 9.450 · 142.071 km · diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-corsa-1-5-d-elegance-navi-airco/o/1833757",
+"foto": "https://www.schadeautos.nl/cache/picture/861/1833757/8eb666ce8827642bd803f11b2a9f976f~v196711693.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796712034.2763088,
+"laatst": 1796712034.2763088,
+"keer": 0,
+"fout": ""
 }
 },
 "storing": {},
@@ -13123,6 +13139,6 @@
 }
 },
 "zoekpagina_leeg": {
-"personenautos": 1796708131.3253176
+"personenautos": 1796712031.56432
 }
 }
