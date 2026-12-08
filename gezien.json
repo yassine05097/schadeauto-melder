@@ -13231,20 +13231,25 @@
 "1733705",
 "1834083",
 "1734174",
-"1739887"
+"1739887",
+"1834097",
+"1833819",
+"1834095",
+"1755355",
+"1834094"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834084,
+"hoogste_id": 1834097,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1734174",
-"1739887",
-"1812432",
-"1813457",
-"1801591"
+"1834097",
+"1833819",
+"1834095",
+"1755355",
+"1834094"
 ]
 },
 "wachtrij": {
@@ -13575,6 +13580,21 @@
 ],
 "sinds": 1796741128.89886,
 "laatst": 1796741128.89886,
+"keer": 0,
+"fout": ""
+},
+"1834094": {
+"melding": {
+"titel": "Mercedes B-klasse (2022)",
+"bericht": "€ 7.900 · 175 km · diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-b-klasse/o/1834094",
+"foto": "https://www.schadeautos.nl/cache/picture/173/1834094/598a9b8f76aadcb6f5e1784b07383388~v196741854.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796742054.7787879,
+"laatst": 1796742054.7787879,
 "keer": 0,
 "fout": ""
 }
