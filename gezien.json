@@ -13277,7 +13277,8 @@
 "1834146",
 "1834147",
 "1834151",
-"1834150"
+"1834150",
+"1834149"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -13286,29 +13287,14 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1834149",
 "1834151",
 "1834150",
 "1830033",
-"1834147",
-"1834146"
+"1834147"
 ]
 },
 "wachtrij": {
-"1834016": {
-"melding": {
-"titel": "Lexus UX (2025)",
-"bericht": "43.528 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/lexus-ux/o/1834016",
-"foto": "https://www.schadeautos.nl/cache/picture/964/1834016/f3e0ab685bf77376d4081920b823f130~v196736633.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796736926.9749823,
-"laatst": 1796736926.9749823,
-"keer": 0,
-"fout": ""
-},
 "1834020": {
 "melding": {
 "titel": "Toyota Yaris Cross (2023)",
@@ -13711,6 +13697,21 @@
 ],
 "sinds": 1796747723.962896,
 "laatst": 1796747723.962896,
+"keer": 0,
+"fout": ""
+},
+"1834149": {
+"melding": {
+"titel": "Dacia Sandero (2022)",
+"bericht": "1.0 stepway\n€ 5.500 · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/dacia-sandero-1-0-stepway/o/1834149",
+"foto": "https://www.schadeautos.nl/cache/picture/138/1834149/3572c20cf09d16bdc13b1cc21029f6e6~v196747177.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796748030.9418142,
+"laatst": 1796748030.9418142,
 "keer": 0,
 "fout": ""
 }
