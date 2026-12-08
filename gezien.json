@@ -13128,20 +13128,21 @@
 "1689500",
 "1833913",
 "1786792",
-"1833908"
+"1833908",
+"1833916"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833913,
+"hoogste_id": 1833916,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1771493",
+"1833916",
+"1832996",
 "1827334",
-"1833547",
-"1832267",
-"1833908",
-"1833835"
+"1833547"
 ]
 },
 "wachtrij": {
@@ -13427,6 +13428,21 @@
 ],
 "sinds": 1796728530.8882825,
 "laatst": 1796728530.8882825,
+"keer": 0,
+"fout": ""
+},
+"1833916": {
+"melding": {
+"titel": "Hyundai Kona (2024)",
+"bericht": "N-LINE 107 g/km ACC SCHUIFDAK\n€ 15.900 · 49.413 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/hyundai-kona-n-line-107-g-km-acc-schuifdak/o/1833916",
+"foto": "https://www.schadeautos.nl/cache/picture/734/1833916/e89653d4ddba6852f940451c5dce41f1~v196729172.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796729725.7362142,
+"laatst": 1796729725.7362142,
 "keer": 0,
 "fout": ""
 }
