@@ -13104,38 +13104,26 @@
 "1833870",
 "1833873",
 "1833880",
-"1833879"
+"1833879",
+"1833876",
+"1833881",
+"1833877"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833880,
+"hoogste_id": 1833881,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1833876",
+"1833881",
+"1833877",
 "1833880",
-"1833879",
-"1706076",
-"1746725",
-"1833870"
+"1833879"
 ]
 },
 "wachtrij": {
-"1833765": {
-"melding": {
-"titel": "Audi (2027)",
-"bericht": "",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi/o/1833765",
-"foto": "https://www.schadeautos.nl/cache/picture/66/1833765/193e4c5a38a9f6baee74b3291ab90d90~v196715391.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796715631.109557,
-"laatst": 1796715631.109557,
-"keer": 0,
-"fout": ""
-},
 "1827632": {
 "melding": {
 "titel": "Opnieuw geplaatst: DS Automobiles DS 3 Crossback (2022)",
@@ -13313,6 +13301,36 @@
 ],
 "sinds": 1796724631.7966883,
 "laatst": 1796724631.7966883,
+"keer": 0,
+"fout": ""
+},
+"1833876": {
+"melding": {
+"titel": "Peugeot 308 (2024)",
+"bericht": "1.6 HYbrid 180 Allure Pack Business\n€ 11.750 · 85.202 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/peugeot-308-1-6-hybrid-180-allure-pack-business/o/1833876",
+"foto": "https://www.schadeautos.nl/cache/picture/230/1833876/c60cdaa45a4d8dad39cd371c757d64a1~v196725551.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796726432.575302,
+"laatst": 1796726432.575302,
+"keer": 0,
+"fout": ""
+},
+"1833881": {
+"melding": {
+"titel": "Renault Arkana (2025)",
+"bericht": "€ 8.900 · 12.000 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-arkana/o/1833881",
+"foto": "https://www.schadeautos.nl/cache/picture/1026/1833881/3bce4048158d533e023375ea6bc1b424~v196726328.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796726432.7756197,
+"laatst": 1796726432.7756197,
 "keer": 0,
 "fout": ""
 }
