@@ -13185,20 +13185,22 @@
 "1834005",
 "1834015",
 "1834014",
-"1834012"
+"1834012",
+"1834017",
+"1834016"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834015,
+"hoogste_id": 1834017,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1834017",
+"1830567",
+"1834016",
 "1834015",
-"1834014",
-"1784816",
-"1828374",
-"1834012"
+"1834014"
 ]
 },
 "wachtrij": {
@@ -13559,6 +13561,21 @@
 ],
 "sinds": 1796736641.2188094,
 "laatst": 1796736641.2188094,
+"keer": 0,
+"fout": ""
+},
+"1834016": {
+"melding": {
+"titel": "Lexus UX (2025)",
+"bericht": "43.528 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/lexus-ux/o/1834016",
+"foto": "https://www.schadeautos.nl/cache/picture/964/1834016/f3e0ab685bf77376d4081920b823f130~v196736633.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796736926.9749823,
+"laatst": 1796736926.9749823,
 "keer": 0,
 "fout": ""
 }
