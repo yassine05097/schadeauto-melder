@@ -13033,20 +13033,22 @@
 "1833750",
 "1833751",
 "1452670",
-"1833752"
+"1833752",
+"1833753",
+"1809237"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833752,
+"hoogste_id": 1833753,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1726226",
-"1822733",
-"1821883",
-"1452670",
-"1833752"
+"1833753",
+"1826187",
+"1809237",
+"1792243",
+"1780006"
 ]
 },
 "wachtrij": {
@@ -13064,6 +13066,21 @@
 "laatst": 1796709336.1356409,
 "keer": 1,
 "fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
+},
+"1833753": {
+"melding": {
+"titel": "Porsche Taycan (2022)",
+"bericht": "93KWH 350KW Sport Chrono Bose Glasdach\n€ 35.900 · 106.280 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/porsche-taycan-93kwh-350kw-sport-chrono-bose-glasdach/o/1833753",
+"foto": "https://www.schadeautos.nl/gfx/build-year.png"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796711124.8829267,
+"laatst": 1796711124.8829267,
+"keer": 0,
+"fout": ""
 }
 },
 "storing": {},
