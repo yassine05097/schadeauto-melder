@@ -13050,7 +13050,8 @@
 "1727300",
 "1833774",
 "1829268",
-"1654860"
+"1654860",
+"1827632"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -13059,11 +13060,11 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1827632",
+"1816985",
 "1654860",
 "1727300",
-"1831437",
-"1833774",
-"1829268"
+"1831437"
 ]
 },
 "wachtrij": {
@@ -13184,6 +13185,21 @@
 ],
 "sinds": 1796715631.109557,
 "laatst": 1796715631.109557,
+"keer": 0,
+"fout": ""
+},
+"1827632": {
+"melding": {
+"titel": "Opnieuw geplaatst: DS Automobiles DS 3 Crossback (2022)",
+"bericht": "E-Tense 50 kWh PROFFESIONAL\n€ 6.750 · 74.353 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/ds-automobiles-ds-3-crossback-e-tense-50-kwh-proffesional/o/1827632",
+"foto": "https://www.schadeautos.nl/cache/picture/1050/1827632/21d72569513a282e4504cb870faf81d5~v195034814.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796718031.0540257,
+"laatst": 1796718031.0540257,
 "keer": 0,
 "fout": ""
 }
