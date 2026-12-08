@@ -13315,20 +13315,21 @@
 "1834192",
 "1834194",
 "1834193",
-"1834195"
+"1834195",
+"1834196"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834195,
+"hoogste_id": 1834196,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1834196",
 "1834195",
 "1834194",
 "1834193",
-"1834192",
-"1834191"
+"1834192"
 ]
 },
 "wachtrij": {
@@ -13374,6 +13375,21 @@
 ],
 "sinds": 1796766929.007204,
 "laatst": 1796766929.007204,
+"keer": 0,
+"fout": ""
+},
+"1834196": {
+"melding": {
+"titel": "Audi E-tron (2024)",
+"bericht": "AUDI E-tron GT RS Quattro 600ps Panorama HUD Ambiance\n€ 55.900 · 14.747 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-e-tron-audi-e-tron-gt-rs-quattro-600ps-panorama-hud-ambiance/o/1834196",
+"foto": "https://www.schadeautos.nl/cache/picture/1024/1834196/9763440b2aac6e45252852fc91ed2033~v196767732.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796768128.7711906,
+"laatst": 1796768128.7711906,
 "keer": 0,
 "fout": ""
 }
