@@ -13150,20 +13150,22 @@
 "1833949",
 "1833953",
 "1833952",
-"1833948"
+"1833948",
+"1833962",
+"1833951"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833955,
+"hoogste_id": 1833962,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1833955",
-"1833949",
-"1833953",
-"1833952",
-"1833948"
+"1833962",
+"1831796",
+"1833951",
+"1832720",
+"1833955"
 ]
 },
 "wachtrij": {
@@ -13494,6 +13496,21 @@
 ],
 "sinds": 1796731842.5063813,
 "laatst": 1796731842.5063813,
+"keer": 0,
+"fout": ""
+},
+"1833962": {
+"melding": {
+"titel": "BMW 1-serie (2022)",
+"bericht": "118\nexportprijs € 8.700 · 75.273 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-1-serie-118/o/1833962",
+"foto": "https://www.schadeautos.nl/cache/picture/819/1833962/118544bdad948df4da644ed74bb7fd15~v196731939.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796732135.1971622,
+"laatst": 1796732135.1971622,
 "keer": 0,
 "fout": ""
 }
