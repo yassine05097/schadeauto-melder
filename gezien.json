@@ -13143,20 +13143,22 @@
 "1832945",
 "1833930",
 "1833934",
-"1833389"
+"1833389",
+"1833937",
+"1833935"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1833934,
+"hoogste_id": 1833937,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1833937",
+"1833935",
+"1795394",
 "1829116",
-"1829095",
-"1824951",
-"1833934",
-"1833389"
+"1829095"
 ]
 },
 "wachtrij": {
@@ -13457,6 +13459,21 @@
 ],
 "sinds": 1796731255.0253766,
 "laatst": 1796731255.0253766,
+"keer": 0,
+"fout": ""
+},
+"1833937": {
+"melding": {
+"titel": "Mazda 2 (2025)",
+"bericht": "Hybrid 1.5 AUTOMAAT Homura\n€ 8.950 · 16.007 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mazda-2-hybrid-1-5-automaat-homura/o/1833937",
+"foto": "https://www.schadeautos.nl/cache/picture/49/1833937/8d92beaa0cd7dd5445bacd23e3512c76~v196731345.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796731526.1742668,
+"laatst": 1796731526.1742668,
 "keer": 0,
 "fout": ""
 }
