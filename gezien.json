@@ -13470,38 +13470,25 @@
 "1707567",
 "1763485",
 "1834487",
-"1834489"
+"1834489",
+"1834494",
+"1834492"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834489,
+"hoogste_id": 1834494,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1834494",
+"1834492",
 "1834489",
 "1713013",
-"1619663",
-"1707567",
-"1763485"
+"1619663"
 ]
 },
 "wachtrij": {
-"1834355": {
-"melding": {
-"titel": "Cupra Formentor (2025)",
-"bericht": "1.5 eTSI 110 kW\n17.500 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/cupra-formentor-1-5-etsi-110-kw/o/1834355",
-"foto": "https://www.schadeautos.nl/cache/picture/777/1834355/455e856550c242916f7644fa4233b276~v196815169.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796815526.7916322,
-"laatst": 1796815526.7916322,
-"keer": 0,
-"fout": ""
-},
 "1834363": {
 "melding": {
 "titel": "Cupra Formentor (2025)",
