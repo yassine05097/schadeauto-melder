@@ -13356,20 +13356,23 @@
 "1834268",
 "1834274",
 "1834272",
-"1834271"
+"1834271",
+"1834277",
+"1834276",
+"1834273"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834274,
+"hoogste_id": 1834277,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1834277",
+"1783574",
+"1834276",
 "1834274",
-"1829095",
-"1829116",
-"1834272",
-"1834271"
+"1834273"
 ]
 },
 "wachtrij": {
@@ -13520,6 +13523,36 @@
 ],
 "sinds": 1796807433.3876698,
 "laatst": 1796807433.3876698,
+"keer": 0,
+"fout": ""
+},
+"1834276": {
+"melding": {
+"titel": "Volkswagen ID.3 (2025)",
+"bericht": "Pro S 170kW HUD/360/NAVI\n€ 22.900 · 34.711 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-id-3-pro-s-170kw-hud-360-navi/o/1834276",
+"foto": "https://www.schadeautos.nl/cache/picture/1018/1834276/b8ea63ae0123e3e22cce2eb0374f68db~v196807550.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796807732.013622,
+"laatst": 1796807732.013622,
+"keer": 0,
+"fout": ""
+},
+"1834273": {
+"melding": {
+"titel": "Peugeot 308 (2023)",
+"bericht": "GT-LINE PANORAMA\nexportprijs € 8.950 · 72.157 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/peugeot-308-gt-line-panorama/o/1834273",
+"foto": "https://www.schadeautos.nl/cache/picture/967/1834273/0fec8cbd5bda6876832c8a146b0378da~v196807414.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796807732.1172237,
+"laatst": 1796807732.1172237,
 "keer": 0,
 "fout": ""
 }
