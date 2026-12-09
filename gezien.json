@@ -13535,68 +13535,25 @@
 "1834561",
 "1834566",
 "1834565",
-"1834564"
+"1834564",
+"1834569",
+"1834568"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834567,
+"hoogste_id": 1834569,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1834569",
+"1834568",
 "1834567",
 "1834561",
-"1834566",
-"1834565",
-"1834564"
+"1834566"
 ]
 },
 "wachtrij": {
-"1834518": {
-"melding": {
-"titel": "Dacia Jogger (2026)",
-"bericht": "exportprijs € 12.400 · 2.109 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/dacia-jogger/o/1834518",
-"foto": "https://www.schadeautos.nl/cache/picture/819/1834518/7fb8fb06dcc6995ef0fa603cf7d6fc46~v196828861.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796829036.9750514,
-"laatst": 1796829036.9750514,
-"keer": 0,
-"fout": ""
-},
-"1834517": {
-"melding": {
-"titel": "Peugeot 2008 (2023)",
-"bericht": "exportprijs € 4.850 · 50.280 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/peugeot-2008/o/1834517",
-"foto": "https://www.schadeautos.nl/cache/picture/819/1834517/8b8996ed1c9d764bda4a1ca1d049d610~v196828857.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796829037.195224,
-"laatst": 1796829037.195224,
-"keer": 0,
-"fout": ""
-},
-"1834516": {
-"melding": {
-"titel": "Volkswagen Golf (2023)",
-"bericht": "exportprijs € 8.900 · 77.599 km · diesel",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-golf/o/1834516",
-"foto": "https://www.schadeautos.nl/cache/picture/819/1834516/b1e478ff19d533276b76daa3c37db91b~v196828855.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796829037.4047515,
-"laatst": 1796829037.4047515,
-"keer": 0,
-"fout": ""
-},
 "1834508": {
 "melding": {
 "titel": "Volvo EC40 (2025)",
@@ -13879,6 +13836,21 @@
 ],
 "sinds": 1796839832.1848035,
 "laatst": 1796839832.1848035,
+"keer": 0,
+"fout": ""
+},
+"1834569": {
+"melding": {
+"titel": "Ssang yong Tivoli (2022)",
+"bericht": "exportprijs € 5.400 · 23.884 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/ssang-yong-tivoli/o/1834569",
+"foto": "https://www.schadeautos.nl/cache/picture/819/1834569/b8415183a413eba2a25ac9ee997e7978~v196839890.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796840129.4959342,
+"laatst": 1796840129.4959342,
 "keer": 0,
 "fout": ""
 }
