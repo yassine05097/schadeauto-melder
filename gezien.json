@@ -13423,38 +13423,26 @@
 "1829213",
 "1834398",
 "1831428",
-"1834401"
+"1834401",
+"1834409",
+"1826875",
+"1829032"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834401,
+"hoogste_id": 1834409,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1834401",
-"1834398",
-"1831428",
-"1829213",
-"1822238"
+"1834409",
+"1831745",
+"1832696",
+"1826875",
+"1829032"
 ]
 },
 "wachtrij": {
-"1812342": {
-"melding": {
-"titel": "Opnieuw geplaatst: Dacia Duster (2025)",
-"bericht": "€ 12.350 · 25.729 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/dacia-duster/o/1812342",
-"foto": "https://www.schadeautos.nl/cache/picture/965/1812342/e22fb944a5ccf23a2331da47976c0ec8~v196808646.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796808925.4862816,
-"laatst": 1796808925.4862816,
-"keer": 0,
-"fout": ""
-},
 "1834290": {
 "melding": {
 "titel": "Mitsubishi Space-star (2024)",
