@@ -13472,38 +13472,24 @@
 "1834487",
 "1834489",
 "1834494",
-"1834492"
+"1834492",
+"1834496"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834494,
+"hoogste_id": 1834496,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1834496",
 "1834494",
 "1834492",
 "1834489",
-"1713013",
-"1619663"
+"1713013"
 ]
 },
 "wachtrij": {
-"1834363": {
-"melding": {
-"titel": "Cupra Formentor (2025)",
-"bericht": "1.5 e tsi Tribe Edition 150PK\n18.200 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/cupra-formentor-1-5-e-tsi-tribe-edition-150pk/o/1834363",
-"foto": "https://www.schadeautos.nl/cache/picture/777/1834363/da22b302e71df7ec0f6e674ff762fd5d~v196815689.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796815844.288857,
-"laatst": 1796815844.288857,
-"keer": 0,
-"fout": ""
-},
 "1834376": {
 "melding": {
 "titel": "Fiat 600 (2026)",
