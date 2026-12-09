@@ -13359,20 +13359,22 @@
 "1834271",
 "1834277",
 "1834276",
-"1834273"
+"1834273",
+"1834279",
+"1834278"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834277,
+"hoogste_id": 1834279,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1834277",
-"1783574",
-"1834276",
-"1834274",
-"1834273"
+"1832689",
+"1817387",
+"1818043",
+"1834279",
+"1834278"
 ]
 },
 "wachtrij": {
@@ -13553,6 +13555,36 @@
 ],
 "sinds": 1796807732.1172237,
 "laatst": 1796807732.1172237,
+"keer": 0,
+"fout": ""
+},
+"1834279": {
+"melding": {
+"titel": "Kia Xceed (2023)",
+"bericht": "PLUGIN / PANORAMA\n61.114 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-xceed-plugin-panorama/o/1834279",
+"foto": "https://www.schadeautos.nl/cache/picture/926/1834279/4f03fe793a9863c43fb587cb5c0b6341~v196807714.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796808030.4151666,
+"laatst": 1796808030.4151666,
+"keer": 0,
+"fout": ""
+},
+"1834278": {
+"melding": {
+"titel": "Opel Mokka (2024)",
+"bericht": "GS LINE\n73.171 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-mokka-gs-line/o/1834278",
+"foto": "https://www.schadeautos.nl/cache/picture/926/1834278/afa72292fec2876333a8819f6836ba95~v196807710.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796808030.4611049,
+"laatst": 1796808030.4611049,
 "keer": 0,
 "fout": ""
 }
