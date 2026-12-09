@@ -13389,20 +13389,22 @@
 "1806971",
 "1834318",
 "1829722",
-"1834319"
+"1834319",
+"1834322",
+"1834320"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834319,
+"hoogste_id": 1834322,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1834322",
+"1834320",
+"1823631",
 "1834318",
-"1788757",
-"1829722",
-"1834319",
-"1729961"
+"1788757"
 ]
 },
 "wachtrij": {
@@ -13688,6 +13690,21 @@
 ],
 "sinds": 1796812245.693295,
 "laatst": 1796812245.693295,
+"keer": 0,
+"fout": ""
+},
+"1834320": {
+"melding": {
+"titel": "Saturn (2024)",
+"bericht": "TSI NAVI CLIMA CAMERA CRUISE VIRT DASH B.J 2024\n€ 9.950 · 41.000 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/saturn-tsi-navi-clima-camera-cruise-virt-dash-b-j-2024/o/1834320",
+"foto": "https://www.schadeautos.nl/cache/picture/947/1834320/630e8fd6efff5913c3b5277f9e644dbf~v196812447.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796812835.283605,
+"laatst": 1796812835.283605,
 "keer": 0,
 "fout": ""
 }
