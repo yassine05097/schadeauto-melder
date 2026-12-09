@@ -13351,38 +13351,24 @@
 "1834263",
 "1831703",
 "1834262",
-"1831566"
+"1831566",
+"1834265"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834263,
+"hoogste_id": 1834265,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1834265",
+"1832769",
+"1830240",
 "1834263",
-"1831703",
-"1834262",
-"1831566",
-"1827460"
+"1831703"
 ]
 },
 "wachtrij": {
-"1834203": {
-"melding": {
-"titel": "Fiat Panda (2025)",
-"bericht": "EASY\n€ 6.292 · 4.700 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/fiat-panda-easy/o/1834203",
-"foto": "https://www.schadeautos.nl/picture/914/m/1834203/hlblykio7uvs4ctrn8r20r6lcpx4ln8z~v196796013.jpeg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796796050.9116764,
-"laatst": 1796803253.7725728,
-"keer": 2,
-"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
-},
 "1834207": {
 "melding": {
 "titel": "Kia Xceed (2023)",
@@ -13394,9 +13380,9 @@
 "WhatsApp"
 ],
 "sinds": 1796798431.5203192,
-"laatst": 1796798431.5203192,
-"keer": 0,
-"fout": ""
+"laatst": 1796806856.5683436,
+"keer": 1,
+"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
 },
 "1834204": {
 "melding": {
@@ -13493,10 +13479,10 @@
 "kanaal_storing": {
 "WhatsApp": {
 "sinds": 1791487272.8609586,
-"geprobeerd": 1796803250.091527
+"geprobeerd": 1796806853.0921693
 }
 },
 "zoekpagina_leeg": {
-"personenautos": 1796803254.4471216
+"personenautos": 1796806857.0104733
 }
 }
