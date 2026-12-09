@@ -13445,53 +13445,27 @@
 "1834425",
 "1834427",
 "1833460",
-"1834405"
+"1834405",
+"1834452",
+"1834450",
+"1834449",
+"1834446"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834432,
+"hoogste_id": 1834452,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1806661",
-"1807381",
-"1806399",
-"1833460",
-"1834405"
+"1834452",
+"1834450",
+"1834449",
+"1834446",
+"1816149"
 ]
 },
 "wachtrij": {
-"1834315": {
-"melding": {
-"titel": "Hyundai I-20 (2024)",
-"bericht": "AUTOMAAT 100 PK PREMIUM SPORT BOSE NAVI CLIMA CAMERA LED B.J 12-2024\n€ 13.500 · 16.000 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/hyundai-i-20-automaat-100-pk-premium-sport-bose-navi-clima-camera-led-b-j-12-2024/o/1834315",
-"foto": "https://www.schadeautos.nl/gfx/build-year.png"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796811925.743876,
-"laatst": 1796811925.743876,
-"keer": 0,
-"fout": ""
-},
-"1729961": {
-"melding": {
-"titel": "Opnieuw geplaatst: Peugeot 308 (2022)",
-"bericht": "1.2 PureTech Active Pack Navi Clima\n€ 8.450 · 92.860 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/peugeot-308-1-2-puretech-active-pack-navi-clima/o/1729961",
-"foto": "https://www.schadeautos.nl/cache/picture/309/1729961/cd897f77bf5dced7996ecd8e323f6e73~v165898779.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796812245.693295,
-"laatst": 1796812245.693295,
-"keer": 0,
-"fout": ""
-},
 "1834320": {
 "melding": {
 "titel": "Saturn (2024)",
