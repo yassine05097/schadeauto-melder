@@ -13464,38 +13464,24 @@
 "1834440",
 "1779801",
 "1757891",
-"1834476"
+"1834476",
+"1834481"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834476,
+"hoogste_id": 1834481,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1834481",
 "1825557",
 "1787118",
 "1808246",
-"1834476",
-"1825558"
+"1834476"
 ]
 },
 "wachtrij": {
-"1833798": {
-"melding": {
-"titel": "Volkswagen ID.3 (2022)",
-"bericht": "PRO 58 kWH 88 NAP\n€ 13.950 · 88.258 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-id-3-pro-58-kwh-88-nap/o/1833798",
-"foto": "https://www.schadeautos.nl/cache/picture/1063/1833798/3231c84a745c84be6e1aacba0772212f~v196719312.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796814060.9881868,
-"laatst": 1796814060.9881868,
-"keer": 0,
-"fout": ""
-},
 "1798991": {
 "melding": {
 "titel": "Opnieuw geplaatst: Peugeot Expert (2022)",
