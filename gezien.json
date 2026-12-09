@@ -13439,53 +13439,27 @@
 "1834428",
 "1811717",
 "1834426",
-"1808588"
+"1808588",
+"1834429",
+"1834432",
+"1834425",
+"1834427"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834428,
+"hoogste_id": 1834432,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1834424",
-"1834428",
-"1811717",
 "1834426",
-"1808588"
+"1834429",
+"1834432",
+"1834425",
+"1834427"
 ]
 },
 "wachtrij": {
-"1832107": {
-"melding": {
-"titel": "Volkswagen T-Cross (2024)",
-"bericht": "AUTOMAAT 116 PK NAVI CLIMA CAMERA LED B.J 06-2024\n€ 14.950 · 16.000 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-t-cross-automaat-116-pk-navi-clima-camera-led-b-j-06-2024/o/1832107",
-"foto": "https://www.schadeautos.nl/cache/picture/947/1832107/315091deff568a5fed8e4a5660379492~v196207968.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796811030.6332352,
-"laatst": 1796821529.8113182,
-"keer": 1,
-"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
-},
-"1834306": {
-"melding": {
-"titel": "Opel Corsa (2024)",
-"bericht": "1.2 Turbo GS\n€ 8.800 · 43.711 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-corsa-1-2-turbo-gs/o/1834306",
-"foto": "https://www.schadeautos.nl/cache/picture/2/1834306/c09771af866110e53bb8017f44fa2576~v196810694.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796811030.7380004,
-"laatst": 1796811030.7380004,
-"keer": 0,
-"fout": ""
-},
 "1834315": {
 "melding": {
 "titel": "Hyundai I-20 (2024)",
@@ -13830,6 +13804,36 @@
 "laatst": 1796821266.662235,
 "keer": 0,
 "fout": ""
+},
+"1834429": {
+"melding": {
+"titel": "Hyundai I-20 (2024)",
+"bericht": "AUTOMAAT 100 PK PREMIUM SPORT BOSE NAVI CLIMA CAMERA LED B.J 12-2024\n€ 13.750 · 16.350 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/hyundai-i-20-automaat-100-pk-premium-sport-bose-navi-clima-camera-led-b-j-12-2024/o/1834429",
+"foto": "https://www.schadeautos.nl/cache/picture/947/1834429/a985345a9910af9ebbf8c7e166cd8be7~v196821584.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796821845.690113,
+"laatst": 1796821845.690113,
+"keer": 0,
+"fout": ""
+},
+"1834427": {
+"melding": {
+"titel": "Opel Combo (2023)",
+"bericht": "Life E Ultimate Automaat Stoelverwarming 7 zits\n94.322 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-combo-life-e-ultimate-automaat-stoelverwarming-7-zits/o/1834427",
+"foto": "https://www.schadeautos.nl/cache/picture/777/1834427/404d77a075133423301c66b2d94ff84e~v196821298.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796821845.9231176,
+"laatst": 1796821845.9231176,
+"keer": 0,
+"fout": ""
 }
 },
 "storing": {},
@@ -13840,6 +13844,6 @@
 }
 },
 "zoekpagina_leeg": {
-"personenautos": 1796818233.950283
+"personenautos": 1796821842.6044989
 }
 }
