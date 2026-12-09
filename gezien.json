@@ -13529,38 +13529,24 @@
 "1834555",
 "1834560",
 "1834557",
-"1834556"
+"1834556",
+"1834562"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834560,
+"hoogste_id": 1834562,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1834562",
 "1834555",
 "1834560",
 "1834557",
-"1834556",
-"1821118"
+"1834556"
 ]
 },
 "wachtrij": {
-"1834505": {
-"melding": {
-"titel": "Toyota ProAce (2024)",
-"bericht": "exportprijs € 13.500 · 50.163 km · diesel",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/toyota-proace/o/1834505",
-"foto": "https://www.schadeautos.nl/cache/picture/819/1834505/17af585f602ae8aa3796eccfbb11aa5f~v196828242.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796828456.1393452,
-"laatst": 1796828456.1393452,
-"keer": 0,
-"fout": ""
-},
 "1834518": {
 "melding": {
 "titel": "Dacia Jogger (2026)",
