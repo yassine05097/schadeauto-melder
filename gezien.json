@@ -13434,38 +13434,28 @@
 "1834415",
 "1834417",
 "1834419",
-"1834420"
+"1834420",
+"1834424",
+"1834428",
+"1811717",
+"1834426",
+"1808588"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834420,
+"hoogste_id": 1834428,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1834419",
-"1834420",
-"1819794",
-"1834416",
-"1834415"
+"1834424",
+"1834428",
+"1811717",
+"1834426",
+"1808588"
 ]
 },
 "wachtrij": {
-"1834303": {
-"melding": {
-"titel": "Dacia Jogger (2024)",
-"bericht": "EXTREEM EDITION 110 PK LED PDC NAVI CLIMA CAMERA 5 P B.J 06-2024 FULL OPTION\n€ 11.990 · 38.000 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/dacia-jogger-extreem-edition-110-pk-led-pdc-navi-clima-camera-5-p-b-j-06-2024-full-option/o/1834303",
-"foto": "https://www.schadeautos.nl/cache/picture/947/1834303/3fee9e6d0e89be4d82a966f56e34e082~v196810365.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796810453.8540246,
-"laatst": 1796810453.8540246,
-"keer": 0,
-"fout": ""
-},
 "1832107": {
 "melding": {
 "titel": "Volkswagen T-Cross (2024)",
@@ -13823,6 +13813,21 @@
 ],
 "sinds": 1796820936.5807028,
 "laatst": 1796820936.5807028,
+"keer": 0,
+"fout": ""
+},
+"1834428": {
+"melding": {
+"titel": "Renault Clio (2025)",
+"bericht": "TECHNO\n16.700 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-clio-techno/o/1834428",
+"foto": "https://www.schadeautos.nl/cache/picture/926/1834428/9b324ed6d634e7115d1dd2b225181b40~v196821215.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796821266.662235,
+"laatst": 1796821266.662235,
 "keer": 0,
 "fout": ""
 }
