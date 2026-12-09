@@ -13449,20 +13449,24 @@
 "1834452",
 "1834450",
 "1834449",
-"1834446"
+"1834446",
+"1834451",
+"1834463",
+"1834460",
+"1834462"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834452,
+"hoogste_id": 1834463,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1834452",
-"1834450",
-"1834449",
-"1834446",
-"1816149"
+"1834451",
+"1834463",
+"1816161",
+"1834460",
+"1834462"
 ]
 },
 "wachtrij": {
@@ -13823,6 +13827,36 @@
 ],
 "sinds": 1796822441.327292,
 "laatst": 1796822441.327292,
+"keer": 0,
+"fout": ""
+},
+"1834451": {
+"melding": {
+"titel": "Kia Picanto (2022)",
+"bericht": "1.0 DPi DynamicLine\n€ 5.750 · 78.191 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-picanto-1-0-dpi-dynamicline/o/1834451",
+"foto": "https://www.schadeautos.nl/cache/picture/2/1834451/daa74375e3fb1c3fd4a8726487720bb6~v196823086.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796823328.1027992,
+"laatst": 1796823328.1027992,
+"keer": 0,
+"fout": ""
+},
+"1834460": {
+"melding": {
+"titel": "Opel Frontera (2026)",
+"bericht": "1.2 Turbo 100KW Hybrid GS Clima Navi NAP Splinternieuw\n€ 14.750 · 189 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-frontera-1-2-turbo-100kw-hybrid-gs-clima-navi-nap-splinternieuw/o/1834460",
+"foto": "https://www.schadeautos.nl/gfx/build-year.png"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796823328.3170087,
+"laatst": 1796823328.3170087,
 "keer": 0,
 "fout": ""
 }
