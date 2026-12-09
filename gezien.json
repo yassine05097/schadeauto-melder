@@ -13545,20 +13545,21 @@
 "1834574",
 "1834575",
 "1834576",
-"1834577"
+"1834577",
+"1834579"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834577,
+"hoogste_id": 1834579,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1834579",
 "1829204",
 "1834577",
 "1834576",
-"1831687",
-"1834575"
+"1831687"
 ]
 },
 "wachtrij": {
@@ -13801,6 +13802,21 @@
 "laatst": 1796841630.848263,
 "keer": 0,
 "fout": ""
+},
+"1834579": {
+"melding": {
+"titel": "BMW iX1 (2023)",
+"bericht": "Xdrive30 67Kwh 313Pk M-Pakket NAP Nederlandse Auto!\n€ 20.950 · 160.033 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-ix1-xdrive30-67kwh-313pk-m-pakket-nap-nederlandse-auto/o/1834579",
+"foto": "https://www.schadeautos.nl/cache/picture/899/1834579/b59553376ff2dc38b62a69bb2c702b0d~v196844668.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796844930.533643,
+"laatst": 1796844930.533643,
+"keer": 0,
+"fout": ""
 }
 },
 "storing": {},
@@ -13811,6 +13827,6 @@
 }
 },
 "zoekpagina_leeg": {
-"personenautos": 1796841323.2599967
+"personenautos": 1796844927.4623446
 }
 }
