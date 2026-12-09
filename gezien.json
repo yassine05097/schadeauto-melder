@@ -13429,38 +13429,26 @@
 "1829032",
 "1834408",
 "1753714",
-"1834308"
+"1834308",
+"1834416",
+"1834415",
+"1834417"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834409,
+"hoogste_id": 1834417,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1811830",
-"1834408",
-"1753714",
-"1834308",
-"1834409"
+"1819794",
+"1834416",
+"1834415",
+"1834417",
+"1834408"
 ]
 },
 "wachtrij": {
-"1834297": {
-"melding": {
-"titel": "Volkswagen ID.5 (2023)",
-"bericht": "Pro 150 KW\n€ 23.900 · 52.713 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-id-5-pro-150-kw/o/1834297",
-"foto": "https://www.schadeautos.nl/cache/picture/1018/1834297/8ec9e91a462c230c88c5ee29ee8eaf12~v196809507.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796809533.2052903,
-"laatst": 1796809533.2052903,
-"keer": 0,
-"fout": ""
-},
 "1834303": {
 "melding": {
 "titel": "Dacia Jogger (2024)",
@@ -13788,6 +13776,36 @@
 ],
 "sinds": 1796820329.550992,
 "laatst": 1796820329.550992,
+"keer": 0,
+"fout": ""
+},
+"1834415": {
+"melding": {
+"titel": "Audi Q2 (2025)",
+"bericht": "35 TFSI S line 150PK Automaat virtual cockpit Keyless go & Entry\n59.000 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-q2-35-tfsi-s-line-150pk-automaat-virtual-cockpit-keyless-go-entry/o/1834415",
+"foto": "https://www.schadeautos.nl/cache/picture/777/1834415/add1c84ed61728ee9e2db885aafca265~v196820379.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796820632.3482127,
+"laatst": 1796820632.3482127,
+"keer": 0,
+"fout": ""
+},
+"1834417": {
+"melding": {
+"titel": "Audi Q4 (2025)",
+"bericht": "e-tron 45 Sportback S line\n€ 29.900 · 33.823 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-q4-e-tron-45-sportback-s-line/o/1834417",
+"foto": "https://www.schadeautos.nl/cache/picture/1018/1834417/b46ba9156bbba8e67e8c936edcb62018~v196820308.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796820632.525905,
+"laatst": 1796820632.525905,
 "keer": 0,
 "fout": ""
 }
