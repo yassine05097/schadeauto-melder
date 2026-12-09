@@ -13555,38 +13555,24 @@
 "1834584",
 "1834586",
 "1834587",
-"1834588"
+"1834588",
+"1834589"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834588,
+"hoogste_id": 1834589,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1834589",
 "1834588",
 "1834587",
 "1834586",
-"1834584",
-"1749990"
+"1834584"
 ]
 },
 "wachtrij": {
-"1834573": {
-"melding": {
-"titel": "Opel Astra (2022)",
-"bericht": "exportprijs € 2.600 · 172.993 km · diesel",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-astra/o/1834573",
-"foto": "https://www.schadeautos.nl/cache/picture/173/1834573/e694c7d44245a9b8a04b93a596a071eb~v196841449.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796841630.848263,
-"laatst": 1796852127.705685,
-"keer": 1,
-"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
-},
 "1834579": {
 "melding": {
 "titel": "BMW iX1 (2023)",
@@ -13656,6 +13642,6 @@
 }
 },
 "zoekpagina_leeg": {
-"personenautos": 1796848528.256439
+"personenautos": 1796852431.7544131
 }
 }
