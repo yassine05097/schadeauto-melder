@@ -13353,20 +13353,23 @@
 "1834262",
 "1831566",
 "1834265",
-"1834268"
+"1834268",
+"1834274",
+"1834272",
+"1834271"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834268,
+"hoogste_id": 1834274,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1798382",
-"1834268",
-"1834265",
-"1834263",
-"1831703"
+"1834274",
+"1829095",
+"1829116",
+"1834272",
+"1834271"
 ]
 },
 "wachtrij": {
@@ -13487,6 +13490,36 @@
 ],
 "sinds": 1796807133.4001217,
 "laatst": 1796807133.4001217,
+"keer": 0,
+"fout": ""
+},
+"1834274": {
+"melding": {
+"titel": "Polestar 2 (2023)",
+"bericht": "SRSM 69 kWh\n€ 9.050 · 125.319 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/polestar-2-srsm-69-kwh/o/1834274",
+"foto": "https://www.schadeautos.nl/cache/picture/230/1834274/20af3e3121b1aede82bc69a05d13623a~v196807394.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796807433.3565953,
+"laatst": 1796807433.3565953,
+"keer": 0,
+"fout": ""
+},
+"1834271": {
+"melding": {
+"titel": "Volkswagen ID.3 (2025)",
+"bericht": "Pro 170kW PANO/HUD/360/NAVI\n€ 25.900 · 30.835 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-id-3-pro-170kw-pano-hud-360-navi/o/1834271",
+"foto": "https://www.schadeautos.nl/cache/picture/1018/1834271/1fd7ea9dc10c69db2bec2ce523d4cd9f~v196807116.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796807433.3876698,
+"laatst": 1796807433.3876698,
 "keer": 0,
 "fout": ""
 }
