@@ -13522,20 +13522,22 @@
 "1834550",
 "1834549",
 "1834528",
-"1834552"
+"1834552",
+"1834554",
+"1834553"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834552,
+"hoogste_id": 1834554,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1834554",
+"1834553",
 "1834552",
 "1834551",
-"1834550",
-"1834549",
-"1834528"
+"1834550"
 ]
 },
 "wachtrij": {
@@ -13778,6 +13780,21 @@
 "laatst": 1796836831.3939154,
 "keer": 0,
 "fout": ""
+},
+"1834554": {
+"melding": {
+"titel": "Nissan Qashqai (2024)",
+"bericht": "E-POWER TEKNA\n€ 16.880 · 57.036 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/nissan-qashqai-e-power-tekna/o/1834554",
+"foto": "https://www.schadeautos.nl/cache/picture/965/1834554/9183d11559a2ecf5423d02328e759dc6~v196837426.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796837448.6612334,
+"laatst": 1796837448.6612334,
+"keer": 0,
+"fout": ""
 }
 },
 "storing": {},
@@ -13788,6 +13805,6 @@
 }
 },
 "zoekpagina_leeg": {
-"personenautos": 1796833525.600797
+"personenautos": 1796837445.8200603
 }
 }
