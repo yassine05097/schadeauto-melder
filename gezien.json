@@ -13512,68 +13512,27 @@
 "1834536",
 "1834540",
 "1834541",
-"1834542"
+"1834542",
+"1834545",
+"1759723",
+"1793493",
+"1762236"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834542,
+"hoogste_id": 1834545,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1833791",
-"1823247",
-"1834542",
-"1834540",
-"1834541"
+"1834545",
+"1759723",
+"1793493",
+"1762236",
+"1833791"
 ]
 },
 "wachtrij": {
-"1834451": {
-"melding": {
-"titel": "Kia Picanto (2022)",
-"bericht": "1.0 DPi DynamicLine\n€ 5.750 · 78.191 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-picanto-1-0-dpi-dynamicline/o/1834451",
-"foto": "https://www.schadeautos.nl/cache/picture/2/1834451/daa74375e3fb1c3fd4a8726487720bb6~v196823086.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796823328.1027992,
-"laatst": 1796823328.1027992,
-"keer": 0,
-"fout": ""
-},
-"1834460": {
-"melding": {
-"titel": "Opel Frontera (2026)",
-"bericht": "1.2 Turbo 100KW Hybrid GS Clima Navi NAP Splinternieuw\n€ 14.750 · 189 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-frontera-1-2-turbo-100kw-hybrid-gs-clima-navi-nap-splinternieuw/o/1834460",
-"foto": "https://www.schadeautos.nl/gfx/build-year.png"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796823328.3170087,
-"laatst": 1796823328.3170087,
-"keer": 0,
-"fout": ""
-},
-"1834439": {
-"melding": {
-"titel": "Volvo C-40 (2023)",
-"bericht": "Single Motor Plus 69-kWh\n€ 15.250 · 122.458 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/volvo-c-40-single-motor-plus-69-kwh/o/1834439",
-"foto": "https://www.schadeautos.nl/cache/picture/7/1834439/fc5ff6d3727f1e998a9dc1891ea5fbe9~v196822743.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796823631.340945,
-"laatst": 1796823631.340945,
-"keer": 0,
-"fout": ""
-},
 "1834475": {
 "melding": {
 "titel": "Volkswagen Touareg (2024)",
@@ -13826,6 +13785,21 @@
 ],
 "sinds": 1796831725.9455874,
 "laatst": 1796831725.9455874,
+"keer": 0,
+"fout": ""
+},
+"1834545": {
+"melding": {
+"titel": "Toyota Corolla (2022)",
+"bericht": "Hybrid 1.8 72-KW Automaat 5drs GR-Sport\nexportprijs € 12.400 · 90.000 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/toyota-corolla-hybrid-1-8-72-kw-automaat-5drs-gr-sport/o/1834545",
+"foto": "https://www.schadeautos.nl/cache/picture/28/1834545/2f831f2ecdf276c2a0e0f2c84fdfb61e~v196834351.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796834435.6172812,
+"laatst": 1796834435.6172812,
 "keer": 0,
 "fout": ""
 }
