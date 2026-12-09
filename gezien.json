@@ -13496,7 +13496,8 @@
 "1834516",
 "1834521",
 "1834522",
-"1834524"
+"1834524",
+"1834508"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -13505,11 +13506,11 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1834508",
 "1834524",
 "1818628",
 "1834521",
-"1834522",
-"1834519"
+"1834522"
 ]
 },
 "wachtrij": {
@@ -13855,6 +13856,21 @@
 ],
 "sinds": 1796829037.4047515,
 "laatst": 1796829037.4047515,
+"keer": 0,
+"fout": ""
+},
+"1834508": {
+"melding": {
+"titel": "Volvo EC40 (2025)",
+"bericht": "EC40 Plus Black Edition / PANO / LEER-ALCANTARA\nexportprijs € 19.800 · 62.366 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volvo-ec40-ec40-plus-black-edition-pano-leer-alcantara/o/1834508",
+"foto": "https://www.schadeautos.nl/cache/picture/72/1834508/943780c375f44633d7d78a8b37da6269~v196828825.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796829925.6011803,
+"laatst": 1796829925.6011803,
 "keer": 0,
 "fout": ""
 }
