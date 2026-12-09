@@ -13383,20 +13383,23 @@
 "1834307",
 "1834306",
 "1833278",
-"1834315"
+"1834315",
+"1729961",
+"1834317",
+"1806971"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834315,
+"hoogste_id": 1834317,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1800258",
-"1834315",
-"1832845",
-"1630151",
-"1833278"
+"1729961",
+"1834317",
+"1806971",
+"1833026",
+"1800258"
 ]
 },
 "wachtrij": {
@@ -13667,6 +13670,21 @@
 ],
 "sinds": 1796811925.743876,
 "laatst": 1796811925.743876,
+"keer": 0,
+"fout": ""
+},
+"1729961": {
+"melding": {
+"titel": "Opnieuw geplaatst: Peugeot 308 (2022)",
+"bericht": "1.2 PureTech Active Pack Navi Clima\n€ 8.450 · 92.860 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/peugeot-308-1-2-puretech-active-pack-navi-clima/o/1729961",
+"foto": "https://www.schadeautos.nl/cache/picture/309/1729961/cd897f77bf5dced7996ecd8e323f6e73~v165898779.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796812245.693295,
+"laatst": 1796812245.693295,
 "keer": 0,
 "fout": ""
 }
