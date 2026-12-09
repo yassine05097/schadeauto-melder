@@ -13524,7 +13524,8 @@
 "1834528",
 "1834552",
 "1834554",
-"1834553"
+"1834553",
+"1787754"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -13533,11 +13534,11 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1767045",
+"1787754",
+"1799588",
 "1808431",
-"1808440",
-"1780705",
-"1813801",
-"1821883"
+"1808440"
 ]
 },
 "wachtrij": {
@@ -13793,6 +13794,21 @@
 ],
 "sinds": 1796837448.6612334,
 "laatst": 1796837448.6612334,
+"keer": 0,
+"fout": ""
+},
+"1787754": {
+"melding": {
+"titel": "Opnieuw geplaatst: Cupra Ateca (2024)",
+"bericht": "Ateca VZ 4Drive 2.0 TSI DSG Camera Ambiance ACC\n€ 19.950 · 14.411 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/cupra-ateca-ateca-vz-4drive-2-0-tsi-dsg-camera-ambiance-acc/o/1787754",
+"foto": "https://www.schadeautos.nl/cache/picture/1024/1787754/b47d1d16876583fbeb5a108faa30b016~v183359973.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796838032.2662842,
+"laatst": 1796838032.2662842,
 "keer": 0,
 "fout": ""
 }
