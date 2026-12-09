@@ -13406,20 +13406,22 @@
 "1834220",
 "1834355",
 "1834363",
-"1834359"
+"1834359",
+"1834376",
+"1834353"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834363,
+"hoogste_id": 1834376,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1824336",
-"1834363",
-"1797129",
-"1834359",
-"1834360"
+"1834376",
+"1821169",
+"1834353",
+"1807127",
+"1805520"
 ]
 },
 "wachtrij": {
@@ -13825,6 +13827,21 @@
 ],
 "sinds": 1796815844.288857,
 "laatst": 1796815844.288857,
+"keer": 0,
+"fout": ""
+},
+"1834376": {
+"melding": {
+"titel": "Fiat 600 (2026)",
+"bericht": "HYBRID LA PRIMA\n€ 14.460 · 6.465 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/fiat-600-hybrid-la-prima/o/1834376",
+"foto": "https://www.schadeautos.nl/cache/picture/965/1834376/f892423cff7fd5819b6ca86f27eab431~v196815994.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796816124.9751263,
+"laatst": 1796816124.9751263,
 "keer": 0,
 "fout": ""
 }
