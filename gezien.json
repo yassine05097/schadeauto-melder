@@ -13391,20 +13391,21 @@
 "1829722",
 "1834319",
 "1834322",
-"1834320"
+"1834320",
+"1834324"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834322,
+"hoogste_id": 1834324,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1834324",
+"1833087",
+"1825500",
 "1834322",
-"1834320",
-"1823631",
-"1834318",
-"1788757"
+"1834320"
 ]
 },
 "wachtrij": {
@@ -13705,6 +13706,21 @@
 ],
 "sinds": 1796812835.283605,
 "laatst": 1796812835.283605,
+"keer": 0,
+"fout": ""
+},
+"1834324": {
+"melding": {
+"titel": "Jaecoo 7 (2026)",
+"bericht": "1.5 TGDI PHEV 205 kW Premium Pano Leer Led 360° Sony\n€ 23.700 · 595 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/jaecoo-7-1-5-tgdi-phev-205-kw-premium-pano-leer-led-360-sony/o/1834324",
+"foto": "https://www.schadeautos.nl/cache/picture/734/1834324/08c8e0e81a60c11559845a865a9c55ef~v196812820.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796813131.0135746,
+"laatst": 1796813131.0135746,
 "keer": 0,
 "fout": ""
 }
