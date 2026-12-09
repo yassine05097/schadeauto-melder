@@ -13482,21 +13482,6 @@
 ]
 },
 "wachtrij": {
-"1798991": {
-"melding": {
-"titel": "Opnieuw geplaatst: Peugeot Expert (2022)",
-"bericht": "50Kwh Standard 9 personen 136Pk *Navi/Airco\n€ 12.250 · 51.980 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/peugeot-expert-50kwh-standard-9-personen-136pk-navi-airco/o/1798991",
-"foto": "https://www.schadeautos.nl/cache/picture/711/1798991/84d0fe5c1b301cf3e7862dd68ea0509e~v187229448.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796814335.6507845,
-"laatst": 1796814335.6507845,
-"keer": 0,
-"fout": ""
-},
 "1802558": {
 "melding": {
 "titel": "Opnieuw geplaatst: Renault Mégane (2023)",
@@ -13508,9 +13493,9 @@
 "WhatsApp"
 ],
 "sinds": 1796814631.6683517,
-"laatst": 1796814631.6683517,
-"keer": 0,
-"fout": ""
+"laatst": 1796825368.7720377,
+"keer": 1,
+"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
 },
 "1834331": {
 "melding": {
@@ -13862,7 +13847,7 @@
 "kanaal_storing": {
 "WhatsApp": {
 "sinds": 1791487272.8609586,
-"geprobeerd": 1796821526.073371
+"geprobeerd": 1796825365.1182587
 }
 },
 "zoekpagina_leeg": {
