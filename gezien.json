@@ -13539,38 +13539,25 @@
 "1834569",
 "1834568",
 "1834558",
-"1834563"
+"1834563",
+"1834571",
+"1834573"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834569,
+"hoogste_id": 1834573,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1834571",
+"1834573",
 "1834558",
 "1834563",
-"1834569",
-"1834568",
-"1834567"
+"1834569"
 ]
 },
 "wachtrij": {
-"1834530": {
-"melding": {
-"titel": "Skoda Kamiq (2026)",
-"bericht": "18.144 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/skoda-kamiq/o/1834530",
-"foto": "https://www.schadeautos.nl/cache/picture/964/1834530/56591f7b4230591d6cf30a4632ef288e~v196830239.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796830538.6727693,
-"laatst": 1796830538.6727693,
-"keer": 0,
-"fout": ""
-},
 "1834527": {
 "melding": {
 "titel": "Ford Puma (2024)",
@@ -13853,6 +13840,21 @@
 ],
 "sinds": 1796840435.0208967,
 "laatst": 1796840435.0208967,
+"keer": 0,
+"fout": ""
+},
+"1834573": {
+"melding": {
+"titel": "Opel Astra (2022)",
+"bericht": "exportprijs € 2.600 · 172.993 km · diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-astra/o/1834573",
+"foto": "https://www.schadeautos.nl/cache/picture/173/1834573/e694c7d44245a9b8a04b93a596a071eb~v196841449.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796841630.848263,
+"laatst": 1796841630.848263,
 "keer": 0,
 "fout": ""
 }
