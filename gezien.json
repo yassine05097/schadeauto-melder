@@ -13453,20 +13453,23 @@
 "1834451",
 "1834463",
 "1834460",
-"1834462"
+"1834462",
+"1834469",
+"1834439",
+"1750864"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834463,
+"hoogste_id": 1834469,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1834451",
-"1834463",
-"1816161",
-"1834460",
-"1834462"
+"1834469",
+"1833565",
+"1816731",
+"1834439",
+"1750864"
 ]
 },
 "wachtrij": {
@@ -13857,6 +13860,21 @@
 ],
 "sinds": 1796823328.3170087,
 "laatst": 1796823328.3170087,
+"keer": 0,
+"fout": ""
+},
+"1834439": {
+"melding": {
+"titel": "Volvo C-40 (2023)",
+"bericht": "Single Motor Plus 69-kWh\n€ 15.250 · 122.458 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volvo-c-40-single-motor-plus-69-kwh/o/1834439",
+"foto": "https://www.schadeautos.nl/cache/picture/7/1834439/fc5ff6d3727f1e998a9dc1891ea5fbe9~v196822743.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796823631.340945,
+"laatst": 1796823631.340945,
 "keer": 0,
 "fout": ""
 }
