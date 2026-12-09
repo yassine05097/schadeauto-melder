@@ -13378,20 +13378,23 @@
 "1834301",
 "1834303",
 "1834304",
-"1834300"
+"1834300",
+"1832107",
+"1834307",
+"1834306"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834304,
+"hoogste_id": 1834307,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1819185",
-"1834304",
-"1834300",
-"1834303",
-"1779693"
+"1832107",
+"1832668",
+"1834307",
+"1834306",
+"1819185"
 ]
 },
 "wachtrij": {
@@ -13617,6 +13620,36 @@
 ],
 "sinds": 1796810453.8540246,
 "laatst": 1796810453.8540246,
+"keer": 0,
+"fout": ""
+},
+"1832107": {
+"melding": {
+"titel": "Volkswagen T-Cross (2024)",
+"bericht": "AUTOMAAT 116 PK NAVI CLIMA CAMERA LED B.J 06-2024\n€ 14.950 · 16.000 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-t-cross-automaat-116-pk-navi-clima-camera-led-b-j-06-2024/o/1832107",
+"foto": "https://www.schadeautos.nl/cache/picture/947/1832107/315091deff568a5fed8e4a5660379492~v196207968.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796811030.6332352,
+"laatst": 1796811030.6332352,
+"keer": 0,
+"fout": ""
+},
+"1834306": {
+"melding": {
+"titel": "Opel Corsa (2024)",
+"bericht": "1.2 Turbo GS\n€ 8.800 · 43.711 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-corsa-1-2-turbo-gs/o/1834306",
+"foto": "https://www.schadeautos.nl/cache/picture/2/1834306/c09771af866110e53bb8017f44fa2576~v196810694.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796811030.7380004,
+"laatst": 1796811030.7380004,
 "keer": 0,
 "fout": ""
 }
