@@ -13343,20 +13343,22 @@
 "1834128",
 "1834130",
 "1834233",
-"1831559"
+"1831559",
+"1834249",
+"1834246"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834233,
+"hoogste_id": 1834249,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1831559",
-"1796354",
-"1806152",
-"1834233",
-"1830262"
+"1832636",
+"1793943",
+"1834249",
+"1834246",
+"1831559"
 ]
 },
 "wachtrij": {
@@ -13447,6 +13449,21 @@
 ],
 "sinds": 1796803830.7909846,
 "laatst": 1796803830.7909846,
+"keer": 0,
+"fout": ""
+},
+"1834249": {
+"melding": {
+"titel": "Kia e-Niro (2022)",
+"bericht": "64 kWh 179KW Clima Navi Led Camera DynamicLine NAP\n€ 9.950 · 136.141 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-e-niro-64-kwh-179kw-clima-navi-led-camera-dynamicline-nap/o/1834249",
+"foto": "https://www.schadeautos.nl/cache/picture/585/1834249/24b5e2022db648348fad62c13edc1524~v196805126.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796805326.0347214,
+"laatst": 1796805326.0347214,
 "keer": 0,
 "fout": ""
 }
