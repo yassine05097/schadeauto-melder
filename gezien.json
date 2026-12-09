@@ -13473,7 +13473,9 @@
 "1834489",
 "1834494",
 "1834492",
-"1834496"
+"1834496",
+"1834482",
+"1834493"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -13482,29 +13484,14 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1834482",
 "1834496",
+"1834493",
 "1834494",
-"1834492",
-"1834489",
-"1713013"
+"1834492"
 ]
 },
 "wachtrij": {
-"1834376": {
-"melding": {
-"titel": "Fiat 600 (2026)",
-"bericht": "HYBRID LA PRIMA\n€ 14.460 · 6.465 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/fiat-600-hybrid-la-prima/o/1834376",
-"foto": "https://www.schadeautos.nl/cache/picture/965/1834376/f892423cff7fd5819b6ca86f27eab431~v196815994.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796816124.9751263,
-"laatst": 1796816124.9751263,
-"keer": 0,
-"fout": ""
-},
 "1834382": {
 "melding": {
 "titel": "BMW X4 (2023)",
@@ -13817,6 +13804,21 @@
 ],
 "sinds": 1796826324.0594032,
 "laatst": 1796826324.0594032,
+"keer": 0,
+"fout": ""
+},
+"1834493": {
+"melding": {
+"titel": "MG ZS (2024)",
+"bericht": "PANORAMA - LEDER - NAVI\nexportprijs € 5.700 · 46.383 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mg-zs-panorama-leder-navi/o/1834493",
+"foto": "https://www.schadeautos.nl/cache/picture/967/1834493/0aa1265cad0aae3767452cf033e3f7ac~v196826718.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796827238.7504401,
+"laatst": 1796827238.7504401,
 "keer": 0,
 "fout": ""
 }
