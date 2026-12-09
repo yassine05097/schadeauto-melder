@@ -13488,20 +13488,25 @@
 "1817047",
 "1834506",
 "1834507",
-"1833803"
+"1833803",
+"1834519",
+"1834520",
+"1834518",
+"1834517",
+"1834516"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834507,
+"hoogste_id": 1834520,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1834500",
-"1817047",
-"1834506",
-"1834507",
-"1833803"
+"1834519",
+"1834520",
+"1834518",
+"1834517",
+"1834516"
 ]
 },
 "wachtrij": {
@@ -13516,9 +13521,9 @@
 "WhatsApp"
 ],
 "sinds": 1796818236.8973887,
-"laatst": 1796818236.8973887,
-"keer": 0,
-"fout": ""
+"laatst": 1796829035.8467016,
+"keer": 1,
+"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
 },
 "1834391": {
 "melding": {
@@ -13834,13 +13839,58 @@
 "laatst": 1796828456.1393452,
 "keer": 0,
 "fout": ""
+},
+"1834518": {
+"melding": {
+"titel": "Dacia Jogger (2026)",
+"bericht": "exportprijs € 12.400 · 2.109 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/dacia-jogger/o/1834518",
+"foto": "https://www.schadeautos.nl/cache/picture/819/1834518/7fb8fb06dcc6995ef0fa603cf7d6fc46~v196828861.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796829036.9750514,
+"laatst": 1796829036.9750514,
+"keer": 0,
+"fout": ""
+},
+"1834517": {
+"melding": {
+"titel": "Peugeot 2008 (2023)",
+"bericht": "exportprijs € 4.850 · 50.280 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/peugeot-2008/o/1834517",
+"foto": "https://www.schadeautos.nl/cache/picture/819/1834517/8b8996ed1c9d764bda4a1ca1d049d610~v196828857.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796829037.195224,
+"laatst": 1796829037.195224,
+"keer": 0,
+"fout": ""
+},
+"1834516": {
+"melding": {
+"titel": "Volkswagen Golf (2023)",
+"bericht": "exportprijs € 8.900 · 77.599 km · diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-golf/o/1834516",
+"foto": "https://www.schadeautos.nl/cache/picture/819/1834516/b1e478ff19d533276b76daa3c37db91b~v196828855.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796829037.4047515,
+"laatst": 1796829037.4047515,
+"keer": 0,
+"fout": ""
 }
 },
 "storing": {},
 "kanaal_storing": {
 "WhatsApp": {
 "sinds": 1791487272.8609586,
-"geprobeerd": 1796825365.1182587
+"geprobeerd": 1796829032.1988297
 }
 },
 "zoekpagina_leeg": {
