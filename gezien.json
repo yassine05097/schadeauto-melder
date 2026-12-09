@@ -13456,53 +13456,27 @@
 "1834462",
 "1834469",
 "1834439",
-"1750864"
+"1750864",
+"1834475",
+"1751527",
+"1834473",
+"1834470"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834469,
+"hoogste_id": 1834475,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1834469",
-"1833565",
-"1816731",
-"1834439",
-"1750864"
+"1834475",
+"1751527",
+"1816490",
+"1834473",
+"1834470"
 ]
 },
 "wachtrij": {
-"1834320": {
-"melding": {
-"titel": "Saturn (2024)",
-"bericht": "TSI NAVI CLIMA CAMERA CRUISE VIRT DASH B.J 2024\n€ 9.950 · 41.000 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/saturn-tsi-navi-clima-camera-cruise-virt-dash-b-j-2024/o/1834320",
-"foto": "https://www.schadeautos.nl/cache/picture/947/1834320/630e8fd6efff5913c3b5277f9e644dbf~v196812447.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796812835.283605,
-"laatst": 1796812835.283605,
-"keer": 0,
-"fout": ""
-},
-"1834324": {
-"melding": {
-"titel": "Jaecoo 7 (2026)",
-"bericht": "1.5 TGDI PHEV 205 kW Premium Pano Leer Led 360° Sony\n€ 23.700 · 595 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/jaecoo-7-1-5-tgdi-phev-205-kw-premium-pano-leer-led-360-sony/o/1834324",
-"foto": "https://www.schadeautos.nl/cache/picture/734/1834324/08c8e0e81a60c11559845a865a9c55ef~v196812820.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796813131.0135746,
-"laatst": 1796813131.0135746,
-"keer": 0,
-"fout": ""
-},
 "1833798": {
 "melding": {
 "titel": "Volkswagen ID.3 (2022)",
@@ -13875,6 +13849,21 @@
 ],
 "sinds": 1796823631.340945,
 "laatst": 1796823631.340945,
+"keer": 0,
+"fout": ""
+},
+"1834475": {
+"melding": {
+"titel": "Volkswagen Touareg (2024)",
+"bericht": "R 4Motion PANO/AHK/KAM/NAVI\n€ 44.900 · 64.097 km · hybride",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-touareg-r-4motion-pano-ahk-kam-navi/o/1834475",
+"foto": "https://www.schadeautos.nl/cache/picture/1018/1834475/9d1a3b89ffdfb92e7536bf5fb2e194f8~v196823909.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796823932.018341,
+"laatst": 1796823932.018341,
 "keer": 0,
 "fout": ""
 }
