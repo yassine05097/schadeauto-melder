@@ -13501,7 +13501,8 @@
 "1834529",
 "1711325",
 "1834526",
-"1834530"
+"1834530",
+"1834527"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -13510,11 +13511,11 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1827926",
+"1834527",
 "1834530",
 "1834529",
-"1711325",
-"1834526",
-"1834508"
+"1711325"
 ]
 },
 "wachtrij": {
@@ -13875,6 +13876,21 @@
 ],
 "sinds": 1796830538.6727693,
 "laatst": 1796830538.6727693,
+"keer": 0,
+"fout": ""
+},
+"1834527": {
+"melding": {
+"titel": "Ford Puma (2024)",
+"bericht": "ST-Line X 114KW- AUTOM / FACE LIFT\n€ 11.500 · 67 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/ford-puma-st-line-x-114kw-autom-face-lift/o/1834527",
+"foto": "https://www.schadeautos.nl/cache/picture/72/1834527/878eb6415b612818d0445157da3bcebc~v196830399.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796830834.9451487,
+"laatst": 1796830834.9451487,
 "keer": 0,
 "fout": ""
 }
