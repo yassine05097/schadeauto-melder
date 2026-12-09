@@ -13500,38 +13500,24 @@
 "1834508",
 "1834529",
 "1711325",
-"1834526"
+"1834526",
+"1834530"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834529,
+"hoogste_id": 1834530,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1834530",
 "1834529",
 "1711325",
 "1834526",
-"1834508",
-"1834524"
+"1834508"
 ]
 },
 "wachtrij": {
-"1834401": {
-"melding": {
-"titel": "Mercedes GLE (2023)",
-"bericht": "350e Coupe AMG Plug In*Panoramaschuifdak*Luchtvering*Ambiente+*HeadUp*Burmester Sound*360 Camera*Leren stoelen met memory en Airco*Nachtzicht*Stuurwiel verwarmd*Multibeam LED licht*\n€ 59.500 · 55.100 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-gle-350e-coupe-amg-plug-in-panoramaschuifdak-luchtvering-ambiente-headup-burmester-sound-360-camera-leren-stoelen-met-memory-en-airco-nachtzicht-stuurwiel-verwarmd-multibeam-led-licht/o/1834401",
-"foto": "https://www.schadeautos.nl/cache/picture/981/1834401/71abf9b82a3487f33b796627cd8bb139~v196819131.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796819442.0225658,
-"laatst": 1796819442.0225658,
-"keer": 0,
-"fout": ""
-},
 "1834408": {
 "melding": {
 "titel": "Porsche Panamera (2022)",
@@ -13874,6 +13860,21 @@
 ],
 "sinds": 1796829925.6011803,
 "laatst": 1796829925.6011803,
+"keer": 0,
+"fout": ""
+},
+"1834530": {
+"melding": {
+"titel": "Skoda Kamiq (2026)",
+"bericht": "18.144 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/skoda-kamiq/o/1834530",
+"foto": "https://www.schadeautos.nl/cache/picture/964/1834530/56591f7b4230591d6cf30a4632ef288e~v196830239.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796830538.6727693,
+"laatst": 1796830538.6727693,
 "keer": 0,
 "fout": ""
 }
