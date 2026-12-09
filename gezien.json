@@ -13370,53 +13370,26 @@
 "1834286",
 "1812342",
 "1834290",
-"1833488"
+"1833488",
+"1834297",
+"1834294",
+"1834275"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834290,
+"hoogste_id": 1834297,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1824595",
-"1834290",
-"1833765",
-"1833488",
-"1791857"
+"1834297",
+"1827546",
+"1834294",
+"1834275",
+"1824595"
 ]
 },
 "wachtrij": {
-"1834207": {
-"melding": {
-"titel": "Kia Xceed (2023)",
-"bericht": "1.6 GDi PHEV DynamicLine\n€ 15.500 · 63.181 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-xceed-1-6-gdi-phev-dynamicline/o/1834207",
-"foto": "https://www.schadeautos.nl/cache/picture/861/1834207/ffa94d80a6d4090782880ac91cef4c4c~v196798306.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796798431.5203192,
-"laatst": 1796806856.5683436,
-"keer": 1,
-"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
-},
-"1834204": {
-"melding": {
-"titel": "Mercedes A-klasse (2024)",
-"bericht": "250e Aut. Led Navi Stoelverw\n€ 19.850 · 49.237 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-a-klasse-250e-aut-led-navi-stoelverw/o/1834204",
-"foto": "https://www.schadeautos.nl/cache/picture/861/1834204/3cc8fa5bf53cfff795143b14962f58c7~v196798100.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796798431.5624616,
-"laatst": 1796798431.5624616,
-"keer": 0,
-"fout": ""
-},
 "1834211": {
 "melding": {
 "titel": "BMW X1 (2026)",
@@ -13624,6 +13597,21 @@
 ],
 "sinds": 1796809230.5540154,
 "laatst": 1796809230.5540154,
+"keer": 0,
+"fout": ""
+},
+"1834297": {
+"melding": {
+"titel": "Volkswagen ID.5 (2023)",
+"bericht": "Pro 150 KW\n€ 23.900 · 52.713 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-id-5-pro-150-kw/o/1834297",
+"foto": "https://www.schadeautos.nl/cache/picture/1018/1834297/8ec9e91a462c230c88c5ee29ee8eaf12~v196809507.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796809533.2052903,
+"laatst": 1796809533.2052903,
 "keer": 0,
 "fout": ""
 }
