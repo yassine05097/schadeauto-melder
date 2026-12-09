@@ -13422,20 +13422,21 @@
 "1834396",
 "1829213",
 "1834398",
-"1831428"
+"1831428",
+"1834401"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834398,
+"hoogste_id": 1834401,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1834401",
 "1834398",
 "1831428",
 "1829213",
-"1822238",
-"1829263"
+"1822238"
 ]
 },
 "wachtrij": {
@@ -13781,6 +13782,21 @@
 ],
 "sinds": 1796818237.1265714,
 "laatst": 1796818237.1265714,
+"keer": 0,
+"fout": ""
+},
+"1834401": {
+"melding": {
+"titel": "Mercedes GLE (2023)",
+"bericht": "350e Coupe AMG Plug In*Panoramaschuifdak*Luchtvering*Ambiente+*HeadUp*Burmester Sound*360 Camera*Leren stoelen met memory en Airco*Nachtzicht*Stuurwiel verwarmd*Multibeam LED licht*\n€ 59.500 · 55.100 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-gle-350e-coupe-amg-plug-in-panoramaschuifdak-luchtvering-ambiente-headup-burmester-sound-360-camera-leren-stoelen-met-memory-en-airco-nachtzicht-stuurwiel-verwarmd-multibeam-led-licht/o/1834401",
+"foto": "https://www.schadeautos.nl/cache/picture/981/1834401/71abf9b82a3487f33b796627cd8bb139~v196819131.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796819442.0225658,
+"laatst": 1796819442.0225658,
 "keer": 0,
 "fout": ""
 }
