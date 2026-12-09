@@ -13411,38 +13411,24 @@
 "1834353",
 "1831590",
 "1834379",
-"1834382"
+"1834382",
+"1834385"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834382,
+"hoogste_id": 1834385,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1834385",
 "1834379",
 "1834382",
 "1833405",
-"1830980",
-"1821864"
+"1830980"
 ]
 },
 "wachtrij": {
-"1834255": {
-"melding": {
-"titel": "D.K.W. (2024)",
-"bericht": "AUTOMAAT 1.6 HYBRIDE VIRT DASH NAVI CLIMA CAMERA PDC LED B.J 12-2024\n€ 13.990 · 13.000 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/d-k-w-automaat-1-6-hybride-virt-dash-navi-clima-camera-pdc-led-b-j-12-2024/o/1834255",
-"foto": "https://www.schadeautos.nl/cache/picture/947/1834255/eec24fba12c5116cb199d79726679a3d~v196806098.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796806231.1040182,
-"laatst": 1796806231.1040182,
-"keer": 0,
-"fout": ""
-},
 "1834268": {
 "melding": {
 "titel": "Ford Puma (2023)",
@@ -13845,6 +13831,21 @@
 ],
 "sinds": 1796817031.6009767,
 "laatst": 1796817031.6009767,
+"keer": 0,
+"fout": ""
+},
+"1834385": {
+"melding": {
+"titel": "Tesla Model Y (2026)",
+"bericht": "Premium Long Range AWD 75 kWh Camera Navi\n€ 40.950 · 22.150 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/tesla-model-y-premium-long-range-awd-75-kwh-camera-navi/o/1834385",
+"foto": "https://www.schadeautos.nl/cache/picture/644/1834385/ad0994ebe467cacb2a3eb9d1e1abe9d3~v196817284.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796817324.076523,
+"laatst": 1796817324.076523,
 "keer": 0,
 "fout": ""
 }
