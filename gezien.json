@@ -13521,20 +13521,21 @@
 "1834551",
 "1834550",
 "1834549",
-"1834528"
+"1834528",
+"1834552"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834551,
+"hoogste_id": 1834552,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1834547",
-"1834545",
-"1759723",
-"1793493",
-"1762236"
+"1834552",
+"1834551",
+"1834550",
+"1834549",
+"1834528"
 ]
 },
 "wachtrij": {
@@ -13820,6 +13821,21 @@
 ],
 "sinds": 1796835654.1053176,
 "laatst": 1796835654.1053176,
+"keer": 0,
+"fout": ""
+},
+"1834552": {
+"melding": {
+"titel": "BMW X2 (2022)",
+"bericht": "SDRIVE18I\n€ 6.700 · 127.461 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-x2-sdrive18i/o/1834552",
+"foto": "https://www.schadeautos.nl/cache/picture/914/1834552/0461f18f3982042f78ee655b37217e79~v196836510.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796836831.3939154,
+"laatst": 1796836831.3939154,
 "keer": 0,
 "fout": ""
 }
