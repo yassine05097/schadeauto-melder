@@ -13479,20 +13479,24 @@
 "1834497",
 "1834498",
 "1834478",
-"1834499"
+"1834499",
+"1834229",
+"1834227",
+"1834231",
+"1834505"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834499,
+"hoogste_id": 1834505,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1834478",
-"1834499",
-"1834497",
-"1834498",
-"1834482"
+"1834229",
+"1834227",
+"1834231",
+"1790311",
+"1834505"
 ]
 },
 "wachtrij": {
@@ -13808,6 +13812,21 @@
 ],
 "sinds": 1796827832.295486,
 "laatst": 1796827832.295486,
+"keer": 0,
+"fout": ""
+},
+"1834505": {
+"melding": {
+"titel": "Toyota ProAce (2024)",
+"bericht": "exportprijs € 13.500 · 50.163 km · diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/toyota-proace/o/1834505",
+"foto": "https://www.schadeautos.nl/cache/picture/819/1834505/17af585f602ae8aa3796eccfbb11aa5f~v196828242.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796828456.1393452,
+"laatst": 1796828456.1393452,
 "keer": 0,
 "fout": ""
 }
