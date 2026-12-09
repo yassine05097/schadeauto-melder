@@ -13395,7 +13395,8 @@
 "1834324",
 "1834325",
 "1737554",
-"1833798"
+"1833798",
+"1798991"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -13404,11 +13405,11 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1813467",
+"1798991",
+"1819874",
 "1737554",
-"1831159",
-"1831927",
-"1833798",
-"1818625"
+"1831159"
 ]
 },
 "wachtrij": {
@@ -13423,9 +13424,9 @@
 "WhatsApp"
 ],
 "sinds": 1796803830.7909846,
-"laatst": 1796803830.7909846,
-"keer": 0,
-"fout": ""
+"laatst": 1796814327.931934,
+"keer": 1,
+"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
 },
 "1834249": {
 "melding": {
@@ -13726,16 +13727,31 @@
 "laatst": 1796814060.9881868,
 "keer": 0,
 "fout": ""
+},
+"1798991": {
+"melding": {
+"titel": "Opnieuw geplaatst: Peugeot Expert (2022)",
+"bericht": "50Kwh Standard 9 personen 136Pk *Navi/Airco\n€ 12.250 · 51.980 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/peugeot-expert-50kwh-standard-9-personen-136pk-navi-airco/o/1798991",
+"foto": "https://www.schadeautos.nl/cache/picture/711/1798991/84d0fe5c1b301cf3e7862dd68ea0509e~v187229448.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796814335.6507845,
+"laatst": 1796814335.6507845,
+"keer": 0,
+"fout": ""
 }
 },
 "storing": {},
 "kanaal_storing": {
 "WhatsApp": {
 "sinds": 1791487272.8609586,
-"geprobeerd": 1796810724.0286338
+"geprobeerd": 1796814324.2782454
 }
 },
 "zoekpagina_leeg": {
-"personenautos": 1796810727.901774
+"personenautos": 1796814332.8037357
 }
 }
