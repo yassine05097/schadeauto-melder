@@ -13396,20 +13396,22 @@
 "1834325",
 "1737554",
 "1833798",
-"1798991"
+"1798991",
+"1802558",
+"1834331"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834325,
+"hoogste_id": 1834331,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1802558",
+"1834331",
 "1813467",
 "1798991",
-"1819874",
-"1737554",
-"1831159"
+"1819874"
 ]
 },
 "wachtrij": {
@@ -13740,6 +13742,36 @@
 ],
 "sinds": 1796814335.6507845,
 "laatst": 1796814335.6507845,
+"keer": 0,
+"fout": ""
+},
+"1802558": {
+"melding": {
+"titel": "Opnieuw geplaatst: Renault Mégane (2023)",
+"bericht": "1.3 Tce 140Pk Equilibre *Navi/Clima\n€ 8.950 · 218.241 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-megane-1-3-tce-140pk-equilibre-navi-clima/o/1802558",
+"foto": "https://www.schadeautos.nl/cache/picture/711/1802558/6009191663c4161d6a7caa7f43038078~v188267663.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796814631.6683517,
+"laatst": 1796814631.6683517,
+"keer": 0,
+"fout": ""
+},
+"1834331": {
+"melding": {
+"titel": "Skoda Kamiq (2023)",
+"bericht": "STYLE LED\n€ 10.200 · 22.528 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/skoda-kamiq-style-led/o/1834331",
+"foto": "https://www.schadeautos.nl/cache/picture/734/1834331/1aed3d8f77188e38e4e8e9b20a8e0b02~v196813787.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796814631.7560515,
+"laatst": 1796814631.7560515,
 "keer": 0,
 "fout": ""
 }
