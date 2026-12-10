@@ -13659,38 +13659,25 @@
 "1834782",
 "1834779",
 "1834783",
-"1810858"
+"1810858",
+"1834785",
+"1810775"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834783,
+"hoogste_id": 1834785,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1815287",
-"1834783",
-"1818286",
-"1810858",
-"1825877"
+"1825890",
+"1834785",
+"1825888",
+"1810775",
+"1815287"
 ]
 },
 "wachtrij": {
-"1834673": {
-"melding": {
-"titel": "Kia Ceed (2024)",
-"bericht": "1.5 T-GDI 16V COMBI 4DRS BENZ 1.482 CC 103 KW 140 PK\n€ 12.950 · 29.158 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-ceed-1-5-t-gdi-16v-combi-4drs-benz-1-482-cc-103-kw-140-pk/o/1834673",
-"foto": "https://www.schadeautos.nl/cache/picture/489/1834673/2be33560c91ae8c68d3850f6f28b1d13~v196896055.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796896232.7026575,
-"laatst": 1796896232.7026575,
-"keer": 0,
-"fout": ""
-},
 "1834684": {
 "melding": {
 "titel": "Audi Q4 (2023)",
@@ -13928,6 +13915,36 @@
 ],
 "sinds": 1796907032.5237179,
 "laatst": 1796907032.5237179,
+"keer": 0,
+"fout": ""
+},
+"1834785": {
+"melding": {
+"titel": "Dacia Sandero (2026)",
+"bericht": "III Stepway Expression\n€ 5.200 · 6.588 km · lpg",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/dacia-sandero-iii-stepway-expression/o/1834785",
+"foto": "https://www.schadeautos.nl/cache/picture/814/1834785/0b99307e2e65f4f63c62682b1bbeae70~v196907105.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796907325.423887,
+"laatst": 1796907325.423887,
+"keer": 0,
+"fout": ""
+},
+"1810775": {
+"melding": {
+"titel": "Opnieuw geplaatst: Mitsubishi Colt (2026)",
+"bericht": "1.0T MT Intense\n€ 12.950 · 8.244 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mitsubishi-colt-1-0t-mt-intense/o/1810775",
+"foto": "https://www.schadeautos.nl/cache/picture/230/1810775/e4d19623917f1f4ec453299728584fbe~v190684118.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796907325.45367,
+"laatst": 1796907325.45367,
 "keer": 0,
 "fout": ""
 }
