@@ -13604,20 +13604,23 @@
 "1834680",
 "1834682",
 "1808351",
-"1834681"
+"1834681",
+"1834687",
+"1774364",
+"1834685"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834684,
+"hoogste_id": 1834687,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1808351",
-"1812226",
-"1834681",
-"1834684",
-"1800309"
+"1816192",
+"1834687",
+"1796622",
+"1774364",
+"1834685"
 ]
 },
 "wachtrij": {
@@ -13815,6 +13818,21 @@
 "laatst": 1796897128.7890058,
 "keer": 0,
 "fout": ""
+},
+"1834685": {
+"melding": {
+"titel": "Volkswagen Taigo (2026)",
+"bericht": "R-Line 1.5 TSI 150 pk Automaat\n€ 19.900 · 6.368 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-taigo-r-line-1-5-tsi-150-pk-automaat/o/1834685",
+"foto": "https://www.schadeautos.nl/gfx/build-year.png"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796897742.522006,
+"laatst": 1796897742.522006,
+"keer": 0,
+"fout": ""
 }
 },
 "storing": {},
@@ -13825,6 +13843,6 @@
 }
 },
 "zoekpagina_leeg": {
-"personenautos": 1796893832.978736
+"personenautos": 1796897739.4987829
 }
 }
