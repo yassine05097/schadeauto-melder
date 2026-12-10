@@ -13724,7 +13724,8 @@
 "1834900",
 "1834635",
 "1740773",
-"1834888"
+"1834888",
+"1812760"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -13733,29 +13734,14 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1812760",
 "1740773",
 "1819906",
 "1834888",
-"1834635",
-"1834900"
+"1834635"
 ]
 },
 "wachtrij": {
-"1810858": {
-"melding": {
-"titel": "Opnieuw geplaatst: Polestar 4 (2024)",
-"bericht": "Long Range Single motor 100 kWh\n€ 15.300 · 38.106 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/polestar-4-long-range-single-motor-100-kwh/o/1810858",
-"foto": "https://www.schadeautos.nl/cache/picture/230/1810858/a3546548a9c6dfd7c804918e8b558018~v190690497.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796907032.5237179,
-"laatst": 1796907032.5237179,
-"keer": 0,
-"fout": ""
-},
 "1834785": {
 "melding": {
 "titel": "Dacia Sandero (2026)",
