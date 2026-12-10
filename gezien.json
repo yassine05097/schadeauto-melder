@@ -13697,20 +13697,22 @@
 "1834838",
 "1834849",
 "1834833",
-"1834850"
+"1834850",
+"1834852",
+"1834851"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834850,
+"hoogste_id": 1834852,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1834852",
+"1834851",
 "1834833",
 "1834850",
-"1787271",
-"1834849",
-"1817127"
+"1787271"
 ]
 },
 "wachtrij": {
@@ -13981,6 +13983,21 @@
 ],
 "sinds": 1796911832.6002948,
 "laatst": 1796911832.6002948,
+"keer": 0,
+"fout": ""
+},
+"1834851": {
+"melding": {
+"titel": "Cupra Ateca (2025)",
+"bericht": "2.0 TSI 4Drive DSG 190pk\n€ 11.750 · 39.235 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/cupra-ateca-2-0-tsi-4drive-dsg-190pk/o/1834851",
+"foto": "https://www.schadeautos.nl/cache/picture/7/1834851/26d89a01bb402d0e4be096ad3fa017cb~v196913008.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796913325.918518,
+"laatst": 1796913325.918518,
 "keer": 0,
 "fout": ""
 }
