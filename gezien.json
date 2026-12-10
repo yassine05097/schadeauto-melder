@@ -13725,7 +13725,9 @@
 "1834635",
 "1740773",
 "1834888",
-"1812760"
+"1812760",
+"1834004",
+"1810731"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -13734,44 +13736,14 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1812760",
-"1740773",
-"1819906",
-"1834888",
-"1834635"
+"1811830",
+"1830567",
+"1834004",
+"1828425",
+"1810731"
 ]
 },
 "wachtrij": {
-"1834785": {
-"melding": {
-"titel": "Dacia Sandero (2026)",
-"bericht": "III Stepway Expression\n€ 5.200 · 6.588 km · lpg",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/dacia-sandero-iii-stepway-expression/o/1834785",
-"foto": "https://www.schadeautos.nl/cache/picture/814/1834785/0b99307e2e65f4f63c62682b1bbeae70~v196907105.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796907325.423887,
-"laatst": 1796907325.423887,
-"keer": 0,
-"fout": ""
-},
-"1810775": {
-"melding": {
-"titel": "Opnieuw geplaatst: Mitsubishi Colt (2026)",
-"bericht": "1.0T MT Intense\n€ 12.950 · 8.244 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/mitsubishi-colt-1-0t-mt-intense/o/1810775",
-"foto": "https://www.schadeautos.nl/cache/picture/230/1810775/e4d19623917f1f4ec453299728584fbe~v190684118.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796907325.45367,
-"laatst": 1796907325.45367,
-"keer": 0,
-"fout": ""
-},
 "1834790": {
 "melding": {
 "titel": "Volkswagen T-Roc (2022)",
