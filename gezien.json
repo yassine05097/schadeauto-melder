@@ -13680,7 +13680,10 @@
 "1834809",
 "1834817",
 "1727396",
-"1834820"
+"1834820",
+"1834796",
+"1834818",
+"1834642"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -13689,11 +13692,11 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1834820",
-"1833152",
-"1833164",
-"1825099",
-"1833251"
+"1829904",
+"1828323",
+"1834796",
+"1834818",
+"1834642"
 ]
 },
 "wachtrij": {
@@ -13889,6 +13892,21 @@
 ],
 "sinds": 1796908540.183217,
 "laatst": 1796908540.183217,
+"keer": 0,
+"fout": ""
+},
+"1834796": {
+"melding": {
+"titel": "Fiat Topolino (2026)",
+"bericht": "Verde Vita\n€ 7.865 · 6.555 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/fiat-topolino-verde-vita/o/1834796",
+"foto": "https://www.schadeautos.nl/cache/picture/814/1834796/ef6bddc9e0e2392aa08ab4625afbb33e~v196908105.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796910333.5835707,
+"laatst": 1796910333.5835707,
 "keer": 0,
 "fout": ""
 }
