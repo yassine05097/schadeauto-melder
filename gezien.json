@@ -13607,7 +13607,12 @@
 "1834681",
 "1834687",
 "1774364",
-"1834685"
+"1834685",
+"1832874",
+"1769680",
+"1833391",
+"1834686",
+"1830941"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -13616,11 +13621,11 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1816192",
-"1834687",
-"1796622",
-"1774364",
-"1834685"
+"1832874",
+"1769680",
+"1833391",
+"1834686",
+"1830941"
 ]
 },
 "wachtrij": {
@@ -13831,6 +13836,51 @@
 ],
 "sinds": 1796897742.522006,
 "laatst": 1796897742.522006,
+"keer": 0,
+"fout": ""
+},
+"1769680": {
+"melding": {
+"titel": "Opnieuw geplaatst: Kia Ceed (2022)",
+"bericht": "1.0 T-GDi DynPlusL.\n€ 8.350 · 130.182 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-ceed-1-0-t-gdi-dynplusl/o/1769680",
+"foto": "https://www.schadeautos.nl/cache/picture/230/1769680/c86383d6f48e9da0446a619aa2c3c3f7~v177987622.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796898034.3604372,
+"laatst": 1796898034.3604372,
+"keer": 0,
+"fout": ""
+},
+"1834686": {
+"melding": {
+"titel": "Kia EV6 (2023)",
+"bericht": "Air 58kWh 170pk - 41dkm nap - 1e eig -\n€ 19.500 · 41.305 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-ev6-air-58kwh-170pk-41dkm-nap-1e-eig/o/1834686",
+"foto": "https://www.schadeautos.nl/cache/picture/707/1834686/82c8a2eefa58230f01c9517ef1e70f4c~v196897740.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796898034.5877287,
+"laatst": 1796898034.5877287,
+"keer": 0,
+"fout": ""
+},
+"1830941": {
+"melding": {
+"titel": "Volkswagen Golf (2022)",
+"bericht": "1.0 TSi\n€ 5.900 · 91.018 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-golf-1-0-tsi/o/1830941",
+"foto": "https://www.schadeautos.nl/cache/picture/134/1830941/90a22992b8e7028dfc29a7216aea1998~v196028828.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796898034.811816,
+"laatst": 1796898034.811816,
 "keer": 0,
 "fout": ""
 }
