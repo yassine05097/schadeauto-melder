@@ -13666,38 +13666,26 @@
 "1834778",
 "1834777",
 "1834790",
-"1834789"
+"1834789",
+"1834792",
+"1834794",
+"1834795"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834790,
+"hoogste_id": 1834795,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1834792",
+"1834794",
+"1834795",
 "1834777",
-"1834790",
-"1834789",
-"1834780",
-"1815262"
+"1834790"
 ]
 },
 "wachtrij": {
-"1834684": {
-"melding": {
-"titel": "Audi Q4 (2023)",
-"bericht": "E-TRON 40 150KW 82KWH Navi LED MMI\n€ 15.900 · 84.812 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-q4-e-tron-40-150kw-82kwh-navi-led-mmi/o/1834684",
-"foto": "https://www.schadeautos.nl/gfx/build-year.png"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796897128.7890058,
-"laatst": 1796897128.7890058,
-"keer": 0,
-"fout": ""
-},
 "1834685": {
 "melding": {
 "titel": "Volkswagen Taigo (2026)",
@@ -13965,6 +13953,21 @@
 ],
 "sinds": 1796907929.3352923,
 "laatst": 1796907929.3352923,
+"keer": 0,
+"fout": ""
+},
+"1834794": {
+"melding": {
+"titel": "Volkswagen Polo (2022)",
+"bericht": "1.0 TSI 5drs Carplay\n€ 6.950 · 160.444 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-polo-1-0-tsi-5drs-carplay/o/1834794",
+"foto": "https://www.schadeautos.nl/cache/picture/7/1834794/d9918f40179ec147be2d59fde37b8b9f~v196908053.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796908241.174989,
+"laatst": 1796908241.174989,
 "keer": 0,
 "fout": ""
 }
