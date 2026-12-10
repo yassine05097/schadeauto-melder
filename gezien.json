@@ -13702,53 +13702,28 @@
 "1834851",
 "1834821",
 "1834832",
-"1834864"
+"1834864",
+"1834865",
+"1834874",
+"1834637",
+"1834633",
+"1834636"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834864,
+"hoogste_id": 1834874,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1834864",
-"1830834",
-"1827477",
-"1834659",
-"1817114"
+"1834865",
+"1834874",
+"1834637",
+"1834633",
+"1834636"
 ]
 },
 "wachtrij": {
-"1834755": {
-"melding": {
-"titel": "BMW iX3 (2024)",
-"bericht": "exportprijs € 17.500 · 55.144 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-ix3/o/1834755",
-"foto": "https://www.schadeautos.nl/cache/picture/819/1834755/ec4fe9d91224ce02675870d260003768~v196903633.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796903727.4322164,
-"laatst": 1796912439.9363668,
-"keer": 1,
-"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
-},
-"1834754": {
-"melding": {
-"titel": "Peugeot Expert (2024)",
-"bericht": "exportprijs € 10.600 · 36.417 km · diesel",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/peugeot-expert/o/1834754",
-"foto": "https://www.schadeautos.nl/cache/picture/819/1834754/c876014d1fde2a737ef653d77dc1552a~v196903630.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796903727.6521235,
-"laatst": 1796903727.6521235,
-"keer": 0,
-"fout": ""
-},
 "1834761": {
 "melding": {
 "titel": "Renault Austral (2024)",
@@ -14001,6 +13976,66 @@
 ],
 "sinds": 1796913325.918518,
 "laatst": 1796913325.918518,
+"keer": 0,
+"fout": ""
+},
+"1834865": {
+"melding": {
+"titel": "Peugeot e-5008 (2026)",
+"bericht": "Elektromotor 230 GT Long Range\n€ 25.410 · 5.390 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/peugeot-e-5008-elektromotor-230-gt-long-range/o/1834865",
+"foto": "https://www.schadeautos.nl/cache/picture/814/1834865/a882482e42910931b63be5f2952ca1bf~v196914658.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796914856.5080566,
+"laatst": 1796914856.5080566,
+"keer": 0,
+"fout": ""
+},
+"1834874": {
+"melding": {
+"titel": "Fiat 500 (2024)",
+"bericht": "exportprijs € 4.500 · 12.082 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/fiat-500/o/1834874",
+"foto": "https://www.schadeautos.nl/cache/picture/819/1834874/393fadfab6c700bd526b3ee3493109ef~v196914808.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796914856.5961313,
+"laatst": 1796914856.5961313,
+"keer": 0,
+"fout": ""
+},
+"1834637": {
+"melding": {
+"titel": "Kia Xceed (2024)",
+"bericht": "1.6 Navi Camera Clima 87.673 km\n€ 6.760 · 87.673 km · diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-xceed-1-6-navi-camera-clima-87-673-km/o/1834637",
+"foto": "https://www.schadeautos.nl/cache/picture/66/1834637/7b17e065a2e19c60d480946685e04cdc~v196905839.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796914856.682333,
+"laatst": 1796914856.682333,
+"keer": 0,
+"fout": ""
+},
+"1834633": {
+"melding": {
+"titel": "Volvo XC40 (2024)",
+"bericht": "82 kWh Single Motor Extended Range Core\n€ 16.655 · 146.476 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volvo-xc40-82-kwh-single-motor-extended-range-core/o/1834633",
+"foto": "https://www.schadeautos.nl/cache/picture/66/1834633/270de6a9753e29275a4da3ff7366bb7a~v196913778.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796914856.7603745,
+"laatst": 1796914856.7603745,
 "keer": 0,
 "fout": ""
 }
