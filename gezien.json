@@ -13691,20 +13691,23 @@
 "1834834",
 "1834831",
 "1834837",
-"1834836"
+"1834836",
+"1834843",
+"1834835",
+"1834838"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834837,
+"hoogste_id": 1834843,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1834834",
-"1834831",
-"1834837",
-"1834836",
-"1831766"
+"1834843",
+"1832516",
+"1834835",
+"1834838",
+"1834834"
 ]
 },
 "wachtrij": {
@@ -13960,6 +13963,21 @@
 ],
 "sinds": 1796911529.4701834,
 "laatst": 1796911529.4701834,
+"keer": 0,
+"fout": ""
+},
+"1834835": {
+"melding": {
+"titel": "Renault 5 (2026)",
+"bericht": "NEW 5 150 pk 52kw 2026 achterschade 2600km TECHNO\n€ 19.750 · 2.600 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-5-new-5-150-pk-52kw-2026-achterschade-2600km-techno/o/1834835",
+"foto": "https://www.schadeautos.nl/gfx/build-year.png"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796911832.6002948,
+"laatst": 1796911832.6002948,
 "keer": 0,
 "fout": ""
 }
