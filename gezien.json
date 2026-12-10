@@ -13657,38 +13657,25 @@
 "1810498",
 "1810641",
 "1834782",
-"1834779"
+"1834779",
+"1834783",
+"1810858"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834782,
+"hoogste_id": 1834783,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1810641",
-"1834782",
-"1821301",
-"1834779",
-"1810498"
+"1815287",
+"1834783",
+"1818286",
+"1810858",
+"1825877"
 ]
 },
 "wachtrij": {
-"1834676": {
-"melding": {
-"titel": "BMW X5 (2022)",
-"bericht": "xDrive 45e M Sport 290KW DRAVITGRAU\n€ 31.500 · 115.621 km · hybride",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-x5-xdrive-45e-m-sport-290kw-dravitgrau/o/1834676",
-"foto": "https://www.schadeautos.nl/gfx/build-year.png"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796895934.0191064,
-"laatst": 1796895934.0191064,
-"keer": 0,
-"fout": ""
-},
 "1834673": {
 "melding": {
 "titel": "Kia Ceed (2024)",
@@ -13926,6 +13913,21 @@
 ],
 "sinds": 1796906731.442227,
 "laatst": 1796906731.442227,
+"keer": 0,
+"fout": ""
+},
+"1810858": {
+"melding": {
+"titel": "Opnieuw geplaatst: Polestar 4 (2024)",
+"bericht": "Long Range Single motor 100 kWh\n€ 15.300 · 38.106 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/polestar-4-long-range-single-motor-100-kwh/o/1810858",
+"foto": "https://www.schadeautos.nl/cache/picture/230/1810858/a3546548a9c6dfd7c804918e8b558018~v190690497.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796907032.5237179,
+"laatst": 1796907032.5237179,
 "keer": 0,
 "fout": ""
 }
