@@ -13654,53 +13654,26 @@
 "1834765",
 "1834714",
 "1834772",
-"1810498"
+"1810498",
+"1810641",
+"1834782",
+"1834779"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834772,
+"hoogste_id": 1834782,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1810498",
-"1832155",
-"1721224",
-"1825895",
-"1831516"
+"1810641",
+"1834782",
+"1821301",
+"1834779",
+"1810498"
 ]
 },
 "wachtrij": {
-"1804415": {
-"melding": {
-"titel": "Opnieuw geplaatst: Opel Astra (2022)",
-"bericht": "SPORTS TOURER 1.2 Business Edition\n€ 5.950 · 147.848 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-astra-sports-tourer-1-2-business-edition/o/1804415",
-"foto": "https://www.schadeautos.nl/cache/picture/230/1804415/69741c1f501633e061bd5d78938495e0~v188852353.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796895638.9808238,
-"laatst": 1796895638.9808238,
-"keer": 0,
-"fout": ""
-},
-"1805328": {
-"melding": {
-"titel": "Opnieuw geplaatst: Renault Mégane E-Tech (2025)",
-"bericht": "comfort range techno 60 kWh\n€ 14.950 · 113.829 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-megane-e-tech-comfort-range-techno-60-kwh/o/1805328",
-"foto": "https://www.schadeautos.nl/cache/picture/230/1805328/d84cccca8b2094aa4162e887ce1c712c~v189041577.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796895639.090355,
-"laatst": 1796895639.090355,
-"keer": 0,
-"fout": ""
-},
 "1834676": {
 "melding": {
 "titel": "BMW X5 (2022)",
@@ -13938,6 +13911,21 @@
 ],
 "sinds": 1796906436.3615613,
 "laatst": 1796906436.3615613,
+"keer": 0,
+"fout": ""
+},
+"1810641": {
+"melding": {
+"titel": "Opnieuw geplaatst: Mitsubishi Space-star (2022)",
+"bericht": "1.2 Intense\n€ 4.950 · 177.129 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mitsubishi-space-star-1-2-intense/o/1810641",
+"foto": "https://www.schadeautos.nl/cache/picture/230/1810641/10ca71e3aa1a342c48d84d89bc32ff97~v190674528.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796906731.442227,
+"laatst": 1796906731.442227,
 "keer": 0,
 "fout": ""
 }
