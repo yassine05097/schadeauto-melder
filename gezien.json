@@ -13760,27 +13760,12 @@
 "personenautos": [
 "1834950",
 "1834945",
-"1823937",
-"1834944",
-"1834835"
+"1834948",
+"1834947",
+"1834946"
 ]
 },
 "wachtrij": {
-"1834939": {
-"melding": {
-"titel": "Mercedes EQB (2025)",
-"bericht": "EQB 350 4MATIC AMG PANORAMA Ambiance HUD Leer Memory VOLL\n€ 27.950 · 16.668 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-eqb-eqb-350-4matic-amg-panorama-ambiance-hud-leer-memory-voll/o/1834939",
-"foto": "https://www.schadeautos.nl/cache/picture/1024/1834939/0d6af9f3d979a61ece49a129ec14e5af~v196924615.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796925033.153982,
-"laatst": 1796925033.153982,
-"keer": 0,
-"fout": ""
-},
 "1834941": {
 "melding": {
 "titel": "Nissan Juke (2025)",
@@ -13857,11 +13842,7 @@
 "fout": ""
 }
 },
-"storing": {
-"sinds": 1796935581.5682464,
-"keer": 2,
-"laatst": 1796935855.6900826
-},
+"storing": {},
 "kanaal_storing": {
 "WhatsApp": {
 "sinds": 1791487272.8609586,
