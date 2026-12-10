@@ -13590,20 +13590,23 @@
 "1834658",
 "1804415",
 "1834670",
-"1805328"
+"1805328",
+"1834676",
+"1834672",
+"1757918"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834670,
+"hoogste_id": 1834676,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1834676",
+"1834672",
+"1757918",
 "1804415",
-"1834670",
-"1796932",
-"1805328",
-"1834535"
+"1834670"
 ]
 },
 "wachtrij": {
@@ -13754,6 +13757,21 @@
 ],
 "sinds": 1796895639.090355,
 "laatst": 1796895639.090355,
+"keer": 0,
+"fout": ""
+},
+"1834676": {
+"melding": {
+"titel": "BMW X5 (2022)",
+"bericht": "xDrive 45e M Sport 290KW DRAVITGRAU\n€ 31.500 · 115.621 km · hybride",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-x5-xdrive-45e-m-sport-290kw-dravitgrau/o/1834676",
+"foto": "https://www.schadeautos.nl/gfx/build-year.png"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796895934.0191064,
+"laatst": 1796895934.0191064,
 "keer": 0,
 "fout": ""
 }
