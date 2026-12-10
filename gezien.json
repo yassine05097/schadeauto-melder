@@ -13593,20 +13593,23 @@
 "1805328",
 "1834676",
 "1834672",
-"1757918"
+"1757918",
+"1834678",
+"1834673",
+"1774254"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834676,
+"hoogste_id": 1834678,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1834676",
-"1834672",
-"1757918",
-"1804415",
-"1834670"
+"1762408",
+"1834678",
+"1834673",
+"1774254",
+"1834405"
 ]
 },
 "wachtrij": {
@@ -13772,6 +13775,21 @@
 ],
 "sinds": 1796895934.0191064,
 "laatst": 1796895934.0191064,
+"keer": 0,
+"fout": ""
+},
+"1834673": {
+"melding": {
+"titel": "Kia Ceed (2024)",
+"bericht": "1.5 T-GDI 16V COMBI 4DRS BENZ 1.482 CC 103 KW 140 PK\n€ 12.950 · 29.158 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-ceed-1-5-t-gdi-16v-combi-4drs-benz-1-482-cc-103-kw-140-pk/o/1834673",
+"foto": "https://www.schadeautos.nl/cache/picture/489/1834673/2be33560c91ae8c68d3850f6f28b1d13~v196896055.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796896232.7026575,
+"laatst": 1796896232.7026575,
 "keer": 0,
 "fout": ""
 }
