@@ -13622,38 +13622,25 @@
 "1825085",
 "1821541",
 "1760624",
-"1834711"
+"1834711",
+"1834717",
+"1834715"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834711,
+"hoogste_id": 1834717,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1834717",
+"1834715",
 "1834711",
 "1833585",
-"1819715",
-"1821718",
-"1798416"
+"1819715"
 ]
 },
 "wachtrij": {
-"1834630": {
-"melding": {
-"titel": "Kia Picanto (2025)",
-"bericht": "1.0 DPI DynamicLine Camera Airco Cruise Apple/Android\n€ 10.450 · 8.720 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-picanto-1-0-dpi-dynamicline-camera-airco-cruise-apple-android/o/1834630",
-"foto": "https://www.schadeautos.nl/cache/picture/366/1834630/fd2ce8494d5f141cad861578483fba3d~v196888680.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796888732.048809,
-"laatst": 1796888732.048809,
-"keer": 0,
-"fout": ""
-},
 "1834627": {
 "melding": {
 "titel": "Opel Astra (2023)",
