@@ -13621,38 +13621,24 @@
 "1834698",
 "1825085",
 "1821541",
-"1760624"
+"1760624",
+"1834711"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834702,
+"hoogste_id": 1834711,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1760624",
-"1834702",
-"1807009",
-"1834698",
-"1825085"
+"1834711",
+"1833585",
+"1819715",
+"1821718",
+"1798416"
 ]
 },
 "wachtrij": {
-"1834617": {
-"melding": {
-"titel": "BMW 1-serie (2023)",
-"bericht": "120i M-Pakket Panoramdak Automaat\n€ 12.750 · 51.665 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-1-serie-120i-m-pakket-panoramdak-automaat/o/1834617",
-"foto": "https://www.schadeautos.nl/cache/picture/2/1834617/9dc347246b9db99a20b5cdc09ada8f9c~v196888116.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796888433.4747176,
-"laatst": 1796888433.4747176,
-"keer": 0,
-"fout": ""
-},
 "1834630": {
 "melding": {
 "titel": "Kia Picanto (2025)",
