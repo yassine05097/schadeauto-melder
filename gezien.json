@@ -13557,20 +13557,22 @@
 "1834587",
 "1834588",
 "1834589",
-"1834592"
+"1834592",
+"1834594",
+"1834593"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834592,
+"hoogste_id": 1834594,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1834594",
+"1834593",
 "1813421",
 "1834592",
-"1822268",
-"1831951",
-"1831953"
+"1831951"
 ]
 },
 "wachtrij": {
@@ -13586,6 +13588,36 @@
 ],
 "sinds": 1796882732.3612702,
 "laatst": 1796882732.3612702,
+"keer": 0,
+"fout": ""
+},
+"1834594": {
+"melding": {
+"titel": "Suzuki Swift (2025)",
+"bericht": "1.2 SH Automaat Clima\n€ 9.950 · 5.678 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/suzuki-swift-1-2-sh-automaat-clima/o/1834594",
+"foto": "https://www.schadeautos.nl/cache/picture/861/1834594/dd34da3029f5aae673097e319216a7df~v196882895.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796883032.9560668,
+"laatst": 1796883032.9560668,
+"keer": 0,
+"fout": ""
+},
+"1834593": {
+"melding": {
+"titel": "Hyundai Tucson (2022)",
+"bericht": "1.6 T-GDI PHEV AWD N-Line\n€ 12.950 · 107.164 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/hyundai-tucson-1-6-t-gdi-phev-awd-n-line/o/1834593",
+"foto": "https://www.schadeautos.nl/cache/picture/861/1834593/0f2771cbd7d101865b7edd0aa0adb28c~v196882744.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796883033.062571,
+"laatst": 1796883033.062571,
 "keer": 0,
 "fout": ""
 }
