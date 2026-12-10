@@ -13580,53 +13580,25 @@
 "1834641",
 "1757817",
 "1834651",
-"1834652"
+"1834652",
+"1834657",
+"1834656"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834652,
+"hoogste_id": 1834657,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1834657",
+"1834656",
 "1828948",
 "1832201",
-"1822142",
-"1834651",
-"1831446"
+"1822142"
 ]
 },
 "wachtrij": {
-"1834594": {
-"melding": {
-"titel": "Suzuki Swift (2025)",
-"bericht": "1.2 SH Automaat Clima\n€ 9.950 · 5.678 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/suzuki-swift-1-2-sh-automaat-clima/o/1834594",
-"foto": "https://www.schadeautos.nl/cache/picture/861/1834594/dd34da3029f5aae673097e319216a7df~v196882895.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796883032.9560668,
-"laatst": 1796883032.9560668,
-"keer": 0,
-"fout": ""
-},
-"1834593": {
-"melding": {
-"titel": "Hyundai Tucson (2022)",
-"bericht": "1.6 T-GDI PHEV AWD N-Line\n€ 12.950 · 107.164 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/hyundai-tucson-1-6-t-gdi-phev-awd-n-line/o/1834593",
-"foto": "https://www.schadeautos.nl/cache/picture/861/1834593/0f2771cbd7d101865b7edd0aa0adb28c~v196882744.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796883033.062571,
-"laatst": 1796883033.062571,
-"keer": 0,
-"fout": ""
-},
 "1834612": {
 "melding": {
 "titel": "Skoda Octavia (2022)",
@@ -13729,6 +13701,21 @@
 ],
 "sinds": 1796888732.1571543,
 "laatst": 1796888732.1571543,
+"keer": 0,
+"fout": ""
+},
+"1834657": {
+"melding": {
+"titel": "BMW (2023)",
+"bericht": "€ 18.900 · 113.212 km · hybride diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw/o/1834657",
+"foto": "https://www.schadeautos.nl/cache/picture/998/1834657/5bc7727a2e25044f28cce0e04de65f66~v196893913.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796894136.375488,
+"laatst": 1796894136.375488,
 "keer": 0,
 "fout": ""
 }
