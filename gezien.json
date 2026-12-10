@@ -13711,20 +13711,23 @@
 "1833938",
 "1834858",
 "1834875",
-"1834879"
+"1834879",
+"1834857",
+"1372363",
+"1834881"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834879,
+"hoogste_id": 1834881,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1834857",
+"1372363",
+"1834881",
 "1834858",
-"1834875",
-"1834879",
-"1833938",
-"1834865"
+"1834875"
 ]
 },
 "wachtrij": {
@@ -14040,6 +14043,36 @@
 ],
 "sinds": 1796915434.7546864,
 "laatst": 1796915434.7546864,
+"keer": 0,
+"fout": ""
+},
+"1834857": {
+"melding": {
+"titel": "Suzuki Swift (2022)",
+"bericht": "1.2 Select Smart Hybrid\n€ 9.650 · 110.473 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/suzuki-swift-1-2-select-smart-hybrid/o/1834857",
+"foto": "https://www.schadeautos.nl/cache/picture/548/1834857/6e7a6a40fd947042418ef64cb098cba6~v196913671.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796915734.631015,
+"laatst": 1796915734.631015,
+"keer": 0,
+"fout": ""
+},
+"1834881": {
+"melding": {
+"titel": "Citroën Berlingo (2023)",
+"bericht": "exportprijs € 6.500 · 44.551 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/citroen-berlingo/o/1834881",
+"foto": "https://www.schadeautos.nl/cache/picture/819/1834881/d6437605ff8859a87da5ba6e2fa13e9b~v196915469.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796915734.6777325,
+"laatst": 1796915734.6777325,
 "keer": 0,
 "fout": ""
 }
