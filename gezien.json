@@ -13737,20 +13737,21 @@
 "1834873",
 "1834876",
 "1834935",
-"1834937"
+"1834937",
+"1834938"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834937,
+"hoogste_id": 1834938,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1834938",
 "1834937",
 "1834873",
 "1834876",
-"1831282",
-"1827295"
+"1834935"
 ]
 },
 "wachtrij": {
@@ -13916,6 +13917,21 @@
 ],
 "sinds": 1796919926.807235,
 "laatst": 1796919926.807235,
+"keer": 0,
+"fout": ""
+},
+"1834938": {
+"melding": {
+"titel": "Volkswagen ID.3 (2024)",
+"bericht": "150.KW / 62 KWh PERFORMANCE PRO\nexportprijs € 13.500 · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-id-3-150-kw-62-kwh-performance-pro/o/1834938",
+"foto": "https://www.schadeautos.nl/cache/picture/72/1834938/d8d28d2265166f93977c63583f54657e~v196924271.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796924742.18259,
+"laatst": 1796924742.18259,
 "keer": 0,
 "fout": ""
 }
