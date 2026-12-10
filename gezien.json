@@ -13753,21 +13753,6 @@
 ]
 },
 "wachtrij": {
-"1834835": {
-"melding": {
-"titel": "Renault 5 (2026)",
-"bericht": "NEW 5 150 pk 52kw 2026 achterschade 2600km TECHNO\n€ 19.750 · 2.600 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-5-new-5-150-pk-52kw-2026-achterschade-2600km-techno/o/1834835",
-"foto": "https://www.schadeautos.nl/gfx/build-year.png"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796911832.6002948,
-"laatst": 1796911832.6002948,
-"keer": 0,
-"fout": ""
-},
 "1834851": {
 "melding": {
 "titel": "Cupra Ateca (2025)",
@@ -13949,7 +13934,11 @@
 "fout": ""
 }
 },
-"storing": {},
+"storing": {
+"sinds": 1796923036.4819453,
+"keer": 1,
+"laatst": 1796923036.4819453
+},
 "kanaal_storing": {
 "WhatsApp": {
 "sinds": 1791487272.8609586,
