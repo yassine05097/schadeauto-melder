@@ -13620,7 +13620,8 @@
 "1807009",
 "1834698",
 "1825085",
-"1821541"
+"1821541",
+"1760624"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -13629,74 +13630,14 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1760624",
 "1834702",
 "1807009",
 "1834698",
-"1825085",
-"1821541"
+"1825085"
 ]
 },
 "wachtrij": {
-"1834612": {
-"melding": {
-"titel": "Skoda Octavia (2022)",
-"bericht": "1.4 TSI iV PHEV Business Edition Memory ACC SHZ PDC Apple/Android\n€ 8.950 · 126.035 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/skoda-octavia-1-4-tsi-iv-phev-business-edition-memory-acc-shz-pdc-apple-android/o/1834612",
-"foto": "https://www.schadeautos.nl/picture/366/m/1834612/678760639~v196887792.jpeg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796887843.7831695,
-"laatst": 1796897128.0278015,
-"keer": 1,
-"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
-},
-"1834605": {
-"melding": {
-"titel": "Kia Picanto (2025)",
-"bericht": "1.0 DPI DynamicLine 5Drs. Airco Cruise Camera Navi Apple/Android\n€ 9.950 · 35.283 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-picanto-1-0-dpi-dynamicline-5drs-airco-cruise-camera-navi-apple-android/o/1834605",
-"foto": "https://www.schadeautos.nl/cache/picture/366/1834605/365206699c8e25bcc4905159a0d6f9af~v196887659.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796887843.882166,
-"laatst": 1796887843.882166,
-"keer": 0,
-"fout": ""
-},
-"1834604": {
-"melding": {
-"titel": "Opel Corsa (2024)",
-"bericht": "1.2 Level 2 Camera LrHZ Clima LED Navi Apple/Android\n€ 9.950 · 52.700 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-corsa-1-2-level-2-camera-lrhz-clima-led-navi-apple-android/o/1834604",
-"foto": "https://www.schadeautos.nl/cache/picture/366/1834604/134ca286734c0bf69f4abef888e579ae~v196887644.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796887843.9890735,
-"laatst": 1796887843.9890735,
-"keer": 0,
-"fout": ""
-},
-"1834618": {
-"melding": {
-"titel": "Volkswagen Golf (2023)",
-"bericht": "GTI 2.0 TSI DSG GTI Pano HUD ACC Navi Virtual Memory Leder SBL LrHZ Apple/Android Camera PDC Clima\n€ 16.950 · 57.643 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-golf-gti-2-0-tsi-dsg-gti-pano-hud-acc-navi-virtual-memory-leder-sbl-lrhz-apple-android-camera-pdc-clima/o/1834618",
-"foto": "https://www.schadeautos.nl/cache/picture/366/1834618/d3962213faeba79badbe72047869c428~v196887875.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796888124.990112,
-"laatst": 1796888124.990112,
-"keer": 0,
-"fout": ""
-},
 "1834617": {
 "melding": {
 "titel": "BMW 1-serie (2023)",
