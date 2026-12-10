@@ -13684,20 +13684,23 @@
 "1834796",
 "1834818",
 "1834642",
-"1834813"
+"1834813",
+"1831766",
+"1834822",
+"1834826"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834820,
+"hoogste_id": 1834826,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1834813",
-"1829904",
-"1828323",
-"1834796",
-"1834818"
+"1831766",
+"1831838",
+"1834822",
+"1834826",
+"1834202"
 ]
 },
 "wachtrij": {
@@ -13908,6 +13911,21 @@
 ],
 "sinds": 1796910333.5835707,
 "laatst": 1796910333.5835707,
+"keer": 0,
+"fout": ""
+},
+"1834822": {
+"melding": {
+"titel": "Hyundai ioniq 5 (2023)",
+"bericht": "Elektro\n€ 22.627 · 75.889 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/hyundai-ioniq-5-elektro/o/1834822",
+"foto": "https://www.schadeautos.nl/cache/picture/814/1834822/37cebd867e38e7e707c180e35bedb713~v196910530.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796911255.5724983,
+"laatst": 1796911255.5724983,
 "keer": 0,
 "fout": ""
 }
