@@ -13598,20 +13598,24 @@
 "1834673",
 "1774254",
 "1666669",
-"1834679"
+"1834679",
+"1834684",
+"1800309",
+"1834680",
+"1834682"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834679,
+"hoogste_id": 1834684,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1826689",
-"1666669",
-"1834679",
-"1762411",
-"1762408"
+"1834684",
+"1800309",
+"1834680",
+"1834682",
+"1826689"
 ]
 },
 "wachtrij": {
@@ -13626,9 +13630,9 @@
 "WhatsApp"
 ],
 "sinds": 1796887843.7831695,
-"laatst": 1796887843.7831695,
-"keer": 0,
-"fout": ""
+"laatst": 1796897128.0278015,
+"keer": 1,
+"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
 },
 "1834605": {
 "melding": {
@@ -13794,13 +13798,28 @@
 "laatst": 1796896232.7026575,
 "keer": 0,
 "fout": ""
+},
+"1834684": {
+"melding": {
+"titel": "Audi Q4 (2023)",
+"bericht": "E-TRON 40 150KW 82KWH Navi LED MMI\n€ 15.900 · 84.812 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-q4-e-tron-40-150kw-82kwh-navi-led-mmi/o/1834684",
+"foto": "https://www.schadeautos.nl/gfx/build-year.png"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796897128.7890058,
+"laatst": 1796897128.7890058,
+"keer": 0,
+"fout": ""
 }
 },
 "storing": {},
 "kanaal_storing": {
 "WhatsApp": {
 "sinds": 1791487272.8609586,
-"geprobeerd": 1796893524.0875475
+"geprobeerd": 1796897124.6085746
 }
 },
 "zoekpagina_leeg": {
