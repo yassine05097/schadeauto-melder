@@ -13646,20 +13646,23 @@
 "1834757",
 "1834756",
 "1834755",
-"1834754"
+"1834754",
+"1834761",
+"1834752",
+"1834759"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834757,
+"hoogste_id": 1834761,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1834761",
+"1834752",
+"1834759",
 "1834757",
-"1834756",
-"1834755",
-"1834754",
-"1800144"
+"1834756"
 ]
 },
 "wachtrij": {
@@ -13885,6 +13888,21 @@
 ],
 "sinds": 1796903727.6521235,
 "laatst": 1796903727.6521235,
+"keer": 0,
+"fout": ""
+},
+"1834761": {
+"melding": {
+"titel": "Renault Austral (2024)",
+"bericht": "exportprijs € 8.650 · 10.000 km · hybride",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-austral/o/1834761",
+"foto": "https://www.schadeautos.nl/cache/picture/819/1834761/b7681a25bdf3f8c503c651ecbdf523f2~v196904219.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796904325.2628977,
+"laatst": 1796904325.2628977,
 "keer": 0,
 "fout": ""
 }
