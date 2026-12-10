@@ -13649,20 +13649,22 @@
 "1834754",
 "1834761",
 "1834752",
-"1834759"
+"1834759",
+"1834766",
+"1834765"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834761,
+"hoogste_id": 1834766,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1834761",
-"1834752",
-"1834759",
-"1834757",
-"1834756"
+"1816482",
+"1816480",
+"1834766",
+"1834765",
+"1834761"
 ]
 },
 "wachtrij": {
@@ -13903,6 +13905,36 @@
 ],
 "sinds": 1796904325.2628977,
 "laatst": 1796904325.2628977,
+"keer": 0,
+"fout": ""
+},
+"1834766": {
+"melding": {
+"titel": "Kia Ceed (2024)",
+"bericht": "exportprijs € 9.400 · 39.022 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-ceed/o/1834766",
+"foto": "https://www.schadeautos.nl/cache/picture/819/1834766/2e920ffa1b05bb227eed094ceb248a7b~v196904743.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796904934.9661803,
+"laatst": 1796904934.9661803,
+"keer": 0,
+"fout": ""
+},
+"1834765": {
+"melding": {
+"titel": "Peugeot Partner (2023)",
+"bericht": "exportprijs € 5.750 · 56.520 km · diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/peugeot-partner/o/1834765",
+"foto": "https://www.schadeautos.nl/cache/picture/819/1834765/993833b53346837b3db30325a6de8cca~v196904741.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796904935.1097918,
+"laatst": 1796904935.1097918,
 "keer": 0,
 "fout": ""
 }
