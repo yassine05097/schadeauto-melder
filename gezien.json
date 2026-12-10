@@ -13721,7 +13721,8 @@
 "1834899",
 "1834882",
 "1834887",
-"1834900"
+"1834900",
+"1834635"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -13730,11 +13731,11 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1834635",
 "1834900",
 "1834899",
 "1834882",
-"1834887",
-"1834880"
+"1834887"
 ]
 },
 "wachtrij": {
@@ -14080,6 +14081,21 @@
 ],
 "sinds": 1796916927.1405425,
 "laatst": 1796916927.1405425,
+"keer": 0,
+"fout": ""
+},
+"1834635": {
+"melding": {
+"titel": "Kia Niro (2024)",
+"bericht": "1.6GDI 77kW Automaat Hybrid DynamicPlusLine\n€ 14.300 · 86.909 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-niro-1-6gdi-77kw-automaat-hybrid-dynamicplusline/o/1834635",
+"foto": "https://www.schadeautos.nl/cache/picture/345/1834635/35a16c03960e5201215ecf247c0bcfec~v196890466.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796917234.5921104,
+"laatst": 1796917234.5921104,
 "keer": 0,
 "fout": ""
 }
