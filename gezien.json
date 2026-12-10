@@ -13642,20 +13642,24 @@
 "1834744",
 "1834745",
 "1829253",
-"1834749"
+"1834749",
+"1834757",
+"1834756",
+"1834755",
+"1834754"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834749,
+"hoogste_id": 1834757,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1834749",
-"1833151",
-"1817421",
-"1829253",
-"1767991"
+"1834757",
+"1834756",
+"1834755",
+"1834754",
+"1800144"
 ]
 },
 "wachtrij": {
@@ -13851,6 +13855,36 @@
 ],
 "sinds": 1796898644.9464836,
 "laatst": 1796898644.9464836,
+"keer": 0,
+"fout": ""
+},
+"1834755": {
+"melding": {
+"titel": "BMW iX3 (2024)",
+"bericht": "exportprijs € 17.500 · 55.144 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-ix3/o/1834755",
+"foto": "https://www.schadeautos.nl/cache/picture/819/1834755/ec4fe9d91224ce02675870d260003768~v196903633.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796903727.4322164,
+"laatst": 1796903727.4322164,
+"keer": 0,
+"fout": ""
+},
+"1834754": {
+"melding": {
+"titel": "Peugeot Expert (2024)",
+"bericht": "exportprijs € 10.600 · 36.417 km · diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/peugeot-expert/o/1834754",
+"foto": "https://www.schadeautos.nl/cache/picture/819/1834754/c876014d1fde2a737ef653d77dc1552a~v196903630.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796903727.6521235,
+"laatst": 1796903727.6521235,
 "keer": 0,
 "fout": ""
 }
