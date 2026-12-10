@@ -13677,53 +13677,25 @@
 "1828533",
 "1808181",
 "1834812",
-"1834809"
+"1834809",
+"1834817",
+"1727396"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834812,
+"hoogste_id": 1834817,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1828533",
-"1808181",
-"1811304",
-"1834812",
-"1834809"
+"1834817",
+"1797517",
+"1727396",
+"1689586",
+"1828533"
 ]
 },
 "wachtrij": {
-"1834698": {
-"melding": {
-"titel": "Audi Q4 (2025)",
-"bericht": "e-tron 55 Quattro / Panorama / Leder / AHK\n€ 39.900 · 9.000 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-q4-e-tron-55-quattro-panorama-leder-ahk/o/1834698",
-"foto": "https://www.schadeautos.nl/cache/picture/669/1834698/da6bc5279317bcd1587342d0bfd72190~v196898572.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796898644.730241,
-"laatst": 1796898644.730241,
-"keer": 0,
-"fout": ""
-},
-"1821541": {
-"melding": {
-"titel": "Opnieuw geplaatst: Mercedes Vito (2024)",
-"bericht": "Kasten 114 CDI RWD Lang Navigation\n€ 15.500 · 79.000 km · diesel",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-vito-kasten-114-cdi-rwd-lang-navigation/o/1821541",
-"foto": "https://www.schadeautos.nl/cache/picture/669/1821541/014325a11a8a4eb51790e49db813d96d~v196898518.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796898644.9464836,
-"laatst": 1796898644.9464836,
-"keer": 0,
-"fout": ""
-},
 "1834755": {
 "melding": {
 "titel": "BMW iX3 (2024)",
