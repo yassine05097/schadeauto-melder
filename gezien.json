@@ -13663,20 +13663,23 @@
 "1834785",
 "1810775",
 "1834780",
-"1834778"
+"1834778",
+"1834777",
+"1834790",
+"1834789"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834785,
+"hoogste_id": 1834790,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1834777",
+"1834790",
+"1834789",
 "1834780",
-"1815262",
-"1834778",
-"1825890",
-"1834785"
+"1815262"
 ]
 },
 "wachtrij": {
@@ -13947,6 +13950,21 @@
 ],
 "sinds": 1796907325.45367,
 "laatst": 1796907325.45367,
+"keer": 0,
+"fout": ""
+},
+"1834790": {
+"melding": {
+"titel": "Volkswagen T-Roc (2022)",
+"bericht": "1.5 TSI DSG 110KW Navi Clima Led Life Business NAP\n€ 14.950 · 107.838 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-t-roc-1-5-tsi-dsg-110kw-navi-clima-led-life-business-nap/o/1834790",
+"foto": "https://www.schadeautos.nl/cache/picture/585/1834790/0d8951d5626083d05394225776736794~v196907766.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796907929.3352923,
+"laatst": 1796907929.3352923,
 "keer": 0,
 "fout": ""
 }
