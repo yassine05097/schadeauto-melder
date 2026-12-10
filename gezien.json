@@ -13708,20 +13708,23 @@
 "1834637",
 "1834633",
 "1834636",
-"1833938"
+"1833938",
+"1834858",
+"1834875",
+"1834879"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834874,
+"hoogste_id": 1834879,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1834858",
+"1834875",
+"1834879",
 "1833938",
-"1834865",
-"1834874",
-"1834637",
-"1834633"
+"1834865"
 ]
 },
 "wachtrij": {
@@ -14022,6 +14025,21 @@
 ],
 "sinds": 1796914856.7603745,
 "laatst": 1796914856.7603745,
+"keer": 0,
+"fout": ""
+},
+"1834879": {
+"melding": {
+"titel": "Skoda Karoq (2026)",
+"bericht": "2.0 TSI DSG 4x4 Sportline FACELIFT/DCC\n€ 19.900 · 15.214 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/skoda-karoq-2-0-tsi-dsg-4x4-sportline-facelift-dcc/o/1834879",
+"foto": "https://www.schadeautos.nl/cache/picture/1018/1834879/39609d2ef65baaa980594c34a869c63c~v196915107.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796915434.7546864,
+"laatst": 1796915434.7546864,
 "keer": 0,
 "fout": ""
 }
