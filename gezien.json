@@ -13738,20 +13738,21 @@
 "1834876",
 "1834935",
 "1834937",
-"1834938"
+"1834938",
+"1834939"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834938,
+"hoogste_id": 1834939,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1834939",
 "1834938",
 "1834937",
 "1834873",
-"1834876",
-"1834935"
+"1834876"
 ]
 },
 "wachtrij": {
@@ -13932,6 +13933,21 @@
 ],
 "sinds": 1796924742.18259,
 "laatst": 1796924742.18259,
+"keer": 0,
+"fout": ""
+},
+"1834939": {
+"melding": {
+"titel": "Mercedes EQB (2025)",
+"bericht": "EQB 350 4MATIC AMG PANORAMA Ambiance HUD Leer Memory VOLL\n€ 27.950 · 16.668 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-eqb-eqb-350-4matic-amg-panorama-ambiance-hud-leer-memory-voll/o/1834939",
+"foto": "https://www.schadeautos.nl/cache/picture/1024/1834939/0d6af9f3d979a61ece49a129ec14e5af~v196924615.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796925033.153982,
+"laatst": 1796925033.153982,
 "keer": 0,
 "fout": ""
 }
