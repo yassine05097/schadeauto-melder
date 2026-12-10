@@ -13728,38 +13728,24 @@
 "1812760",
 "1834004",
 "1810731",
-"1834901"
+"1834901",
+"1834924"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834901,
+"hoogste_id": 1834924,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1834924",
 "1834901",
-"1828425",
-"1810731",
-"1812760",
-"1740773"
+"1811830",
+"1830567",
+"1834004"
 ]
 },
 "wachtrij": {
-"1834797": {
-"melding": {
-"titel": "Polestar 2 (2022)",
-"bericht": "69Kwh Single Range Motor 231Pk 3Fase 91% Soh *Navi/clima/Panorama/Stoelverwarming\n€ 18.950 · 73.415 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/polestar-2-69kwh-single-range-motor-231pk-3fase-91-soh-navi-clima-panorama-stoelverwarming/o/1834797",
-"foto": "https://www.schadeautos.nl/cache/picture/711/1834797/0265385301bd398be3be3d1acdcae418~v196908179.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796908540.183217,
-"laatst": 1796908540.183217,
-"keer": 0,
-"fout": ""
-},
 "1834796": {
 "melding": {
 "titel": "Fiat Topolino (2026)",
