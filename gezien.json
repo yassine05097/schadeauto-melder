@@ -13568,20 +13568,23 @@
 "1834607",
 "1834605",
 "1834604",
-"1834618"
+"1834618",
+"1834624",
+"1834622",
+"1834617"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834618,
+"hoogste_id": 1834624,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1834618",
-"1808720",
-"1834612",
-"1834609",
-"1834607"
+"1834624",
+"1834622",
+"1834617",
+"1754384",
+"1834618"
 ]
 },
 "wachtrij": {
@@ -13687,6 +13690,21 @@
 ],
 "sinds": 1796888124.990112,
 "laatst": 1796888124.990112,
+"keer": 0,
+"fout": ""
+},
+"1834617": {
+"melding": {
+"titel": "BMW 1-serie (2023)",
+"bericht": "120i M-Pakket Panoramdak Automaat\n€ 12.750 · 51.665 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-1-serie-120i-m-pakket-panoramdak-automaat/o/1834617",
+"foto": "https://www.schadeautos.nl/cache/picture/2/1834617/9dc347246b9db99a20b5cdc09ada8f9c~v196888116.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796888433.4747176,
+"laatst": 1796888433.4747176,
 "keer": 0,
 "fout": ""
 }
