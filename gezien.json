@@ -13729,7 +13729,8 @@
 "1834004",
 "1810731",
 "1834901",
-"1834924"
+"1834924",
+"1740778"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -13738,11 +13739,11 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1740778",
+"1730391",
 "1834924",
 "1834901",
-"1811830",
-"1830567",
-"1834004"
+"1811830"
 ]
 },
 "wachtrij": {
@@ -13983,6 +13984,21 @@
 ],
 "sinds": 1796917234.5921104,
 "laatst": 1796917234.5921104,
+"keer": 0,
+"fout": ""
+},
+"1740778": {
+"melding": {
+"titel": "Opnieuw geplaatst: BMW X1 (2022)",
+"bericht": "sDrive18i Autom. Panoramadak Business Edition Plus\n€ 18.250 · 61.905 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-x1-sdrive18i-autom-panoramadak-business-edition-plus/o/1740778",
+"foto": "https://www.schadeautos.nl/cache/picture/309/1740778/6c5b6b0cc2921350689e4f78cdd31980~v169697964.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796919926.807235,
+"laatst": 1796919926.807235,
 "keer": 0,
 "fout": ""
 }
