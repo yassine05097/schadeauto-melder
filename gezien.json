@@ -13673,38 +13673,27 @@
 "1834802",
 "1834797",
 "1834793",
-"1834803"
+"1834803",
+"1828533",
+"1808181",
+"1834812",
+"1834809"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834803,
+"hoogste_id": 1834812,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1834803",
-"1834802",
-"1834797",
-"1834793",
-"1834792"
+"1828533",
+"1808181",
+"1811304",
+"1834812",
+"1834809"
 ]
 },
 "wachtrij": {
-"1834689": {
-"melding": {
-"titel": "Audi Q4 (2026)",
-"bericht": "e-Tron 45 Quattro 210-KW 82kwh Automaat S-LINE\n€ 24.600 · 21.500 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-q4-e-tron-45-quattro-210-kw-82kwh-automaat-s-line/o/1834689",
-"foto": "https://www.schadeautos.nl/cache/picture/28/1834689/0ea097e068ace8afdd45b862046976c1~v196898113.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796898326.5373342,
-"laatst": 1796898326.5373342,
-"keer": 0,
-"fout": ""
-},
 "1834698": {
 "melding": {
 "titel": "Audi Q4 (2025)",
