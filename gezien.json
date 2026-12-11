@@ -13790,20 +13790,22 @@
 "1835023",
 "1835020",
 "1835027",
-"1835025"
+"1835025",
+"1835028",
+"1835026"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835027,
+"hoogste_id": 1835028,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1835027",
-"1835025",
-"1821591",
-"1773212",
-"1835023"
+"1813199",
+"1835028",
+"1641446",
+"1835026",
+"1835027"
 ]
 },
 "wachtrij": {
@@ -13909,6 +13911,21 @@
 ],
 "sinds": 1796979652.6978261,
 "laatst": 1796979652.6978261,
+"keer": 0,
+"fout": ""
+},
+"1835026": {
+"melding": {
+"titel": "BMW 3-serie (2022)",
+"bericht": "330e M-Sport\n€ 17.800 · 59.459 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-3-serie-330e-m-sport/o/1835026",
+"foto": "https://www.schadeautos.nl/cache/picture/1060/1835026/890fe7a1b01d19adcf61037d5c39b240~v196980468.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796980533.1132257,
+"laatst": 1796980533.1132257,
 "keer": 0,
 "fout": ""
 }
