@@ -13783,20 +13783,23 @@
 "1835016",
 "1834999",
 "1835015",
-"1835012"
+"1835012",
+"1835022",
+"1835021",
+"1835018"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835017,
+"hoogste_id": 1835022,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1835017",
-"1835016",
-"1834999",
-"1835015",
-"1835012"
+"1835022",
+"1835021",
+"1816595",
+"1835018",
+"1835017"
 ]
 },
 "wachtrij": {
@@ -13887,6 +13890,21 @@
 ],
 "sinds": 1796979331.9961543,
 "laatst": 1796979331.9961543,
+"keer": 0,
+"fout": ""
+},
+"1835022": {
+"melding": {
+"titel": "Dacia Jogger (2024)",
+"bericht": "EXTREME/7PLACE/LPG\n68.577 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/dacia-jogger-extreme-7place-lpg/o/1835022",
+"foto": "https://www.schadeautos.nl/cache/picture/926/1835022/e2ee5898ee83e2a376e7053b62006ca8~v196979615.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796979652.6978261,
+"laatst": 1796979652.6978261,
 "keer": 0,
 "fout": ""
 }
