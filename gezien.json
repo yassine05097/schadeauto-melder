@@ -13937,20 +13937,23 @@
 "1835302",
 "1835297",
 "1835301",
-"1804707"
+"1804707",
+"1835308",
+"1835305",
+"1835309"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835302,
+"hoogste_id": 1835309,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1835308",
+"1835305",
+"1835309",
 "1814659",
-"1830345",
-"1828425",
-"1835239",
-"1804707"
+"1830345"
 ]
 },
 "wachtrij": {
@@ -14206,6 +14209,36 @@
 ],
 "sinds": 1797004529.0864432,
 "laatst": 1797004529.0864432,
+"keer": 0,
+"fout": ""
+},
+"1835308": {
+"melding": {
+"titel": "Ford Focus (2022)",
+"bericht": "1.0 EcoBoost Hybrid Active X\n€ 9.750 · 61.627 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/ford-focus-1-0-ecoboost-hybrid-active-x/o/1835308",
+"foto": "https://www.schadeautos.nl/cache/picture/1041/1835308/d6896b4da043ba2f96cf77616c4caf0d~v197005542.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797005733.3662994,
+"laatst": 1797005733.3662994,
+"keer": 0,
+"fout": ""
+},
+"1835305": {
+"melding": {
+"titel": "Peugeot 208 (2026)",
+"bericht": "Allure\n€ 9.000 · 6.024 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/peugeot-208-allure/o/1835305",
+"foto": "https://www.schadeautos.nl/cache/picture/814/1835305/a188b72e4ae109c7c8bab2adf83821b6~v197005167.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797005733.5960886,
+"laatst": 1797005733.5960886,
 "keer": 0,
 "fout": ""
 }
