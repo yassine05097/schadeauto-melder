@@ -13807,20 +13807,22 @@
 "1835052",
 "1835049",
 "1835069",
-"1835019"
+"1835019",
+"1835073",
+"1835070"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835069,
+"hoogste_id": 1835073,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1792746",
-"1792749",
-"1835069",
-"1835019",
-"1835049"
+"1832083",
+"1824938",
+"1835073",
+"1835070",
+"1819185"
 ]
 },
 "wachtrij": {
@@ -14001,6 +14003,21 @@
 ],
 "sinds": 1796982337.632229,
 "laatst": 1796982337.632229,
+"keer": 0,
+"fout": ""
+},
+"1835070": {
+"melding": {
+"titel": "Audi Q5 (2025)",
+"bericht": "2.0 TFSI mild-hybrid Matrix VOLLEDIG RIJDBAAR!\n€ 39.900 · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-q5-2-0-tfsi-mild-hybrid-matrix-volledig-rijdbaar/o/1835070",
+"foto": "https://www.schadeautos.nl/cache/picture/1048/1835070/4d5a71fd807fbfdd39f48ed599a0395f~v196983328.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796983526.220652,
+"laatst": 1796983526.220652,
 "keer": 0,
 "fout": ""
 }
