@@ -13959,20 +13959,21 @@
 "1835327",
 "1835292",
 "1835333",
-"1835334"
+"1835334",
+"1835335"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835334,
+"hoogste_id": 1835335,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1835335",
 "1835334",
 "1835292",
 "1835333",
-"1835331",
-"1835330"
+"1835331"
 ]
 },
 "wachtrij": {
@@ -14228,6 +14229,21 @@
 ],
 "sinds": 1797011132.0941515,
 "laatst": 1797011132.0941515,
+"keer": 0,
+"fout": ""
+},
+"1835335": {
+"melding": {
+"titel": "Renault Trafic (2025)",
+"bericht": "exportprijs € 13.900 · 16.573 km · diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-trafic/o/1835335",
+"foto": "https://www.schadeautos.nl/cache/picture/819/1835335/247d0889469dec5ae8e992f367584d30~v197011623.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797011727.2439187,
+"laatst": 1797011727.2439187,
 "keer": 0,
 "fout": ""
 }
