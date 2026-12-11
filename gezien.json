@@ -13864,53 +13864,25 @@
 "1835157",
 "1835170",
 "1835168",
-"1835160"
+"1835160",
+"1835172",
+"1835171"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835170,
+"hoogste_id": 1835172,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1819391",
-"1816689",
-"1810371",
-"1798227",
-"1835141"
+"1834482",
+"1835172",
+"1835171",
+"1803791",
+"1835134"
 ]
 },
 "wachtrij": {
-"1835037": {
-"melding": {
-"titel": "Mini Clubman (2022)",
-"bericht": "AUTOMAAT\n€ 8.400 · 83.496 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/mini-clubman-automaat/o/1835037",
-"foto": "https://www.schadeautos.nl/cache/picture/1026/1835037/fa1a420f89a6f95cea050f9fda23895b~v196981057.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796981127.9222555,
-"laatst": 1796981127.9222555,
-"keer": 0,
-"fout": ""
-},
-"1835036": {
-"melding": {
-"titel": "Dacia Jogger (2023)",
-"bericht": "1.0 TCe 110 Exp 7p.\n€ 8.950 · 59.403 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/dacia-jogger-1-0-tce-110-exp-7p/o/1835036",
-"foto": "https://www.schadeautos.nl/cache/picture/548/1835036/e4d44531fd3fda8b6df8bef4c968a297~v196981218.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796981447.1140332,
-"laatst": 1796981447.1140332,
-"keer": 0,
-"fout": ""
-},
 "1724198": {
 "melding": {
 "titel": "Opnieuw geplaatst: Ford Focus (2024)",
