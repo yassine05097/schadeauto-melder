@@ -13801,7 +13801,8 @@
 "1835036",
 "1835042",
 "1835041",
-"1835046"
+"1835046",
+"1724198"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -13810,11 +13811,11 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1724198",
 "1835046",
 "1835036",
 "1835042",
-"1835041",
-"1827533"
+"1835041"
 ]
 },
 "wachtrij": {
@@ -13967,6 +13968,21 @@
 "laatst": 1796981447.1140332,
 "keer": 0,
 "fout": ""
+},
+"1724198": {
+"melding": {
+"titel": "Opnieuw geplaatst: Ford Focus (2024)",
+"bericht": "1.5D EcoBlue AUT. (Lichte Vracht) TiTanium Climat Navi Camera StoelVerwarming......\nexportprijs € 7.900 · 72.580 km · diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/ford-focus-1-5d-ecoblue-aut-lichte-vracht-titanium-climat-navi-camera-stoelverwarming/o/1724198",
+"foto": "https://www.schadeautos.nl/cache/picture/739/1724198/09c247a53dac7d76df9a018ff8c38476~v196981981.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796982037.585925,
+"laatst": 1796982037.585925,
+"keer": 0,
+"fout": ""
 }
 },
 "storing": {},
@@ -13977,6 +13993,6 @@
 }
 },
 "zoekpagina_leeg": {
-"personenautos": 1796978434.4749138
+"personenautos": 1796982035.056622
 }
 }
