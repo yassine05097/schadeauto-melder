@@ -13918,53 +13918,28 @@
 "1835257",
 "1835256",
 "1835261",
-"1835263"
+"1835263",
+"1835054",
+"1835060",
+"1835055",
+"1835061",
+"1835265"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835263,
+"hoogste_id": 1835265,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1835263",
-"1835261",
-"1835244",
-"1835257",
-"1835256"
+"1835054",
+"1835060",
+"1835055",
+"1835061",
+"1835265"
 ]
 },
 "wachtrij": {
-"1835151": {
-"melding": {
-"titel": "Hyundai Bayon (2025)",
-"bericht": "exportprijs € 6.400 · 948 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/hyundai-bayon/o/1835151",
-"foto": "https://www.schadeautos.nl/cache/picture/819/1835151/f04f5fba3995a9455a3b7f9c263f61ef~v196990388.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796990455.2794867,
-"laatst": 1796990455.2794867,
-"keer": 0,
-"fout": ""
-},
-"1835150": {
-"melding": {
-"titel": "Dacia Sandero (2025)",
-"bericht": "exportprijs € 5.450 · 35.660 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/dacia-sandero/o/1835150",
-"foto": "https://www.schadeautos.nl/cache/picture/819/1835150/dfaa16e81508f3d3396c23b6a67a3744~v196990382.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796990455.4137044,
-"laatst": 1796990455.4137044,
-"keer": 0,
-"fout": ""
-},
 "1835153": {
 "melding": {
 "titel": "Opel Mokka (2024)",
@@ -14247,6 +14222,21 @@
 ],
 "sinds": 1797001256.114868,
 "laatst": 1797001256.114868,
+"keer": 0,
+"fout": ""
+},
+"1835054": {
+"melding": {
+"titel": "Volvo EX30 (2025)",
+"bericht": "69 kWh Pano Single Motor Extended Range Ultra\n€ 16.330 · 5.444 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volvo-ex30-69-kwh-pano-single-motor-extended-range-ultra/o/1835054",
+"foto": "https://www.schadeautos.nl/cache/picture/66/1835054/205074753a8e510e8a7e5eed6d9958ae~v196993660.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797001527.7117941,
+"laatst": 1797001527.7117941,
 "keer": 0,
 "fout": ""
 }
