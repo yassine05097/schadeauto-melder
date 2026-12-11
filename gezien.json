@@ -13903,38 +13903,26 @@
 "1835233",
 "1835225",
 "1835239",
-"1835238"
+"1835238",
+"1835242",
+"1835241",
+"1835240"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835239,
+"hoogste_id": 1835242,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1835242",
+"1835241",
+"1835240",
 "1830965",
-"1835239",
-"1829933",
-"1835238",
-"1831715"
+"1835239"
 ]
 },
 "wachtrij": {
-"1805293": {
-"melding": {
-"titel": "Opnieuw geplaatst: Kia Niro (2023)",
-"bericht": "1.6 GDi Hybrid ExecutiveLine\n€ 13.250 · 109.260 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-niro-1-6-gdi-hybrid-executiveline/o/1805293",
-"foto": "https://www.schadeautos.nl/cache/picture/230/1805293/361b7fb3815c89fb508037dd4b39d7f5~v196986997.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796987126.731755,
-"laatst": 1796987126.731755,
-"keer": 0,
-"fout": ""
-},
 "1835122": {
 "melding": {
 "titel": "Porsche 911 (2025)",
@@ -14262,6 +14250,21 @@
 ],
 "sinds": 1796997653.2131803,
 "laatst": 1796997653.2131803,
+"keer": 0,
+"fout": ""
+},
+"1835241": {
+"melding": {
+"titel": "BMW 3-serie (2022)",
+"bericht": "TOURING\n€ 13.100 · 123.000 km · diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-3-serie-touring/o/1835241",
+"foto": "https://www.schadeautos.nl/cache/picture/977/1835241/6fb334418147a5790b98fa2f4d1a32a8~v196997650.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796997929.2298005,
+"laatst": 1796997929.2298005,
 "keer": 0,
 "fout": ""
 }
