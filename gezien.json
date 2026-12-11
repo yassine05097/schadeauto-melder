@@ -13923,38 +13923,26 @@
 "1835060",
 "1835055",
 "1835061",
-"1835265"
+"1835265",
+"1835271",
+"1835270",
+"1835268"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835265,
+"hoogste_id": 1835271,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1835271",
+"1835270",
+"1835268",
 "1835054",
-"1835060",
-"1835055",
-"1835061",
-"1835265"
+"1835060"
 ]
 },
 "wachtrij": {
-"1835141": {
-"melding": {
-"titel": "Porsche Taycan (2022)",
-"bericht": "Sport Tourismo 280kw Panoramadak Navi Clima\n€ 48.200 · 75.816 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/porsche-taycan-sport-tourismo-280kw-panoramadak-navi-clima/o/1835141",
-"foto": "https://www.schadeautos.nl/cache/picture/309/1835141/b34491d8ee47aa76b0191e8c8cee7363~v196991171.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796991634.1099606,
-"laatst": 1796991634.1099606,
-"keer": 0,
-"fout": ""
-},
 "1835176": {
 "melding": {
 "titel": "Mercedes Sprinter (2023)",
