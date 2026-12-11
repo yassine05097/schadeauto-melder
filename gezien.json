@@ -13907,20 +13907,23 @@
 "1835242",
 "1835241",
 "1835240",
-"1835243"
+"1835243",
+"1835248",
+"1835247",
+"1835246"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835243,
+"hoogste_id": 1835248,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1835248",
+"1835247",
+"1835246",
 "1835243",
-"1835242",
-"1835241",
-"1835240",
-"1830965"
+"1835242"
 ]
 },
 "wachtrij": {
@@ -14281,6 +14284,21 @@
 ],
 "sinds": 1796998236.8921998,
 "laatst": 1796998236.8921998,
+"keer": 0,
+"fout": ""
+},
+"1835247": {
+"melding": {
+"titel": "Dacia Duster (2024)",
+"bericht": "AUTOMAAT 1.6 HYBRIDE VIRT DASH NAVI CLIMA CAMERA PDC LED B.J 12-2024\n€ 14.500 · 13.000 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/dacia-duster-automaat-1-6-hybride-virt-dash-navi-clima-camera-pdc-led-b-j-12-2024/o/1835247",
+"foto": "https://www.schadeautos.nl/gfx/build-year.png"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796998535.60323,
+"laatst": 1796998535.60323,
 "keer": 0,
 "fout": ""
 }
