@@ -13910,83 +13910,24 @@
 "1835243",
 "1835248",
 "1835247",
-"1835246"
+"1835246",
+"1835249"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835248,
+"hoogste_id": 1835249,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1835249",
 "1835248",
 "1835247",
 "1835246",
-"1835243",
-"1835242"
+"1835243"
 ]
 },
 "wachtrij": {
-"1835122": {
-"melding": {
-"titel": "Porsche 911 (2025)",
-"bericht": "992 3.8 Turbo 50 Years PCCB PDLS+ PASM PADM Sport Chrono Pano ACC 360°\n€ 206.950 · 11.090 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/porsche-911-992-3-8-turbo-50-years-pccb-pdls-pasm-padm-sport-chrono-pano-acc-360/o/1835122",
-"foto": "https://www.schadeautos.nl/cache/picture/366/1835122/af4812c366f273ad0472834e2c5726e4~v196987954.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796988034.099845,
-"laatst": 1796988034.099845,
-"keer": 0,
-"fout": ""
-},
-"1835117": {
-"melding": {
-"titel": "BMW X5 (2024)",
-"bericht": "M Competition 4.4 V8 Drivers Package Pano Sky lounge HUD ACC B&W SBL Massage AHK\n€ 69.950 · 23.359 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-x5-m-competition-4-4-v8-drivers-package-pano-sky-lounge-hud-acc-b-w-sbl-massage-ahk/o/1835117",
-"foto": "https://www.schadeautos.nl/cache/picture/366/1835117/1b231de246cf7b4e3cd5070f0d74253e~v196987876.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796988034.205306,
-"laatst": 1796988034.205306,
-"keer": 0,
-"fout": ""
-},
-"1835065": {
-"melding": {
-"titel": "Volkswagen Golf (2022)",
-"bericht": "2.0 TSI GTI\n€ 17.750 · 73.188 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-golf-2-0-tsi-gti/o/1835065",
-"foto": "https://www.schadeautos.nl/cache/picture/2/1835065/6d0d4176aa24e4cfe92cd115fe216062~v196987851.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796988034.318088,
-"laatst": 1796988034.318088,
-"keer": 0,
-"fout": ""
-},
-"1835115": {
-"melding": {
-"titel": "Porsche Cayenne (2025)",
-"bericht": "3.0 S E-Hybrid Pano PDLS+ Sport Chrono 360° PASM AHK\n€ 79.450 · 17.417 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/porsche-cayenne-3-0-s-e-hybrid-pano-pdls-sport-chrono-360-pasm-ahk/o/1835115",
-"foto": "https://www.schadeautos.nl/cache/picture/366/1835115/ef6220f61736fe821add6c159799b0a9~v196987806.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796988034.4210746,
-"laatst": 1796988034.4210746,
-"keer": 0,
-"fout": ""
-},
 "1835129": {
 "melding": {
 "titel": "Land Rover Range Rover (2023)",
@@ -13998,9 +13939,9 @@
 "WhatsApp"
 ],
 "sinds": 1796988327.630361,
-"laatst": 1796988327.630361,
-"keer": 0,
-"fout": ""
+"laatst": 1796998838.949807,
+"keer": 1,
+"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
 },
 "1835127": {
 "melding": {
@@ -14301,13 +14242,28 @@
 "laatst": 1796998535.60323,
 "keer": 0,
 "fout": ""
+},
+"1835249": {
+"melding": {
+"titel": "Dacia Sandero (2023)",
+"bericht": "EXPRESSION\n€ 6.850 · 59.000 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/dacia-sandero-expression/o/1835249",
+"foto": "https://www.schadeautos.nl/cache/picture/977/1835249/45ddbfe6823826f8639cb1cb0b56f87a~v196998516.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796998839.872502,
+"laatst": 1796998839.872502,
+"keer": 0,
+"fout": ""
 }
 },
 "storing": {},
 "kanaal_storing": {
 "WhatsApp": {
 "sinds": 1791487272.8609586,
-"geprobeerd": 1796995232.2305086
+"geprobeerd": 1796998835.3847861
 }
 },
 "zoekpagina_leeg": {
