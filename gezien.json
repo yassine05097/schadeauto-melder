@@ -13815,7 +13815,8 @@
 "1835068",
 "1835081",
 "1835080",
-"1835084"
+"1835084",
+"1835083"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -13824,11 +13825,11 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1835083",
 "1835084",
 "1797010",
 "1835081",
-"1835080",
-"1723209"
+"1835080"
 ]
 },
 "wachtrij": {
@@ -14039,6 +14040,21 @@
 ],
 "sinds": 1796983834.4779418,
 "laatst": 1796983834.4779418,
+"keer": 0,
+"fout": ""
+},
+"1835083": {
+"melding": {
+"titel": "Audi Q4 (2026)",
+"bericht": "210.KW E-TRON 84KWh / MODEL 2027\n€ 33.750 · 818 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-q4-210-kw-e-tron-84kwh-model-2027/o/1835083",
+"foto": "https://www.schadeautos.nl/cache/picture/72/1835083/66c9e4e68f56babdbfc178d3d46d78f3~v196984476.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796984728.0402136,
+"laatst": 1796984728.0402136,
 "keer": 0,
 "fout": ""
 }
