@@ -13833,7 +13833,10 @@
 "1835115",
 "1835129",
 "1835116",
-"1835127"
+"1835127",
+"1835093",
+"1835113",
+"1835089"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -13842,11 +13845,11 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1835093",
+"1835113",
+"1835089",
 "1835129",
-"1835116",
-"1835127",
-"1835122",
-"1835114"
+"1835116"
 ]
 },
 "wachtrij": {
@@ -14177,6 +14180,36 @@
 ],
 "sinds": 1796988327.7469065,
 "laatst": 1796988327.7469065,
+"keer": 0,
+"fout": ""
+},
+"1835093": {
+"melding": {
+"titel": "Kia Stonic (2023)",
+"bericht": "38.159 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-stonic/o/1835093",
+"foto": "https://www.schadeautos.nl/cache/picture/370/1835093/5e4e89e91ffe6299e9526cc4fefea3ce~v196988168.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796988645.0062778,
+"laatst": 1796988645.0062778,
+"keer": 0,
+"fout": ""
+},
+"1835113": {
+"melding": {
+"titel": "Kia Sportage (2024)",
+"bericht": "Edition Advanced 77.4 kWh\n€ 15.500 · 257.470 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-sportage-edition-advanced-77-4-kwh/o/1835113",
+"foto": "https://www.schadeautos.nl/cache/picture/1063/1835113/be7700cd72f4b44f6eea052578868ade~v196988193.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796988645.1174347,
+"laatst": 1796988645.1174347,
 "keer": 0,
 "fout": ""
 }
