@@ -13926,20 +13926,21 @@
 "1835265",
 "1835271",
 "1835270",
-"1835268"
+"1835268",
+"1835273"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835271,
+"hoogste_id": 1835273,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1835273",
 "1835271",
 "1835270",
 "1835268",
-"1835054",
-"1835060"
+"1835054"
 ]
 },
 "wachtrij": {
@@ -13954,9 +13955,9 @@
 "WhatsApp"
 ],
 "sinds": 1796992833.0478323,
-"laatst": 1796992833.0478323,
-"keer": 0,
-"fout": ""
+"laatst": 1797002735.0235379,
+"keer": 1,
+"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
 },
 "1835178": {
 "melding": {
@@ -14167,13 +14168,28 @@
 "laatst": 1797001527.7117941,
 "keer": 0,
 "fout": ""
+},
+"1835273": {
+"melding": {
+"titel": "Toyota Aygo (2026)",
+"bericht": "AYGO X 1.5 hybrid LED CAMERA STOELVERWARM. FULL OPTIONS\n€ 15.900 · 9.387 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/toyota-aygo-aygo-x-1-5-hybrid-led-camera-stoelverwarm-full-options/o/1835273",
+"foto": "https://www.schadeautos.nl/cache/picture/1048/1835273/cabda698f5f1a41378b8686777a66857~v197002472.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797002736.0271573,
+"laatst": 1797002736.0271573,
+"keer": 0,
+"fout": ""
 }
 },
 "storing": {},
 "kanaal_storing": {
 "WhatsApp": {
 "sinds": 1791487272.8609586,
-"geprobeerd": 1796998835.3847861
+"geprobeerd": 1797002731.3775287
 }
 },
 "zoekpagina_leeg": {
