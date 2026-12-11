@@ -13879,38 +13879,24 @@
 "1835188",
 "1835187",
 "1835186",
-"1835184"
+"1835184",
+"1835190"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835188,
+"hoogste_id": 1835190,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1835190",
 "1835188",
 "1835187",
 "1835186",
-"1831155",
-"1835184"
+"1831155"
 ]
 },
 "wachtrij": {
-"1835070": {
-"melding": {
-"titel": "Audi Q5 (2025)",
-"bericht": "2.0 TFSI mild-hybrid Matrix VOLLEDIG RIJDBAAR!\n€ 39.900 · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-q5-2-0-tfsi-mild-hybrid-matrix-volledig-rijdbaar/o/1835070",
-"foto": "https://www.schadeautos.nl/cache/picture/1048/1835070/4d5a71fd807fbfdd39f48ed599a0395f~v196983328.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796983526.220652,
-"laatst": 1796983526.220652,
-"keer": 0,
-"fout": ""
-},
 "1835077": {
 "melding": {
 "titel": "Dacia Sandero (2024)",
