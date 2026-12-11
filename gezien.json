@@ -13792,20 +13792,23 @@
 "1835027",
 "1835025",
 "1835028",
-"1835026"
+"1835026",
+"1835033",
+"1835032",
+"1829579"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835028,
+"hoogste_id": 1835033,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1813199",
-"1835028",
-"1641446",
-"1835026",
-"1835027"
+"1835033",
+"1835032",
+"1670482",
+"1829579",
+"1791981"
 ]
 },
 "wachtrij": {
@@ -13926,6 +13929,21 @@
 ],
 "sinds": 1796980533.1132257,
 "laatst": 1796980533.1132257,
+"keer": 0,
+"fout": ""
+},
+"1829579": {
+"melding": {
+"titel": "Opnieuw geplaatst: Citroën Jumper (2024)",
+"bericht": "120 HDI L2H2 2024\nexportprijs € 12.500 · 66.770 km · diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/citroen-jumper-120-hdi-l2h2-2024/o/1829579",
+"foto": "https://www.schadeautos.nl/cache/picture/104/1829579/eab5759d21bd86f4b4aaeeb4d60a80ac~v195594593.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796980835.1975174,
+"laatst": 1796980835.1975174,
 "keer": 0,
 "fout": ""
 }
