@@ -13956,20 +13956,22 @@
 "1835330",
 "1835329",
 "1835328",
-"1835327"
+"1835327",
+"1835292",
+"1835333"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835331,
+"hoogste_id": 1835333,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1835331",
-"1835330",
-"1835329",
-"1835328",
-"1835327"
+"1835292",
+"1835333",
+"1835324",
+"1835322",
+"1835323"
 ]
 },
 "wachtrij": {
@@ -14210,6 +14212,21 @@
 ],
 "sinds": 1797007832.106214,
 "laatst": 1797007832.106214,
+"keer": 0,
+"fout": ""
+},
+"1835333": {
+"melding": {
+"titel": "Mini Cooper (2022)",
+"bericht": "CABRIO 136 PK NAVI CLIMA LEER LED SIDEWALK B.J 04-2022\n€ 12.950 · 74.000 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mini-cooper-cabrio-136-pk-navi-clima-leer-led-sidewalk-b-j-04-2022/o/1835333",
+"foto": "https://www.schadeautos.nl/cache/picture/947/1835333/f15ae1e764834ba02fdec92cce2256c9~v197010737.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797010832.983854,
+"laatst": 1797010832.983854,
 "keer": 0,
 "fout": ""
 }
