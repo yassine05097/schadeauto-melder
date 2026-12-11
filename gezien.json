@@ -13910,29 +13910,14 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1831743",
 "1835226",
 "1835233",
 "1835225",
-"1835152",
-"1835232"
+"1835152"
 ]
 },
 "wachtrij": {
-"1835102": {
-"melding": {
-"titel": "Fiat 500 (2022)",
-"bericht": "1.0 Hybrid 52KW Cult Clima NAP\n€ 3.950 · 174.149 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/fiat-500-1-0-hybrid-52kw-cult-clima-nap/o/1835102",
-"foto": "https://www.schadeautos.nl/gfx/build-year.png"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796986525.135302,
-"laatst": 1796986525.135302,
-"keer": 0,
-"fout": ""
-},
 "1805293": {
 "melding": {
 "titel": "Opnieuw geplaatst: Kia Niro (2023)",
@@ -14272,6 +14257,6 @@
 }
 },
 "zoekpagina_leeg": {
-"personenautos": 1796993439.7706757
+"personenautos": 1796997326.834443
 }
 }
