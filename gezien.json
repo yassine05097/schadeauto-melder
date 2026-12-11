@@ -13771,20 +13771,21 @@
 "1834974",
 "1674401",
 "1752333",
-"1808769"
+"1808769",
+"1834983"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834974,
+"hoogste_id": 1834983,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1834983",
 "1808769",
 "1788445",
 "1815213",
-"1829116",
-"1774623"
+"1829116"
 ]
 },
 "wachtrij": {
@@ -13845,6 +13846,21 @@
 ],
 "sinds": 1796975133.639624,
 "laatst": 1796975133.639624,
+"keer": 0,
+"fout": ""
+},
+"1834983": {
+"melding": {
+"titel": "Opel Frontera (2025)",
+"bericht": "ELECTRIC GS 44KWH\n€ 10.100 · 10.000 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-frontera-electric-gs-44kwh/o/1834983",
+"foto": "https://www.schadeautos.nl/cache/picture/5/1834983/b3fb5e562e2a4eb506b46ace0e2594a9~v196977779.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796978124.5576901,
+"laatst": 1796978124.5576901,
 "keer": 0,
 "fout": ""
 }
