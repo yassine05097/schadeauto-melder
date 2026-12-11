@@ -13916,38 +13916,24 @@
 "1835251",
 "1835244",
 "1835257",
-"1835256"
+"1835256",
+"1835261"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835257,
+"hoogste_id": 1835261,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1835261",
 "1835244",
 "1835257",
 "1835256",
-"1826495",
-"1829212"
+"1826495"
 ]
 },
 "wachtrij": {
-"1835146": {
-"melding": {
-"titel": "Mercedes Cla-klasse (2026)",
-"bericht": "elektrisch 250+ EQ Tech Sport Edition 200KW\n€ 17.900 · 465 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-cla-klasse-elektrisch-250-eq-tech-sport-edition-200kw/o/1835146",
-"foto": "https://www.schadeautos.nl/cache/picture/998/1835146/cfdf91c6a2b14c31e33bc0fd3f8885ad~v196989507.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796989836.7242491,
-"laatst": 1796989836.7242491,
-"keer": 0,
-"fout": ""
-},
 "1835151": {
 "melding": {
 "titel": "Hyundai Bayon (2025)",
@@ -14232,6 +14218,21 @@
 "laatst": 1797000334.3361008,
 "keer": 0,
 "fout": ""
+},
+"1835261": {
+"melding": {
+"titel": "Audi A1 (2024)",
+"bericht": "S LINE SPORT EDITION NAVI CLIMA LED CRUISE B.J 08/2024\n€ 15.750 · 42.000 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-a1-s-line-sport-edition-navi-clima-led-cruise-b-j-08-2024/o/1835261",
+"foto": "https://www.schadeautos.nl/cache/picture/947/1835261/7eef48836f04df3a0e3be9005a99dcd6~v197000781.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797000932.37221,
+"laatst": 1797000932.37221,
+"keer": 0,
+"fout": ""
 }
 },
 "storing": {},
@@ -14242,6 +14243,6 @@
 }
 },
 "zoekpagina_leeg": {
-"personenautos": 1796997326.834443
+"personenautos": 1797000929.7081587
 }
 }
