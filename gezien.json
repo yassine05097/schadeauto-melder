@@ -13755,7 +13755,8 @@
 "1834956",
 "1834955",
 "1834954",
-"1834959"
+"1834959",
+"1808406"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -13764,11 +13765,11 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1833344",
-"1834945",
-"1823937",
-"1834944",
-"1834943"
+"1808406",
+"1834959",
+"1834958",
+"1834957",
+"1834956"
 ]
 },
 "wachtrij": {
@@ -13799,6 +13800,21 @@
 ],
 "sinds": 1796968528.616418,
 "laatst": 1796968528.616418,
+"keer": 0,
+"fout": ""
+},
+"1808406": {
+"melding": {
+"titel": "Opnieuw geplaatst: Volkswagen Golf (2023)",
+"bericht": "GTI 2.0 TSI\n€ 25.950 · 39.620 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-golf-gti-2-0-tsi/o/1808406",
+"foto": "https://www.schadeautos.nl/cache/picture/302/1808406/ef791072faeac518ca78e7b4cb9d5140~v190058253.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796970034.5195706,
+"laatst": 1796970034.5195706,
 "keer": 0,
 "fout": ""
 }
