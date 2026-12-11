@@ -13819,20 +13819,21 @@
 "1835083",
 "1835078",
 "1835092",
-"1835101"
+"1835101",
+"1835102"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835101,
+"hoogste_id": 1835102,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1835101",
-"1826511",
-"1818420",
-"1818414",
-"1787934"
+"1835102",
+"1826034",
+"1826287",
+"1826033",
+"1835101"
 ]
 },
 "wachtrij": {
@@ -14043,6 +14044,21 @@
 ],
 "sinds": 1796984728.0402136,
 "laatst": 1796984728.0402136,
+"keer": 0,
+"fout": ""
+},
+"1835102": {
+"melding": {
+"titel": "Fiat 500 (2022)",
+"bericht": "1.0 Hybrid 52KW Cult Clima NAP\n€ 3.950 · 174.149 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/fiat-500-1-0-hybrid-52kw-cult-clima-nap/o/1835102",
+"foto": "https://www.schadeautos.nl/gfx/build-year.png"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796986525.135302,
+"laatst": 1796986525.135302,
 "keer": 0,
 "fout": ""
 }
