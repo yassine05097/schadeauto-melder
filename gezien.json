@@ -13950,20 +13950,21 @@
 "1835322",
 "1835323",
 "1835317",
-"1835319"
+"1835319",
+"1835324"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835323,
+"hoogste_id": 1835324,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1835324",
 "1835322",
 "1835323",
 "1835317",
-"1835315",
-"1835314"
+"1835315"
 ]
 },
 "wachtrij": {
@@ -14279,6 +14280,21 @@
 ],
 "sinds": 1797007237.5194743,
 "laatst": 1797007237.5194743,
+"keer": 0,
+"fout": ""
+},
+"1835324": {
+"melding": {
+"titel": "Audi Q3 (2023)",
+"bericht": "Sportback 45 TFSI e S Line\n€ 18.755 · 49.291 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-q3-sportback-45-tfsi-e-s-line/o/1835324",
+"foto": "https://www.schadeautos.nl/cache/picture/814/1835324/afa03e78ff541f60391ed3f5a49d2296~v197007419.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797007832.106214,
+"laatst": 1797007832.106214,
 "keer": 0,
 "fout": ""
 }
