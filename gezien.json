@@ -13844,7 +13844,8 @@
 "1835135",
 "1834986",
 "1835038",
-"1835146"
+"1835146",
+"1835031"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -13853,44 +13854,14 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1835031",
 "1834986",
 "1835038",
 "1835146",
-"1835144",
-"1835135"
+"1835144"
 ]
 },
 "wachtrij": {
-"1835003": {
-"melding": {
-"titel": "Audi Q3 (2022)",
-"bericht": "45 TFSI e 165KW Automaat Hybrid Clima Navi Led S Edition Sportback\n€ 21.750 · 67.530 km · hybride",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-q3-45-tfsi-e-165kw-automaat-hybrid-clima-navi-led-s-edition-sportback/o/1835003",
-"foto": "https://www.schadeautos.nl/gfx/build-year.png"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796979034.743759,
-"laatst": 1796979034.743759,
-"keer": 0,
-"fout": ""
-},
-"1835001": {
-"melding": {
-"titel": "BMW iX3 (2026)",
-"bericht": "50 xDrive 113 kWh M-Sport Pano HUD Memory SBL SHZ LrHZ\n€ 46.950 · 17.136 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-ix3-50-xdrive-113-kwh-m-sport-pano-hud-memory-sbl-shz-lrhz/o/1835001",
-"foto": "https://www.schadeautos.nl/cache/picture/366/1835001/886ff0b5d827d80a47809bace6ca948a~v196978913.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1796979034.8573267,
-"laatst": 1796979034.8573267,
-"keer": 0,
-"fout": ""
-},
 "1835012": {
 "melding": {
 "titel": "Porsche Taycan (2022)",
