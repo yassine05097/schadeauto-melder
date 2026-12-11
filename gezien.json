@@ -13859,20 +13859,25 @@
 "1835158",
 "1835156",
 "1835163",
-"1835161"
+"1835161",
+"1835141",
+"1835157",
+"1835170",
+"1835168",
+"1835160"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835163,
+"hoogste_id": 1835170,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1835163",
-"1835161",
-"1835162",
-"1835136",
-"1835121"
+"1835141",
+"1835157",
+"1835170",
+"1835168",
+"1835160"
 ]
 },
 "wachtrij": {
@@ -14248,6 +14253,21 @@
 ],
 "sinds": 1796991039.541184,
 "laatst": 1796991039.541184,
+"keer": 0,
+"fout": ""
+},
+"1835141": {
+"melding": {
+"titel": "Porsche Taycan (2022)",
+"bericht": "Sport Tourismo 280kw Panoramadak Navi Clima\n€ 48.200 · 75.816 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/porsche-taycan-sport-tourismo-280kw-panoramadak-navi-clima/o/1835141",
+"foto": "https://www.schadeautos.nl/cache/picture/309/1835141/b34491d8ee47aa76b0191e8c8cee7363~v196991171.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796991634.1099606,
+"laatst": 1796991634.1099606,
 "keer": 0,
 "fout": ""
 }
