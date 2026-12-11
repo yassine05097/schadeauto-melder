@@ -13809,20 +13809,23 @@
 "1835069",
 "1835019",
 "1835073",
-"1835070"
+"1835070",
+"1835077",
+"1835044",
+"1835068"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835073,
+"hoogste_id": 1835077,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1832083",
-"1824938",
-"1835073",
-"1835070",
-"1819185"
+"1835077",
+"1798983",
+"1835044",
+"1835068",
+"1833278"
 ]
 },
 "wachtrij": {
@@ -14018,6 +14021,21 @@
 ],
 "sinds": 1796983526.220652,
 "laatst": 1796983526.220652,
+"keer": 0,
+"fout": ""
+},
+"1835077": {
+"melding": {
+"titel": "Dacia Sandero (2024)",
+"bericht": "1.0\n€ 4.950 · 23.381 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/dacia-sandero-1-0/o/1835077",
+"foto": "https://www.schadeautos.nl/cache/picture/909/1835077/c63ccf362667ead3d08e11d63732eec4~v196983713.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796983834.4779418,
+"laatst": 1796983834.4779418,
 "keer": 0,
 "fout": ""
 }
