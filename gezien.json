@@ -13841,20 +13841,23 @@
 "1835132",
 "1835134",
 "1835144",
-"1835135"
+"1835135",
+"1834986",
+"1835038",
+"1835146"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835144,
+"hoogste_id": 1835146,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1834986",
+"1835038",
+"1835146",
 "1835144",
-"1835135",
-"1835134",
-"1833798",
-"1835131"
+"1835135"
 ]
 },
 "wachtrij": {
@@ -14202,6 +14205,21 @@
 "laatst": 1796988645.1174347,
 "keer": 0,
 "fout": ""
+},
+"1835146": {
+"melding": {
+"titel": "Mercedes Cla-klasse (2026)",
+"bericht": "elektrisch 250+ EQ Tech Sport Edition 200KW\n€ 17.900 · 465 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-cla-klasse-elektrisch-250-eq-tech-sport-edition-200kw/o/1835146",
+"foto": "https://www.schadeautos.nl/cache/picture/998/1835146/cfdf91c6a2b14c31e33bc0fd3f8885ad~v196989507.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796989836.7242491,
+"laatst": 1796989836.7242491,
+"keer": 0,
+"fout": ""
 }
 },
 "storing": {},
@@ -14212,6 +14230,6 @@
 }
 },
 "zoekpagina_leeg": {
-"personenautos": 1796985936.098007
+"personenautos": 1796989834.1217792
 }
 }
