@@ -13958,20 +13958,21 @@
 "1835328",
 "1835327",
 "1835292",
-"1835333"
+"1835333",
+"1835334"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835333,
+"hoogste_id": 1835334,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1835334",
 "1835292",
 "1835333",
-"1835324",
-"1835322",
-"1835323"
+"1835331",
+"1835330"
 ]
 },
 "wachtrij": {
@@ -14227,6 +14228,21 @@
 ],
 "sinds": 1797010832.983854,
 "laatst": 1797010832.983854,
+"keer": 0,
+"fout": ""
+},
+"1835334": {
+"melding": {
+"titel": "Opel Corsa (2024)",
+"bericht": "GS 102 PK SPORT NAVI CLIMA CAMERA VIRT DASHBOARD LED PDC B.J 2024\n€ 9.500 · 8.700 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-corsa-gs-102-pk-sport-navi-clima-camera-virt-dashboard-led-pdc-b-j-2024/o/1835334",
+"foto": "https://www.schadeautos.nl/cache/picture/947/1835334/f8931e563cd7dc5a6f5b8e9d42945106~v197010972.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797011132.0941515,
+"laatst": 1797011132.0941515,
 "keer": 0,
 "fout": ""
 }
