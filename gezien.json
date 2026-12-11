@@ -13820,20 +13820,22 @@
 "1835078",
 "1835092",
 "1835101",
-"1835102"
+"1835102",
+"1835104",
+"1805293"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835102,
+"hoogste_id": 1835104,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1835104",
+"1805293",
+"1826289",
 "1830157",
-"1833494",
-"1830964",
-"1830982",
-"1835102"
+"1833494"
 ]
 },
 "wachtrij": {
@@ -14059,6 +14061,21 @@
 ],
 "sinds": 1796986525.135302,
 "laatst": 1796986525.135302,
+"keer": 0,
+"fout": ""
+},
+"1805293": {
+"melding": {
+"titel": "Opnieuw geplaatst: Kia Niro (2023)",
+"bericht": "1.6 GDi Hybrid ExecutiveLine\n€ 13.250 · 109.260 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-niro-1-6-gdi-hybrid-executiveline/o/1805293",
+"foto": "https://www.schadeautos.nl/cache/picture/230/1805293/361b7fb3815c89fb508037dd4b39d7f5~v196986997.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796987126.731755,
+"laatst": 1796987126.731755,
 "keer": 0,
 "fout": ""
 }
