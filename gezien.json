@@ -13981,40 +13981,10 @@
 "1830797",
 "1821215",
 "1822585",
-"1835346"
+"1835322"
 ]
 },
 "wachtrij": {
-"1835338": {
-"melding": {
-"titel": "Audi A3 (2024)",
-"bericht": "Sportback\nexportprijs € 7.500 · 25.179 km · diesel",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-a3-sportback/o/1835338",
-"foto": "https://www.schadeautos.nl/cache/picture/819/1835338/8c35cda85469ab5ee56ece5032951991~v197012658.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797012932.1655161,
-"laatst": 1797012932.1655161,
-"keer": 0,
-"fout": ""
-},
-"1835337": {
-"melding": {
-"titel": "Mercedes Vito (2025)",
-"bericht": "exportprijs € 24.500 · 44.675 km · diesel",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-vito/o/1835337",
-"foto": "https://www.schadeautos.nl/cache/picture/819/1835337/d399a6e6555093a5442efa6055fe0280~v197012650.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797012932.2945528,
-"laatst": 1797012932.2945528,
-"keer": 0,
-"fout": ""
-},
 "1835252": {
 "melding": {
 "titel": "Cupra Formentor (2026)",
@@ -14069,6 +14039,6 @@
 }
 },
 "zoekpagina_leeg": {
-"personenautos": 1797020138.1820207
+"personenautos": 1797024033.1144633
 }
 }
