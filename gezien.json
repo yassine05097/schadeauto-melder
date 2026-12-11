@@ -13917,20 +13917,21 @@
 "1835244",
 "1835257",
 "1835256",
-"1835261"
+"1835261",
+"1835263"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835261,
+"hoogste_id": 1835263,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1835263",
 "1835261",
 "1835244",
 "1835257",
-"1835256",
-"1826495"
+"1835256"
 ]
 },
 "wachtrij": {
@@ -14231,6 +14232,21 @@
 ],
 "sinds": 1797000932.37221,
 "laatst": 1797000932.37221,
+"keer": 0,
+"fout": ""
+},
+"1835263": {
+"melding": {
+"titel": "Mercedes E-klasse (2025)",
+"bericht": "AMG 53 4MATIC+ Night SPORT 525 PK NARDO VOLL\n€ 44.500 · 38.957 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-e-klasse-amg-53-4matic-night-sport-525-pk-nardo-voll/o/1835263",
+"foto": "https://www.schadeautos.nl/cache/picture/104/1835263/e34a7fd133c655ecd2eef73121923665~v197001096.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797001256.114868,
+"laatst": 1797001256.114868,
 "keer": 0,
 "fout": ""
 }
