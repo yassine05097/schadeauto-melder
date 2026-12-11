@@ -13830,20 +13830,23 @@
 "1835114",
 "1835117",
 "1835065",
-"1835115"
+"1835115",
+"1835129",
+"1835116",
+"1835127"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835122,
+"hoogste_id": 1835129,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1835129",
+"1835116",
+"1835127",
 "1835122",
-"1835114",
-"1835117",
-"1835065",
-"1835115"
+"1835114"
 ]
 },
 "wachtrij": {
@@ -14144,6 +14147,36 @@
 ],
 "sinds": 1796988034.4210746,
 "laatst": 1796988034.4210746,
+"keer": 0,
+"fout": ""
+},
+"1835129": {
+"melding": {
+"titel": "Land Rover Range Rover (2023)",
+"bericht": "P530 LWB €50.033 netto Autobiography Pano Meridian3D HUD AHK SHZ Memory\n€ 56.950 · 40.257 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/land-rover-range-rover-p530-lwb-eur50-033-netto-autobiography-pano-meridian3d-hud-ahk-shz-memory/o/1835129",
+"foto": "https://www.schadeautos.nl/cache/picture/366/1835129/996bd5e1b9e2844429aecd325021836e~v196988200.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796988327.630361,
+"laatst": 1796988327.630361,
+"keer": 0,
+"fout": ""
+},
+"1835127": {
+"melding": {
+"titel": "Porsche Taycan (2026)",
+"bericht": "GTS 105 kWh Fahrbar Chrono HUD Pano SHZ 360° Memory BOSE ACC\n€ 97.450 · 2.940 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/porsche-taycan-gts-105-kwh-fahrbar-chrono-hud-pano-shz-360-memory-bose-acc/o/1835127",
+"foto": "https://www.schadeautos.nl/cache/picture/366/1835127/c61f329c31878b3a939f8339d3074e0a~v196988112.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796988327.7469065,
+"laatst": 1796988327.7469065,
 "keer": 0,
 "fout": ""
 }
