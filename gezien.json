@@ -13763,20 +13763,23 @@
 "1834781",
 "1834786",
 "1834966",
-"1834972"
+"1834972",
+"1796847",
+"1834973",
+"1834969"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834972,
+"hoogste_id": 1834973,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1796847",
+"1834973",
+"1834969",
 "1834972",
-"1818646",
-"1818611",
-"1834416",
-"1801909"
+"1818646"
 ]
 },
 "wachtrij": {
@@ -13822,6 +13825,21 @@
 ],
 "sinds": 1796970034.5195706,
 "laatst": 1796970034.5195706,
+"keer": 0,
+"fout": ""
+},
+"1834973": {
+"melding": {
+"titel": "Kia Niro (2024)",
+"bericht": "EV DynamicLine 64.8 kWh\n€ 19.250 · 87.899 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-niro-ev-dynamicline-64-8-kwh/o/1834973",
+"foto": "https://www.schadeautos.nl/cache/picture/49/1834973/8f006f4155d80ad786bbb988e6009a86~v196974919.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796975133.639624,
+"laatst": 1796975133.639624,
 "keer": 0,
 "fout": ""
 }
