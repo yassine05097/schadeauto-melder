@@ -13966,20 +13966,21 @@
 "1835339",
 "1835338",
 "1835337",
-"1835252"
+"1835252",
+"1835346"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835340,
+"hoogste_id": 1835346,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1835346",
 "1835252",
 "1835340",
 "1835339",
-"1835338",
-"1835337"
+"1835338"
 ]
 },
 "wachtrij": {
@@ -14085,6 +14086,21 @@
 ],
 "sinds": 1797018035.0760143,
 "laatst": 1797018035.0760143,
+"keer": 0,
+"fout": ""
+},
+"1835346": {
+"melding": {
+"titel": "BMW i5 (2025)",
+"bericht": "E 40 M-Sport Limosine\n€ 37.500 · 21.187 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-i5-e-40-m-sport-limosine/o/1835346",
+"foto": "https://www.schadeautos.nl/cache/picture/13/1835346/4c301f4a1b01f52f88372c62d601b3b9~v197018536.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797018935.7554803,
+"laatst": 1797018935.7554803,
 "keer": 0,
 "fout": ""
 }
