@@ -13749,23 +13749,59 @@
 "1834948",
 "1834947",
 "1834946",
-"1834950"
+"1834950",
+"1834958",
+"1834957",
+"1834956",
+"1834955",
+"1834954"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1834950,
+"hoogste_id": 1834958,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1833344",
-"1830717",
-"1809947",
-"1827626",
-"1832352"
+"1834958",
+"1834957",
+"1834956",
+"1834955",
+"1834954"
 ]
 },
-"wachtrij": {},
+"wachtrij": {
+"1834956": {
+"melding": {
+"titel": "Skoda Fabia (2023)",
+"bericht": "AMBITION\n€ 7.623 · 131.848 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/skoda-fabia-ambition/o/1834956",
+"foto": "https://www.schadeautos.nl/cache/picture/914/1834956/6a665f44a26c190da03694539d2d81f6~v196967940.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796968528.2496846,
+"laatst": 1796968528.2496846,
+"keer": 0,
+"fout": ""
+},
+"1834954": {
+"melding": {
+"titel": "Peugeot 308 (2023)",
+"bericht": "1.5D III ACTIVE PACK\n€ 7.502 · 157.801 km · diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/peugeot-308-1-5d-iii-active-pack/o/1834954",
+"foto": "https://www.schadeautos.nl/cache/picture/914/1834954/b94290cfcc67d0dfb9c8e101bad869ab~v196967929.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796968528.616418,
+"laatst": 1796968528.616418,
+"keer": 0,
+"fout": ""
+}
+},
 "storing": {},
 "kanaal_storing": {
 "WhatsApp": {
