@@ -13961,20 +13961,24 @@
 "1835333",
 "1835334",
 "1835335",
-"1835336"
+"1835336",
+"1835340",
+"1835339",
+"1835338",
+"1835337"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835336,
+"hoogste_id": 1835340,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1835336",
-"1835335",
-"1835334",
-"1835292",
-"1835333"
+"1835340",
+"1835339",
+"1835338",
+"1835337",
+"1835336"
 ]
 },
 "wachtrij": {
@@ -14215,6 +14219,36 @@
 ],
 "sinds": 1797012631.8579328,
 "laatst": 1797012631.8579328,
+"keer": 0,
+"fout": ""
+},
+"1835338": {
+"melding": {
+"titel": "Audi A3 (2024)",
+"bericht": "Sportback\nexportprijs € 7.500 · 25.179 km · diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-a3-sportback/o/1835338",
+"foto": "https://www.schadeautos.nl/cache/picture/819/1835338/8c35cda85469ab5ee56ece5032951991~v197012658.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797012932.1655161,
+"laatst": 1797012932.1655161,
+"keer": 0,
+"fout": ""
+},
+"1835337": {
+"melding": {
+"titel": "Mercedes Vito (2025)",
+"bericht": "exportprijs € 24.500 · 44.675 km · diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-vito/o/1835337",
+"foto": "https://www.schadeautos.nl/cache/picture/819/1835337/d399a6e6555093a5442efa6055fe0280~v197012650.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797012932.2945528,
+"laatst": 1797012932.2945528,
 "keer": 0,
 "fout": ""
 }
