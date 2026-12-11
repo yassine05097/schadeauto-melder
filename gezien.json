@@ -13960,38 +13960,24 @@
 "1835292",
 "1835333",
 "1835334",
-"1835335"
+"1835335",
+"1835336"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835335,
+"hoogste_id": 1835336,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1835336",
 "1835335",
 "1835334",
 "1835292",
-"1835333",
-"1835322"
+"1835333"
 ]
 },
 "wachtrij": {
-"1835054": {
-"melding": {
-"titel": "Volvo EX30 (2025)",
-"bericht": "69 kWh Pano Single Motor Extended Range Ultra\n€ 16.330 · 5.444 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/volvo-ex30-69-kwh-pano-single-motor-extended-range-ultra/o/1835054",
-"foto": "https://www.schadeautos.nl/cache/picture/66/1835054/205074753a8e510e8a7e5eed6d9958ae~v196993660.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797001527.7117941,
-"laatst": 1797001527.7117941,
-"keer": 0,
-"fout": ""
-},
 "1835273": {
 "melding": {
 "titel": "Toyota Aygo (2026)",
@@ -14214,6 +14200,21 @@
 ],
 "sinds": 1797011727.2439187,
 "laatst": 1797011727.2439187,
+"keer": 0,
+"fout": ""
+},
+"1835336": {
+"melding": {
+"titel": "Kia Cee d (2024)",
+"bericht": "€ 9.015 · 41.176 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-cee-d/o/1835336",
+"foto": "https://www.schadeautos.nl/cache/picture/965/1835336/73e6a89e18f6d5af62cfac47ee43ac18~v197012017.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797012631.8579328,
+"laatst": 1797012631.8579328,
 "keer": 0,
 "fout": ""
 }
