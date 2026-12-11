@@ -13802,20 +13802,22 @@
 "1835042",
 "1835041",
 "1835046",
-"1724198"
+"1724198",
+"1835053",
+"1835052"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835046,
+"hoogste_id": 1835053,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1835053",
+"1824192",
+"1835052",
 "1724198",
-"1835046",
-"1835036",
-"1835042",
-"1835041"
+"1835046"
 ]
 },
 "wachtrij": {
@@ -13981,6 +13983,21 @@
 ],
 "sinds": 1796982037.585925,
 "laatst": 1796982037.585925,
+"keer": 0,
+"fout": ""
+},
+"1835052": {
+"melding": {
+"titel": "Mitsubishi Space-star (2023)",
+"bericht": "1.2 Connect+\n€ 5.200 · 77.929 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mitsubishi-space-star-1-2-connect/o/1835052",
+"foto": "https://www.schadeautos.nl/cache/picture/2/1835052/d1d193eea98a5662569b3e6cba75adb7~v196982016.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1796982337.632229,
+"laatst": 1796982337.632229,
 "keer": 0,
 "fout": ""
 }
