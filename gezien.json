@@ -13985,20 +13985,22 @@
 "1835380",
 "1835381",
 "1720787",
-"1835383"
+"1835383",
+"1835384",
+"1835385"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835383,
+"hoogste_id": 1835385,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1835384",
+"1831773",
+"1835385",
 "1835383",
-"1835381",
-"1816874",
-"1831870",
-"1720787"
+"1835381"
 ]
 },
 "wachtrij": {
@@ -14119,6 +14121,21 @@
 ],
 "sinds": 1797071124.4422305,
 "laatst": 1797071124.4422305,
+"keer": 0,
+"fout": ""
+},
+"1835385": {
+"melding": {
+"titel": "Volvo Xc-60 (2023)",
+"bericht": "Plus Dark 2WD\n€ 12.900 · 46.627 km · hybride diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volvo-xc-60-plus-dark-2wd/o/1835385",
+"foto": "https://www.schadeautos.nl/cache/picture/323/1835385/f3c9090a95f27429b73e2a28e1c6372f~v197071126.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797071441.0082881,
+"laatst": 1797071441.0082881,
 "keer": 0,
 "fout": ""
 }
