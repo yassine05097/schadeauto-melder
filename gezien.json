@@ -13977,20 +13977,21 @@
 "1835358",
 "1835372",
 "1835373",
-"1835374"
+"1835374",
+"1835375"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835374,
+"hoogste_id": 1835375,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1835375",
+"1833158",
 "1835374",
 "1835373",
-"1835372",
-"1833164",
-"1833152"
+"1835372"
 ]
 },
 "wachtrij": {
@@ -14051,6 +14052,21 @@
 ],
 "sinds": 1797068132.3450367,
 "laatst": 1797068132.3450367,
+"keer": 0,
+"fout": ""
+},
+"1835375": {
+"melding": {
+"titel": "Lexus UX (2023)",
+"bericht": "UX 259 hybride 2.0 liter 29000km model 24\n€ 18.600 · 29.000 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/lexus-ux-ux-259-hybride-2-0-liter-29000km-model-24/o/1835375",
+"foto": "https://www.schadeautos.nl/cache/picture/858/1835375/2556afcb3df33dc7b12bc5159d581575~v197068134.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797068440.8100069,
+"laatst": 1797068440.8100069,
 "keer": 0,
 "fout": ""
 }
