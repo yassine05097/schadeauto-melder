@@ -13989,20 +13989,21 @@
 "1835384",
 "1835385",
 "1835382",
-"1835386"
+"1835386",
+"1835387"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835386,
+"hoogste_id": 1835387,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1835387",
 "1835386",
 "1835382",
 "1835384",
-"1831773",
-"1835385"
+"1831773"
 ]
 },
 "wachtrij": {
@@ -14138,6 +14139,21 @@
 ],
 "sinds": 1797071441.0082881,
 "laatst": 1797071441.0082881,
+"keer": 0,
+"fout": ""
+},
+"1835387": {
+"melding": {
+"titel": "Audi A3 (2024)",
+"bericht": "LIMOUSINE 35 TFSI 2024\n€ 13.950 · 42.542 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-a3-limousine-35-tfsi-2024/o/1835387",
+"foto": "https://www.schadeautos.nl/cache/picture/1006/1835387/b5522a24dcc6c19daaca9b7769ff7dc1~v197072095.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797072334.160856,
+"laatst": 1797072334.160856,
 "keer": 0,
 "fout": ""
 }
