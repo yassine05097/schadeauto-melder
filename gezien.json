@@ -13999,20 +13999,22 @@
 "1715451",
 "1835392",
 "1835393",
-"1835394"
+"1835394",
+"1835395",
+"1835397"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835394,
+"hoogste_id": 1835397,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1835395",
+"1835397",
 "1835263",
 "1831258",
-"1835394",
-"1835393",
-"1715451"
+"1835394"
 ]
 },
 "wachtrij": {
@@ -14178,6 +14180,21 @@
 ],
 "sinds": 1797073525.0457582,
 "laatst": 1797073525.0457582,
+"keer": 0,
+"fout": ""
+},
+"1835395": {
+"melding": {
+"titel": "Skoda Elroq (2025)",
+"bericht": "SKODA ELROQ 85 Sportline\nexportprijs € 12.950 · 75.606 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/skoda-elroq-skoda-elroq-85-sportline/o/1835395",
+"foto": "https://www.schadeautos.nl/cache/picture/984/1835395/e7d67e5bbbea7d47a8061d4943817614~v197076207.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797078924.3685327,
+"laatst": 1797078924.3685327,
 "keer": 0,
 "fout": ""
 }
