@@ -13976,20 +13976,21 @@
 "1835353",
 "1835358",
 "1835372",
-"1835373"
+"1835373",
+"1835374"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835373,
+"hoogste_id": 1835374,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1835374",
 "1835373",
 "1835372",
 "1833164",
-"1833152",
-"1833251"
+"1833152"
 ]
 },
 "wachtrij": {
@@ -14035,6 +14036,21 @@
 ],
 "sinds": 1797067525.4660928,
 "laatst": 1797067525.4660928,
+"keer": 0,
+"fout": ""
+},
+"1835374": {
+"melding": {
+"titel": "Skoda Kamiq (2025)",
+"bericht": "Selection 1.0 116pk AUTOMAAT ACHTERUITRIJCAMERA STOELVERWARMING\n33.566 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/skoda-kamiq-selection-1-0-116pk-automaat-achteruitrijcamera-stoelverwarming/o/1835374",
+"foto": "https://www.schadeautos.nl/cache/picture/777/1835374/3765314a40a47596909f1086d9118c49~v197067869.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797068132.3450367,
+"laatst": 1797068132.3450367,
 "keer": 0,
 "fout": ""
 }
