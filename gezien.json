@@ -13975,20 +13975,21 @@
 "1835352",
 "1835353",
 "1835358",
-"1835372"
+"1835372",
+"1835373"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835372,
+"hoogste_id": 1835373,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1835373",
 "1835372",
 "1833164",
 "1833152",
-"1833251",
-"1802630"
+"1833251"
 ]
 },
 "wachtrij": {
@@ -14019,6 +14020,21 @@
 ],
 "sinds": 1797067233.9761899,
 "laatst": 1797067233.9761899,
+"keer": 0,
+"fout": ""
+},
+"1835373": {
+"melding": {
+"titel": "Hyundai I-30 (2024)",
+"bericht": "280pk Kuipstoelen Panoramadak LED Full\n13.850 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/hyundai-i-30-280pk-kuipstoelen-panoramadak-led-full/o/1835373",
+"foto": "https://www.schadeautos.nl/cache/picture/777/1835373/451d6e191761f7cedc22e3227de17cbf~v197067433.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797067525.4660928,
+"laatst": 1797067525.4660928,
 "keer": 0,
 "fout": ""
 }
