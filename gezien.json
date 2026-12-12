@@ -14028,21 +14028,6 @@
 ]
 },
 "wachtrij": {
-"1835395": {
-"melding": {
-"titel": "Skoda Elroq (2025)",
-"bericht": "SKODA ELROQ 85 Sportline\nexportprijs € 12.950 · 75.606 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/skoda-elroq-skoda-elroq-85-sportline/o/1835395",
-"foto": "https://www.schadeautos.nl/cache/picture/984/1835395/e7d67e5bbbea7d47a8061d4943817614~v197076207.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797078924.3685327,
-"laatst": 1797086128.726153,
-"keer": 1,
-"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
-},
 "1835398": {
 "melding": {
 "titel": "Skoda Enyaq (2022)",
@@ -14054,9 +14039,9 @@
 "WhatsApp"
 ],
 "sinds": 1797080450.3870442,
-"laatst": 1797080450.3870442,
-"keer": 0,
-"fout": ""
+"laatst": 1797090041.4641283,
+"keer": 1,
+"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
 },
 "1835396": {
 "melding": {
@@ -14093,7 +14078,7 @@
 "kanaal_storing": {
 "WhatsApp": {
 "sinds": 1791487272.8609586,
-"geprobeerd": 1797086125.3152776
+"geprobeerd": 1797090037.8343163
 }
 },
 "zoekpagina_leeg": {
