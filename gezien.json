@@ -14018,20 +14018,21 @@
 "1835416",
 "1835418",
 "1835420",
-"1835421"
+"1835421",
+"1835422"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835421,
+"hoogste_id": 1835422,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1835422",
 "1835421",
 "1835420",
 "1803447",
-"1835418",
-"1835416"
+"1835418"
 ]
 },
 "wachtrij": {
@@ -14062,6 +14063,21 @@
 ],
 "sinds": 1797091251.3106322,
 "laatst": 1797091251.3106322,
+"keer": 0,
+"fout": ""
+},
+"1835422": {
+"melding": {
+"titel": "Kia e-Niro (2022)",
+"bericht": "DYNAMIC. 39 KWH. AUTOMAAT.\n€ 9.250 · 55.211 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-e-niro-dynamic-39-kwh-automaat/o/1835422",
+"foto": "https://www.schadeautos.nl/cache/picture/201/1835422/f8da68c6c9febad64d12e1e869a1330d~v197098335.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797098452.855104,
+"laatst": 1797098452.855104,
 "keer": 0,
 "fout": ""
 }
