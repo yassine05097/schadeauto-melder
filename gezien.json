@@ -14011,20 +14011,23 @@
 "1835404",
 "1835405",
 "1835406",
-"1835411"
+"1835411",
+"1835414",
+"1824373",
+"1799392"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835411,
+"hoogste_id": 1835414,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1835411",
-"1822549",
-"1827931",
-"1811741",
-"1827101"
+"1835414",
+"1797411",
+"1824373",
+"1802942",
+"1799392"
 ]
 },
 "wachtrij": {
@@ -14070,6 +14073,21 @@
 ],
 "sinds": 1797080450.4489365,
 "laatst": 1797080450.4489365,
+"keer": 0,
+"fout": ""
+},
+"1835414": {
+"melding": {
+"titel": "Kia Sportage (2022)",
+"bericht": "1.6 T-GDI Plug in Hybrid AWD GT LINE\n€ 18.999 · 41.329 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-sportage-1-6-t-gdi-plug-in-hybrid-awd-gt-line/o/1835414",
+"foto": "https://www.schadeautos.nl/cache/picture/1063/1835414/cd9e5fecc9233b889ef9c8ad754a2b04~v197090469.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797090633.0271049,
+"laatst": 1797090633.0271049,
 "keer": 0,
 "fout": ""
 }
