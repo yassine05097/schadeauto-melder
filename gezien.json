@@ -13984,20 +13984,21 @@
 "1835379",
 "1835380",
 "1835381",
-"1720787"
+"1720787",
+"1835383"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835381,
+"hoogste_id": 1835383,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1835383",
 "1835381",
 "1816874",
 "1831870",
-"1720787",
-"1835380"
+"1720787"
 ]
 },
 "wachtrij": {
@@ -14103,6 +14104,21 @@
 ],
 "sinds": 1797069656.5959818,
 "laatst": 1797069656.5959818,
+"keer": 0,
+"fout": ""
+},
+"1835383": {
+"melding": {
+"titel": "Opel Mokka-E (2025)",
+"bericht": "Edition. Elektro 115 kW (156 PS) (AT)\n€ 8.900 · 9.634 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-mokka-e-edition-elektro-115-kw-156-ps-at/o/1835383",
+"foto": "https://www.schadeautos.nl/cache/picture/323/1835383/e8342418141605e610af000b8a802b5b~v197070893.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797071124.4422305,
+"laatst": 1797071124.4422305,
 "keer": 0,
 "fout": ""
 }
