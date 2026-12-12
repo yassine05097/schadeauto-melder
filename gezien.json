@@ -13978,20 +13978,22 @@
 "1835372",
 "1835373",
 "1835374",
-"1835375"
+"1835375",
+"1835378",
+"1835376"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835375,
+"hoogste_id": 1835378,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1835378",
+"1835376",
 "1835375",
 "1833158",
-"1835374",
-"1835373",
-"1835372"
+"1835374"
 ]
 },
 "wachtrij": {
@@ -14067,6 +14069,21 @@
 ],
 "sinds": 1797068440.8100069,
 "laatst": 1797068440.8100069,
+"keer": 0,
+"fout": ""
+},
+"1835378": {
+"melding": {
+"titel": "Kia Ceed (2024)",
+"bericht": "GT Line Business DIESEL HYBRIDE PANO LEDER LED\n11.688 km · hybride diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-ceed-gt-line-business-diesel-hybride-pano-leder-led/o/1835378",
+"foto": "https://www.schadeautos.nl/cache/picture/777/1835378/dcfa483a93598e689504206d98c21ca6~v197068558.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797068731.725778,
+"laatst": 1797068731.725778,
 "keer": 0,
 "fout": ""
 }
