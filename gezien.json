@@ -14002,7 +14002,11 @@
 "1835394",
 "1835395",
 "1835397",
-"1835401"
+"1835401",
+"1835398",
+"1835396",
+"1835400",
+"1835399"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -14011,11 +14015,11 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1835401",
-"1835395",
-"1835397",
-"1835263",
-"1831258"
+"1835398",
+"1835396",
+"1835400",
+"1835399",
+"1835401"
 ]
 },
 "wachtrij": {
@@ -14136,6 +14140,51 @@
 ],
 "sinds": 1797078924.3685327,
 "laatst": 1797078924.3685327,
+"keer": 0,
+"fout": ""
+},
+"1835398": {
+"melding": {
+"titel": "Skoda Enyaq (2022)",
+"bericht": "iV 80 Automaat Navi Clima NAP !\n€ 16.650 · 131.245 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/skoda-enyaq-iv-80-automaat-navi-clima-nap/o/1835398",
+"foto": "https://www.schadeautos.nl/cache/picture/364/1835398/e9775fd3919341fda23940b2d12970bb~v197077077.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797080450.3870442,
+"laatst": 1797080450.3870442,
+"keer": 0,
+"fout": ""
+},
+"1835396": {
+"melding": {
+"titel": "MG 3 (2024)",
+"bericht": "1.5 Hybrid+ Standard Navi Clima 38773 Km NAP !\n€ 9.950 · 38.773 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mg-3-1-5-hybrid-standard-navi-clima-38773-km-nap/o/1835396",
+"foto": "https://www.schadeautos.nl/cache/picture/364/1835396/75f48da914ea5039501d0dabc1f8d643~v197076590.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797080450.4180624,
+"laatst": 1797080450.4180624,
+"keer": 0,
+"fout": ""
+},
+"1835400": {
+"melding": {
+"titel": "Skoda Scala (2023)",
+"bericht": "1.0 TSI Business Edition Automaat Navi Clima 66803 Km NAP !\n€ 10.650 · 66.803 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/skoda-scala-1-0-tsi-business-edition-automaat-navi-clima-66803-km-nap/o/1835400",
+"foto": "https://www.schadeautos.nl/cache/picture/364/1835400/145c3f6db36c5ba3f5021c0b79414584~v197077751.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797080450.4489365,
+"laatst": 1797080450.4489365,
 "keer": 0,
 "fout": ""
 }
