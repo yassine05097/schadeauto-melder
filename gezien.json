@@ -13993,7 +13993,9 @@
 "1835387",
 "1835389",
 "1777796",
-"1801180"
+"1801180",
+"1835388",
+"1808560"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -14002,11 +14004,11 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1835388",
+"1808560",
 "1777796",
 "1801180",
-"1835389",
-"1835387",
-"1835386"
+"1835389"
 ]
 },
 "wachtrij": {
@@ -14172,6 +14174,36 @@
 ],
 "sinds": 1797072631.0486505,
 "laatst": 1797072631.0486505,
+"keer": 0,
+"fout": ""
+},
+"1835388": {
+"melding": {
+"titel": "Volvo EX30 (2024)",
+"bericht": "Single Motor Extended Range Plus 69 kWh\n€ 21.500 · 34.894 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volvo-ex30-single-motor-extended-range-plus-69-kwh/o/1835388",
+"foto": "https://www.schadeautos.nl/cache/picture/252/1835388/22848295493b926375342feb9c90f78d~v197072889.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797073525.0036137,
+"laatst": 1797073525.0036137,
+"keer": 0,
+"fout": ""
+},
+"1808560": {
+"melding": {
+"titel": "Opnieuw geplaatst: Kia Ceed (2024)",
+"bericht": "1.5 T-GDi 103kW GT-PlusLine Panoramadak\n€ 14.900 · 45.143 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-ceed-1-5-t-gdi-103kw-gt-plusline-panoramadak/o/1808560",
+"foto": "https://www.schadeautos.nl/cache/picture/345/1808560/5f6558d8abf2d1f126425c1eac6f54ae~v190084307.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797073525.0457582,
+"laatst": 1797073525.0457582,
 "keer": 0,
 "fout": ""
 }
