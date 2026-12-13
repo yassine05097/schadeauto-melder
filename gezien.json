@@ -14033,23 +14033,40 @@
 "1782786",
 "1835435",
 "1835436",
-"1835437"
+"1835437",
+"1835438"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835437,
+"hoogste_id": 1835438,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1835438",
+"1814669",
 "1824855",
 "1810940",
-"1833316",
-"1828648",
-"1835437"
+"1833316"
 ]
 },
-"wachtrij": {},
+"wachtrij": {
+"1835438": {
+"melding": {
+"titel": "Renault Clio (2025)",
+"bericht": "1.0 TCe 90 GPF evolution JHS-71-X\n€ 8.850 · 12.121 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-clio-1-0-tce-90-gpf-evolution-jhs-71-x/o/1835438",
+"foto": "https://www.schadeautos.nl/cache/picture/67/1835438/bda1b45d7d82b3fbbcd7f6ba3d8f34f9~v197175497.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797175525.7340603,
+"laatst": 1797175525.7340603,
+"keer": 0,
+"fout": ""
+}
+},
 "storing": {},
 "kanaal_storing": {
 "WhatsApp": {
