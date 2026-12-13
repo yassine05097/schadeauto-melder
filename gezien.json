@@ -14046,23 +14046,40 @@
 "1835450",
 "1835451",
 "1835452",
-"1835453"
+"1835453",
+"1835454"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835453,
+"hoogste_id": 1835454,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1835454",
 "1835453",
 "1835452",
 "1835451",
-"1835450",
-"1825500"
+"1835450"
 ]
 },
-"wachtrij": {},
+"wachtrij": {
+"1835454": {
+"melding": {
+"titel": "Audi (2026)",
+"bericht": "Gesloten van 23-12 t/m 03-01-27",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-gesloten-van-23-12-t-m-03-01-27/o/1835454",
+"foto": "https://www.schadeautos.nl/cache/picture/67/1835454/b9c1bdf5ac3b533dbe95d2901f6fc910~v197188596.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797188728.613572,
+"laatst": 1797188728.613572,
+"keer": 0,
+"fout": ""
+}
+},
 "storing": {},
 "kanaal_storing": {
 "WhatsApp": {
