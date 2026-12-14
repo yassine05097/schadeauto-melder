@@ -14102,38 +14102,27 @@
 "1835553",
 "1835555",
 "1835556",
-"1835558"
+"1835558",
+"1835566",
+"1835565",
+"1835561",
+"1835559"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835558,
+"hoogste_id": 1835566,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1824979",
-"1835556",
-"1832012",
-"1835558",
-"1835551"
+"1835566",
+"1835565",
+"1835561",
+"1835559",
+"1811477"
 ]
 },
 "wachtrij": {
-"1835472": {
-"melding": {
-"titel": "Land Rover Discovery Sport (2023)",
-"bericht": "P300 Hybrid R-Dynamic S AWD\n€ 12.100 · 54.418 km · hybride",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/land-rover-discovery-sport-p300-hybrid-r-dynamic-s-awd/o/1835472",
-"foto": "https://www.schadeautos.nl/gfx/build-year.png"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797232232.821033,
-"laatst": 1797232232.821033,
-"keer": 0,
-"fout": ""
-},
 "1802095": {
 "melding": {
 "titel": "Opnieuw geplaatst: BMW 3-serie (2023)",
@@ -14281,6 +14270,36 @@
 ],
 "sinds": 1797242452.9751725,
 "laatst": 1797242452.9751725,
+"keer": 0,
+"fout": ""
+},
+"1835565": {
+"melding": {
+"titel": "Ford Kuga (2022)",
+"bericht": "2.5 PHEV Vignale\n€ 12.650 · 48.492 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/ford-kuga-2-5-phev-vignale/o/1835565",
+"foto": "https://www.schadeautos.nl/cache/picture/69/1835565/e80a2652b20c5e0b524789f91562bd6f~v197242925.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797243034.6140625,
+"laatst": 1797243034.6140625,
+"keer": 0,
+"fout": ""
+},
+"1835559": {
+"melding": {
+"titel": "Toyota Aygo (2025)",
+"bericht": "X 1.0 VVT-I MT Play -CAMERA-AIRCO-CRUISE\n€ 10.750 · 2.269 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/toyota-aygo-x-1-0-vvt-i-mt-play-camera-airco-cruise/o/1835559",
+"foto": "https://www.schadeautos.nl/cache/picture/898/1835559/bbfd920fbd70e6330f5ba64bffd4cc00~v197242624.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797243034.6436393,
+"laatst": 1797243034.6436393,
 "keer": 0,
 "fout": ""
 }
