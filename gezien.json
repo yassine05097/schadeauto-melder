@@ -14261,20 +14261,21 @@
 "1835760",
 "1835777",
 "1835779",
-"1835778"
+"1835778",
+"1835780"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835779,
+"hoogste_id": 1835780,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1834158",
+"1835780",
 "1835777",
 "1835779",
-"1835778",
-"1835760",
-"1835776"
+"1835778"
 ]
 },
 "wachtrij": {
@@ -14545,6 +14546,21 @@
 ],
 "sinds": 1797268832.8323739,
 "laatst": 1797268832.8323739,
+"keer": 0,
+"fout": ""
+},
+"1835780": {
+"melding": {
+"titel": "Nissan Qashqai (2023)",
+"bericht": "PANO 1.5 E-POWER AUTOMAAT NAVI CLIMA CAMERA LED CAMERA B.J 08-2023\n€ 14.500 · 75.000 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/nissan-qashqai-pano-1-5-e-power-automaat-navi-clima-camera-led-camera-b-j-08-2023/o/1835780",
+"foto": "https://www.schadeautos.nl/gfx/build-year.png"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797269726.6434658,
+"laatst": 1797269726.6434658,
 "keer": 0,
 "fout": ""
 }
