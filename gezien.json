@@ -14222,20 +14222,24 @@
 "1835726",
 "1835636",
 "1835723",
-"1835595"
+"1835595",
+"1835732",
+"1835731",
+"1835730",
+"1835729"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835726,
+"hoogste_id": 1835732,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1835726",
-"1835636",
-"1835723",
-"1835595",
-"1829778"
+"1835732",
+"1835731",
+"1835730",
+"1835729",
+"1835726"
 ]
 },
 "wachtrij": {
@@ -14581,6 +14585,36 @@
 ],
 "sinds": 1797261033.3624291,
 "laatst": 1797261033.3624291,
+"keer": 0,
+"fout": ""
+},
+"1835732": {
+"melding": {
+"titel": "Toyota Rav-4 (2025)",
+"bericht": "44.078 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/toyota-rav-4/o/1835732",
+"foto": "https://www.schadeautos.nl/cache/picture/964/1835732/728621ff8fcdb1ec68a6a82ed74faef8~v197262209.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797262245.2734792,
+"laatst": 1797262245.2734792,
+"keer": 0,
+"fout": ""
+},
+"1835730": {
+"melding": {
+"titel": "Renault 4 (2025)",
+"bericht": "Iconic Comfort Range 52 kWh 150 PK ( Nieuwprijs 38000,00 )\n€ 15.950 · 10.363 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-4-iconic-comfort-range-52-kwh-150-pk-nieuwprijs-38000-00/o/1835730",
+"foto": "https://www.schadeautos.nl/gfx/build-year.png"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797262245.3161414,
+"laatst": 1797262245.3161414,
 "keer": 0,
 "fout": ""
 }
