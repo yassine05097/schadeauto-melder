@@ -14120,20 +14120,23 @@
 "1832045",
 "1835581",
 "1835588",
-"1835586"
+"1835586",
+"1835592",
+"1835585",
+"1835590"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835588,
+"hoogste_id": 1835592,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1835581",
-"1835588",
-"1835586",
-"1834157",
-"1829364"
+"1835592",
+"1835585",
+"1835590",
+"1746787",
+"1835581"
 ]
 },
 "wachtrij": {
@@ -14374,6 +14377,36 @@
 ],
 "sinds": 1797246329.5209725,
 "laatst": 1797246329.5209725,
+"keer": 0,
+"fout": ""
+},
+"1835592": {
+"melding": {
+"titel": "Hyundai Kona (2022)",
+"bericht": "64 kWh EV 150KW Premium Sky Schuifdak HUD Clima Navi Leer Led NAP\n€ 13.950 · 76.524 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/hyundai-kona-64-kwh-ev-150kw-premium-sky-schuifdak-hud-clima-navi-leer-led-nap/o/1835592",
+"foto": "https://www.schadeautos.nl/gfx/build-year.png"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797246634.665418,
+"laatst": 1797246634.665418,
+"keer": 0,
+"fout": ""
+},
+"1835585": {
+"melding": {
+"titel": "Toyota Yaris Cross (2025)",
+"bericht": "Yaris Cross facelift Business Edition\n€ 17.950 · 33.972 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/toyota-yaris-cross-yaris-cross-facelift-business-edition/o/1835585",
+"foto": "https://www.schadeautos.nl/cache/picture/788/1835585/0113cf24e4ea29ee662fb6801a08801e~v197246162.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797246634.7123904,
+"laatst": 1797246634.7123904,
 "keer": 0,
 "fout": ""
 }
