@@ -14063,20 +14063,21 @@
 "1835471",
 "1835469",
 "1835472",
-"1802095"
+"1802095",
+"1835484"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835472,
+"hoogste_id": 1835484,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1830378",
+"1835484",
+"1815107",
+"1815786",
 "1833765",
-"1768760",
-"1803335",
-"1833245"
+"1835469"
 ]
 },
 "wachtrij": {
@@ -14227,6 +14228,21 @@
 ],
 "sinds": 1797233446.366479,
 "laatst": 1797233446.366479,
+"keer": 0,
+"fout": ""
+},
+"1835484": {
+"melding": {
+"titel": "Land Rover Discovery Sport (2022)",
+"bericht": "P300e 1.5 Hybrid R-Dynamic HSE Automaat\n€ 14.950 · 78.454 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/land-rover-discovery-sport-p300e-1-5-hybrid-r-dynamic-hse-automaat/o/1835484",
+"foto": "https://www.schadeautos.nl/gfx/build-year.png"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797234924.8934507,
+"laatst": 1797234924.8934507,
 "keer": 0,
 "fout": ""
 }
