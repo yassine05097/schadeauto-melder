@@ -14079,20 +14079,22 @@
 "1835497",
 "1832882",
 "1835509",
-"1835504"
+"1835504",
+"1835518",
+"1835513"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835509,
+"hoogste_id": 1835518,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1835518",
+"1835513",
+"1830240",
 "1835504",
-"1816656",
-"1818469",
-"1835509",
-"1834508"
+"1816656"
 ]
 },
 "wachtrij": {
@@ -14288,6 +14290,21 @@
 ],
 "sinds": 1797238524.8270092,
 "laatst": 1797238524.8270092,
+"keer": 0,
+"fout": ""
+},
+"1835518": {
+"melding": {
+"titel": "Audi Q4 (2024)",
+"bericht": "45 Advanced edition 82 kWh ACC SHZ PDC Navi Clima LED\n€ 19.950 · 95.132 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-q4-45-advanced-edition-82-kwh-acc-shz-pdc-navi-clima-led/o/1835518",
+"foto": "https://www.schadeautos.nl/cache/picture/366/1835518/bab7dac53e7083d94380802bec0f3858~v197238819.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797238854.9042046,
+"laatst": 1797238854.9042046,
 "keer": 0,
 "fout": ""
 }
