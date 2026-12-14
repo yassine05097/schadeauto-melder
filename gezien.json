@@ -14155,20 +14155,23 @@
 "1835642",
 "1835643",
 "1835047",
-"1835646"
+"1835646",
+"1835648",
+"1835645",
+"1835644"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835646,
+"hoogste_id": 1835648,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1835648",
+"1835645",
+"1835644",
 "1835646",
-"1835047",
-"1835643",
-"1828374",
-"1835642"
+"1835047"
 ]
 },
 "wachtrij": {
@@ -14529,6 +14532,36 @@
 ],
 "sinds": 1797251130.3653421,
 "laatst": 1797251130.3653421,
+"keer": 0,
+"fout": ""
+},
+"1835648": {
+"melding": {
+"titel": "Land Rover Defender (2024)",
+"bericht": "110 75th Limited Edition D300 Pano\n€ 32.900 · 91.751 km · hybride diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/land-rover-defender-110-75th-limited-edition-d300-pano/o/1835648",
+"foto": "https://www.schadeautos.nl/cache/picture/998/1835648/01223403b2f60a12a2a18432603fd8b8~v197252304.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797252334.9316194,
+"laatst": 1797252334.9316194,
+"keer": 0,
+"fout": ""
+},
+"1835645": {
+"melding": {
+"titel": "Porsche Cayenne (2026)",
+"bericht": "Turbo E-Hybrid Turbo GT Package 739pk\n€ 169.000 · 4.952 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/porsche-cayenne-turbo-e-hybrid-turbo-gt-package-739pk/o/1835645",
+"foto": "https://www.schadeautos.nl/cache/picture/7/1835645/af0f0e2170f6c31e6af862e82776b00c~v197252135.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797252335.1470265,
+"laatst": 1797252335.1470265,
 "keer": 0,
 "fout": ""
 }
