@@ -14078,7 +14078,8 @@
 "1835500",
 "1835497",
 "1832882",
-"1835509"
+"1835509",
+"1835504"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -14087,11 +14088,11 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1835504",
+"1816656",
+"1818469",
 "1835509",
-"1834508",
-"1832754",
-"1832636",
-"1834938"
+"1834508"
 ]
 },
 "wachtrij": {
@@ -14272,6 +14273,21 @@
 ],
 "sinds": 1797237045.4570765,
 "laatst": 1797237045.4570765,
+"keer": 0,
+"fout": ""
+},
+"1835504": {
+"melding": {
+"titel": "Xpeng G6 (2025)",
+"bericht": "RWD Long Range 80.8Kwh\n€ 22.500 · 16.009 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/xpeng-g6-rwd-long-range-80-8kwh/o/1835504",
+"foto": "https://www.schadeautos.nl/cache/picture/899/1835504/96d76c654862b93c9f304fca85a8d404~v197238289.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797238524.8270092,
+"laatst": 1797238524.8270092,
 "keer": 0,
 "fout": ""
 }
