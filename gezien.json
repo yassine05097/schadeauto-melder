@@ -14148,20 +14148,23 @@
 "1835635",
 "1835623",
 "1835632",
-"1835631"
+"1835631",
+"1835639",
+"1835640",
+"1835637"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835635,
+"hoogste_id": 1835640,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1835635",
-"1835623",
-"1833746",
-"1835632",
-"1835631"
+"1763118",
+"1792317",
+"1835639",
+"1835640",
+"1835637"
 ]
 },
 "wachtrij": {
@@ -14492,6 +14495,21 @@
 ],
 "sinds": 1797250234.9909008,
 "laatst": 1797250234.9909008,
+"keer": 0,
+"fout": ""
+},
+"1835640": {
+"melding": {
+"titel": "Nissan Qashqai (2023)",
+"bericht": "PANO 1.5 E-POWER AUTOMAAT B.J 2023\nhybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/nissan-qashqai-pano-1-5-e-power-automaat-b-j-2023/o/1835640",
+"foto": "https://www.schadeautos.nl/cache/picture/947/1835640/df37182e9983172f4532a1b56c41c2c7~v197250737.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797250835.262413,
+"laatst": 1797250835.262413,
 "keer": 0,
 "fout": ""
 }
