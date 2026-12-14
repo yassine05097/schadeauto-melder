@@ -14071,20 +14071,22 @@
 "1804798",
 "1771732",
 "1810949",
-"1812887"
+"1812887",
+"1835495",
+"1835494"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835488,
+"hoogste_id": 1835495,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1835495",
+"1835494",
 "1816196",
 "1745392",
-"1810949",
-"1812887",
-"1782287"
+"1810949"
 ]
 },
 "wachtrij": {
@@ -14250,6 +14252,21 @@
 ],
 "sinds": 1797234924.8934507,
 "laatst": 1797234924.8934507,
+"keer": 0,
+"fout": ""
+},
+"1835494": {
+"melding": {
+"titel": "Mercedes B-klasse (2022)",
+"bericht": "B200 D Aut. 110 kw Clima\n€ 6.950 · 193.785 km · diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-b-klasse-b200-d-aut-110-kw-clima/o/1835494",
+"foto": "https://www.schadeautos.nl/cache/picture/8/1835494/400c38b019e41a9be9dbb26cf07dc38f~v197236630.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797237045.4570765,
+"laatst": 1797237045.4570765,
 "keer": 0,
 "fout": ""
 }
