@@ -14197,53 +14197,24 @@
 "1835684",
 "1835680",
 "1835688",
-"1835687"
+"1835687",
+"1835697"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835688,
+"hoogste_id": 1835697,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1835697",
+"1688184",
 "1803017",
-"1835688",
 "1835687",
-"1835685",
-"1835683"
+"1835685"
 ]
 },
 "wachtrij": {
-"1835588": {
-"melding": {
-"titel": "BMW iX1 (2024)",
-"bericht": "XDrive 3.0 Launch Edition Automaat\n€ 16.250 · 107.385 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-ix1-xdrive-3-0-launch-edition-automaat/o/1835588",
-"foto": "https://www.schadeautos.nl/gfx/build-year.png"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797246329.3149498,
-"laatst": 1797256530.6631432,
-"keer": 1,
-"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
-},
-"1835586": {
-"melding": {
-"titel": "Volkswagen Golf (2022)",
-"bericht": "2.0 TSI GTI Automaat ( Panoramadak )\n€ 13.750 · 89.003 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-golf-2-0-tsi-gti-automaat-panoramadak/o/1835586",
-"foto": "https://www.schadeautos.nl/gfx/build-year.png"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797246329.5209725,
-"laatst": 1797246329.5209725,
-"keer": 0,
-"fout": ""
-},
 "1835592": {
 "melding": {
 "titel": "Hyundai Kona (2022)",
