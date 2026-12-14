@@ -14177,38 +14177,27 @@
 "1780076",
 "1835669",
 "1834929",
-"1835670"
+"1835670",
+"1835668",
+"1760627",
+"1835671",
+"1835672"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835670,
+"hoogste_id": 1835672,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1834929",
-"1835670",
-"1779154",
-"1835669",
-"1780076"
+"1835668",
+"1760627",
+"1835671",
+"1835672",
+"1834929"
 ]
 },
 "wachtrij": {
-"1835572": {
-"melding": {
-"titel": "BMW 2-serie (2023)",
-"bericht": "I\n€ 13.500 · 38.009 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-2-serie-i/o/1835572",
-"foto": "https://www.schadeautos.nl/cache/picture/914/1835572/7731103060ddb176aea38dfc4347fbaf~v197244240.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797244524.8484826,
-"laatst": 1797244524.8484826,
-"keer": 0,
-"fout": ""
-},
 "1835539": {
 "melding": {
 "titel": "Mercedes Cla-klasse (2024)",
@@ -14566,6 +14555,21 @@
 ],
 "sinds": 1797255046.7546022,
 "laatst": 1797255046.7546022,
+"keer": 0,
+"fout": ""
+},
+"1835671": {
+"melding": {
+"titel": "Mercedes Cla-klasse (2025)",
+"bericht": "Mercedes-Benz CLA 250 e DCT EQ Hybrid Mega voll !!\n€ 17.950 · 30.151 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-cla-klasse-mercedes-benz-cla-250-e-dct-eq-hybrid-mega-voll/o/1835671",
+"foto": "https://www.schadeautos.nl/cache/picture/788/1835671/6f25fb47e7e6a609c625b037511d36b2~v197254933.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797255326.665295,
+"laatst": 1797255326.665295,
 "keer": 0,
 "fout": ""
 }
