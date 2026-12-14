@@ -14131,20 +14131,21 @@
 "1834931",
 "1835603",
 "1835604",
-"1835605"
+"1835605",
+"1835609"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835605,
+"hoogste_id": 1835609,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1835609",
 "1819069",
 "1829549",
 "1833298",
-"1835426",
-"1809234"
+"1835426"
 ]
 },
 "wachtrij": {
@@ -14475,6 +14476,21 @@
 ],
 "sinds": 1797247844.9952543,
 "laatst": 1797247844.9952543,
+"keer": 0,
+"fout": ""
+},
+"1835609": {
+"melding": {
+"titel": "BMW 1-serie (2022)",
+"bericht": "135.I 4X4 PANORAMADACH\nexportprijs € 14.600 · 70.747 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-1-serie-135-i-4x4-panoramadach/o/1835609",
+"foto": "https://www.schadeautos.nl/cache/picture/967/1835609/67bd3e86648ff52095a5011258463dc3~v197248235.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797248432.8153408,
+"laatst": 1797248432.8153408,
 "keer": 0,
 "fout": ""
 }
