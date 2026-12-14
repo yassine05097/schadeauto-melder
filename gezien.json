@@ -14126,7 +14126,9 @@
 "1835590",
 "1835594",
 "1835596",
-"1835593"
+"1835593",
+"1834100",
+"1834931"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -14135,11 +14137,11 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1831041",
-"1835594",
-"1835596",
-"1835593",
-"1779615"
+"1834100",
+"1834931",
+"1781833",
+"1798651",
+"1620547"
 ]
 },
 "wachtrij": {
@@ -14427,6 +14429,36 @@
 "laatst": 1797246932.3115053,
 "keer": 0,
 "fout": ""
+},
+"1834100": {
+"melding": {
+"titel": "Volkswagen Golf (2023)",
+"bericht": "8 GTI EDITION NAVI CLIMA CAMERA LED VIRTUEEL DASH B.J 05-2023\n€ 20.950 · 17.000 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-golf-8-gti-edition-navi-clima-camera-led-virtueel-dash-b-j-05-2023/o/1834100",
+"foto": "https://www.schadeautos.nl/cache/picture/947/1834100/2f85df6b8659f1b6fcb4b41699649fe4~v196742794.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797247244.1527143,
+"laatst": 1797247244.1527143,
+"keer": 0,
+"fout": ""
+},
+"1834931": {
+"melding": {
+"titel": "Skoda Enyaq (2022)",
+"bericht": "80kWh 80iV 150kW First Edition HIGH Founders edition Pano\n€ 19.950 · 117.703 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/skoda-enyaq-80kwh-80iv-150kw-first-edition-high-founders-edition-pano/o/1834931",
+"foto": "https://www.schadeautos.nl/cache/picture/345/1834931/cb1693814922189457feb09f7088c952~v196921298.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797247244.4147208,
+"laatst": 1797247244.4147208,
+"keer": 0,
+"fout": ""
 }
 },
 "storing": {},
@@ -14437,6 +14469,6 @@
 }
 },
 "zoekpagina_leeg": {
-"personenautos": 1797243333.1512613
+"personenautos": 1797247241.204195
 }
 }
