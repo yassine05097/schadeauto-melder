@@ -14132,20 +14132,21 @@
 "1835603",
 "1835604",
 "1835605",
-"1835609"
+"1835609",
+"1835616"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835609,
+"hoogste_id": 1835616,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1835609",
+"1835616",
+"1804702",
 "1819069",
 "1829549",
-"1833298",
-"1835426"
+"1833298"
 ]
 },
 "wachtrij": {
@@ -14491,6 +14492,21 @@
 ],
 "sinds": 1797248432.8153408,
 "laatst": 1797248432.8153408,
+"keer": 0,
+"fout": ""
+},
+"1835616": {
+"melding": {
+"titel": "Audi Rs6 (2024)",
+"bericht": "Avant 4.0 TFSI Quattro Performance\n€ 63.900 · 29.871 km · hybride",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-rs6-avant-4-0-tfsi-quattro-performance/o/1835616",
+"foto": "https://www.schadeautos.nl/cache/picture/998/1835616/b7a36e8a9f7d64940a18768c84edd51b~v197248704.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797248734.7133105,
+"laatst": 1797248734.7133105,
 "keer": 0,
 "fout": ""
 }
