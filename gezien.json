@@ -14109,38 +14109,24 @@
 "1835559",
 "1835562",
 "1835567",
-"1835568"
+"1835568",
+"1835572"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835568,
+"hoogste_id": 1835572,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1811091",
-"1835567",
-"1803508",
-"1835568",
-"1833181"
+"1824334",
+"1829717",
+"1819630",
+"1833519",
+"1835572"
 ]
 },
 "wachtrij": {
-"1802095": {
-"melding": {
-"titel": "Opnieuw geplaatst: BMW 3-serie (2023)",
-"bericht": "0e M Sportpaket Touring 215KW\n€ 12.900 · 117.253 km · hybride",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-3-serie-0e-m-sportpaket-touring-215kw/o/1802095",
-"foto": "https://www.schadeautos.nl/cache/picture/998/1802095/ad8ef08f17d222df65694f85fe3fea5d~v197233103.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797233446.366479,
-"laatst": 1797233446.366479,
-"keer": 0,
-"fout": ""
-},
 "1835484": {
 "melding": {
 "titel": "Land Rover Discovery Sport (2022)",
@@ -14333,6 +14319,21 @@
 ],
 "sinds": 1797243633.9495,
 "laatst": 1797243633.9495,
+"keer": 0,
+"fout": ""
+},
+"1835572": {
+"melding": {
+"titel": "BMW 2-serie (2023)",
+"bericht": "I\n€ 13.500 · 38.009 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-2-serie-i/o/1835572",
+"foto": "https://www.schadeautos.nl/cache/picture/914/1835572/7731103060ddb176aea38dfc4347fbaf~v197244240.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797244524.8484826,
+"laatst": 1797244524.8484826,
 "keer": 0,
 "fout": ""
 }
