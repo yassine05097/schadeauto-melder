@@ -14282,20 +14282,22 @@
 "1835797",
 "1831586",
 "1828112",
-"1835808"
+"1835808",
+"1835811",
+"1835810"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835808,
+"hoogste_id": 1835811,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1835811",
+"1835810",
 "1835808",
 "1830715",
-"1835623",
-"1830240",
-"1835643"
+"1835623"
 ]
 },
 "wachtrij": {
@@ -14326,6 +14328,36 @@
 ],
 "sinds": 1797282636.6357093,
 "laatst": 1797282636.6357093,
+"keer": 0,
+"fout": ""
+},
+"1835811": {
+"melding": {
+"titel": "Volvo Xc-60 (2025)",
+"bericht": "€ 15.900 · 45.148 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volvo-xc-60/o/1835811",
+"foto": "https://www.schadeautos.nl/cache/picture/998/1835811/44a3459744cdab2b6a8e4f2f7249bfcd~v197285905.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797286234.0039895,
+"laatst": 1797286234.0039895,
+"keer": 0,
+"fout": ""
+},
+"1835810": {
+"melding": {
+"titel": "BMW 5-serie (2025)",
+"bericht": "e Touring 200KW Plug in Harman leder HUD\n€ 21.900 · 23.551 km · hybride",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-5-serie-e-touring-200kw-plug-in-harman-leder-hud/o/1835810",
+"foto": "https://www.schadeautos.nl/cache/picture/998/1835810/4cb3bc39a08d762821a634c5aa605e27~v197285903.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797286234.0857291,
+"laatst": 1797286234.0857291,
 "keer": 0,
 "fout": ""
 }
