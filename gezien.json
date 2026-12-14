@@ -14059,20 +14059,21 @@
 "1829948",
 "1697631",
 "1835466",
-"1775626"
+"1775626",
+"1835471"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835466,
+"hoogste_id": 1835471,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1835471",
 "1835466",
 "1775626",
 "1697631",
-"1813973",
-"1828116"
+"1813973"
 ]
 },
 "wachtrij": {
@@ -14178,6 +14179,21 @@
 ],
 "sinds": 1797231327.8831666,
 "laatst": 1797231327.8831666,
+"keer": 0,
+"fout": ""
+},
+"1835471": {
+"melding": {
+"titel": "BMW X1 (2024)",
+"bericht": "xDrive 25e M Sport 180KW Navi Leder LED\n€ 18.900 · 63.702 km · hybride",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-x1-xdrive-25e-m-sport-180kw-navi-leder-led/o/1835471",
+"foto": "https://www.schadeautos.nl/picture/998/m/1835471/evg41mdkyhu8oe188lod7ndzg5wwqalj~v197231903.jpeg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797231927.012253,
+"laatst": 1797231927.012253,
 "keer": 0,
 "fout": ""
 }
