@@ -14097,20 +14097,23 @@
 "1835548",
 "1382864",
 "1835552",
-"1835554"
+"1835554",
+"1835551",
+"1835553",
+"1835555"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835554,
+"hoogste_id": 1835555,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1835554",
-"1803174",
-"1835552",
-"1820018",
-"1822386"
+"1835551",
+"1835553",
+"1835555",
+"1818775",
+"1835554"
 ]
 },
 "wachtrij": {
@@ -14276,6 +14279,21 @@
 ],
 "sinds": 1797239436.8771722,
 "laatst": 1797239436.8771722,
+"keer": 0,
+"fout": ""
+},
+"1835553": {
+"melding": {
+"titel": "Volkswagen Tiguan (2025)",
+"bericht": "R-LINE etsI 110 Kw PANORAMA\n€ 28.500 · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-tiguan-r-line-etsi-110-kw-panorama/o/1835553",
+"foto": "https://www.schadeautos.nl/cache/picture/1055/1835553/8cf540e5915a7660bcf311c7ef3871da~v197241930.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797242127.6693316,
+"laatst": 1797242127.6693316,
 "keer": 0,
 "fout": ""
 }
