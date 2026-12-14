@@ -14217,7 +14217,8 @@
 "1835721",
 "1835720",
 "1835482",
-"1835712"
+"1835712",
+"1800356"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -14226,29 +14227,14 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1800356",
 "1835712",
 "1826982",
 "1835722",
-"1835721",
-"1835720"
+"1835721"
 ]
 },
 "wachtrij": {
-"1835640": {
-"melding": {
-"titel": "Nissan Qashqai (2023)",
-"bericht": "PANO 1.5 E-POWER AUTOMAAT B.J 2023\nhybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/nissan-qashqai-pano-1-5-e-power-automaat-b-j-2023/o/1835640",
-"foto": "https://www.schadeautos.nl/cache/picture/947/1835640/df37182e9983172f4532a1b56c41c2c7~v197250737.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797250835.262413,
-"laatst": 1797250835.262413,
-"keer": 0,
-"fout": ""
-},
 "1835642": {
 "melding": {
 "titel": "Volkswagen Touran (2025)",
