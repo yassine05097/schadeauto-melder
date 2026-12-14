@@ -14054,20 +14054,22 @@
 "1835459",
 "1835458",
 "1835457",
-"1829554"
+"1829554",
+"1835465",
+"1829948"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835460,
+"hoogste_id": 1835465,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1829554",
-"1830238",
-"1835460",
-"1835459",
-"1835458"
+"1828116",
+"1835465",
+"1829948",
+"1834973",
+"1818821"
 ]
 },
 "wachtrij": {
@@ -14143,6 +14145,21 @@
 ],
 "sinds": 1797229235.1836488,
 "laatst": 1797229235.1836488,
+"keer": 0,
+"fout": ""
+},
+"1829948": {
+"melding": {
+"titel": "Opnieuw geplaatst: Kia e-Niro (2024)",
+"bericht": "Light AUTOMAAT 64.8 kWh\n€ 13.800 · 58.075 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-e-niro-light-automaat-64-8-kwh/o/1829948",
+"foto": "https://www.schadeautos.nl/cache/picture/49/1829948/38571b551b8c6ffc3767b39280448f38~v195621857.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797229845.5038738,
+"laatst": 1797229845.5038738,
 "keer": 0,
 "fout": ""
 }
