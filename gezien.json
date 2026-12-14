@@ -14117,20 +14117,23 @@
 "1760458",
 "1835584",
 "1760623",
-"1832045"
+"1832045",
+"1835581",
+"1835588",
+"1835586"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835584,
+"hoogste_id": 1835588,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1804549",
-"1800360",
-"1835584",
-"1760623",
-"1832045"
+"1835581",
+"1835588",
+"1835586",
+"1834157",
+"1829364"
 ]
 },
 "wachtrij": {
@@ -14341,6 +14344,36 @@
 ],
 "sinds": 1797244832.1495664,
 "laatst": 1797244832.1495664,
+"keer": 0,
+"fout": ""
+},
+"1835588": {
+"melding": {
+"titel": "BMW iX1 (2024)",
+"bericht": "XDrive 3.0 Launch Edition Automaat\n€ 16.250 · 107.385 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-ix1-xdrive-3-0-launch-edition-automaat/o/1835588",
+"foto": "https://www.schadeautos.nl/gfx/build-year.png"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797246329.3149498,
+"laatst": 1797246329.3149498,
+"keer": 0,
+"fout": ""
+},
+"1835586": {
+"melding": {
+"titel": "Volkswagen Golf (2022)",
+"bericht": "2.0 TSI GTI Automaat ( Panoramadak )\n€ 13.750 · 89.003 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-golf-2-0-tsi-gti-automaat-panoramadak/o/1835586",
+"foto": "https://www.schadeautos.nl/gfx/build-year.png"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797246329.5209725,
+"laatst": 1797246329.5209725,
 "keer": 0,
 "fout": ""
 }
