@@ -14203,38 +14203,24 @@
 "1829861",
 "1835686",
 "1748832",
-"1835704"
+"1835704",
+"1835705"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835704,
+"hoogste_id": 1835705,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1826957",
-"1835704",
-"1817996",
-"1835686",
-"1748832"
+"1835705",
+"1834782",
+"1826954",
+"1826949",
+"1826957"
 ]
 },
 "wachtrij": {
-"1835616": {
-"melding": {
-"titel": "Audi Rs6 (2024)",
-"bericht": "Avant 4.0 TFSI Quattro Performance\n€ 63.900 · 29.871 km · hybride",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-rs6-avant-4-0-tfsi-quattro-performance/o/1835616",
-"foto": "https://www.schadeautos.nl/cache/picture/998/1835616/b7a36e8a9f7d64940a18768c84edd51b~v197248704.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797248734.7133105,
-"laatst": 1797248734.7133105,
-"keer": 0,
-"fout": ""
-},
 "1835625": {
 "melding": {
 "titel": "Toyota Yaris (2023)",
