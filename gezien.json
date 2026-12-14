@@ -14053,7 +14053,8 @@
 "1835460",
 "1835459",
 "1835458",
-"1835457"
+"1835457",
+"1829554"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -14062,11 +14063,11 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1829554",
 "1835460",
 "1835459",
 "1835458",
-"1835457",
-"1833309"
+"1835457"
 ]
 },
 "wachtrij": {
@@ -14127,6 +14128,21 @@
 ],
 "sinds": 1797228632.4998436,
 "laatst": 1797228632.4998436,
+"keer": 0,
+"fout": ""
+},
+"1829554": {
+"melding": {
+"titel": "Opnieuw geplaatst: Audi A3 (2025)",
+"bericht": "30 TFSI Aut. Adv edition\n€ 17.750 · 21.545 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-a3-30-tfsi-aut-adv-edition/o/1829554",
+"foto": "https://www.schadeautos.nl/cache/picture/861/1829554/44886499ac08399d1350ad3ad0966317~v195584674.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797229235.1836488,
+"laatst": 1797229235.1836488,
 "keer": 0,
 "fout": ""
 }
