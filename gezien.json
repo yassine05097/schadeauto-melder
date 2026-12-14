@@ -14185,20 +14185,23 @@
 "1739866",
 "1835678",
 "1829468",
-"1835677"
+"1835677",
+"1739853",
+"1835676",
+"1835679"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835678,
+"hoogste_id": 1835679,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1739853",
+"1835676",
+"1835679",
 "1706950",
-"1729069",
-"1835677",
-"1739866",
-"1659179"
+"1729069"
 ]
 },
 "wachtrij": {
@@ -14574,6 +14577,36 @@
 ],
 "sinds": 1797255941.4924293,
 "laatst": 1797255941.4924293,
+"keer": 0,
+"fout": ""
+},
+"1739853": {
+"melding": {
+"titel": "Opnieuw geplaatst: Opel Corsa (2022)",
+"bericht": "1.2 Elegance Automaat Keyless Navi Camera Stoelverw. Cruise PDC\n€ 6.950 · 47.387 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-corsa-1-2-elegance-automaat-keyless-navi-camera-stoelverw-cruise-pdc/o/1739853",
+"foto": "https://www.schadeautos.nl/cache/picture/644/1739853/477960493c033637d773551c4bf955d4~v197057530.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797256233.056955,
+"laatst": 1797256233.056955,
+"keer": 0,
+"fout": ""
+},
+"1835679": {
+"melding": {
+"titel": "Opel Corsa (2025)",
+"bericht": "F GS Hybrid Automatik\n€ 6.900 · 12.987 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-corsa-f-gs-hybrid-automatik/o/1835679",
+"foto": "https://www.schadeautos.nl/cache/picture/323/1835679/c03cd0d014c02c759913653f1c6bf061~v197255998.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797256233.1558976,
+"laatst": 1797256233.1558976,
 "keer": 0,
 "fout": ""
 }
