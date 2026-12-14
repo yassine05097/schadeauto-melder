@@ -14216,7 +14216,8 @@
 "1835722",
 "1835721",
 "1835720",
-"1835482"
+"1835482",
+"1835712"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -14225,44 +14226,14 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1835712",
 "1826982",
 "1835722",
 "1835721",
-"1835720",
-"1835482"
+"1835720"
 ]
 },
 "wachtrij": {
-"1835635": {
-"melding": {
-"titel": "Ford Fiesta (2022)",
-"bericht": "exportprijs € 4.950 · 34.773 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/ford-fiesta/o/1835635",
-"foto": "https://www.schadeautos.nl/cache/picture/819/1835635/08ffddcc69c8accddd0908dfcfcc2e0d~v197250208.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797250234.8274348,
-"laatst": 1797250234.8274348,
-"keer": 0,
-"fout": ""
-},
-"1835631": {
-"melding": {
-"titel": "BMW X2 (2026)",
-"bericht": "exportprijs € 8.200 · 21.237 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-x2/o/1835631",
-"foto": "https://www.schadeautos.nl/cache/picture/819/1835631/33c46723bef264f0df42bc950814e674~v197249925.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797250234.9909008,
-"laatst": 1797250234.9909008,
-"keer": 0,
-"fout": ""
-},
 "1835640": {
 "melding": {
 "titel": "Nissan Qashqai (2023)",
