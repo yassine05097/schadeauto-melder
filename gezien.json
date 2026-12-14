@@ -14062,7 +14062,8 @@
 "1775626",
 "1835471",
 "1835469",
-"1835472"
+"1835472",
+"1802095"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -14071,11 +14072,11 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1802095",
 "1835469",
 "1835471",
 "1835472",
-"1835466",
-"1775626"
+"1835466"
 ]
 },
 "wachtrij": {
@@ -14211,6 +14212,21 @@
 ],
 "sinds": 1797232232.821033,
 "laatst": 1797232232.821033,
+"keer": 0,
+"fout": ""
+},
+"1802095": {
+"melding": {
+"titel": "Opnieuw geplaatst: BMW 3-serie (2023)",
+"bericht": "0e M Sportpaket Touring 215KW\n€ 12.900 · 117.253 km · hybride",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-3-serie-0e-m-sportpaket-touring-215kw/o/1802095",
+"foto": "https://www.schadeautos.nl/cache/picture/998/1802095/ad8ef08f17d222df65694f85fe3fea5d~v197233103.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797233446.366479,
+"laatst": 1797233446.366479,
 "keer": 0,
 "fout": ""
 }
