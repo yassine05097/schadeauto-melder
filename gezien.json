@@ -14123,20 +14123,23 @@
 "1835586",
 "1835592",
 "1835585",
-"1835590"
+"1835590",
+"1835594",
+"1835596",
+"1835593"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835592,
+"hoogste_id": 1835596,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1835592",
-"1835585",
-"1835590",
-"1746787",
-"1835581"
+"1831041",
+"1835594",
+"1835596",
+"1835593",
+"1779615"
 ]
 },
 "wachtrij": {
@@ -14407,6 +14410,21 @@
 ],
 "sinds": 1797246634.7123904,
 "laatst": 1797246634.7123904,
+"keer": 0,
+"fout": ""
+},
+"1835593": {
+"melding": {
+"titel": "Toyota Yaris (2026)",
+"bericht": "Hybrid Style plus facelift 2240 KM!!\n€ 18.500 · 2.240 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/toyota-yaris-hybrid-style-plus-facelift-2240-km/o/1835593",
+"foto": "https://www.schadeautos.nl/cache/picture/788/1835593/a9d8e6cf34a8fe4b7590962e2ec354bc~v197246728.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797246932.3115053,
+"laatst": 1797246932.3115053,
 "keer": 0,
 "fout": ""
 }
