@@ -14184,7 +14184,8 @@
 "1835672",
 "1739866",
 "1835678",
-"1829468"
+"1829468",
+"1835677"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -14193,11 +14194,11 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1706950",
+"1729069",
+"1835677",
 "1739866",
-"1659179",
-"1835678",
-"1823481",
-"1829468"
+"1659179"
 ]
 },
 "wachtrij": {
@@ -14558,6 +14559,21 @@
 ],
 "sinds": 1797255326.665295,
 "laatst": 1797255326.665295,
+"keer": 0,
+"fout": ""
+},
+"1835677": {
+"melding": {
+"titel": "Opel Corsa (2026)",
+"bericht": "GS-Line 1.2 100pk\n€ 14.900 · 7.656 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-corsa-gs-line-1-2-100pk/o/1835677",
+"foto": "https://www.schadeautos.nl/cache/picture/931/1835677/ac4dd596ec95f1ca032b651f6dbdae38~v197255793.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797255941.4924293,
+"laatst": 1797255941.4924293,
 "keer": 0,
 "fout": ""
 }
