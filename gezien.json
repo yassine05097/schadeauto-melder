@@ -14169,53 +14169,27 @@
 "1835654",
 "1835652",
 "1835658",
-"1835660"
+"1835660",
+"1835666",
+"1835665",
+"1835664",
+"1835661"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835660,
+"hoogste_id": 1835666,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1835652",
-"1835658",
-"1835660",
-"1835641",
-"1835657"
+"1835666",
+"1835665",
+"1835664",
+"1835661",
+"1829493"
 ]
 },
 "wachtrij": {
-"1835565": {
-"melding": {
-"titel": "Ford Kuga (2022)",
-"bericht": "2.5 PHEV Vignale\n€ 12.650 · 48.492 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/ford-kuga-2-5-phev-vignale/o/1835565",
-"foto": "https://www.schadeautos.nl/cache/picture/69/1835565/e80a2652b20c5e0b524789f91562bd6f~v197242925.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797243034.6140625,
-"laatst": 1797243034.6140625,
-"keer": 0,
-"fout": ""
-},
-"1835559": {
-"melding": {
-"titel": "Toyota Aygo (2025)",
-"bericht": "X 1.0 VVT-I MT Play -CAMERA-AIRCO-CRUISE\n€ 10.750 · 2.269 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/toyota-aygo-x-1-0-vvt-i-mt-play-camera-airco-cruise/o/1835559",
-"foto": "https://www.schadeautos.nl/cache/picture/898/1835559/bbfd920fbd70e6330f5ba64bffd4cc00~v197242624.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797243034.6436393,
-"laatst": 1797243034.6436393,
-"keer": 0,
-"fout": ""
-},
 "1835567": {
 "melding": {
 "titel": "Seat Ibiza (2024)",
@@ -14588,6 +14562,21 @@
 ],
 "sinds": 1797253832.894491,
 "laatst": 1797253832.894491,
+"keer": 0,
+"fout": ""
+},
+"1835665": {
+"melding": {
+"titel": "Audi A1 (2023)",
+"bericht": "SPORTBACK\n91.499 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-a1-sportback/o/1835665",
+"foto": "https://www.schadeautos.nl/cache/picture/926/1835665/7e8fda14fc798d962518fe593a03f7ed~v197254109.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797254133.5348818,
+"laatst": 1797254133.5348818,
 "keer": 0,
 "fout": ""
 }
