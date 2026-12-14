@@ -14218,38 +14218,27 @@
 "1835720",
 "1835482",
 "1835712",
-"1800356"
+"1800356",
+"1835726",
+"1835636",
+"1835723",
+"1835595"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835722,
+"hoogste_id": 1835726,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1800356",
-"1835712",
-"1826982",
-"1835722",
-"1835721"
+"1835726",
+"1835636",
+"1835723",
+"1835595",
+"1829778"
 ]
 },
 "wachtrij": {
-"1835642": {
-"melding": {
-"titel": "Volkswagen Touran (2025)",
-"bericht": "€ 13.915 · 96.206 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-touran/o/1835642",
-"foto": "https://www.schadeautos.nl/cache/picture/828/1835642/59c6697dd97084f56cbfa53825cc60aa~v197251022.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797251130.3653421,
-"laatst": 1797251130.3653421,
-"keer": 0,
-"fout": ""
-},
 "1835648": {
 "melding": {
 "titel": "Land Rover Defender (2024)",
