@@ -14089,7 +14089,8 @@
 "1789412",
 "1835541",
 "1835540",
-"1835545"
+"1835545",
+"1835543"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -14098,29 +14099,14 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1835543",
 "1835545",
 "1775706",
 "1826946",
-"1771051",
-"1834147"
+"1771051"
 ]
 },
 "wachtrij": {
-"1829554": {
-"melding": {
-"titel": "Opnieuw geplaatst: Audi A3 (2025)",
-"bericht": "30 TFSI Aut. Adv edition\n€ 17.750 · 21.545 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-a3-30-tfsi-aut-adv-edition/o/1829554",
-"foto": "https://www.schadeautos.nl/cache/picture/861/1829554/44886499ac08399d1350ad3ad0966317~v195584674.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797229235.1836488,
-"laatst": 1797229235.1836488,
-"keer": 0,
-"fout": ""
-},
 "1829948": {
 "melding": {
 "titel": "Opnieuw geplaatst: Kia e-Niro (2024)",
