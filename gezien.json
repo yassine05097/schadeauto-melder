@@ -14246,68 +14246,24 @@
 "1835759",
 "1835765",
 "1835755",
-"1835764"
+"1835764",
+"1835766"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835765,
+"hoogste_id": 1835766,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
 "1830980",
+"1835766",
+"1835765",
 "1835755",
-"1828005",
-"1835759",
-"1824348"
+"1835764"
 ]
 },
 "wachtrij": {
-"1835677": {
-"melding": {
-"titel": "Opel Corsa (2026)",
-"bericht": "GS-Line 1.2 100pk\n€ 14.900 · 7.656 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-corsa-gs-line-1-2-100pk/o/1835677",
-"foto": "https://www.schadeautos.nl/cache/picture/931/1835677/ac4dd596ec95f1ca032b651f6dbdae38~v197255793.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797255941.4924293,
-"laatst": 1797255941.4924293,
-"keer": 0,
-"fout": ""
-},
-"1739853": {
-"melding": {
-"titel": "Opnieuw geplaatst: Opel Corsa (2022)",
-"bericht": "1.2 Elegance Automaat Keyless Navi Camera Stoelverw. Cruise PDC\n€ 6.950 · 47.387 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-corsa-1-2-elegance-automaat-keyless-navi-camera-stoelverw-cruise-pdc/o/1739853",
-"foto": "https://www.schadeautos.nl/cache/picture/644/1739853/477960493c033637d773551c4bf955d4~v197057530.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797256233.056955,
-"laatst": 1797256233.056955,
-"keer": 0,
-"fout": ""
-},
-"1835679": {
-"melding": {
-"titel": "Opel Corsa (2025)",
-"bericht": "F GS Hybrid Automatik\n€ 6.900 · 12.987 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-corsa-f-gs-hybrid-automatik/o/1835679",
-"foto": "https://www.schadeautos.nl/cache/picture/323/1835679/c03cd0d014c02c759913653f1c6bf061~v197255998.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797256233.1558976,
-"laatst": 1797256233.1558976,
-"keer": 0,
-"fout": ""
-},
 "1835685": {
 "melding": {
 "titel": "Volkswagen T-Cross (2026)",
@@ -14545,6 +14501,21 @@
 ],
 "sinds": 1797266126.352024,
 "laatst": 1797266126.352024,
+"keer": 0,
+"fout": ""
+},
+"1835766": {
+"melding": {
+"titel": "Citroën C3 (2024)",
+"bericht": "1.2\n€ 3.650 · 49.851 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/citroen-c3-1-2/o/1835766",
+"foto": "https://www.schadeautos.nl/cache/picture/909/1835766/308ff5b93346e367fce1b1565fe8c94f~v197266269.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797267034.5405333,
+"laatst": 1797267034.5405333,
 "keer": 0,
 "fout": ""
 }
