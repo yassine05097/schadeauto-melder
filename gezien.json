@@ -14160,53 +14160,25 @@
 "1835645",
 "1835644",
 "1742849",
-"1834936"
+"1834936",
+"1835651",
+"1835650"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835648,
+"hoogste_id": 1835651,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1834936",
-"1742849",
-"1835648",
-"1835645",
-"1835047"
+"1835651",
+"1827521",
+"1835263",
+"1827101",
+"1835650"
 ]
 },
 "wachtrij": {
-"1835553": {
-"melding": {
-"titel": "Volkswagen Tiguan (2025)",
-"bericht": "R-LINE etsI 110 Kw PANORAMA\n€ 28.500 · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-tiguan-r-line-etsi-110-kw-panorama/o/1835553",
-"foto": "https://www.schadeautos.nl/cache/picture/1055/1835553/8cf540e5915a7660bcf311c7ef3871da~v197241930.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797242127.6693316,
-"laatst": 1797252929.9030473,
-"keer": 1,
-"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
-},
-"1835558": {
-"melding": {
-"titel": "Volkswagen Golf (2024)",
-"bericht": "2.0 TSI GTI Clubsport\n€ 26.950 · 50.349 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-golf-2-0-tsi-gti-clubsport/o/1835558",
-"foto": "https://www.schadeautos.nl/cache/picture/707/1835558/785f434569024cb77ed31ee91f3b2652~v197242413.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797242452.9751725,
-"laatst": 1797242452.9751725,
-"keer": 0,
-"fout": ""
-},
 "1835565": {
 "melding": {
 "titel": "Ford Kuga (2022)",
@@ -14579,6 +14551,21 @@
 ],
 "sinds": 1797252930.9000227,
 "laatst": 1797252930.9000227,
+"keer": 0,
+"fout": ""
+},
+"1835651": {
+"melding": {
+"titel": "Renault Mégane E-Tech (2023)",
+"bericht": "Techno range comfort 220 start en rijd\n€ 12.950 · 53.932 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-megane-e-tech-techno-range-comfort-220-start-en-rijd/o/1835651",
+"foto": "https://www.schadeautos.nl/cache/picture/788/1835651/fa20a4f281543e2f2f6cf2d680883b86~v197253171.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797253260.0650473,
+"laatst": 1797253260.0650473,
 "keer": 0,
 "fout": ""
 }
