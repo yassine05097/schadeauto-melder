@@ -14181,38 +14181,26 @@
 "1835668",
 "1760627",
 "1835671",
-"1835672"
+"1835672",
+"1739866",
+"1835678",
+"1829468"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835672,
+"hoogste_id": 1835678,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1835668",
-"1760627",
-"1835671",
-"1835672",
-"1834929"
+"1739866",
+"1659179",
+"1835678",
+"1823481",
+"1829468"
 ]
 },
 "wachtrij": {
-"1835539": {
-"melding": {
-"titel": "Mercedes Cla-klasse (2024)",
-"bericht": "Coupe 250E AMG-Line 175.Kw Bjr.2024\n€ 24.750 · 64.423 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-cla-klasse-coupe-250e-amg-line-175-kw-bjr-2024/o/1835539",
-"foto": "https://www.schadeautos.nl/cache/picture/375/1835539/d9d0451ee630e5989c2fe091d8721f9e~v197242816.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797244832.1495664,
-"laatst": 1797244832.1495664,
-"keer": 0,
-"fout": ""
-},
 "1835588": {
 "melding": {
 "titel": "BMW iX1 (2024)",
