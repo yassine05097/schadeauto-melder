@@ -14269,113 +14269,25 @@
 "1835784",
 "1835783",
 "1835789",
-"1835788"
+"1835788",
+"1835791",
+"1835790"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835789,
+"hoogste_id": 1835791,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1835791",
+"1835790",
 "1835789",
 "1835788",
-"1835786",
-"1835785",
-"1835784"
+"1835786"
 ]
 },
 "wachtrij": {
-"1835717": {
-"melding": {
-"titel": "Nissan Qashqai (2026)",
-"bericht": "e-Power 1.5 Tekna\n€ 20.900 · 7.707 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/nissan-qashqai-e-power-1-5-tekna/o/1835717",
-"foto": "https://www.schadeautos.nl/cache/picture/323/1835717/3b163ad851706014a27cc55ec3c571ad~v197260664.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797260728.585775,
-"laatst": 1797260728.585775,
-"keer": 0,
-"fout": ""
-},
-"1835716": {
-"melding": {
-"titel": "Audi Q4 (2024)",
-"bericht": "e-tron\nexportprijs € 18.900 · 22.513 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-q4-e-tron/o/1835716",
-"foto": "https://www.schadeautos.nl/cache/picture/819/1835716/a63b9209456cbaf52da98516a4e84849~v197260629.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797260728.6716435,
-"laatst": 1797260728.6716435,
-"keer": 0,
-"fout": ""
-},
-"1835722": {
-"melding": {
-"titel": "Mini Cooper (2024)",
-"bericht": "C\nexportprijs € 9.500 · 34.955 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/mini-cooper-c/o/1835722",
-"foto": "https://www.schadeautos.nl/cache/picture/819/1835722/58f106fb0e1bd3ee945e780f5b16d15f~v197260723.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797261033.2332978,
-"laatst": 1797261033.2332978,
-"keer": 0,
-"fout": ""
-},
-"1835721": {
-"melding": {
-"titel": "BMW 3-serie (2022)",
-"bericht": "330e\nexportprijs € 8.900 · 102.308 km · hybride",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-3-serie-330e/o/1835721",
-"foto": "https://www.schadeautos.nl/cache/picture/819/1835721/880b922b7b749666b466458c7c33ca59~v197260719.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797261033.2776306,
-"laatst": 1797261033.2776306,
-"keer": 0,
-"fout": ""
-},
-"1835720": {
-"melding": {
-"titel": "Volkswagen Golf (2023)",
-"bericht": "exportprijs € 7.950 · 73.412 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-golf/o/1835720",
-"foto": "https://www.schadeautos.nl/cache/picture/819/1835720/e2d3f7b374d6be9da0bfc8ca3dd91552~v197260713.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797261033.3199778,
-"laatst": 1797261033.3199778,
-"keer": 0,
-"fout": ""
-},
-"1835482": {
-"melding": {
-"titel": "Toyota Yaris (2025)",
-"bericht": "1.5 Hybrid Automaat Camera Clima\n€ 12.330 · 93.409 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/toyota-yaris-1-5-hybrid-automaat-camera-clima/o/1835482",
-"foto": "https://www.schadeautos.nl/cache/picture/66/1835482/9e3f28aa2e6820bb570edf72e2c6aa03~v197239498.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797261033.3624291,
-"laatst": 1797261033.3624291,
-"keer": 0,
-"fout": ""
-},
 "1835732": {
 "melding": {
 "titel": "Toyota Rav-4 (2025)",
@@ -14387,9 +14299,9 @@
 "WhatsApp"
 ],
 "sinds": 1797262245.2734792,
-"laatst": 1797262245.2734792,
-"keer": 0,
-"fout": ""
+"laatst": 1797271843.6141636,
+"keer": 1,
+"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
 },
 "1835730": {
 "melding": {
@@ -14600,13 +14512,43 @@
 "laatst": 1797271526.6191225,
 "keer": 0,
 "fout": ""
+},
+"1835791": {
+"melding": {
+"titel": "Toyota ProAce (2024)",
+"bericht": "City\nexportprijs € 9.900 · 65.000 km · diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/toyota-proace-city/o/1835791",
+"foto": "https://www.schadeautos.nl/cache/picture/819/1835791/fc37516257120f387a85efcf2490f9f4~v197271521.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797271844.5524652,
+"laatst": 1797271844.5524652,
+"keer": 0,
+"fout": ""
+},
+"1835790": {
+"melding": {
+"titel": "Renault Rodeo (2025)",
+"bericht": "R 4\nexportprijs € 10.900 · 8.989 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-rodeo-r-4/o/1835790",
+"foto": "https://www.schadeautos.nl/cache/picture/819/1835790/2c5d0fcd81c43f2de3a0776e14da6d5d~v197271518.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797271844.8132944,
+"laatst": 1797271844.8132944,
+"keer": 0,
+"fout": ""
 }
 },
 "storing": {},
 "kanaal_storing": {
 "WhatsApp": {
 "sinds": 1791487272.8609586,
-"geprobeerd": 1797267927.6191115
+"geprobeerd": 1797271839.9306226
 }
 },
 "zoekpagina_leeg": {
