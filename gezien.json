@@ -14081,20 +14081,24 @@
 "1835509",
 "1835504",
 "1835518",
-"1835513"
+"1835513",
+"1832284",
+"1835515",
+"1835534",
+"1835533"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835518,
+"hoogste_id": 1835534,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1835518",
-"1835513",
-"1830240",
-"1835504",
-"1816656"
+"1832284",
+"1789042",
+"1835515",
+"1835534",
+"1835533"
 ]
 },
 "wachtrij": {
@@ -14305,6 +14309,21 @@
 ],
 "sinds": 1797238854.9042046,
 "laatst": 1797238854.9042046,
+"keer": 0,
+"fout": ""
+},
+"1835533": {
+"melding": {
+"titel": "Renault Clio (2022)",
+"bericht": "1.0 TCe Intens Clima Cruise PDC Navi LED Apple/Android\n€ 8.950 · 53.474 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-clio-1-0-tce-intens-clima-cruise-pdc-navi-led-apple-android/o/1835533",
+"foto": "https://www.schadeautos.nl/cache/picture/366/1835533/b3066d37750c92a09da2499d7628e9af~v197238956.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797239129.7400522,
+"laatst": 1797239129.7400522,
 "keer": 0,
 "fout": ""
 }
