@@ -14173,7 +14173,8 @@
 "1835666",
 "1835665",
 "1835664",
-"1835661"
+"1835661",
+"1780076"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -14182,7 +14183,7 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1835666",
+"1780076",
 "1835665",
 "1835664",
 "1835661",
@@ -14190,36 +14191,6 @@
 ]
 },
 "wachtrij": {
-"1835567": {
-"melding": {
-"titel": "Seat Ibiza (2024)",
-"bericht": "1.0 TSI 95 PK FR Buss Connect -CAMERA-NAVI-PDC-CRUISE\nexportprijs € 10.250 · 51.772 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/seat-ibiza-1-0-tsi-95-pk-fr-buss-connect-camera-navi-pdc-cruise/o/1835567",
-"foto": "https://www.schadeautos.nl/cache/picture/898/1835567/8148ea7c64b35e43d307059626b9692d~v197243406.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797243633.8828928,
-"laatst": 1797243633.8828928,
-"keer": 0,
-"fout": ""
-},
-"1835568": {
-"melding": {
-"titel": "Renault Clio (2022)",
-"bericht": "€ 7.900 · 94.358 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-clio/o/1835568",
-"foto": "https://www.schadeautos.nl/cache/picture/914/1835568/add342c3eafa2afcdeca8efa48e48518~v197243307.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797243633.9495,
-"laatst": 1797243633.9495,
-"keer": 0,
-"fout": ""
-},
 "1835572": {
 "melding": {
 "titel": "BMW 2-serie (2023)",
