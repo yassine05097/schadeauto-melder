@@ -14175,20 +14175,22 @@
 "1835664",
 "1835661",
 "1780076",
-"1835669"
+"1835669",
+"1834929",
+"1835670"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835669,
+"hoogste_id": 1835670,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1834929",
+"1835670",
 "1779154",
 "1835669",
-"1780076",
-"1835666",
-"1835665"
+"1780076"
 ]
 },
 "wachtrij": {
@@ -14549,6 +14551,21 @@
 ],
 "sinds": 1797254133.5348818,
 "laatst": 1797254133.5348818,
+"keer": 0,
+"fout": ""
+},
+"1834929": {
+"melding": {
+"titel": "BMW iX1 (2026)",
+"bericht": "67kWh eDrive20 150kW M Sport Edition\n€ 27.850 · 5.344 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-ix1-67kwh-edrive20-150kw-m-sport-edition/o/1834929",
+"foto": "https://www.schadeautos.nl/cache/picture/345/1834929/9b1cad22efec36086cc387e921f6bfee~v196920647.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797255046.7546022,
+"laatst": 1797255046.7546022,
 "keer": 0,
 "fout": ""
 }
