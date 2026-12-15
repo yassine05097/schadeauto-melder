@@ -14470,7 +14470,8 @@
 "1827375",
 "1836198",
 "1836193",
-"1836200"
+"1836200",
+"1836199"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -14479,44 +14480,14 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1836199",
+"1827477",
 "1836193",
 "1797525",
-"1836200",
-"1836198",
-"1797748"
+"1836200"
 ]
 },
 "wachtrij": {
-"1835973": {
-"melding": {
-"titel": "Audi Q3 (2025)",
-"bericht": "Sportback 35 TFSI S Line\n€ 22.500 · 26.830 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-q3-sportback-35-tfsi-s-line/o/1835973",
-"foto": "https://www.schadeautos.nl/cache/picture/1060/1835973/82f09195cf3442aa2da08150ede3f4e2~v197331772.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797331833.7229788,
-"laatst": 1797331833.7229788,
-"keer": 0,
-"fout": ""
-},
-"1835978": {
-"melding": {
-"titel": "Dacia Spring (2022)",
-"bericht": "Comfort Plus (Orange Pack) 27 kWh\n€ 4.700 · 122.405 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/dacia-spring-comfort-plus-orange-pack-27-kwh/o/1835978",
-"foto": "https://www.schadeautos.nl/cache/picture/49/1835978/7ec373469580edbc714e71a3f3610729~v197332024.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797332124.5687912,
-"laatst": 1797332124.5687912,
-"keer": 0,
-"fout": ""
-},
 "1836002": {
 "melding": {
 "titel": "Zeekr (2026)",
