@@ -14358,7 +14358,8 @@
 "1835935",
 "1835932",
 "1835937",
-"1789110"
+"1789110",
+"1828896"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -14367,11 +14368,11 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1828896",
+"1833311",
+"1835094",
 "1835937",
-"1827546",
-"1749471",
-"1789110",
-"1818279"
+"1827546"
 ]
 },
 "wachtrij": {
@@ -14717,6 +14718,21 @@
 ],
 "sinds": 1797329434.1341357,
 "laatst": 1797329434.1341357,
+"keer": 0,
+"fout": ""
+},
+"1828896": {
+"melding": {
+"titel": "Opnieuw geplaatst: Citroën C3 (2023)",
+"bericht": "€ 6.500 · 88.000 km · diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/citroen-c3/o/1828896",
+"foto": "https://www.schadeautos.nl/picture/987/m/1828896/4radpgm0uk8901p181llepd1qp4k68jk~v197329710.jpeg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797329733.5660489,
+"laatst": 1797329733.5660489,
 "keer": 0,
 "fout": ""
 }
