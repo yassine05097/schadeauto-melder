@@ -14411,20 +14411,25 @@
 "1836053",
 "1835965",
 "1836060",
-"1836058"
+"1836058",
+"1836068",
+"1834042",
+"1836067",
+"1836065",
+"1836063"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836060,
+"hoogste_id": 1836068,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1836060",
-"1836058",
-"1835965",
-"1813823",
-"1836051"
+"1836068",
+"1834042",
+"1836067",
+"1836065",
+"1836063"
 ]
 },
 "wachtrij": {
@@ -14860,6 +14865,21 @@
 ],
 "sinds": 1797336055.9280834,
 "laatst": 1797336055.9280834,
+"keer": 0,
+"fout": ""
+},
+"1834042": {
+"melding": {
+"titel": "BYD SEAL (2025)",
+"bericht": "61.4 Rwd Comfort 231Pk 3Fase *Navi/Clima/Leder/Panorama/Camera/Stoelverwarming\n€ 17.950 · 46.084 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/byd-seal-61-4-rwd-comfort-231pk-3fase-navi-clima-leder-panorama-camera-stoelverwarming/o/1834042",
+"foto": "https://www.schadeautos.nl/cache/picture/711/1834042/a17645338f070dfd5b16cc14da5277fe~v196738771.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797336634.644479,
+"laatst": 1797336634.644479,
 "keer": 0,
 "fout": ""
 }
