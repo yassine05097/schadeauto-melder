@@ -14553,38 +14553,27 @@
 "1836345",
 "1835891",
 "1836350",
-"1836349"
+"1836349",
+"1836358",
+"1836355",
+"1836353",
+"1836347"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836350,
+"hoogste_id": 1836358,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1836358",
+"1836355",
+"1836353",
 "1836349",
-"1835891",
-"1809678",
-"1816787",
-"1832155"
+"1836347"
 ]
 },
 "wachtrij": {
-"1836191": {
-"melding": {
-"titel": "Mercedes A-klasse (2024)",
-"bericht": "20.414 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-a-klasse/o/1836191",
-"foto": "https://www.schadeautos.nl/cache/picture/964/1836191/da244107a5687f987088c6716019ae01~v197341411.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797341445.5257385,
-"laatst": 1797341445.5257385,
-"keer": 0,
-"fout": ""
-},
 "1836188": {
 "melding": {
 "titel": "Porsche 911 (2025)",
@@ -14912,6 +14901,36 @@
 ],
 "sinds": 1797351032.9894722,
 "laatst": 1797351032.9894722,
+"keer": 0,
+"fout": ""
+},
+"1836358": {
+"melding": {
+"titel": "Opel Frontera (2026)",
+"bericht": "3.911 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-frontera/o/1836358",
+"foto": "https://www.schadeautos.nl/cache/picture/964/1836358/359c9e3e72995ea2fb5240596f21ad13~v197352209.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797352249.1794388,
+"laatst": 1797352249.1794388,
+"keer": 0,
+"fout": ""
+},
+"1836347": {
+"melding": {
+"titel": "Renault Mégane (2023)",
+"bericht": "Estate 1.6 E-Tech Plug-In Hybrid 160 Equilibre\n€ 6.850 · 66.765 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-megane-estate-1-6-e-tech-plug-in-hybrid-160-equilibre/o/1836347",
+"foto": "https://www.schadeautos.nl/cache/picture/125/1836347/77fe44b48d193d42a4f7f2c6bbf17242~v197351485.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797352249.3428798,
+"laatst": 1797352249.3428798,
 "keer": 0,
 "fout": ""
 }
