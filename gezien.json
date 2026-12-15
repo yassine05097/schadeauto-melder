@@ -14365,20 +14365,22 @@
 "1835941",
 "1835947",
 "1724708",
-"1835944"
+"1835944",
+"1835950",
+"1835948"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835947,
+"hoogste_id": 1835950,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1835947",
-"1793663",
-"1724708",
-"1835944",
-"1835939"
+"1828015",
+"1835950",
+"1829493",
+"1831258",
+"1835948"
 ]
 },
 "wachtrij": {
@@ -14769,6 +14771,21 @@
 ],
 "sinds": 1797330327.1361928,
 "laatst": 1797330327.1361928,
+"keer": 0,
+"fout": ""
+},
+"1835948": {
+"melding": {
+"titel": "Toyota Yaris (2022)",
+"bericht": "1.5 Hybrid Active AUTOMAAT\n€ 11.950 · 36.403 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/toyota-yaris-1-5-hybrid-active-automaat/o/1835948",
+"foto": "https://www.schadeautos.nl/cache/picture/104/1835948/62e4156b9ee45ae1b83159ec081327ab~v197330362.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797330642.885256,
+"laatst": 1797330642.885256,
 "keer": 0,
 "fout": ""
 }
