@@ -14436,20 +14436,24 @@
 "1836100",
 "1836124",
 "1836118",
-"1836121"
+"1836121",
+"1836133",
+"1836125",
+"1836130",
+"1836127"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836124,
+"hoogste_id": 1836133,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1836124",
-"1836118",
-"1836121",
-"1830982",
-"1835094"
+"1836133",
+"1836125",
+"1836130",
+"1836127",
+"1836124"
 ]
 },
 "wachtrij": {
@@ -14825,6 +14829,36 @@
 ],
 "sinds": 1797337853.0515141,
 "laatst": 1797337853.0515141,
+"keer": 0,
+"fout": ""
+},
+"1836133": {
+"melding": {
+"titel": "Fiat 500 (2023)",
+"bericht": "1.0 Hybrid Cruise Clima Navi LED Virtual\n€ 7.250 · 94.563 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/fiat-500-1-0-hybrid-cruise-clima-navi-led-virtual/o/1836133",
+"foto": "https://www.schadeautos.nl/cache/picture/366/1836133/4f0d6f2b0de4161b522985946b70bda8~v197339258.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797339324.786872,
+"laatst": 1797339324.786872,
+"keer": 0,
+"fout": ""
+},
+"1836130": {
+"melding": {
+"titel": "Mazda 2 (2022)",
+"bericht": "Hybrid 1.5 Agile Aut. LrHZ ACC Camera SHZ AHK Clima\n€ 9.950 · 36.654 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mazda-2-hybrid-1-5-agile-aut-lrhz-acc-camera-shz-ahk-clima/o/1836130",
+"foto": "https://www.schadeautos.nl/cache/picture/366/1836130/25cdc38bb92ffc67b57e167143d19fe2~v197339211.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797339324.8299904,
+"laatst": 1797339324.8299904,
 "keer": 0,
 "fout": ""
 }
