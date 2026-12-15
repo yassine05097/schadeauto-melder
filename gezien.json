@@ -14601,7 +14601,9 @@
 "1836404",
 "1836406",
 "1836407",
-"1836408"
+"1836408",
+"1800274",
+"1800253"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -14610,29 +14612,14 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1826066",
-"1836408",
-"1836407",
-"1836406",
-"1836404"
+"1835558",
+"1835456",
+"1800274",
+"1800253",
+"1834686"
 ]
 },
 "wachtrij": {
-"1836396": {
-"melding": {
-"titel": "Renault Clio (2025)",
-"bericht": "V EVOLUTION\n€ 6.950 · 8.692 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-clio-v-evolution/o/1836396",
-"foto": "https://www.schadeautos.nl/cache/picture/965/1836396/33496d5c0aedd0dffdbbfaf457645bcc~v197361212.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797361530.42014,
-"laatst": 1797361530.42014,
-"keer": 0,
-"fout": ""
-},
 "1836398": {
 "melding": {
 "titel": "BMW i5 (2023)",
