@@ -14599,53 +14599,24 @@
 "1836402",
 "1836403",
 "1836404",
-"1836406"
+"1836406",
+"1836407"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836406,
+"hoogste_id": 1836407,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1836407",
 "1836406",
 "1836404",
 "1836403",
-"1836402",
-"1836401"
+"1836402"
 ]
 },
 "wachtrij": {
-"1836382": {
-"melding": {
-"titel": "Opel Combo (2023)",
-"bericht": "exportprijs € 5.950 · 123.142 km · diesel",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-combo/o/1836382",
-"foto": "https://www.schadeautos.nl/cache/picture/819/1836382/1a68a4d571c0575132a182fb9453c57e~v197357548.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797357660.4645028,
-"laatst": 1797357660.4645028,
-"keer": 0,
-"fout": ""
-},
-"1836381": {
-"melding": {
-"titel": "Toyota ProAce (2023)",
-"bericht": "exportprijs € 7.500 · 34.056 km · diesel",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/toyota-proace/o/1836381",
-"foto": "https://www.schadeautos.nl/cache/picture/819/1836381/43f97b373e88a379c51b9e1b78536a45~v197357521.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797357660.4950035,
-"laatst": 1797357660.4950035,
-"keer": 0,
-"fout": ""
-},
 "1836384": {
 "melding": {
 "titel": "Audi A3 (2022)",
