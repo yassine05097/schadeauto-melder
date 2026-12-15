@@ -14308,20 +14308,22 @@
 "1835848",
 "1835844",
 "1835843",
-"1835849"
+"1835849",
+"1827635",
+"1835851"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835849,
+"hoogste_id": 1835851,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1835849",
-"1818998",
-"1835725",
-"1835844",
-"1835843"
+"1827635",
+"1828786",
+"1827632",
+"1835851",
+"1835849"
 ]
 },
 "wachtrij": {
@@ -14412,6 +14414,21 @@
 ],
 "sinds": 1797322537.4714189,
 "laatst": 1797322537.4714189,
+"keer": 0,
+"fout": ""
+},
+"1827635": {
+"melding": {
+"titel": "Opnieuw geplaatst: Renault Clio (2022)",
+"bericht": "5 E-Tech 145\n€ 4.450 · 85.000 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-clio-5-e-tech-145/o/1827635",
+"foto": "https://www.schadeautos.nl/cache/picture/1050/1827635/df174fbe241f568918fe0083907af710~v195035160.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797322830.1433477,
+"laatst": 1797322830.1433477,
 "keer": 0,
 "fout": ""
 }
