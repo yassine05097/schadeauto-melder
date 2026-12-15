@@ -14536,7 +14536,9 @@
 "1836315",
 "1836316",
 "1827423",
-"1836324"
+"1836324",
+"1827437",
+"1827419"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -14545,29 +14547,14 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1827437",
+"1827419",
 "1827423",
 "1836324",
-"1836315",
-"1836316",
-"1836313"
+"1836316"
 ]
 },
 "wachtrij": {
-"1836090": {
-"melding": {
-"titel": "Hyundai Tucson (2023)",
-"bericht": "exportprijs € 6.950 · 34.696 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/hyundai-tucson/o/1836090",
-"foto": "https://www.schadeautos.nl/cache/picture/819/1836090/8be311c084cfaefe1ed77554ab941038~v197337751.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797337853.0515141,
-"laatst": 1797337853.0515141,
-"keer": 0,
-"fout": ""
-},
 "1836133": {
 "melding": {
 "titel": "Fiat 500 (2023)",
