@@ -14460,68 +14460,27 @@
 "1836177",
 "1836165",
 "1836167",
-"1836183"
+"1836183",
+"1836191",
+"1836190",
+"1836187",
+"1836185"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836183,
+"hoogste_id": 1836191,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1836183",
-"1836177",
-"1836165",
-"1825288",
-"1815930"
+"1836191",
+"1836190",
+"1836187",
+"1835883",
+"1836185"
 ]
 },
 "wachtrij": {
-"1835947": {
-"melding": {
-"titel": "Audi Q2 (2023)",
-"bericht": "35 TFSI S Edition AUTOMAAT\n€ 15.000 · 41.493 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-q2-35-tfsi-s-edition-automaat/o/1835947",
-"foto": "https://www.schadeautos.nl/cache/picture/2/1835947/41e23e784153887906546e5f965468e0~v197330218.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797330326.9547417,
-"laatst": 1797330326.9547417,
-"keer": 0,
-"fout": ""
-},
-"1835944": {
-"melding": {
-"titel": "Nissan Juke (2022)",
-"bericht": "1.0 DIG-T Kiiro\n€ 12.200 · 54.771 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/nissan-juke-1-0-dig-t-kiiro/o/1835944",
-"foto": "https://www.schadeautos.nl/cache/picture/2/1835944/33dea4e2f24968cb089cdc44b7ec4985~v197329988.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797330327.1361928,
-"laatst": 1797330327.1361928,
-"keer": 0,
-"fout": ""
-},
-"1835948": {
-"melding": {
-"titel": "Toyota Yaris (2022)",
-"bericht": "1.5 Hybrid Active AUTOMAAT\n€ 11.950 · 36.403 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/toyota-yaris-1-5-hybrid-active-automaat/o/1835948",
-"foto": "https://www.schadeautos.nl/cache/picture/104/1835948/62e4156b9ee45ae1b83159ec081327ab~v197330362.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797330642.885256,
-"laatst": 1797330642.885256,
-"keer": 0,
-"fout": ""
-},
 "1835958": {
 "melding": {
 "titel": "Jeep Avenger (2025)",
@@ -14939,6 +14898,21 @@
 ],
 "sinds": 1797340831.7741506,
 "laatst": 1797340831.7741506,
+"keer": 0,
+"fout": ""
+},
+"1836191": {
+"melding": {
+"titel": "Mercedes A-klasse (2024)",
+"bericht": "20.414 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-a-klasse/o/1836191",
+"foto": "https://www.schadeautos.nl/cache/picture/964/1836191/da244107a5687f987088c6716019ae01~v197341411.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797341445.5257385,
+"laatst": 1797341445.5257385,
 "keer": 0,
 "fout": ""
 }
