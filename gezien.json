@@ -14288,20 +14288,21 @@
 "1835812",
 "1835813",
 "1835814",
-"1835815"
+"1835815",
+"1835816"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835815,
+"hoogste_id": 1835816,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1835816",
 "1835815",
 "1835814",
 "1835813",
-"1835812",
-"1835811"
+"1835812"
 ]
 },
 "wachtrij": {
@@ -14362,6 +14363,21 @@
 ],
 "sinds": 1797303040.3067021,
 "laatst": 1797303040.3067021,
+"keer": 0,
+"fout": ""
+},
+"1835816": {
+"melding": {
+"titel": "Volkswagen Passat (2026)",
+"bericht": "2.0TDI Elegance HeadUp 2xMemory IQ-Light PRO-Navi Alcantara Sfeerverl. Trekhaak 110KW / 150PK\n€ 15.488 · 25.000 km · diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-passat-2-0tdi-elegance-headup-2xmemory-iq-light-pro-navi-alcantara-sfeerverl-trekhaak-110kw-150pk/o/1835816",
+"foto": "https://www.schadeautos.nl/cache/picture/1013/1835816/a5246c2c7efb71a2601d2c195ef44846~v197303027.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797303334.9981241,
+"laatst": 1797303334.9981241,
 "keer": 0,
 "fout": ""
 }
