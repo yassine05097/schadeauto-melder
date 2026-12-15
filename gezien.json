@@ -14289,23 +14289,43 @@
 "1835813",
 "1835814",
 "1835815",
-"1835816"
+"1835816",
+"1835821",
+"1829645",
+"1835820",
+"1835819"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835816,
+"hoogste_id": 1835821,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1835816",
-"1835815",
-"1835814",
-"1835813",
-"1835812"
+"1835821",
+"1829645",
+"1835820",
+"1835819",
+"1835816"
 ]
 },
-"wachtrij": {},
+"wachtrij": {
+"1835820": {
+"melding": {
+"titel": "Mercedes Citan (2023)",
+"bericht": "Tourer 110 Airco 5 Persoons\n€ 11.950 · 60.339 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-citan-tourer-110-airco-5-persoons/o/1835820",
+"foto": "https://www.schadeautos.nl/cache/picture/861/1835820/b621e27eb9587603276a5dc260e40852~v197316074.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797316243.7240114,
+"laatst": 1797316243.7240114,
+"keer": 0,
+"fout": ""
+}
+},
 "storing": {},
 "kanaal_storing": {
 "WhatsApp": {
