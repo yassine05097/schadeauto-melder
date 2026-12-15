@@ -14568,20 +14568,25 @@
 "1836363",
 "1836367",
 "1836365",
-"1836368"
+"1836368",
+"1836375",
+"1836374",
+"1836373",
+"1836372",
+"1836371"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836368,
+"hoogste_id": 1836375,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1836368",
-"1836365",
-"1825085",
-"1836367",
-"1836364"
+"1836375",
+"1836374",
+"1836373",
+"1836372",
+"1836371"
 ]
 },
 "wachtrij": {
@@ -14897,6 +14902,21 @@
 ],
 "sinds": 1797354635.9181519,
 "laatst": 1797354635.9181519,
+"keer": 0,
+"fout": ""
+},
+"1836374": {
+"melding": {
+"titel": "Citroën C3 (2022)",
+"bericht": "III\n€ 3.700 · 48.248 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/citroen-c3-iii/o/1836374",
+"foto": "https://www.schadeautos.nl/picture/914/m/1836374/ygjxa95cyi343ko7nbkg9x26bumycrge~v197355822.jpeg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797355842.6474817,
+"laatst": 1797355842.6474817,
 "keer": 0,
 "fout": ""
 }
