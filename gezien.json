@@ -14336,20 +14336,25 @@
 "1835901",
 "1835908",
 "1835907",
-"1835906"
+"1835906",
+"1835917",
+"1835916",
+"1835914",
+"1835915",
+"1835913"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835908,
+"hoogste_id": 1835917,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1835908",
-"1835907",
-"1835906",
-"1835904",
-"1835903"
+"1835917",
+"1835916",
+"1835914",
+"1835915",
+"1835913"
 ]
 },
 "wachtrij": {
@@ -14575,6 +14580,51 @@
 ],
 "sinds": 1797326434.515329,
 "laatst": 1797326434.515329,
+"keer": 0,
+"fout": ""
+},
+"1835917": {
+"melding": {
+"titel": "Renault Clio (2022)",
+"bericht": "TCE 90\n€ 3.800 · 50.659 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-clio-tce-90/o/1835917",
+"foto": "https://www.schadeautos.nl/cache/picture/956/1835917/eb929841759ee318688496d94a7abedc~v197326672.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797326726.6383703,
+"laatst": 1797326726.6383703,
+"keer": 0,
+"fout": ""
+},
+"1835915": {
+"melding": {
+"titel": "Nissan Micra (2022)",
+"bericht": "€ 2.500 · 64.356 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/nissan-micra/o/1835915",
+"foto": "https://www.schadeautos.nl/cache/picture/956/1835915/4aaac60c8099db14e2bf2eb1c5de4ac0~v197326559.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797326726.743938,
+"laatst": 1797326726.743938,
+"keer": 0,
+"fout": ""
+},
+"1835913": {
+"melding": {
+"titel": "Renault Mégane (2024)",
+"bericht": "EV60 210PK Optimum Evolution Navi Cruise Clima\n€ 10.650 · 112.126 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-megane-ev60-210pk-optimum-evolution-navi-cruise-clima/o/1835913",
+"foto": "https://www.schadeautos.nl/cache/picture/644/1835913/c17fd90ab071097fac80bf443f8c9229~v197326481.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797326726.85136,
+"laatst": 1797326726.85136,
 "keer": 0,
 "fout": ""
 }
