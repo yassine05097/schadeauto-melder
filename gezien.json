@@ -14591,53 +14591,24 @@
 "1836395",
 "1836393",
 "1836396",
-"1836398"
+"1836398",
+"1836399"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836398,
+"hoogste_id": 1836399,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1836399",
 "1836398",
 "1759876",
 "1832794",
-"1836396",
-"1836393"
+"1836396"
 ]
 },
 "wachtrij": {
-"1836356": {
-"melding": {
-"titel": "Skoda Octavia (2023)",
-"bericht": "Combi 1.4 TSI iV PHEV Business Edition Plus\n€ 9.250 · 110.756 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/skoda-octavia-combi-1-4-tsi-iv-phev-business-edition-plus/o/1836356",
-"foto": "https://www.schadeautos.nl/cache/picture/447/1836356/29258dd237172bbd0eb3c0217d6ccfed~v197352277.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797352527.1403916,
-"laatst": 1797352527.1403916,
-"keer": 0,
-"fout": ""
-},
-"1836359": {
-"melding": {
-"titel": "Dacia Duster (2026)",
-"bericht": "JOURNEY\n€ 12.950 · 3.372 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/dacia-duster-journey/o/1836359",
-"foto": "https://www.schadeautos.nl/cache/picture/965/1836359/f3a4fca5aeb7dd4020edace79da8fbef~v197352232.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797352527.2576056,
-"laatst": 1797352527.2576056,
-"keer": 0,
-"fout": ""
-},
 "1836364": {
 "melding": {
 "titel": "Alfa Romeo Junior (2025)",
@@ -14890,6 +14861,21 @@
 ],
 "sinds": 1797363324.830962,
 "laatst": 1797363324.830962,
+"keer": 0,
+"fout": ""
+},
+"1836399": {
+"melding": {
+"titel": "Volkswagen ID.4 (2023)",
+"bericht": "Pro Performance\n€ 15.730 · 63.644 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-id-4-pro-performance/o/1836399",
+"foto": "https://www.schadeautos.nl/cache/picture/814/1836399/fc5021a2098b925a59c5053d00289c68~v197363174.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797363634.081992,
+"laatst": 1797363634.081992,
 "keer": 0,
 "fout": ""
 }
