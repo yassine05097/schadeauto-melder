@@ -14613,21 +14613,6 @@
 ]
 },
 "wachtrij": {
-"1836374": {
-"melding": {
-"titel": "Citroën C3 (2022)",
-"bericht": "III\n€ 3.700 · 48.248 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/citroen-c3-iii/o/1836374",
-"foto": "https://www.schadeautos.nl/picture/914/m/1836374/ygjxa95cyi343ko7nbkg9x26bumycrge~v197355822.jpeg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797355842.6474817,
-"laatst": 1797355842.6474817,
-"keer": 0,
-"fout": ""
-},
 "1836378": {
 "melding": {
 "titel": "Peugeot 2008 (2023)",
@@ -14639,9 +14624,9 @@
 "WhatsApp"
 ],
 "sinds": 1797357325.3048759,
-"laatst": 1797357325.3048759,
-"keer": 0,
-"fout": ""
+"laatst": 1797366653.3034062,
+"keer": 1,
+"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
 },
 "1836382": {
 "melding": {
@@ -14888,7 +14873,7 @@
 "kanaal_storing": {
 "WhatsApp": {
 "sinds": 1791487272.8609586,
-"geprobeerd": 1797362725.3340504
+"geprobeerd": 1797366649.8256984
 }
 },
 "zoekpagina_leeg": {
