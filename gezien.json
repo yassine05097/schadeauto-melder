@@ -14586,20 +14586,21 @@
 "1836389",
 "1836388",
 "1836387",
-"1836391"
+"1836391",
+"1836394"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836391,
+"hoogste_id": 1836394,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1836394",
 "1836391",
 "1828057",
 "1819941",
-"1836390",
-"1836389"
+"1836390"
 ]
 },
 "wachtrij": {
@@ -14930,6 +14931,21 @@
 ],
 "sinds": 1797358234.3359551,
 "laatst": 1797358234.3359551,
+"keer": 0,
+"fout": ""
+},
+"1836394": {
+"melding": {
+"titel": "Mercedes Cla-klasse (2026)",
+"bericht": "250 CLA elektrisch 250+ EQ Technologie PANORAMA\n€ 31.950 · 7.002 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-cla-klasse-250-cla-elektrisch-250-eq-technologie-panorama/o/1836394",
+"foto": "https://www.schadeautos.nl/cache/picture/1024/1836394/c1d7e639bb2ab62f6d1bf049ba3a75e2~v197359453.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797359726.4087503,
+"laatst": 1797359726.4087503,
 "keer": 0,
 "fout": ""
 }
