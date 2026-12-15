@@ -14561,38 +14561,25 @@
 "1836357",
 "1836348",
 "1836356",
-"1836359"
+"1836359",
+"1836362",
+"1836361"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836359,
+"hoogste_id": 1836362,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1836362",
+"1836361",
 "1836357",
 "1835833",
-"1836348",
-"1836356",
-"1836359"
+"1836348"
 ]
 },
 "wachtrij": {
-"1836188": {
-"melding": {
-"titel": "Porsche 911 (2025)",
-"bericht": "922.2 GT3 4.0 Weissach 510pk\n€ 165.000 · 3.146 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/porsche-911-922-2-gt3-4-0-weissach-510pk/o/1836188",
-"foto": "https://www.schadeautos.nl/cache/picture/7/1836188/9a2c04636462173cc5c088a3fd793041~v197341480.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797341734.0370498,
-"laatst": 1797341734.0370498,
-"keer": 0,
-"fout": ""
-},
 "1836193": {
 "melding": {
 "titel": "Porsche 911 (2026)",
