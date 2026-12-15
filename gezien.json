@@ -14464,38 +14464,25 @@
 "1836191",
 "1836190",
 "1836187",
-"1836185"
+"1836185",
+"1836192",
+"1836188"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836191,
+"hoogste_id": 1836192,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1836192",
+"1836188",
 "1836191",
 "1836190",
-"1836187",
-"1835883",
-"1836185"
+"1836187"
 ]
 },
 "wachtrij": {
-"1835958": {
-"melding": {
-"titel": "Jeep Avenger (2025)",
-"bericht": "54 kWh 115KW Clima Navi Led Camera NAP\n€ 11.950 · 29.639 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/jeep-avenger-54-kwh-115kw-clima-navi-led-camera-nap/o/1835958",
-"foto": "https://www.schadeautos.nl/cache/picture/585/1835958/ed29c1d4151a4d429179cd29ed38e59a~v197330811.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797330929.6040893,
-"laatst": 1797330929.6040893,
-"keer": 0,
-"fout": ""
-},
 "1835961": {
 "melding": {
 "titel": "Peugeot 308 (2023)",
@@ -14913,6 +14900,21 @@
 ],
 "sinds": 1797341445.5257385,
 "laatst": 1797341445.5257385,
+"keer": 0,
+"fout": ""
+},
+"1836188": {
+"melding": {
+"titel": "Porsche 911 (2025)",
+"bericht": "922.2 GT3 4.0 Weissach 510pk\n€ 165.000 · 3.146 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/porsche-911-922-2-gt3-4-0-weissach-510pk/o/1836188",
+"foto": "https://www.schadeautos.nl/cache/picture/7/1836188/9a2c04636462173cc5c088a3fd793041~v197341480.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797341734.0370498,
+"laatst": 1797341734.0370498,
 "keer": 0,
 "fout": ""
 }
