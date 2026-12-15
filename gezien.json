@@ -14544,7 +14544,8 @@
 "1836326",
 "1836329",
 "1827433",
-"1827438"
+"1827438",
+"1827432"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -14553,44 +14554,14 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1827432",
+"1827448",
 "1827447",
 "1822602",
-"1827433",
-"1827533",
-"1827438"
+"1827433"
 ]
 },
 "wachtrij": {
-"1836133": {
-"melding": {
-"titel": "Fiat 500 (2023)",
-"bericht": "1.0 Hybrid Cruise Clima Navi LED Virtual\n€ 7.250 · 94.563 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/fiat-500-1-0-hybrid-cruise-clima-navi-led-virtual/o/1836133",
-"foto": "https://www.schadeautos.nl/cache/picture/366/1836133/4f0d6f2b0de4161b522985946b70bda8~v197339258.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797339324.786872,
-"laatst": 1797339324.786872,
-"keer": 0,
-"fout": ""
-},
-"1836130": {
-"melding": {
-"titel": "Mazda 2 (2022)",
-"bericht": "Hybrid 1.5 Agile Aut. LrHZ ACC Camera SHZ AHK Clima\n€ 9.950 · 36.654 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/mazda-2-hybrid-1-5-agile-aut-lrhz-acc-camera-shz-ahk-clima/o/1836130",
-"foto": "https://www.schadeautos.nl/cache/picture/366/1836130/25cdc38bb92ffc67b57e167143d19fe2~v197339211.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797339324.8299904,
-"laatst": 1797339324.8299904,
-"keer": 0,
-"fout": ""
-},
 "1836135": {
 "melding": {
 "titel": "Kia Picanto (2022)",
@@ -15095,6 +15066,6 @@
 }
 },
 "zoekpagina_leeg": {
-"personenautos": 1797346234.9516032
+"personenautos": 1797350126.6977985
 }
 }
