@@ -14367,20 +14367,21 @@
 "1724708",
 "1835944",
 "1835950",
-"1835948"
+"1835948",
+"1835958"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835950,
+"hoogste_id": 1835958,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1828015",
-"1835950",
-"1829493",
-"1831258",
-"1835948"
+"1816641",
+"1832845",
+"1835958",
+"1831314",
+"1765735"
 ]
 },
 "wachtrij": {
@@ -14786,6 +14787,21 @@
 ],
 "sinds": 1797330642.885256,
 "laatst": 1797330642.885256,
+"keer": 0,
+"fout": ""
+},
+"1835958": {
+"melding": {
+"titel": "Jeep Avenger (2025)",
+"bericht": "54 kWh 115KW Clima Navi Led Camera NAP\n€ 11.950 · 29.639 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/jeep-avenger-54-kwh-115kw-clima-navi-led-camera-nap/o/1835958",
+"foto": "https://www.schadeautos.nl/cache/picture/585/1835958/ed29c1d4151a4d429179cd29ed38e59a~v197330811.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797330929.6040893,
+"laatst": 1797330929.6040893,
 "keer": 0,
 "fout": ""
 }
