@@ -14590,20 +14590,21 @@
 "1836394",
 "1836395",
 "1836393",
-"1836396"
+"1836396",
+"1836398"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836396,
+"hoogste_id": 1836398,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1836398",
 "1759876",
 "1832794",
-"1836393",
-"1836395",
-"1836394"
+"1836396",
+"1836393"
 ]
 },
 "wachtrij": {
@@ -14874,6 +14875,21 @@
 ],
 "sinds": 1797361530.42014,
 "laatst": 1797361530.42014,
+"keer": 0,
+"fout": ""
+},
+"1836398": {
+"melding": {
+"titel": "BMW i5 (2023)",
+"bericht": "Limousine 40 eDrive M Sport\n€ 27.225 · 64.580 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-i5-limousine-40-edrive-m-sport/o/1836398",
+"foto": "https://www.schadeautos.nl/cache/picture/814/1836398/380744ed420aa8509b9f4e4c31d28b94~v197362828.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797363324.830962,
+"laatst": 1797363324.830962,
 "keer": 0,
 "fout": ""
 }
