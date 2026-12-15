@@ -14303,20 +14303,24 @@
 "1835835",
 "1835837",
 "1835842",
-"1835841"
+"1835841",
+"1835725",
+"1835848",
+"1835844",
+"1835843"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835842,
+"hoogste_id": 1835848,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1835842",
-"1835841",
-"1832715",
-"1831737",
-"1822202"
+"1835725",
+"1835848",
+"1835844",
+"1835843",
+"1835842"
 ]
 },
 "wachtrij": {
@@ -14377,6 +14381,21 @@
 ],
 "sinds": 1797319525.208279,
 "laatst": 1797319525.208279,
+"keer": 0,
+"fout": ""
+},
+"1835844": {
+"melding": {
+"titel": "Audi A3 (2025)",
+"bericht": "SPORTBACK 30 TFSI Pro Line\n€ 18.250 · 19.404 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-a3-sportback-30-tfsi-pro-line/o/1835844",
+"foto": "https://www.schadeautos.nl/cache/picture/2/1835844/2a972f02a3ad2dcbcd07fa6479c225f4~v197321947.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797322242.5030997,
+"laatst": 1797322242.5030997,
 "keer": 0,
 "fout": ""
 }
