@@ -14390,68 +14390,26 @@
 "1836009",
 "1836008",
 "1836012",
-"1836010"
+"1836010",
+"1836016",
+"1836011",
+"1836013"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836012,
+"hoogste_id": 1836016,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1836012",
-"1836010",
-"1826336",
-"1836009",
-"1836008"
+"1836016",
+"1836011",
+"1836013",
+"1831927",
+"1836012"
 ]
 },
 "wachtrij": {
-"1835862": {
-"melding": {
-"titel": "Ford Focus (2022)",
-"bericht": "100.101 km · diesel",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/ford-focus/o/1835862",
-"foto": "https://www.schadeautos.nl/cache/picture/964/1835862/6a93a80daf41097f94e18d24eea8391a~v197323418.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797323441.80888,
-"laatst": 1797323441.80888,
-"keer": 0,
-"fout": ""
-},
-"1835861": {
-"melding": {
-"titel": "Lexus UX (2025)",
-"bericht": "43.528 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/lexus-ux/o/1835861",
-"foto": "https://www.schadeautos.nl/cache/picture/964/1835861/b6ac35c308ca3eac1518aa5a359fe558~v197323411.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797323441.8487785,
-"laatst": 1797323441.8487785,
-"keer": 0,
-"fout": ""
-},
-"1835856": {
-"melding": {
-"titel": "Skoda Scala (2026)",
-"bericht": "1.0 TSI Buss Edition AUTOMAAT-NAVI-PANO-CAMERA-PDC\n€ 14.500 · 20.006 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/skoda-scala-1-0-tsi-buss-edition-automaat-navi-pano-camera-pdc/o/1835856",
-"foto": "https://www.schadeautos.nl/cache/picture/898/1835856/7d2b3358cbd39a5cf103f8e1c52902a6~v197323137.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797323441.889354,
-"laatst": 1797323441.889354,
-"keer": 0,
-"fout": ""
-},
 "1835881": {
 "melding": {
 "titel": "Renault Clio (2026)",
