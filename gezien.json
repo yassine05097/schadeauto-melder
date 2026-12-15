@@ -14451,53 +14451,28 @@
 "1836150",
 "1836119",
 "1836145",
-"1836159"
+"1836159",
+"1836172",
+"1836171",
+"1836148",
+"1836170",
+"1836161"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836159,
+"hoogste_id": 1836172,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1836159",
-"1836138",
-"1836153",
-"1836150",
-"1836119"
+"1836172",
+"1836171",
+"1836148",
+"1836170",
+"1836161"
 ]
 },
 "wachtrij": {
-"1835937": {
-"melding": {
-"titel": "Audi A1 (2024)",
-"bericht": "S LINE SPORT EDITION NAVI CLIMA LED CRUISE B.J 08/2024\n€ 15.750 · 45.000 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-a1-s-line-sport-edition-navi-clima-led-cruise-b-j-08-2024/o/1835937",
-"foto": "https://www.schadeautos.nl/picture/947/m/1835937/31ba0da7fd56be9d26855d06af95586c~v197329397.jpeg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797329434.0527618,
-"laatst": 1797329434.0527618,
-"keer": 0,
-"fout": ""
-},
-"1789110": {
-"melding": {
-"titel": "Opnieuw geplaatst: Opel Corsa (2023)",
-"bericht": "1.2 SPORT LEVEL 4 2023\n€ 7.950 · 63.120 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-corsa-1-2-sport-level-4-2023/o/1789110",
-"foto": "https://www.schadeautos.nl/cache/picture/104/1789110/40e8200d77d3c06fd824a7f48ebb4d95~v183672693.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797329434.1341357,
-"laatst": 1797329434.1341357,
-"keer": 0,
-"fout": ""
-},
 "1828896": {
 "melding": {
 "titel": "Opnieuw geplaatst: Citroën C3 (2023)",
@@ -14900,6 +14875,66 @@
 ],
 "sinds": 1797339937.8266115,
 "laatst": 1797339937.8266115,
+"keer": 0,
+"fout": ""
+},
+"1836172": {
+"melding": {
+"titel": "Citroën C3 (2022)",
+"bericht": "€ 4.417 · 126.159 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/citroen-c3/o/1836172",
+"foto": "https://www.schadeautos.nl/picture/914/m/1836172/b1yt07x61vr4jp397m9ubygbo60fgp3d~v197340512.jpeg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797340533.4625673,
+"laatst": 1797340533.4625673,
+"keer": 0,
+"fout": ""
+},
+"1836171": {
+"melding": {
+"titel": "Citroën C3 (2022)",
+"bericht": "€ 4.356 · 134.545 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/citroen-c3/o/1836171",
+"foto": "https://www.schadeautos.nl/cache/picture/914/1836171/967c1af45e35addcaaaed9fe2b71fc2d~v197340509.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797340533.5095317,
+"laatst": 1797340533.5095317,
+"keer": 0,
+"fout": ""
+},
+"1836148": {
+"melding": {
+"titel": "Land Rover Range Rover (2023)",
+"bericht": "3.0 P440e PHEV Black Pack FULL OPTIONS! AIR HUD PANO\n€ 79.990 · 79.561 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/land-rover-range-rover-3-0-p440e-phev-black-pack-full-options-air-hud-pano/o/1836148",
+"foto": "https://www.schadeautos.nl/cache/picture/871/1836148/a212b8e059f1b5f75a331af1f811f684~v197340136.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797340533.5555565,
+"laatst": 1797340533.5555565,
+"keer": 0,
+"fout": ""
+},
+"1836161": {
+"melding": {
+"titel": "Volvo EX30 (2025)",
+"bericht": "Single Motor Core 51 kWh\n€ 11.850 · 43.192 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volvo-ex30-single-motor-core-51-kwh/o/1836161",
+"foto": "https://www.schadeautos.nl/cache/picture/451/1836161/1d3056c2b36d8698e649dfe461ae3933~v197340226.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797340533.6039417,
+"laatst": 1797340533.6039417,
 "keer": 0,
 "fout": ""
 }
