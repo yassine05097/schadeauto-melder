@@ -14402,38 +14402,27 @@
 "1836041",
 "1836040",
 "1836039",
-"1836037"
+"1836037",
+"1836050",
+"1836049",
+"1836047",
+"1836043"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836042,
+"hoogste_id": 1836050,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1836042",
-"1836041",
-"1836040",
-"1836039",
-"1836037"
+"1829569",
+"1836050",
+"1836049",
+"1836047",
+"1836043"
 ]
 },
 "wachtrij": {
-"1835881": {
-"melding": {
-"titel": "Renault Clio (2026)",
-"bericht": "1.2I AUTOMATIC\n€ 8.250 · 9.133 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-clio-1-2i-automatic/o/1835881",
-"foto": "https://www.schadeautos.nl/cache/picture/915/1835881/274fa8370ab5ecc746bcd205d0575bdd~v197324307.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797324332.1150906,
-"laatst": 1797324332.1150906,
-"keer": 0,
-"fout": ""
-},
 "1835894": {
 "melding": {
 "titel": "Skoda Octavia (2025)",
