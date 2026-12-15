@@ -14383,38 +14383,26 @@
 "1836000",
 "1835999",
 "1835996",
-"1835995"
+"1835995",
+"1836002",
+"1835998",
+"1836003"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836000,
+"hoogste_id": 1836003,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1835995",
-"1830777",
-"1835399",
-"1835400",
-"1830775"
+"1833462",
+"1836002",
+"1820171",
+"1835998",
+"1836003"
 ]
 },
 "wachtrij": {
-"1835844": {
-"melding": {
-"titel": "Audi A3 (2025)",
-"bericht": "SPORTBACK 30 TFSI Pro Line\n€ 18.250 · 19.404 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-a3-sportback-30-tfsi-pro-line/o/1835844",
-"foto": "https://www.schadeautos.nl/cache/picture/2/1835844/2a972f02a3ad2dcbcd07fa6479c225f4~v197321947.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797322242.5030997,
-"laatst": 1797332460.343196,
-"keer": 1,
-"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
-},
 "1835849": {
 "melding": {
 "titel": "Opel Corsa-E (2024)",
@@ -14862,6 +14850,36 @@
 ],
 "sinds": 1797332124.5687912,
 "laatst": 1797332124.5687912,
+"keer": 0,
+"fout": ""
+},
+"1836002": {
+"melding": {
+"titel": "Zeekr (2026)",
+"bericht": "7GT Long Range Launch Edition RWD 100 kWh\n€ 21.700 · 4.001 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/zeekr-7gt-long-range-launch-edition-rwd-100-kwh/o/1836002",
+"foto": "https://www.schadeautos.nl/cache/picture/49/1836002/129679544d3b1407c3c02ef50cda522c~v197333154.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797333332.5991168,
+"laatst": 1797333332.5991168,
+"keer": 0,
+"fout": ""
+},
+"1835998": {
+"melding": {
+"titel": "Kia Proceed (2022)",
+"bericht": "1.5 T-GDI GT-Line\n€ 12.300 · 92.550 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-proceed-1-5-t-gdi-gt-line/o/1835998",
+"foto": "https://www.schadeautos.nl/cache/picture/1060/1835998/baab9ef3c1d043f8b229982fa360edc9~v197333089.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797333332.7152545,
+"laatst": 1797333332.7152545,
 "keer": 0,
 "fout": ""
 }
