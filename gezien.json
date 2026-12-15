@@ -14375,20 +14375,24 @@
 "1835964",
 "1835973",
 "1835938",
-"1835971"
+"1835971",
+"1835978",
+"1835980",
+"1835979",
+"1835972"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835973,
+"hoogste_id": 1835980,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1835973",
-"1835938",
-"1822235",
-"1835971",
-"1806284"
+"1835978",
+"1835980",
+"1835979",
+"1786509",
+"1835972"
 ]
 },
 "wachtrij": {
@@ -14839,6 +14843,21 @@
 ],
 "sinds": 1797331833.7229788,
 "laatst": 1797331833.7229788,
+"keer": 0,
+"fout": ""
+},
+"1835978": {
+"melding": {
+"titel": "Dacia Spring (2022)",
+"bericht": "Comfort Plus (Orange Pack) 27 kWh\n€ 4.700 · 122.405 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/dacia-spring-comfort-plus-orange-pack-27-kwh/o/1835978",
+"foto": "https://www.schadeautos.nl/cache/picture/49/1835978/7ec373469580edbc714e71a3f3610729~v197332024.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797332124.5687912,
+"laatst": 1797332124.5687912,
 "keer": 0,
 "fout": ""
 }
