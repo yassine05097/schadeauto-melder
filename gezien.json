@@ -14526,53 +14526,26 @@
 "1836272",
 "1836166",
 "1746780",
-"1758631"
+"1758631",
+"1836307",
+"1836306",
+"1836300"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836299,
+"hoogste_id": 1836307,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1836272",
-"1834581",
-"1836166",
-"1746780",
-"1758631"
+"1836307",
+"1782845",
+"1836306",
+"1836300",
+"1805183"
 ]
 },
 "wachtrij": {
-"1834042": {
-"melding": {
-"titel": "BYD SEAL (2025)",
-"bericht": "61.4 Rwd Comfort 231Pk 3Fase *Navi/Clima/Leder/Panorama/Camera/Stoelverwarming\n€ 17.950 · 46.084 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/byd-seal-61-4-rwd-comfort-231pk-3fase-navi-clima-leder-panorama-camera-stoelverwarming/o/1834042",
-"foto": "https://www.schadeautos.nl/cache/picture/711/1834042/a17645338f070dfd5b16cc14da5277fe~v196738771.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797336634.644479,
-"laatst": 1797336634.644479,
-"keer": 0,
-"fout": ""
-},
-"1836066": {
-"melding": {
-"titel": "Volkswagen T-Cross (2024)",
-"bericht": "AUTOMAAT 116 PK NAVI CLIMA CAMERA LED B.J 06-2024\n€ 14.750 · 16.000 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-t-cross-automaat-116-pk-navi-clima-camera-led-b-j-06-2024/o/1836066",
-"foto": "https://www.schadeautos.nl/cache/picture/947/1836066/1ccf6a2dcbf64cba092c6eda9544fee0~v197336667.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797336932.5354338,
-"laatst": 1797336932.5354338,
-"keer": 0,
-"fout": ""
-},
 "1836071": {
 "melding": {
 "titel": "Citroën C3 (2022)",
@@ -14584,9 +14557,9 @@
 "WhatsApp"
 ],
 "sinds": 1797337233.1750023,
-"laatst": 1797337233.1750023,
-"keer": 0,
-"fout": ""
+"laatst": 1797347737.7968416,
+"keer": 1,
+"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
 },
 "1836069": {
 "melding": {
@@ -15067,13 +15040,28 @@
 "laatst": 1797346858.554295,
 "keer": 0,
 "fout": ""
+},
+"1836300": {
+"melding": {
+"titel": "Toyota Corolla (2023)",
+"bericht": "Hybrid 140 Active (Hatchback 5-dr.)\n€ 13.250 · 34.331 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/toyota-corolla-hybrid-140-active-hatchback-5-dr/o/1836300",
+"foto": "https://www.schadeautos.nl/cache/picture/180/1836300/e1e305876274abcf5095c74063fcf1fc~v197347383.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797347738.5393827,
+"laatst": 1797347738.5393827,
+"keer": 0,
+"fout": ""
 }
 },
 "storing": {},
 "kanaal_storing": {
 "WhatsApp": {
 "sinds": 1791487272.8609586,
-"geprobeerd": 1797343840.7442958
+"geprobeerd": 1797347734.326294
 }
 },
 "zoekpagina_leeg": {
