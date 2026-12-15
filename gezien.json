@@ -14506,20 +14506,25 @@
 "1836252",
 "1836251",
 "1836262",
-"1836261"
+"1836261",
+"1836257",
+"1836266",
+"1836265",
+"1836264",
+"1836263"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836262,
+"hoogste_id": 1836266,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1834879",
-"1834782",
-"1836251",
-"1836262",
-"1836261"
+"1836257",
+"1836266",
+"1836265",
+"1836264",
+"1836263"
 ]
 },
 "wachtrij": {
@@ -15017,6 +15022,66 @@
 "laatst": 1797345633.8581834,
 "keer": 0,
 "fout": ""
+},
+"1836266": {
+"melding": {
+"titel": "BMW i5 (2025)",
+"bericht": "eDrive40 Touring M Sport Pro HUD/AHK/360/H&K\n€ 41.900 · 43.145 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-i5-edrive40-touring-m-sport-pro-hud-ahk-360-h-k/o/1836266",
+"foto": "https://www.schadeautos.nl/cache/picture/1018/1836266/06cbc76d1600f93727d3b8f2d1f7d456~v197345929.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797346237.8179436,
+"laatst": 1797346237.8179436,
+"keer": 0,
+"fout": ""
+},
+"1836265": {
+"melding": {
+"titel": "BMW M1 (2026)",
+"bericht": "35i xDrive HUD/AHK/H&K/360/NAVI\n€ 32.900 · 12.689 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-m1-35i-xdrive-hud-ahk-h-k-360-navi/o/1836265",
+"foto": "https://www.schadeautos.nl/cache/picture/1018/1836265/04c0dea6d22d482f7ef43cfc0fff0506~v197345924.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797346238.0456214,
+"laatst": 1797346238.0456214,
+"keer": 0,
+"fout": ""
+},
+"1836264": {
+"melding": {
+"titel": "Volkswagen Polo (2026)",
+"bericht": "1.0 TSI DSG R-Line\n€ 19.900 · 355 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-polo-1-0-tsi-dsg-r-line/o/1836264",
+"foto": "https://www.schadeautos.nl/cache/picture/1018/1836264/97aa27154517bac8239e79f3d9dcad16~v197345921.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797346238.2660656,
+"laatst": 1797346238.2660656,
+"keer": 0,
+"fout": ""
+},
+"1836263": {
+"melding": {
+"titel": "Skoda Superb (2023)",
+"bericht": "Combi 1.4 TSI iV Style PANO/KAM/NAVI\n€ 15.900 · 54.503 km · hybride",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/skoda-superb-combi-1-4-tsi-iv-style-pano-kam-navi/o/1836263",
+"foto": "https://www.schadeautos.nl/cache/picture/1018/1836263/03d2718643c37bcc81736ac0064efe1f~v197345919.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797346238.4777842,
+"laatst": 1797346238.4777842,
+"keer": 0,
+"fout": ""
 }
 },
 "storing": {},
@@ -15027,6 +15092,6 @@
 }
 },
 "zoekpagina_leeg": {
-"personenautos": 1797342632.763911
+"personenautos": 1797346234.9516032
 }
 }
