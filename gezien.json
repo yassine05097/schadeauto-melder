@@ -14297,41 +14297,10 @@
 "1835810",
 "1835808",
 "1830715",
-"1835623"
+"1828112"
 ]
 },
-"wachtrij": {
-"1835811": {
-"melding": {
-"titel": "Volvo Xc-60 (2025)",
-"bericht": "€ 15.900 · 45.148 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/volvo-xc-60/o/1835811",
-"foto": "https://www.schadeautos.nl/cache/picture/998/1835811/44a3459744cdab2b6a8e4f2f7249bfcd~v197285905.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797286234.0039895,
-"laatst": 1797294647.3558612,
-"keer": 1,
-"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
-},
-"1835810": {
-"melding": {
-"titel": "BMW 5-serie (2025)",
-"bericht": "e Touring 200KW Plug in Harman leder HUD\n€ 21.900 · 23.551 km · hybride",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-5-serie-e-touring-200kw-plug-in-harman-leder-hud/o/1835810",
-"foto": "https://www.schadeautos.nl/cache/picture/998/1835810/4cb3bc39a08d762821a634c5aa605e27~v197285903.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797286234.0857291,
-"laatst": 1797286234.0857291,
-"keer": 0,
-"fout": ""
-}
-},
+"wachtrij": {},
 "storing": {},
 "kanaal_storing": {
 "WhatsApp": {
@@ -14340,6 +14309,6 @@
 }
 },
 "zoekpagina_leeg": {
-"personenautos": 1797293440.655418
+"personenautos": 1797297044.0746894
 }
 }
