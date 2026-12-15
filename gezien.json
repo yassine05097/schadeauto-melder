@@ -14595,20 +14595,21 @@
 "1836399",
 "1836236",
 "1836400",
-"1836401"
+"1836401",
+"1836402"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836401,
+"hoogste_id": 1836402,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1836402",
 "1836401",
 "1836400",
 "1834576",
-"1835555",
-"1833287"
+"1835555"
 ]
 },
 "wachtrij": {
@@ -14864,6 +14865,21 @@
 ],
 "sinds": 1797366033.802753,
 "laatst": 1797366033.802753,
+"keer": 0,
+"fout": ""
+},
+"1836402": {
+"melding": {
+"titel": "Ford Fiesta (2023)",
+"bericht": "1.0 Eco Boost Hybrid Titanium\n€ 7.750 · 99.242 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/ford-fiesta-1-0-eco-boost-hybrid-titanium/o/1836402",
+"foto": "https://www.schadeautos.nl/cache/picture/230/1836402/5a0b344e12eb59cab99d79542c0deb80~v197366163.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797366326.2115917,
+"laatst": 1797366326.2115917,
 "keer": 0,
 "fout": ""
 }
