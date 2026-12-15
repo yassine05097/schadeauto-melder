@@ -14386,53 +14386,25 @@
 "1835995",
 "1836002",
 "1835998",
-"1836003"
+"1836003",
+"1836009",
+"1836008"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836003,
+"hoogste_id": 1836009,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1836009",
+"1836008",
 "1833462",
 "1836002",
-"1820171",
-"1835998",
-"1836003"
+"1820171"
 ]
 },
 "wachtrij": {
-"1835849": {
-"melding": {
-"titel": "Opel Corsa-E (2024)",
-"bericht": "E-50 kWh ELECTRIC-CAMERA-PDC-CRUISE-LED\nexportprijs € 8.950 · 43.000 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-corsa-e-e-50-kwh-electric-camera-pdc-cruise-led/o/1835849",
-"foto": "https://www.schadeautos.nl/cache/picture/898/1835849/159e569df387105ab456776450d72c1d~v197322268.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797322537.4714189,
-"laatst": 1797322537.4714189,
-"keer": 0,
-"fout": ""
-},
-"1827635": {
-"melding": {
-"titel": "Opnieuw geplaatst: Renault Clio (2022)",
-"bericht": "5 E-Tech 145\n€ 4.450 · 85.000 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-clio-5-e-tech-145/o/1827635",
-"foto": "https://www.schadeautos.nl/cache/picture/1050/1827635/df174fbe241f568918fe0083907af710~v195035160.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797322830.1433477,
-"laatst": 1797322830.1433477,
-"keer": 0,
-"fout": ""
-},
 "1835862": {
 "melding": {
 "titel": "Ford Focus (2022)",
