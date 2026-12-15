@@ -14481,20 +14481,25 @@
 "1836207",
 "1836218",
 "1836224",
-"1836223"
+"1836223",
+"1832007",
+"1836234",
+"1836212",
+"1794835",
+"1810755"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836224,
+"hoogste_id": 1836234,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1836224",
-"1836223",
-"1836215",
-"1836219",
-"1829116"
+"1832007",
+"1836234",
+"1836212",
+"1794835",
+"1810755"
 ]
 },
 "wachtrij": {
@@ -14930,6 +14935,21 @@
 ],
 "sinds": 1797344135.1358416,
 "laatst": 1797344135.1358416,
+"keer": 0,
+"fout": ""
+},
+"1810755": {
+"melding": {
+"titel": "Opnieuw geplaatst: Hyundai Kona (2026)",
+"bericht": "1.6 Hybrid Automaat N-Line 9655 km\n€ 11.860 · 9.655 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/hyundai-kona-1-6-hybrid-automaat-n-line-9655-km/o/1810755",
+"foto": "https://www.schadeautos.nl/cache/picture/66/1810755/2abf61b38720163de36183f3f2c60cbd~v190686689.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797344433.9038618,
+"laatst": 1797344433.9038618,
 "keer": 0,
 "fout": ""
 }
