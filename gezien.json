@@ -14546,68 +14546,26 @@
 "1827433",
 "1827438",
 "1827432",
-"1836330"
+"1836330",
+"1836346",
+"1836338",
+"1836344"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836330,
+"hoogste_id": 1836346,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1836346",
+"1836338",
+"1836344",
 "1836330",
-"1831428",
-"1829213",
-"1828425",
-"1827449"
+"1831428"
 ]
 },
 "wachtrij": {
-"1836138": {
-"melding": {
-"titel": "Renault Master (2023)",
-"bericht": "Renault Master III Kasten L2H2 3,3t Komfort Klima Pdc\n€ 10.900 · 203.000 km · diesel",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-master-renault-master-iii-kasten-l2h2-3-3t-komfort-klima-pdc/o/1836138",
-"foto": "https://www.schadeautos.nl/cache/picture/397/1836138/8c16dd60fae268fa3fe5e5f01fec3a53~v197339575.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797339937.7704298,
-"laatst": 1797339937.7704298,
-"keer": 0,
-"fout": ""
-},
-"1836119": {
-"melding": {
-"titel": "Renault Symbioz (2025)",
-"bericht": "1.8 E-Tech full hybrid 160 esprit Alpine\n€ 8.000 · 26.903 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-symbioz-1-8-e-tech-full-hybrid-160-esprit-alpine/o/1836119",
-"foto": "https://www.schadeautos.nl/cache/picture/230/1836119/99c799188b5f7108ce2060f9229a529f~v197339605.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797339937.7982433,
-"laatst": 1797339937.7982433,
-"keer": 0,
-"fout": ""
-},
-"1836145": {
-"melding": {
-"titel": "Mercedes EQB (2023)",
-"bericht": "250 67 kWh 140KW Clima Navi Sfeerverlichting 7Pers Business Line\n€ 24.000 · 62.979 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-eqb-250-67-kwh-140kw-clima-navi-sfeerverlichting-7pers-business-line/o/1836145",
-"foto": "https://www.schadeautos.nl/cache/picture/585/1836145/6ec8c690f185b026ff4d7f6366f18a4c~v197339775.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797339937.8266115,
-"laatst": 1797339937.8266115,
-"keer": 0,
-"fout": ""
-},
 "1836172": {
 "melding": {
 "titel": "Citroën C3 (2022)",
@@ -15025,6 +14983,21 @@
 ],
 "sinds": 1797349832.913252,
 "laatst": 1797349832.913252,
+"keer": 0,
+"fout": ""
+},
+"1836338": {
+"melding": {
+"titel": "Cupra Leon (2026)",
+"bericht": "ST 1.5 eTSI 150PK DSG7 SENNHEISER\n€ 17.500 · 16.636 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/cupra-leon-st-1-5-etsi-150pk-dsg7-sennheiser/o/1836338",
+"foto": "https://www.schadeautos.nl/cache/picture/871/1836338/40fb6fbd5e8efbe28f042f6c862379e8~v197350243.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797351032.9894722,
+"laatst": 1797351032.9894722,
 "keer": 0,
 "fout": ""
 }
