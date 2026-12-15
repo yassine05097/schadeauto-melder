@@ -14286,20 +14286,21 @@
 "1835811",
 "1835810",
 "1835812",
-"1835813"
+"1835813",
+"1835814"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835813,
+"hoogste_id": 1835814,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1835814",
 "1835813",
 "1835812",
 "1835811",
-"1835810",
-"1835808"
+"1835810"
 ]
 },
 "wachtrij": {
@@ -14330,6 +14331,21 @@
 ],
 "sinds": 1797302131.038525,
 "laatst": 1797302131.038525,
+"keer": 0,
+"fout": ""
+},
+"1835814": {
+"melding": {
+"titel": "Volkswagen Tiguan (2026)",
+"bericht": "1.5 TSI eHybride IQ-Light 360View Virtual Keyless Sfeerverl. Acc Lane-Assist 1/2Leder Trekhaak\n€ 9.950 · 6.500 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-tiguan-1-5-tsi-ehybride-iq-light-360view-virtual-keyless-sfeerverl-acc-lane-assist-1-2leder-trekhaak/o/1835814",
+"foto": "https://www.schadeautos.nl/cache/picture/1013/1835814/3ba0ebd45b5fd3079b905d8212077529~v197302312.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797302435.7245271,
+"laatst": 1797302435.7245271,
 "keer": 0,
 "fout": ""
 }
