@@ -14423,38 +14423,28 @@
 "1836069",
 "1836081",
 "1836080",
-"1836079"
+"1836079",
+"1836094",
+"1836092",
+"1836093",
+"1836091",
+"1836090"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836081,
+"hoogste_id": 1836094,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1836081",
-"1830727",
-"1836080",
-"1830725",
-"1836079"
+"1836094",
+"1836092",
+"1836093",
+"1836091",
+"1836090"
 ]
 },
 "wachtrij": {
-"1835912": {
-"melding": {
-"titel": "Opel Combo (2022)",
-"bericht": "1.5 CDTi EDITION-NAVI-CAMERA-PDC\nexportprijs € 3.750 · 212.606 km · diesel",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-combo-1-5-cdti-edition-navi-camera-pdc/o/1835912",
-"foto": "https://www.schadeautos.nl/cache/picture/898/1835912/58f395a6f53db92e48ca039b97b519ec~v197326742.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797327045.4286902,
-"laatst": 1797327045.4286902,
-"keer": 0,
-"fout": ""
-},
 "1835922": {
 "melding": {
 "titel": "Hyundai I-20 (2024)",
@@ -14842,6 +14832,21 @@
 ],
 "sinds": 1797337531.5751288,
 "laatst": 1797337531.5751288,
+"keer": 0,
+"fout": ""
+},
+"1836090": {
+"melding": {
+"titel": "Hyundai Tucson (2023)",
+"bericht": "exportprijs € 6.950 · 34.696 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/hyundai-tucson/o/1836090",
+"foto": "https://www.schadeautos.nl/cache/picture/819/1836090/8be311c084cfaefe1ed77554ab941038~v197337751.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797337853.0515141,
+"laatst": 1797337853.0515141,
 "keer": 0,
 "fout": ""
 }
