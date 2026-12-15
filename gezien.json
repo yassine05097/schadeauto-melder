@@ -14588,7 +14588,8 @@
 "1836387",
 "1836391",
 "1836394",
-"1836395"
+"1836395",
+"1836393"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -14597,29 +14598,14 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1836393",
 "1836395",
 "1836394",
 "1836391",
-"1828057",
-"1819941"
+"1828057"
 ]
 },
 "wachtrij": {
-"1827438": {
-"melding": {
-"titel": "Opnieuw geplaatst: Porsche Cayenne (2024)",
-"bericht": "3.0 E-Hybrid Pano Sport Chrono Memory Bose ACC 360° SHZ\n€ 69.950 · 53.621 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/porsche-cayenne-3-0-e-hybrid-pano-sport-chrono-memory-bose-acc-360-shz/o/1827438",
-"foto": "https://www.schadeautos.nl/gfx/build-year.png"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797349832.913252,
-"laatst": 1797349832.913252,
-"keer": 0,
-"fout": ""
-},
 "1836338": {
 "melding": {
 "titel": "Cupra Leon (2026)",
