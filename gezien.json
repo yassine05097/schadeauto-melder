@@ -14343,53 +14343,25 @@
 "1835915",
 "1835913",
 "1835918",
-"1835912"
+"1835912",
+"1835391",
+"1835920"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835918,
+"hoogste_id": 1835920,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1824647",
-"1835918",
-"1835912",
-"1823910",
-"1835917"
+"1835391",
+"1835920",
+"1825006",
+"1835777",
+"1819575"
 ]
 },
 "wachtrij": {
-"1835824": {
-"melding": {
-"titel": "Volkswagen T-Roc (2023)",
-"bericht": "1.5 TSI Aut. 110KW 75 Edition Led\n€ 15.750 · 128.461 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-t-roc-1-5-tsi-aut-110kw-75-edition-led/o/1835824",
-"foto": "https://www.schadeautos.nl/cache/picture/861/1835824/6f08ce3b35ffc1fd8f6789fb0636aee3~v197316468.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797316524.8908765,
-"laatst": 1797316524.8908765,
-"keer": 0,
-"fout": ""
-},
-"1835823": {
-"melding": {
-"titel": "Citroën C3 Aircross (2026)",
-"bericht": "1.2 Aut. Max\n€ 12.650 · 3.005 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/citroen-c3-aircross-1-2-aut-max/o/1835823",
-"foto": "https://www.schadeautos.nl/cache/picture/861/1835823/631aa1b43b1d5612e2176e2fdea86053~v197316336.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797316525.0058403,
-"laatst": 1797316525.0058403,
-"keer": 0,
-"fout": ""
-},
 "1835834": {
 "melding": {
 "titel": "Volkswagen Polo (2023)",
