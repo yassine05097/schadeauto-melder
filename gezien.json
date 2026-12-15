@@ -14593,38 +14593,24 @@
 "1836396",
 "1836398",
 "1836399",
-"1836236"
+"1836236",
+"1836400"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836399,
+"hoogste_id": 1836400,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1836400",
 "1834576",
 "1835555",
 "1833287",
-"1833417",
-"1836236"
+"1833417"
 ]
 },
 "wachtrij": {
-"1836367": {
-"melding": {
-"titel": "Ford Puma (2024)",
-"bericht": "1.0 EcoBoost Hybrid Automaat St-Line\n€ 10.750 · 26.426 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/ford-puma-1-0-ecoboost-hybrid-automaat-st-line/o/1836367",
-"foto": "https://www.schadeautos.nl/cache/picture/899/1836367/2fdc48c1bb7263b0186beb5211b5ceb6~v197354212.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797354327.3065,
-"laatst": 1797354327.3065,
-"keer": 0,
-"fout": ""
-},
 "1836365": {
 "melding": {
 "titel": "Toyota Yaris Cross (2024)",
@@ -14864,6 +14850,21 @@
 "laatst": 1797363634.081992,
 "keer": 0,
 "fout": ""
+},
+"1836400": {
+"melding": {
+"titel": "Audi A3 (2026)",
+"bericht": "Sportback NEW! 35 TFSI 150PK S-tronic S-line PANO VOL!\n€ 26.990 · 7.434 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-a3-sportback-new-35-tfsi-150pk-s-tronic-s-line-pano-vol/o/1836400",
+"foto": "https://www.schadeautos.nl/cache/picture/871/1836400/e26d1ea11f44b3c2458ab987796fde7e~v197364798.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797365132.2634497,
+"laatst": 1797365132.2634497,
+"keer": 0,
+"fout": ""
 }
 },
 "storing": {},
@@ -14874,6 +14875,6 @@
 }
 },
 "zoekpagina_leeg": {
-"personenautos": 1797361527.6560612
+"personenautos": 1797365129.3387964
 }
 }
