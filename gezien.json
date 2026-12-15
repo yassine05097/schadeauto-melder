@@ -14565,38 +14565,24 @@
 "1836362",
 "1836361",
 "1836364",
-"1836363"
+"1836363",
+"1836367"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836364,
+"hoogste_id": 1836367,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1836367",
 "1836362",
 "1836357",
 "1835833",
-"1836348",
-"1836356"
+"1836348"
 ]
 },
 "wachtrij": {
-"1836122": {
-"melding": {
-"titel": "Ford Focus (2024)",
-"bericht": "Ford FOCUS 1.0 EcoBoost Hybrid ST Line X\n€ 8.750 · 42.500 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/ford-focus-ford-focus-1-0-ecoboost-hybrid-st-line-x/o/1836122",
-"foto": "https://www.schadeautos.nl/cache/picture/10/1836122/019b8fac30c6515d2dce39675b038c33~v197342638.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797343262.9220924,
-"laatst": 1797343262.9220924,
-"keer": 0,
-"fout": ""
-},
 "1836219": {
 "melding": {
 "titel": "Renault Captur (2025)",
@@ -14939,6 +14925,21 @@
 ],
 "sinds": 1797353434.3221257,
 "laatst": 1797353434.3221257,
+"keer": 0,
+"fout": ""
+},
+"1836367": {
+"melding": {
+"titel": "Ford Puma (2024)",
+"bericht": "1.0 EcoBoost Hybrid Automaat St-Line\n€ 10.750 · 26.426 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/ford-puma-1-0-ecoboost-hybrid-automaat-st-line/o/1836367",
+"foto": "https://www.schadeautos.nl/cache/picture/899/1836367/2fdc48c1bb7263b0186beb5211b5ceb6~v197354212.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797354327.3065,
+"laatst": 1797354327.3065,
 "keer": 0,
 "fout": ""
 }
