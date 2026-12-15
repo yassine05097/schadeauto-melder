@@ -14542,7 +14542,9 @@
 "1835633",
 "1836181",
 "1836326",
-"1836329"
+"1836329",
+"1827433",
+"1827438"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -14551,11 +14553,11 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1831259",
-"1836329",
-"1834005",
-"1835633",
-"1836181"
+"1827447",
+"1822602",
+"1827433",
+"1827533",
+"1827438"
 ]
 },
 "wachtrij": {
@@ -15066,6 +15068,21 @@
 ],
 "sinds": 1797349237.1444046,
 "laatst": 1797349237.1444046,
+"keer": 0,
+"fout": ""
+},
+"1827438": {
+"melding": {
+"titel": "Opnieuw geplaatst: Porsche Cayenne (2024)",
+"bericht": "3.0 E-Hybrid Pano Sport Chrono Memory Bose ACC 360° SHZ\n€ 69.950 · 53.621 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/porsche-cayenne-3-0-e-hybrid-pano-sport-chrono-memory-bose-acc-360-shz/o/1827438",
+"foto": "https://www.schadeautos.nl/gfx/build-year.png"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797349832.913252,
+"laatst": 1797349832.913252,
 "keer": 0,
 "fout": ""
 }
