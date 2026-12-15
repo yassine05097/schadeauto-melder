@@ -14359,20 +14359,23 @@
 "1835932",
 "1835937",
 "1789110",
-"1828896"
+"1828896",
+"1835939",
+"1835942",
+"1835941"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835937,
+"hoogste_id": 1835942,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1828896",
-"1833311",
-"1835094",
-"1835937",
-"1827546"
+"1835939",
+"1835942",
+"1835941",
+"1833152",
+"1825099"
 ]
 },
 "wachtrij": {
@@ -14733,6 +14736,21 @@
 ],
 "sinds": 1797329733.5660489,
 "laatst": 1797329733.5660489,
+"keer": 0,
+"fout": ""
+},
+"1835941": {
+"melding": {
+"titel": "Skoda Fabia (2025)",
+"bericht": "DSG - NAVI - KLIMA\nexportprijs € 8.900 · 22.062 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/skoda-fabia-dsg-navi-klima/o/1835941",
+"foto": "https://www.schadeautos.nl/cache/picture/967/1835941/947474957acb691c85b7151750caa019~v197329889.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797330032.72552,
+"laatst": 1797330032.72552,
 "keer": 0,
 "fout": ""
 }
