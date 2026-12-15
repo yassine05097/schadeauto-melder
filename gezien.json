@@ -14587,20 +14587,21 @@
 "1836388",
 "1836387",
 "1836391",
-"1836394"
+"1836394",
+"1836395"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836394,
+"hoogste_id": 1836395,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1836395",
 "1836394",
 "1836391",
 "1828057",
-"1819941",
-"1836390"
+"1819941"
 ]
 },
 "wachtrij": {
@@ -14901,6 +14902,21 @@
 ],
 "sinds": 1797359726.4087503,
 "laatst": 1797359726.4087503,
+"keer": 0,
+"fout": ""
+},
+"1836395": {
+"melding": {
+"titel": "Mercedes B-klasse (2022)",
+"bericht": "B 200 D Getriebe problem\n€ 6.200 · 172.491 km · diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-b-klasse-b-200-d-getriebe-problem/o/1836395",
+"foto": "https://www.schadeautos.nl/cache/picture/173/1836395/beca8e9319b9786159c6b457f329e187~v197360493.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797360633.5940554,
+"laatst": 1797360633.5940554,
 "keer": 0,
 "fout": ""
 }
