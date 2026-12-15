@@ -14406,20 +14406,22 @@
 "1836050",
 "1836049",
 "1836047",
-"1836043"
+"1836043",
+"1836051",
+"1836053"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836050,
+"hoogste_id": 1836053,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1836051",
+"1836053",
 "1829569",
 "1836050",
-"1836049",
-"1836047",
-"1836043"
+"1836049"
 ]
 },
 "wachtrij": {
@@ -14810,6 +14812,36 @@
 ],
 "sinds": 1797333332.7152545,
 "laatst": 1797333332.7152545,
+"keer": 0,
+"fout": ""
+},
+"1836051": {
+"melding": {
+"titel": "Nissan Qashqai (2023)",
+"bericht": "PANO 1.5 E-POWER N-CONNECTA AUTOMAAT NAVI CLIMA CAMERA LED B.J 06-2023\n€ 13.990 · 75.000 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/nissan-qashqai-pano-1-5-e-power-n-connecta-automaat-navi-clima-camera-led-b-j-06-2023/o/1836051",
+"foto": "https://www.schadeautos.nl/cache/picture/947/1836051/b9ca4652f2e4bf8b64d4dc2790fd53cf~v197335667.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797335732.9452207,
+"laatst": 1797335732.9452207,
+"keer": 0,
+"fout": ""
+},
+"1836053": {
+"melding": {
+"titel": "Kia Stonic (2025)",
+"bericht": "Stonic (YB) SUV 1.0i T-GDi 12V Eco-Dynamics+ (G3LF) [74kW] (01-2021/.= =2E.)\n€ 12.995 · 21.791 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-stonic-stonic-yb-suv-1-0i-t-gdi-12v-eco-dynamics-g3lf-74kw-01-2021-2e/o/1836053",
+"foto": "https://www.schadeautos.nl/cache/picture/693/1836053/9a85f91ca6e03bc60d1bf99a68fa2f63~v197335574.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797335733.185503,
+"laatst": 1797335733.185503,
 "keer": 0,
 "fout": ""
 }
