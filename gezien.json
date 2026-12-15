@@ -14284,23 +14284,40 @@
 "1828112",
 "1835808",
 "1835811",
-"1835810"
+"1835810",
+"1835812"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835811,
+"hoogste_id": 1835812,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1835812",
 "1835811",
 "1835810",
 "1835808",
-"1830715",
-"1828112"
+"1830715"
 ]
 },
-"wachtrij": {},
+"wachtrij": {
+"1835812": {
+"melding": {
+"titel": "Opel Corsa (2025)",
+"bericht": "GS-LINE Automaat Virtual DriveMode Navi Led Camera LaneAssist Stuurverw. MirrorScreen 74KW/101PK\n€ 6.950 · 14.900 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-corsa-gs-line-automaat-virtual-drivemode-navi-led-camera-laneassist-stuurverw-mirrorscreen-74kw-101pk/o/1835812",
+"foto": "https://www.schadeautos.nl/cache/picture/1013/1835812/53cf05b8ddbeafa889255e1a314b0404~v197301602.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797301844.9940355,
+"laatst": 1797301844.9940355,
+"keer": 0,
+"fout": ""
+}
+},
 "storing": {},
 "kanaal_storing": {
 "WhatsApp": {
