@@ -14600,113 +14600,24 @@
 "1836403",
 "1836404",
 "1836406",
-"1836407"
+"1836407",
+"1836408"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836407,
+"hoogste_id": 1836408,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1836408",
 "1836407",
 "1836406",
 "1836404",
-"1836403",
-"1836402"
+"1836403"
 ]
 },
 "wachtrij": {
-"1836384": {
-"melding": {
-"titel": "Audi A3 (2022)",
-"bericht": "exportprijs € 6.500 · 164.760 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-a3/o/1836384",
-"foto": "https://www.schadeautos.nl/cache/picture/819/1836384/a134e5f1d70016145bef2b042711da62~v197357834.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797357934.2031121,
-"laatst": 1797357934.2031121,
-"keer": 0,
-"fout": ""
-},
-"1836383": {
-"melding": {
-"titel": "Mercedes E-klasse (2024)",
-"bericht": "E 300\nexportprijs € 14.900 · 16.284 km · hybride",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-e-klasse-e-300/o/1836383",
-"foto": "https://www.schadeautos.nl/cache/picture/819/1836383/3bc2c8c98171b1e3c4e5e7ea0267b85f~v197357746.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797357934.4644506,
-"laatst": 1797357934.4644506,
-"keer": 0,
-"fout": ""
-},
-"1836390": {
-"melding": {
-"titel": "Renault Captur (2026)",
-"bericht": "exportprijs € 4.400 · 17.953 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-captur/o/1836390",
-"foto": "https://www.schadeautos.nl/cache/picture/819/1836390/634aa83c90747ec8a7e7c4a1c05634c6~v197358182.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797358233.9405658,
-"laatst": 1797358233.9405658,
-"keer": 0,
-"fout": ""
-},
-"1836389": {
-"melding": {
-"titel": "Hyundai I-30 (2022)",
-"bericht": "i30\nexportprijs € 3.950 · 59.888 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/hyundai-i-30-i30/o/1836389",
-"foto": "https://www.schadeautos.nl/cache/picture/819/1836389/cd039376e6926305fd03f5e451c10cf8~v197358176.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797358234.07427,
-"laatst": 1797358234.07427,
-"keer": 0,
-"fout": ""
-},
-"1836388": {
-"melding": {
-"titel": "Citroën C4 (2026)",
-"bericht": "exportprijs € 14.800 · 1.503 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/citroen-c4/o/1836388",
-"foto": "https://www.schadeautos.nl/cache/picture/819/1836388/d76f8b00853e91be42d3104d957e4ef6~v197358171.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797358234.201918,
-"laatst": 1797358234.201918,
-"keer": 0,
-"fout": ""
-},
-"1836387": {
-"melding": {
-"titel": "Toyota Yaris (2022)",
-"bericht": "exportprijs € 6.250 · 62.131 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/toyota-yaris/o/1836387",
-"foto": "https://www.schadeautos.nl/cache/picture/819/1836387/b5029c86cfa40cb5d2fd716ff694fb19~v197358166.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797358234.3359551,
-"laatst": 1797358234.3359551,
-"keer": 0,
-"fout": ""
-},
 "1836394": {
 "melding": {
 "titel": "Mercedes Cla-klasse (2026)",
@@ -14851,6 +14762,6 @@
 }
 },
 "zoekpagina_leeg": {
-"personenautos": 1797365129.3387964
+"personenautos": 1797369035.6373284
 }
 }
