@@ -14456,38 +14456,26 @@
 "1836171",
 "1836148",
 "1836170",
-"1836161"
+"1836161",
+"1836177",
+"1836165",
+"1836167"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836172,
+"hoogste_id": 1836177,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1836172",
-"1836171",
-"1836148",
-"1836170",
-"1836161"
+"1836177",
+"1836165",
+"1825288",
+"1815930",
+"1836167"
 ]
 },
 "wachtrij": {
-"1828896": {
-"melding": {
-"titel": "Opnieuw geplaatst: Citroën C3 (2023)",
-"bericht": "€ 6.500 · 88.000 km · diesel",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/citroen-c3/o/1828896",
-"foto": "https://www.schadeautos.nl/picture/987/m/1828896/4radpgm0uk8901p181llepd1qp4k68jk~v197329710.jpeg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797329733.5660489,
-"laatst": 1797329733.5660489,
-"keer": 0,
-"fout": ""
-},
 "1835941": {
 "melding": {
 "titel": "Skoda Fabia (2025)",
@@ -14935,6 +14923,36 @@
 ],
 "sinds": 1797340533.6039417,
 "laatst": 1797340533.6039417,
+"keer": 0,
+"fout": ""
+},
+"1836177": {
+"melding": {
+"titel": "Nissan Qashqai (2024)",
+"bericht": "1.5 e-Power Limited Edition\n€ 8.900 · 59.005 km · hybride",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/nissan-qashqai-1-5-e-power-limited-edition/o/1836177",
+"foto": "https://www.schadeautos.nl/cache/picture/7/1836177/31c9abaa249a4dd5131ad7376d1aabb7~v197340722.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797340831.7427614,
+"laatst": 1797340831.7427614,
+"keer": 0,
+"fout": ""
+},
+"1836165": {
+"melding": {
+"titel": "Volkswagen Polo (2024)",
+"bericht": "2.0 TSI GTI AUTOMAAT 207PK NAP\n€ 18.900 · 26.748 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-polo-2-0-tsi-gti-automaat-207pk-nap/o/1836165",
+"foto": "https://www.schadeautos.nl/cache/picture/104/1836165/9be826abb1d7226270daf357bea89642~v197340723.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797340831.7741506,
+"laatst": 1797340831.7741506,
 "keer": 0,
 "fout": ""
 }
