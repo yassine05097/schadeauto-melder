@@ -14579,38 +14579,25 @@
 "1836378",
 "1836382",
 "1836381",
-"1836380"
+"1836380",
+"1836384",
+"1836383"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836382,
+"hoogste_id": 1836384,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1836384",
+"1836383",
 "1817127",
 "1822560",
-"1836382",
-"1836381",
-"1836380"
+"1836382"
 ]
 },
 "wachtrij": {
-"1835868": {
-"melding": {
-"titel": "Hyundai I-10 (2024)",
-"bericht": "1.0 Airco Camera 36.239 km NAP Comfort\n€ 4.485 · 36.239 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/hyundai-i-10-1-0-airco-camera-36-239-km-nap-comfort/o/1835868",
-"foto": "https://www.schadeautos.nl/cache/picture/66/1835868/6f4883031cd3a3473c1385eab4521662~v197325605.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797346858.554295,
-"laatst": 1797346858.554295,
-"keer": 0,
-"fout": ""
-},
 "1836300": {
 "melding": {
 "titel": "Toyota Corolla (2023)",
@@ -14878,6 +14865,36 @@
 ],
 "sinds": 1797357660.4950035,
 "laatst": 1797357660.4950035,
+"keer": 0,
+"fout": ""
+},
+"1836384": {
+"melding": {
+"titel": "Audi A3 (2022)",
+"bericht": "exportprijs € 6.500 · 164.760 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-a3/o/1836384",
+"foto": "https://www.schadeautos.nl/cache/picture/819/1836384/a134e5f1d70016145bef2b042711da62~v197357834.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797357934.2031121,
+"laatst": 1797357934.2031121,
+"keer": 0,
+"fout": ""
+},
+"1836383": {
+"melding": {
+"titel": "Mercedes E-klasse (2024)",
+"bericht": "E 300\nexportprijs € 14.900 · 16.284 km · hybride",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-e-klasse-e-300/o/1836383",
+"foto": "https://www.schadeautos.nl/cache/picture/819/1836383/3bc2c8c98171b1e3c4e5e7ea0267b85f~v197357746.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797357934.4644506,
+"laatst": 1797357934.4644506,
 "keer": 0,
 "fout": ""
 }
