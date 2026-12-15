@@ -14459,38 +14459,24 @@
 "1836161",
 "1836177",
 "1836165",
-"1836167"
+"1836167",
+"1836183"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836177,
+"hoogste_id": 1836183,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1836183",
 "1836177",
 "1836165",
 "1825288",
-"1815930",
-"1836167"
+"1815930"
 ]
 },
 "wachtrij": {
-"1835941": {
-"melding": {
-"titel": "Skoda Fabia (2025)",
-"bericht": "DSG - NAVI - KLIMA\nexportprijs € 8.900 · 22.062 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/skoda-fabia-dsg-navi-klima/o/1835941",
-"foto": "https://www.schadeautos.nl/cache/picture/967/1835941/947474957acb691c85b7151750caa019~v197329889.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797330032.72552,
-"laatst": 1797330032.72552,
-"keer": 0,
-"fout": ""
-},
 "1835947": {
 "melding": {
 "titel": "Audi Q2 (2023)",
