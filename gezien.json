@@ -14563,20 +14563,22 @@
 "1836356",
 "1836359",
 "1836362",
-"1836361"
+"1836361",
+"1836364",
+"1836363"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836362,
+"hoogste_id": 1836364,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1836364",
+"1836363",
 "1836362",
-"1836361",
 "1836357",
-"1835833",
-"1836348"
+"1835833"
 ]
 },
 "wachtrij": {
@@ -14952,6 +14954,21 @@
 ],
 "sinds": 1797352527.2576056,
 "laatst": 1797352527.2576056,
+"keer": 0,
+"fout": ""
+},
+"1836364": {
+"melding": {
+"titel": "Alfa Romeo Junior (2025)",
+"bericht": "1.2 ENTRY\n€ 8.600 · 26.180 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/alfa-romeo-junior-1-2-entry/o/1836364",
+"foto": "https://www.schadeautos.nl/cache/picture/909/1836364/9d79ee7e73f3ef748d7ea1de3fbb3de7~v197353262.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797353434.3221257,
+"laatst": 1797353434.3221257,
 "keer": 0,
 "fout": ""
 }
