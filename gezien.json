@@ -14440,38 +14440,28 @@
 "1836133",
 "1836125",
 "1836130",
-"1836127"
+"1836127",
+"1836135",
+"1836143",
+"1836142",
+"1836141",
+"1836128"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836133,
+"hoogste_id": 1836143,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1836133",
-"1836125",
-"1836130",
-"1836127",
-"1836124"
+"1836135",
+"1836143",
+"1836142",
+"1836141",
+"1836128"
 ]
 },
 "wachtrij": {
-"1835929": {
-"melding": {
-"titel": "Volkswagen T-Cross (2024)",
-"bericht": "AUTOMAAT 116 PK NAVI CLIMA CAMERA B.J 12-2024\n€ 15.750 · 19.000 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-t-cross-automaat-116-pk-navi-clima-camera-b-j-12-2024/o/1835929",
-"foto": "https://www.schadeautos.nl/gfx/build-year.png"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797328530.0373578,
-"laatst": 1797328530.0373578,
-"keer": 0,
-"fout": ""
-},
 "1835936": {
 "melding": {
 "titel": "BMW X5 (2022)",
@@ -14859,6 +14849,36 @@
 ],
 "sinds": 1797339324.8299904,
 "laatst": 1797339324.8299904,
+"keer": 0,
+"fout": ""
+},
+"1836135": {
+"melding": {
+"titel": "Kia Picanto (2022)",
+"bericht": "1.0 DPI Comfortline Airco 67pk\n€ 5.250 · 146.675 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-picanto-1-0-dpi-comfortline-airco-67pk/o/1836135",
+"foto": "https://www.schadeautos.nl/cache/picture/7/1836135/8420d72507644f9b137928ae00387945~v197339484.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797339655.5806773,
+"laatst": 1797339655.5806773,
+"keer": 0,
+"fout": ""
+},
+"1836142": {
+"melding": {
+"titel": "Ford Kuga (2025)",
+"bericht": "2.5 PHEV Titanium Pano ACC AHK SHZ Camera Apple/Android\n€ 12.750 · 58.866 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/ford-kuga-2-5-phev-titanium-pano-acc-ahk-shz-camera-apple-android/o/1836142",
+"foto": "https://www.schadeautos.nl/cache/picture/366/1836142/547878b026f0d90018d633eb1b25fbb1~v197339518.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797339655.61253,
+"laatst": 1797339655.61253,
 "keer": 0,
 "fout": ""
 }
