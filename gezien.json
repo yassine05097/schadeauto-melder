@@ -14351,20 +14351,22 @@
 "1835924",
 "1835923",
 "1768874",
-"1835925"
+"1835925",
+"1835931",
+"1835929"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1835925,
+"hoogste_id": 1835931,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1835925",
-"1833112",
-"1835922",
-"1797188",
-"1835924"
+"1835931",
+"1835929",
+"1833424",
+"1794282",
+"1835925"
 ]
 },
 "wachtrij": {
@@ -14379,9 +14381,9 @@
 "WhatsApp"
 ],
 "sinds": 1797319525.208279,
-"laatst": 1797319525.208279,
-"keer": 0,
-"fout": ""
+"laatst": 1797328528.8837187,
+"keer": 1,
+"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
 },
 "1835844": {
 "melding": {
@@ -14637,13 +14639,28 @@
 "laatst": 1797327933.8242009,
 "keer": 0,
 "fout": ""
+},
+"1835929": {
+"melding": {
+"titel": "Volkswagen T-Cross (2024)",
+"bericht": "AUTOMAAT 116 PK NAVI CLIMA CAMERA B.J 12-2024\n€ 15.750 · 19.000 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-t-cross-automaat-116-pk-navi-clima-camera-b-j-12-2024/o/1835929",
+"foto": "https://www.schadeautos.nl/gfx/build-year.png"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797328530.0373578,
+"laatst": 1797328530.0373578,
+"keer": 0,
+"fout": ""
 }
 },
 "storing": {},
 "kanaal_storing": {
 "WhatsApp": {
 "sinds": 1791487272.8609586,
-"geprobeerd": 1797324637.3627484
+"geprobeerd": 1797328525.1999447
 }
 },
 "zoekpagina_leeg": {
