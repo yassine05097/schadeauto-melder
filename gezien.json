@@ -14450,38 +14450,24 @@
 "1836153",
 "1836150",
 "1836119",
-"1836145"
+"1836145",
+"1836159"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836153,
+"hoogste_id": 1836159,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1836159",
 "1836138",
 "1836153",
 "1836150",
-"1836119",
-"1836145"
+"1836119"
 ]
 },
 "wachtrij": {
-"1835936": {
-"melding": {
-"titel": "BMW X5 (2022)",
-"bericht": "xDrive 30d 210KW M Sport Laser Pano HUD\n€ 21.900 · 1 km · hybride diesel",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-x5-xdrive-30d-210kw-m-sport-laser-pano-hud/o/1835936",
-"foto": "https://www.schadeautos.nl/gfx/build-year.png"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797329135.0029209,
-"laatst": 1797339937.2318287,
-"keer": 1,
-"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
-},
 "1835937": {
 "melding": {
 "titel": "Audi A1 (2024)",
