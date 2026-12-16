@@ -14774,20 +14774,22 @@
 "1835870",
 "1835871",
 "1836695",
-"1836686"
+"1836686",
+"1836709",
+"1836704"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836695,
+"hoogste_id": 1836709,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1836695",
-"1828156",
-"1836686",
-"1836433",
-"1810842"
+"1836709",
+"1836704",
+"1827883",
+"1827878",
+"1827874"
 ]
 },
 "wachtrij": {
@@ -15150,6 +15152,21 @@
 "laatst": 1797433536.7437224,
 "keer": 0,
 "fout": ""
+},
+"1836709": {
+"melding": {
+"titel": "Fiat Qubo (2026)",
+"bericht": "exportprijs € 14.800 · 8.823 km · diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/fiat-qubo/o/1836709",
+"foto": "https://www.schadeautos.nl/cache/picture/819/1836709/4fd5e6897de2e92e548bcbbe626b8387~v197433768.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797433835.3537347,
+"laatst": 1797433835.3537347,
+"keer": 0,
+"fout": ""
 }
 },
 "storing": {},
@@ -15160,6 +15177,6 @@
 }
 },
 "zoekpagina_leeg": {
-"personenautos": 1797429935.6761777
+"personenautos": 1797433832.631962
 }
 }
