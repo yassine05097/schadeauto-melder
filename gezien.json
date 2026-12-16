@@ -14714,53 +14714,24 @@
 "1836607",
 "1836604",
 "1836606",
-"1836602"
+"1836602",
+"1836612"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836608,
+"hoogste_id": 1836612,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1836612",
 "1832573",
 "1836602",
 "1835644",
-"1835643",
-"1836606"
+"1835643"
 ]
 },
 "wachtrij": {
-"1836490": {
-"melding": {
-"titel": "Seat Ateca (2023)",
-"bericht": "2.0 190 pk FR 4x4 Leder LED Memory Virtual\n69.000 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/seat-ateca-2-0-190-pk-fr-4x4-leder-led-memory-virtual/o/1836490",
-"foto": "https://www.schadeautos.nl/cache/picture/777/1836490/2a9ae17e95856ac69eb2b180831d2cea~v197413339.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797413453.4268324,
-"laatst": 1797413453.4268324,
-"keer": 0,
-"fout": ""
-},
-"1836489": {
-"melding": {
-"titel": "Skoda Scala (2026)",
-"bericht": "TOUR 1.5 150Pk Automaat Stoelverwarming Achteruitrij camera\n15.500 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/skoda-scala-tour-1-5-150pk-automaat-stoelverwarming-achteruitrij-camera/o/1836489",
-"foto": "https://www.schadeautos.nl/cache/picture/777/1836489/418dc54b256228762ca1ecfefb87ece4~v197413105.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797413453.6644716,
-"laatst": 1797413453.6644716,
-"keer": 0,
-"fout": ""
-},
 "1836492": {
 "melding": {
 "titel": "Mercedes B-klasse (2023)",
@@ -15148,6 +15119,21 @@
 ],
 "sinds": 1797423637.2700295,
 "laatst": 1797423637.2700295,
+"keer": 0,
+"fout": ""
+},
+"1836612": {
+"melding": {
+"titel": "Ford Puma (2026)",
+"bericht": "1.0 EcoBoost Hybrid ST-Line\n€ 6.500 · 23.198 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/ford-puma-1-0-ecoboost-hybrid-st-line/o/1836612",
+"foto": "https://www.schadeautos.nl/cache/picture/7/1836612/9ec8b8d7c7a1e00f4d6c902812ce6001~v197424312.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797424527.0469224,
+"laatst": 1797424527.0469224,
 "keer": 0,
 "fout": ""
 }
