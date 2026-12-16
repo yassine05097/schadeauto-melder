@@ -14801,16 +14801,17 @@
 "1836745",
 "1836746",
 "1836741",
-"1836750"
+"1836750",
+"1836754"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836750,
+"hoogste_id": 1836754,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1836750",
+"1836754",
 "1834004",
 "1835643",
 "1835644",
@@ -15160,6 +15161,21 @@
 ],
 "sinds": 1797437735.0510347,
 "laatst": 1797437735.0510347,
+"keer": 0,
+"fout": ""
+},
+"1836754": {
+"melding": {
+"titel": "Opel Movano (2025)",
+"bericht": "€ 15.488 · 46.000 km · diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-movano/o/1836754",
+"foto": "https://www.schadeautos.nl/cache/picture/987/1836754/d464a9846aefa81ea9a15d35e00dcea4~v197441314.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797441333.2454395,
+"laatst": 1797441333.2454395,
 "keer": 0,
 "fout": ""
 }
