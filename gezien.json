@@ -14732,53 +14732,26 @@
 "1836637",
 "1836639",
 "1836640",
-"1836641"
+"1836641",
+"1836644",
+"1836649",
+"1836645"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836641,
+"hoogste_id": 1836649,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1836639",
-"1836640",
-"1836641",
-"1826041",
-"1830778"
+"1836644",
+"1836649",
+"1796444",
+"1836645",
+"1836495"
 ]
 },
 "wachtrij": {
-"1836519": {
-"melding": {
-"titel": "Opel Corsa (2026)",
-"bericht": "Ultimate. 1.2 Direct Injection Turbo 74 kW (100 PS). MT6. S/S\n€ 8.700 · 1.717 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-corsa-ultimate-1-2-direct-injection-turbo-74-kw-100-ps-mt6-s-s/o/1836519",
-"foto": "https://www.schadeautos.nl/cache/picture/323/1836519/48060b893fba0ce1ec3f134ea250e143~v197417117.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797417333.9285886,
-"laatst": 1797417333.9285886,
-"keer": 0,
-"fout": ""
-},
-"1836521": {
-"melding": {
-"titel": "Hyundai Bayon (2025)",
-"bericht": "AUTOMAAT NAVI AIRCO CAMERA 102 PK B.J 11-2025\n€ 12.500 · 1.800 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/hyundai-bayon-automaat-navi-airco-camera-102-pk-b-j-11-2025/o/1836521",
-"foto": "https://www.schadeautos.nl/cache/picture/947/1836521/6e27df1d7aedfa6a8297d2a3b701a310~v197417389.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797417632.599703,
-"laatst": 1797417632.599703,
-"keer": 0,
-"fout": ""
-},
 "1836523": {
 "melding": {
 "titel": "Dacia Duster (2024)",
@@ -15151,6 +15124,21 @@
 ],
 "sinds": 1797427848.3094833,
 "laatst": 1797427848.3094833,
+"keer": 0,
+"fout": ""
+},
+"1836644": {
+"melding": {
+"titel": "Seat Ibiza (2022)",
+"bericht": "1.0 EcoTSI Style Business Intense\n€ 9.450 · 63.273 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/seat-ibiza-1-0-ecotsi-style-business-intense/o/1836644",
+"foto": "https://www.schadeautos.nl/cache/picture/2/1836644/d3afe0da3f008d87dc02bd7e9e8da9d5~v197428302.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797428436.2510595,
+"laatst": 1797428436.2510595,
 "keer": 0,
 "fout": ""
 }
