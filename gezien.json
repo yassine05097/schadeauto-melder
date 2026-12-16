@@ -14657,38 +14657,26 @@
 "1836492",
 "1836493",
 "1560993",
-"1725565"
+"1725565",
+"1836496",
+"1836495",
+"1836494"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836493,
+"hoogste_id": 1836496,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1560993",
-"1834526",
-"1835562",
-"1725565",
-"1835121"
+"1836496",
+"1836495",
+"1836494",
+"1735692",
+"1560993"
 ]
 },
 "wachtrij": {
-"1836424": {
-"melding": {
-"titel": "Opel Corsa (2023)",
-"bericht": "1.5 D Elegance Navi Airco\n€ 8.950 · 142.071 km · diesel",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-corsa-1-5-d-elegance-navi-airco/o/1836424",
-"foto": "https://www.schadeautos.nl/cache/picture/861/1836424/d08cf3377a018a8e86664cdd361bc4c4~v197403069.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797403242.1071837,
-"laatst": 1797403242.1071837,
-"keer": 0,
-"fout": ""
-},
 "1836426": {
 "melding": {
 "titel": "Mercedes E-klasse (2025)",
