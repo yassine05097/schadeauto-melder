@@ -14808,20 +14808,22 @@
 "1836766",
 "1836765",
 "1836764",
-"1836767"
+"1836767",
+"1836771",
+"1836770"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836767,
+"hoogste_id": 1836771,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1836771",
+"1836770",
 "1836501",
 "1836767",
-"1832339",
-"1836766",
-"1836765"
+"1832339"
 ]
 },
 "wachtrij": {
@@ -15019,6 +15021,36 @@
 "laatst": 1797444329.7415287,
 "keer": 0,
 "fout": ""
+},
+"1836771": {
+"melding": {
+"titel": "Volkswagen T-Cross (2023)",
+"bericht": "exportprijs € 5.500 · 31.304 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-t-cross/o/1836771",
+"foto": "https://www.schadeautos.nl/cache/picture/819/1836771/444430d6089a7a3023a4f31251a1b6b5~v197444612.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797444936.6064634,
+"laatst": 1797444936.6064634,
+"keer": 0,
+"fout": ""
+},
+"1836770": {
+"melding": {
+"titel": "Volkswagen ID.3 (2023)",
+"bericht": "exportprijs € 5.500 · 42.317 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-id-3/o/1836770",
+"foto": "https://www.schadeautos.nl/cache/picture/819/1836770/bfd780e8e9d67e6634a75d90ecaa99a4~v197444610.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797444936.7020502,
+"laatst": 1797444936.7020502,
+"keer": 0,
+"fout": ""
 }
 },
 "storing": {},
@@ -15029,6 +15061,6 @@
 }
 },
 "zoekpagina_leeg": {
-"personenautos": 1797441040.8179183
+"personenautos": 1797444933.9667003
 }
 }
