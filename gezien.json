@@ -14804,83 +14804,26 @@
 "1836750",
 "1836754",
 "1836762",
-"1836760"
+"1836760",
+"1836766",
+"1836765",
+"1836764"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836762,
+"hoogste_id": 1836766,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1836762",
-"1836760",
-"1836754",
-"1836750",
-"1834004"
+"1832339",
+"1836766",
+"1836765",
+"1836764",
+"1836762"
 ]
 },
 "wachtrij": {
-"1836690": {
-"melding": {
-"titel": "Seat Arona (2024)",
-"bericht": "TSI NAVI CLIMA CAMERA CRUISE VIRT DASH B.J 2024\n€ 10.500 · 42.000 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/seat-arona-tsi-navi-clima-camera-cruise-virt-dash-b-j-2024/o/1836690",
-"foto": "https://www.schadeautos.nl/gfx/build-year.png"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797432927.1522367,
-"laatst": 1797432927.1522367,
-"keer": 0,
-"fout": ""
-},
-"1836691": {
-"melding": {
-"titel": "Ford Focus (2024)",
-"bericht": "exportprijs € 6.500 · 38.000 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/ford-focus/o/1836691",
-"foto": "https://www.schadeautos.nl/cache/picture/819/1836691/aec7f3fb7b966b7c61616115faa2b1c4~v197432819.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797432927.3382816,
-"laatst": 1797432927.3382816,
-"keer": 0,
-"fout": ""
-},
-"1836433": {
-"melding": {
-"titel": "Kia Picanto (2023)",
-"bericht": "1.0 DPi Airco ComfortLine\n€ 4.560 · 156.428 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-picanto-1-0-dpi-airco-comfortline/o/1836433",
-"foto": "https://www.schadeautos.nl/cache/picture/66/1836433/b918454deedbe877169bca4ba30b3741~v197407630.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797433258.3967416,
-"laatst": 1797433258.3967416,
-"keer": 0,
-"fout": ""
-},
-"1836432": {
-"melding": {
-"titel": "Hyundai I-10 (2025)",
-"bericht": "1.0 Automaat Carpas Navi Camera Airco\n€ 8.870 · 19.575 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/hyundai-i-10-1-0-automaat-carpas-navi-camera-airco/o/1836432",
-"foto": "https://www.schadeautos.nl/cache/picture/66/1836432/d76f4ccf50ce9883f4c8acae76092e33~v197407266.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797433258.4401138,
-"laatst": 1797433258.4401138,
-"keer": 0,
-"fout": ""
-},
 "1836695": {
 "melding": {
 "titel": "Volkswagen T-Roc (2027)",
@@ -15073,6 +15016,36 @@
 ],
 "sinds": 1797443725.276668,
 "laatst": 1797443725.276668,
+"keer": 0,
+"fout": ""
+},
+"1836765": {
+"melding": {
+"titel": "Peugeot 208 (2023)",
+"bericht": "exportprijs € 2.950 · 50.746 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/peugeot-208/o/1836765",
+"foto": "https://www.schadeautos.nl/cache/picture/819/1836765/c3bac68a12fb2c6d06789f964180b2d0~v197443958.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797444065.9520032,
+"laatst": 1797444065.9520032,
+"keer": 0,
+"fout": ""
+},
+"1836764": {
+"melding": {
+"titel": "Peugeot 308 (2023)",
+"bericht": "exportprijs € 4.400 · 181.802 km · hybride",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/peugeot-308/o/1836764",
+"foto": "https://www.schadeautos.nl/cache/picture/819/1836764/5bfad131618624b110751d61d2f6cd18~v197443955.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797444066.2131286,
+"laatst": 1797444066.2131286,
 "keer": 0,
 "fout": ""
 }
