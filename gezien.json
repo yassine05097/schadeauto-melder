@@ -14618,20 +14618,22 @@
 "1836425",
 "1836426",
 "1835667",
-"1836351"
+"1836351",
+"1836429",
+"1836428"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836426,
+"hoogste_id": 1836429,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1836429",
+"1836428",
 "1830683",
 "1835667",
-"1836351",
-"1824908",
-"1836426"
+"1836351"
 ]
 },
 "wachtrij": {
@@ -14692,6 +14694,36 @@
 ],
 "sinds": 1797405332.4394612,
 "laatst": 1797405332.4394612,
+"keer": 0,
+"fout": ""
+},
+"1836429": {
+"melding": {
+"titel": "Mercedes AMG (2024)",
+"bericht": "CLE 53 4Matic+ Coupe PANO/AHK/360/NAVI\n€ 52.900 · 24.946 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-amg-cle-53-4matic-coupe-pano-ahk-360-navi/o/1836429",
+"foto": "https://www.schadeautos.nl/cache/picture/1018/1836429/8202414ebd50acd197652430cd51accf~v197405909.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797405933.0478108,
+"laatst": 1797405933.0478108,
+"keer": 0,
+"fout": ""
+},
+"1836428": {
+"melding": {
+"titel": "Citroën C5 Aircross (2022)",
+"bericht": "1.5 HDI\n€ 5.750 · 168.480 km · diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/citroen-c5-aircross-1-5-hdi/o/1836428",
+"foto": "https://www.schadeautos.nl/cache/picture/909/1836428/ef2eef18d1ccb02d0d2eaecb414b8dde~v197405856.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797405933.2853084,
+"laatst": 1797405933.2853084,
 "keer": 0,
 "fout": ""
 }
