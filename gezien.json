@@ -14802,20 +14802,22 @@
 "1836746",
 "1836741",
 "1836750",
-"1836754"
+"1836754",
+"1836762",
+"1836760"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836754,
+"hoogste_id": 1836762,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1836762",
+"1836760",
 "1836754",
-"1834004",
-"1835643",
-"1835644",
-"1836741"
+"1836750",
+"1834004"
 ]
 },
 "wachtrij": {
@@ -15056,6 +15058,21 @@
 ],
 "sinds": 1797441333.2454395,
 "laatst": 1797441333.2454395,
+"keer": 0,
+"fout": ""
+},
+"1836762": {
+"melding": {
+"titel": "Skoda Kamiq (2023)",
+"bericht": "exportprijs € 7.950 · 44.322 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/skoda-kamiq/o/1836762",
+"foto": "https://www.schadeautos.nl/cache/picture/819/1836762/1e4ba29b1d17d2bd573420d91556f6d9~v197443631.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797443725.276668,
+"laatst": 1797443725.276668,
 "keer": 0,
 "fout": ""
 }
