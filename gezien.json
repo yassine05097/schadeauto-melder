@@ -14704,7 +14704,9 @@
 "1836559",
 "1836584",
 "1836583",
-"1836573"
+"1836573",
+"1778976",
+"1785696"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -14713,11 +14715,11 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1836584",
-"1836583",
-"1836573",
-"1836565",
-"1821414"
+"1778976",
+"1823857",
+"1785696",
+"1823411",
+"1836584"
 ]
 },
 "wachtrij": {
@@ -15213,6 +15215,21 @@
 ],
 "sinds": 1797421236.526043,
 "laatst": 1797421236.526043,
+"keer": 0,
+"fout": ""
+},
+"1778976": {
+"melding": {
+"titel": "Opnieuw geplaatst: Kia Ceed (2023)",
+"bericht": "dynimicline\n€ 6.750 · 60.000 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-ceed-dynimicline/o/1778976",
+"foto": "https://www.schadeautos.nl/cache/picture/63/1778976/7231d0f4440f0bf18e5b57a7347d9981~v180906029.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797421533.724694,
+"laatst": 1797421533.724694,
 "keer": 0,
 "fout": ""
 }
