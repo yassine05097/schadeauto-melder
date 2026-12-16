@@ -14674,20 +14674,21 @@
 "1836512",
 "1836518",
 "1836514",
-"1836519"
+"1836519",
+"1836521"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836519,
+"hoogste_id": 1836521,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1836521",
+"1829904",
 "1836519",
 "1813696",
-"1836518",
-"1828925",
-"1836514"
+"1836518"
 ]
 },
 "wachtrij": {
@@ -15033,6 +15034,21 @@
 ],
 "sinds": 1797417333.9285886,
 "laatst": 1797417333.9285886,
+"keer": 0,
+"fout": ""
+},
+"1836521": {
+"melding": {
+"titel": "Hyundai Bayon (2025)",
+"bericht": "AUTOMAAT NAVI AIRCO CAMERA 102 PK B.J 11-2025\n€ 12.500 · 1.800 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/hyundai-bayon-automaat-navi-airco-camera-102-pk-b-j-11-2025/o/1836521",
+"foto": "https://www.schadeautos.nl/cache/picture/947/1836521/6e27df1d7aedfa6a8297d2a3b701a310~v197417389.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797417632.599703,
+"laatst": 1797417632.599703,
 "keer": 0,
 "fout": ""
 }
