@@ -14772,20 +14772,22 @@
 "1810842",
 "1836432",
 "1835870",
-"1835871"
+"1835871",
+"1836695",
+"1836686"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836694,
+"hoogste_id": 1836695,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1836695",
+"1828156",
+"1836686",
 "1836433",
-"1810842",
-"1836432",
-"1835870",
-"1835871"
+"1810842"
 ]
 },
 "wachtrij": {
@@ -15116,6 +15118,36 @@
 ],
 "sinds": 1797433258.4401138,
 "laatst": 1797433258.4401138,
+"keer": 0,
+"fout": ""
+},
+"1836695": {
+"melding": {
+"titel": "Volkswagen T-Roc (2027)",
+"bericht": "gts52v\n€ 9.750 · 43.006 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-t-roc-gts52v/o/1836695",
+"foto": "https://www.schadeautos.nl/cache/picture/2/1836695/f84834f40c0411ec413d842b58c834fa~v197433216.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797433536.5065114,
+"laatst": 1797433536.5065114,
+"keer": 0,
+"fout": ""
+},
+"1836686": {
+"melding": {
+"titel": "Toyota bZ4X (2026)",
+"bericht": "Dynamic 73kWh\n€ 25.650 · 13.599 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/toyota-bz4x-dynamic-73kwh/o/1836686",
+"foto": "https://www.schadeautos.nl/cache/picture/309/1836686/bd22e6611334a8992f533eb85afcd6a7~v197432763.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797433536.7437224,
+"laatst": 1797433536.7437224,
 "keer": 0,
 "fout": ""
 }
