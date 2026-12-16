@@ -14715,7 +14715,8 @@
 "1836604",
 "1836606",
 "1836602",
-"1836612"
+"1836612",
+"1836334"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -14724,29 +14725,14 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1836334",
 "1836612",
 "1832573",
-"1836602",
-"1835644",
-"1835643"
+"1833322",
+"1836393"
 ]
 },
 "wachtrij": {
-"1836492": {
-"melding": {
-"titel": "Mercedes B-klasse (2023)",
-"bericht": "200 d AUTOMAAT 150 PK-CAMERA-NAVI-PDC-CLIMA\n€ 9.500 · 184.218 km · diesel",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-b-klasse-200-d-automaat-150-pk-camera-navi-pdc-clima/o/1836492",
-"foto": "https://www.schadeautos.nl/cache/picture/898/1836492/3b8fe7d075a14874092df578821b0c68~v197413559.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797413731.3464952,
-"laatst": 1797413731.3464952,
-"keer": 0,
-"fout": ""
-},
 "1836507": {
 "melding": {
 "titel": "Citroën C5 X (2023)",
