@@ -14609,23 +14609,42 @@
 "1836411",
 "1833939",
 "1836416",
-"1836418"
+"1836418",
+"1836421",
+"1836417",
+"1836420"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836418,
+"hoogste_id": 1836421,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1836421",
+"1836417",
+"1836420",
 "1828071",
-"1827198",
-"1836418",
-"1836416",
-"1827578"
+"1827198"
 ]
 },
-"wachtrij": {},
+"wachtrij": {
+"1836421": {
+"melding": {
+"titel": "Citroën C3 (2022)",
+"bericht": "1.2 PureTech Feel Navi Airco\n€ 4.650 · 64.897 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/citroen-c3-1-2-puretech-feel-navi-airco/o/1836421",
+"foto": "https://www.schadeautos.nl/cache/picture/861/1836421/d3097f82be45eba03a60db16ad63a56a~v197402836.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797402924.5752695,
+"laatst": 1797402924.5752695,
+"keer": 0,
+"fout": ""
+}
+},
 "storing": {},
 "kanaal_storing": {
 "WhatsApp": {
