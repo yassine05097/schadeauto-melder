@@ -14689,20 +14689,24 @@
 "1771915",
 "1836541",
 "1836545",
-"1836544"
+"1836544",
+"1836566",
+"1836564",
+"1836563",
+"1836562"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836545,
+"hoogste_id": 1836566,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1836545",
-"1836544",
-"1771915",
-"1831391",
-"1836541"
+"1836566",
+"1833416",
+"1836564",
+"1836563",
+"1836562"
 ]
 },
 "wachtrij": {
@@ -15153,6 +15157,36 @@
 ],
 "sinds": 1797419434.3862717,
 "laatst": 1797419434.3862717,
+"keer": 0,
+"fout": ""
+},
+"1836564": {
+"melding": {
+"titel": "BMW 1-serie (2026)",
+"bericht": "120 M Sport Design Edition Pano ACC Navi Virtual Memory Leder SHZ Apple/Android Camera PDC Clima\n€ 19.950 · 11.457 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-1-serie-120-m-sport-design-edition-pano-acc-navi-virtual-memory-leder-shz-apple-android-camera-pdc-clima/o/1836564",
+"foto": "https://www.schadeautos.nl/cache/picture/366/1836564/3c48c030e9f6350f0c8dbf98ed727193~v197419963.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797420033.0180583,
+"laatst": 1797420033.0180583,
+"keer": 0,
+"fout": ""
+},
+"1836563": {
+"melding": {
+"titel": "Dacia Jogger (2022)",
+"bericht": "1.0 TCe Bi-Fuel Comfort Cruise Apple/Android Camera PDC AHK Airco\n€ 8.150 · 94.174 km · lpg",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/dacia-jogger-1-0-tce-bi-fuel-comfort-cruise-apple-android-camera-pdc-ahk-airco/o/1836563",
+"foto": "https://www.schadeautos.nl/cache/picture/366/1836563/647a14d5ca5fc924350237342376971c~v197419955.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797420033.117471,
+"laatst": 1797420033.117471,
 "keer": 0,
 "fout": ""
 }
