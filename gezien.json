@@ -14780,7 +14780,8 @@
 "1836714",
 "1836713",
 "1836712",
-"1836706"
+"1836706",
+"1836707"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -14789,29 +14790,14 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1827875",
+"1836707",
+"1827891",
 "1827881",
-"1827882",
-"1836706",
-"1686166",
-"1820972"
+"1827882"
 ]
 },
 "wachtrij": {
-"1836602": {
-"melding": {
-"titel": "Suzuki Swift (2026)",
-"bericht": "1.2 Dualjet Hybrid 60 kW Comfort+ Automaat, Navi, Climate & Cruise\n€ 10.995 · 1.400 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/suzuki-swift-1-2-dualjet-hybrid-60-kw-comfort-automaat-navi-climate-cruise/o/1836602",
-"foto": "https://www.schadeautos.nl/cache/picture/344/1836602/17d7461a080bec43b21aea055cae6f94~v197423308.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797423637.2700295,
-"laatst": 1797423637.2700295,
-"keer": 0,
-"fout": ""
-},
 "1836612": {
 "melding": {
 "titel": "Ford Puma (2026)",
