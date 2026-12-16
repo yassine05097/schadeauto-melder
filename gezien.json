@@ -14676,20 +14676,25 @@
 "1836514",
 "1836519",
 "1836521",
-"1836523"
+"1836523",
+"1831553",
+"1836528",
+"1836526",
+"1836294",
+"1836522"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836523,
+"hoogste_id": 1836528,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1836523",
-"1821841",
-"1836521",
-"1829904",
-"1836519"
+"1831553",
+"1836528",
+"1836526",
+"1836294",
+"1836522"
 ]
 },
 "wachtrij": {
@@ -15065,6 +15070,36 @@
 ],
 "sinds": 1797417940.0901086,
 "laatst": 1797417940.0901086,
+"keer": 0,
+"fout": ""
+},
+"1836294": {
+"melding": {
+"titel": "Kia e-Niro (2023)",
+"bericht": "1.6 GDI Edition-7 PHEV AUT\n€ 17.500 · 69.201 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-e-niro-1-6-gdi-edition-7-phev-aut/o/1836294",
+"foto": "https://www.schadeautos.nl/cache/picture/375/1836294/fa4c67eec0937cd77f66690dcd56e4fb~v197412065.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797418233.4954333,
+"laatst": 1797418233.4954333,
+"keer": 0,
+"fout": ""
+},
+"1836522": {
+"melding": {
+"titel": "Dacia Sandero (2023)",
+"bericht": "1.0 TCe 100 ECO-G Expression LPG REST BPM €1000,-!!!\n€ 6.350 · 95.739 km · lpg",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/dacia-sandero-1-0-tce-100-eco-g-expression-lpg-rest-bpm-eur1000/o/1836522",
+"foto": "https://www.schadeautos.nl/cache/picture/252/1836522/d9e66469f27fa4963b7524e904d94daa~v197417504.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797418233.7157729,
+"laatst": 1797418233.7157729,
 "keer": 0,
 "fout": ""
 }
