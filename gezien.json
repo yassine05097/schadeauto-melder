@@ -14740,53 +14740,27 @@
 "1836615",
 "1836655",
 "1836643",
-"1836656"
+"1836656",
+"1836664",
+"1836667",
+"1836657",
+"1836661"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836656,
+"hoogste_id": 1836667,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1836656",
-"1815241",
-"1836655",
-"1836643",
-"1836652"
+"1836664",
+"1797297",
+"1836667",
+"1836657",
+"1836661"
 ]
 },
 "wachtrij": {
-"1836539": {
-"melding": {
-"titel": "Volkswagen Tiguan (2025)",
-"bericht": "2.0 TDI DSG 4Motion R-Line AHK/360/NAVI\n€ 29.900 · 11.429 km · diesel",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-tiguan-2-0-tdi-dsg-4motion-r-line-ahk-360-navi/o/1836539",
-"foto": "https://www.schadeautos.nl/cache/picture/1018/1836539/1bb0de8a87a9016a889ed40e4d927569~v197419104.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797419133.3960853,
-"laatst": 1797419133.3960853,
-"keer": 0,
-"fout": ""
-},
-"1836537": {
-"melding": {
-"titel": "Nissan Qashqai (2023)",
-"bericht": "1.5 E-POWER PANORAMADAK N-CONNECTA AUTOMAAT NAVI CLIMA CAMERA LED B.J 06-2023\n€ 14.950 · 74.000 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/nissan-qashqai-1-5-e-power-panoramadak-n-connecta-automaat-navi-clima-camera-led-b-j-06-2023/o/1836537",
-"foto": "https://www.schadeautos.nl/cache/picture/947/1836537/93c0cf8d4f57da9307699ad03452886d~v197418946.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797419133.6339867,
-"laatst": 1797419133.6339867,
-"keer": 0,
-"fout": ""
-},
 "1771915": {
 "melding": {
 "titel": "Opnieuw geplaatst: Ford Fiesta (2023)",
@@ -15096,6 +15070,6 @@
 }
 },
 "zoekpagina_leeg": {
-"personenautos": 1797426063.952217
+"personenautos": 1797429935.6761777
 }
 }
