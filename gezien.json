@@ -14645,20 +14645,24 @@
 "1836477",
 "1836475",
 "1836481",
-"1828121"
+"1828121",
+"1836485",
+"1836471",
+"1836483",
+"1836482"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836481,
+"hoogste_id": 1836485,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1836481",
-"1828121",
-"1836479",
-"1836478",
-"1836480"
+"1836485",
+"1836471",
+"1836483",
+"1836482",
+"1836481"
 ]
 },
 "wachtrij": {
@@ -14944,6 +14948,51 @@
 ],
 "sinds": 1797412533.7014055,
 "laatst": 1797412533.7014055,
+"keer": 0,
+"fout": ""
+},
+"1836485": {
+"melding": {
+"titel": "Opel Combo (2023)",
+"bericht": "Life E Ultimate Automaat Stoelverwarming 7 zits\n94.322 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-combo-life-e-ultimate-automaat-stoelverwarming-7-zits/o/1836485",
+"foto": "https://www.schadeautos.nl/cache/picture/777/1836485/58ace8e252c83f19fd7d8b0281306f07~v197412755.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797412840.5595238,
+"laatst": 1797412840.5595238,
+"keer": 0,
+"fout": ""
+},
+"1836483": {
+"melding": {
+"titel": "Suzuki Swift (2025)",
+"bericht": "9.745 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/suzuki-swift/o/1836483",
+"foto": "https://www.schadeautos.nl/cache/picture/926/1836483/eaa0a1ccc556ce78cbdc2c82a86d675b~v197412510.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797412840.5894501,
+"laatst": 1797412840.5894501,
+"keer": 0,
+"fout": ""
+},
+"1836482": {
+"melding": {
+"titel": "Opel Corsa (2023)",
+"bericht": "ELEGANCE\n45.124 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-corsa-elegance/o/1836482",
+"foto": "https://www.schadeautos.nl/cache/picture/926/1836482/2ca3d1d718026f0747cca53b5eb28dd7~v197412509.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797412840.618632,
+"laatst": 1797412840.618632,
 "keer": 0,
 "fout": ""
 }
