@@ -14753,38 +14753,26 @@
 "1836178",
 "1836447",
 "1836186",
-"1836675"
+"1836675",
+"1836677",
+"1836681",
+"1836679"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836675,
+"hoogste_id": 1836681,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1836186",
-"1836675",
-"1836178",
-"1836447",
-"1836671"
+"1740414",
+"1836677",
+"1836681",
+"1836679",
+"1836186"
 ]
 },
 "wachtrij": {
-"1836565": {
-"melding": {
-"titel": "Hyundai I-20 (2024)",
-"bericht": "Trend Hybrid 74kw , Airco, Cruise, Navi, Lane assist\n€ 6.995 · 72.000 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/hyundai-i-20-trend-hybrid-74kw-airco-cruise-navi-lane-assist/o/1836565",
-"foto": "https://www.schadeautos.nl/cache/picture/344/1836565/191817af25d500f6ec935726e8c6545a~v197420580.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797420925.4977922,
-"laatst": 1797420925.4977922,
-"keer": 0,
-"fout": ""
-},
 "1836573": {
 "melding": {
 "titel": "Toyota Rav-4 (2024)",
@@ -15052,6 +15040,21 @@
 ],
 "sinds": 1797431447.0598364,
 "laatst": 1797431447.0598364,
+"keer": 0,
+"fout": ""
+},
+"1836679": {
+"melding": {
+"titel": "Nissan Interstar (2023)",
+"bericht": "129.451 km · diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/nissan-interstar/o/1836679",
+"foto": "https://www.schadeautos.nl/cache/picture/964/1836679/a3059a6e41e99644254cb9409811054b~v197431409.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797431727.6677442,
+"laatst": 1797431727.6677442,
 "keer": 0,
 "fout": ""
 }
