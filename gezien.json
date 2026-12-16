@@ -14673,20 +14673,21 @@
 "1836515",
 "1836512",
 "1836518",
-"1836514"
+"1836514",
+"1836519"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836518,
+"hoogste_id": 1836519,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1836519",
+"1813696",
 "1836518",
 "1828925",
-"1836514",
-"1828323",
-"1836145"
+"1836514"
 ]
 },
 "wachtrij": {
@@ -15017,6 +15018,21 @@
 ],
 "sinds": 1797417044.5137424,
 "laatst": 1797417044.5137424,
+"keer": 0,
+"fout": ""
+},
+"1836519": {
+"melding": {
+"titel": "Opel Corsa (2026)",
+"bericht": "Ultimate. 1.2 Direct Injection Turbo 74 kW (100 PS). MT6. S/S\n€ 8.700 · 1.717 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-corsa-ultimate-1-2-direct-injection-turbo-74-kw-100-ps-mt6-s-s/o/1836519",
+"foto": "https://www.schadeautos.nl/cache/picture/323/1836519/48060b893fba0ce1ec3f134ea250e143~v197417117.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797417333.9285886,
+"laatst": 1797417333.9285886,
 "keer": 0,
 "fout": ""
 }
