@@ -14767,7 +14767,12 @@
 "1836694",
 "1836690",
 "1836691",
-"1810785"
+"1810785",
+"1836433",
+"1810842",
+"1836432",
+"1835870",
+"1835871"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -14776,44 +14781,14 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1836694",
-"1836690",
-"1836691",
-"1814273",
-"1810785"
+"1836433",
+"1810842",
+"1836432",
+"1835870",
+"1835871"
 ]
 },
 "wachtrij": {
-"1836601": {
-"melding": {
-"titel": "Mercedes C-klasse (2023)",
-"bericht": "C 63 AMG\nexportprijs € 39.900 · 73.867 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-c-klasse-c-63-amg/o/1836601",
-"foto": "https://www.schadeautos.nl/cache/picture/819/1836601/eb7daec666d0fb7e060a1f26aa287bf8~v197422355.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797422454.370427,
-"laatst": 1797422454.370427,
-"keer": 0,
-"fout": ""
-},
-"1836600": {
-"melding": {
-"titel": "Peugeot 208 (2022)",
-"bericht": "exportprijs € 3.300 · 13.369 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/peugeot-208/o/1836600",
-"foto": "https://www.schadeautos.nl/cache/picture/819/1836600/a98b97b5c0353df0ac7960447d6407a8~v197422350.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797422454.4127705,
-"laatst": 1797422454.4127705,
-"keer": 0,
-"fout": ""
-},
 "1836608": {
 "melding": {
 "titel": "Opel Grandland (2024)",
@@ -15111,6 +15086,36 @@
 ],
 "sinds": 1797432927.3382816,
 "laatst": 1797432927.3382816,
+"keer": 0,
+"fout": ""
+},
+"1836433": {
+"melding": {
+"titel": "Kia Picanto (2023)",
+"bericht": "1.0 DPi Airco ComfortLine\n€ 4.560 · 156.428 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-picanto-1-0-dpi-airco-comfortline/o/1836433",
+"foto": "https://www.schadeautos.nl/cache/picture/66/1836433/b918454deedbe877169bca4ba30b3741~v197407630.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797433258.3967416,
+"laatst": 1797433258.3967416,
+"keer": 0,
+"fout": ""
+},
+"1836432": {
+"melding": {
+"titel": "Hyundai I-10 (2025)",
+"bericht": "1.0 Automaat Carpas Navi Camera Airco\n€ 8.870 · 19.575 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/hyundai-i-10-1-0-automaat-carpas-navi-camera-airco/o/1836432",
+"foto": "https://www.schadeautos.nl/cache/picture/66/1836432/d76f4ccf50ce9883f4c8acae76092e33~v197407266.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797433258.4401138,
+"laatst": 1797433258.4401138,
 "keer": 0,
 "fout": ""
 }
