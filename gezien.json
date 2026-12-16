@@ -14791,38 +14791,25 @@
 "1836725",
 "1836719",
 "1836729",
-"1836732"
+"1836732",
+"1836733",
+"1836724"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836732,
+"hoogste_id": 1836733,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1836733",
+"1836724",
 "1836732",
 "1836671",
-"1836731",
-"1836725",
-"1836719"
+"1836725"
 ]
 },
 "wachtrij": {
-"1836618": {
-"melding": {
-"titel": "Fisker Ocean (2024)",
-"bericht": "Ultra 113Kwh Pano Stoelverw. Led Navi Camera\n€ 13.350 · 37.513 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/fisker-ocean-ultra-113kwh-pano-stoelverw-led-navi-camera/o/1836618",
-"foto": "https://www.schadeautos.nl/cache/picture/861/1836618/b0ce8cd6e77b44372eb5a25ad81a9624~v197425828.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797426066.9026809,
-"laatst": 1797426066.9026809,
-"keer": 0,
-"fout": ""
-},
 "1835857": {
 "melding": {
 "titel": "BMW X1 (2022)",
@@ -15195,6 +15182,21 @@
 ],
 "sinds": 1797436534.5077775,
 "laatst": 1797436534.5077775,
+"keer": 0,
+"fout": ""
+},
+"1836733": {
+"melding": {
+"titel": "Volkswagen Transporter (2023)",
+"bericht": "2.0 TDI L1H1 28 Bulli ROLSTOELVERVOER\n€ 9.000 · 61.410 km · diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-transporter-2-0-tdi-l1h1-28-bulli-rolstoelvervoer/o/1836733",
+"foto": "https://www.schadeautos.nl/cache/picture/125/1836733/afea9a23b2ace1e4094e6fc57f54362f~v197436922.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797437126.5406227,
+"laatst": 1797437126.5406227,
 "keer": 0,
 "fout": ""
 }
