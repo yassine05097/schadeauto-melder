@@ -14813,23 +14813,40 @@
 "1836770",
 "1836774",
 "1836776",
-"1832975"
+"1832975",
+"1836780"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836776,
+"hoogste_id": 1836780,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1836780",
+"1834004",
 "1834660",
 "1832975",
-"1832962",
-"1807077",
-"1830252"
+"1832962"
 ]
 },
-"wachtrij": {},
+"wachtrij": {
+"1836780": {
+"melding": {
+"titel": "Opel Astra (2025)",
+"bericht": "1.2 Turbo GS-LINE AUTOMAAT / CRUISE / NAVI / CAMERA\n€ 15.950 · 98.963 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-astra-1-2-turbo-gs-line-automaat-cruise-navi-camera/o/1836780",
+"foto": "https://www.schadeautos.nl/cache/picture/302/1836780/ebc4e2760bbe94c53e16d2ba3099cd00~v197459735.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797459927.899185,
+"laatst": 1797459927.899185,
+"keer": 0,
+"fout": ""
+}
+},
 "storing": {},
 "kanaal_storing": {
 "WhatsApp": {
