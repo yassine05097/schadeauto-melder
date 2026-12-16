@@ -14616,7 +14616,9 @@
 "1836424",
 "1836422",
 "1836425",
-"1836426"
+"1836426",
+"1835667",
+"1836351"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -14625,11 +14627,11 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1835667",
+"1836351",
+"1824908",
 "1836426",
-"1836425",
-"1833755",
-"1836424",
-"1836422"
+"1836425"
 ]
 },
 "wachtrij": {
@@ -14675,6 +14677,21 @@
 ],
 "sinds": 1797405031.2325625,
 "laatst": 1797405031.2325625,
+"keer": 0,
+"fout": ""
+},
+"1835667": {
+"melding": {
+"titel": "BMW 3-serie (2024)",
+"bericht": "330i xDrive Touring\n€ 13.700 · 70.059 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-3-serie-330i-xdrive-touring/o/1835667",
+"foto": "https://www.schadeautos.nl/cache/picture/1010/1835667/7da7c8bede2bcd9b49313bd33d62a515~v197255223.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797405332.4394612,
+"laatst": 1797405332.4394612,
 "keer": 0,
 "fout": ""
 }
