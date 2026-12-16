@@ -14643,20 +14643,22 @@
 "1836478",
 "1836480",
 "1836477",
-"1836475"
+"1836475",
+"1836481",
+"1828121"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836480,
+"hoogste_id": 1836481,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1836481",
+"1828121",
 "1836479",
 "1836478",
-"1836480",
-"1836477",
-"1836475"
+"1836480"
 ]
 },
 "wachtrij": {
@@ -14912,6 +14914,36 @@
 ],
 "sinds": 1797412253.9520478,
 "laatst": 1797412253.9520478,
+"keer": 0,
+"fout": ""
+},
+"1836481": {
+"melding": {
+"titel": "Skoda Kamiq (2025)",
+"bericht": "Selection 1.0 116pk AUTOMAAT ACHTERUITRIJCAMERA STOELVERWARMING\n33.566 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/skoda-kamiq-selection-1-0-116pk-automaat-achteruitrijcamera-stoelverwarming/o/1836481",
+"foto": "https://www.schadeautos.nl/cache/picture/777/1836481/37ff970a5857f9b5125ee3b39a643432~v197412375.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797412533.5185525,
+"laatst": 1797412533.5185525,
+"keer": 0,
+"fout": ""
+},
+"1828121": {
+"melding": {
+"titel": "Opnieuw geplaatst: Nissan Leaf (2023)",
+"bericht": "62kWh 160kW E+ N-Connecta\n€ 11.950 · 167.293 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/nissan-leaf-62kwh-160kw-e-n-connecta/o/1828121",
+"foto": "https://www.schadeautos.nl/cache/picture/345/1828121/738691b67a10e2676d49997444b42d39~v195163295.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797412533.7014055,
+"laatst": 1797412533.7014055,
 "keer": 0,
 "fout": ""
 }
