@@ -14723,38 +14723,24 @@
 "1836622",
 "1836619",
 "1836618",
-"1836626"
+"1836626",
+"1836629"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836626,
+"hoogste_id": 1836629,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1832692",
+"1836629",
+"1822548",
 "1792291",
-"1760017",
-"1836618",
-"1836626",
-"1825499"
+"1760017"
 ]
 },
 "wachtrij": {
-"1836509": {
-"melding": {
-"titel": "Volvo XC40 (2022)",
-"bericht": "R-DESIGN 12KW / PANO / HARMAN KARDON AUDIO\n€ 15.700 · 81.221 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/volvo-xc40-r-design-12kw-pano-harman-kardon-audio/o/1836509",
-"foto": "https://www.schadeautos.nl/cache/picture/72/1836509/1e342b4b34eae363cec2a571d819826a~v197415212.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797415527.7278419,
-"laatst": 1797415527.7278419,
-"keer": 0,
-"fout": ""
-},
 "1836518": {
 "melding": {
 "titel": "Dacia Sandero (2024)",
