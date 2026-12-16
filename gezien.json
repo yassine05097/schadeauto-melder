@@ -14651,20 +14651,22 @@
 "1836483",
 "1836482",
 "1836488",
-"1836487"
+"1836487",
+"1836490",
+"1836489"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836488,
+"hoogste_id": 1836490,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1756070",
+"1836490",
+"1836489",
 "1831363",
-"1827977",
-"1827460",
-"1836488",
-"1836487"
+"1827977"
 ]
 },
 "wachtrij": {
@@ -14995,6 +14997,36 @@
 ],
 "sinds": 1797412840.618632,
 "laatst": 1797412840.618632,
+"keer": 0,
+"fout": ""
+},
+"1836490": {
+"melding": {
+"titel": "Seat Ateca (2023)",
+"bericht": "2.0 190 pk FR 4x4 Leder LED Memory Virtual\n69.000 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/seat-ateca-2-0-190-pk-fr-4x4-leder-led-memory-virtual/o/1836490",
+"foto": "https://www.schadeautos.nl/cache/picture/777/1836490/2a9ae17e95856ac69eb2b180831d2cea~v197413339.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797413453.4268324,
+"laatst": 1797413453.4268324,
+"keer": 0,
+"fout": ""
+},
+"1836489": {
+"melding": {
+"titel": "Skoda Scala (2026)",
+"bericht": "TOUR 1.5 150Pk Automaat Stoelverwarming Achteruitrij camera\n15.500 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/skoda-scala-tour-1-5-150pk-automaat-stoelverwarming-achteruitrij-camera/o/1836489",
+"foto": "https://www.schadeautos.nl/cache/picture/777/1836489/418dc54b256228762ca1ecfefb87ece4~v197413105.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797413453.6644716,
+"laatst": 1797413453.6644716,
 "keer": 0,
 "fout": ""
 }
