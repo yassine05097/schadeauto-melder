@@ -14623,20 +14623,22 @@
 "1836428",
 "1836438",
 "1836441",
-"1408900"
+"1408900",
+"1836449",
+"1836448"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836441,
+"hoogste_id": 1836449,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1836449",
+"1836448",
 "1813199",
 "1399833",
-"1820058",
-"1518595",
-"1408900"
+"1820058"
 ]
 },
 "wachtrij": {
@@ -14742,6 +14744,21 @@
 ],
 "sinds": 1797407434.7235713,
 "laatst": 1797407434.7235713,
+"keer": 0,
+"fout": ""
+},
+"1836448": {
+"melding": {
+"titel": "Fiat Tipo (2022)",
+"bericht": "KATALYSATOR PROBLEEM\n€ 3.751 · 220.302 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/fiat-tipo-katalysator-probleem/o/1836448",
+"foto": "https://www.schadeautos.nl/cache/picture/914/1836448/f89ffcfb2fb614492ebd1e309ed9a0ae~v197408909.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797409233.3700988,
+"laatst": 1797409233.3700988,
 "keer": 0,
 "fout": ""
 }
