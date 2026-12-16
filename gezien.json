@@ -14630,20 +14630,23 @@
 "1836455",
 "1834295",
 "1836458",
-"1836459"
+"1836459",
+"1836467",
+"1836461",
+"1836457"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836459,
+"hoogste_id": 1836467,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1836199",
-"1836459",
-"1836458",
-"1830225",
-"1836456"
+"1760679",
+"1836467",
+"1836461",
+"1812324",
+"1836457"
 ]
 },
 "wachtrij": {
@@ -14779,6 +14782,36 @@
 ],
 "sinds": 1797410125.2264996,
 "laatst": 1797410125.2264996,
+"keer": 0,
+"fout": ""
+},
+"1836467": {
+"melding": {
+"titel": "Dacia Duster (2022)",
+"bericht": "Duster (SR) SUV 1.0 TCE 100 Bi-Fuel, Eco-G 12V (H4D-450) [74kW] (01-2= 019/03-2024)\n€ 7.250 · 62.709 km · lpg",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/dacia-duster-duster-sr-suv-1-0-tce-100-bi-fuel-eco-g-12v-h4d-450-74kw-01-2-019-03-2024/o/1836467",
+"foto": "https://www.schadeautos.nl/cache/picture/693/1836467/ceda8abfadb6b358d3b0e63f330c2b12~v197410320.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797410434.8774848,
+"laatst": 1797410434.8774848,
+"keer": 0,
+"fout": ""
+},
+"1836457": {
+"melding": {
+"titel": "Toyota Corolla (2024)",
+"bericht": "Corolla Hybrid 200 Business GR Sport Plus\n€ 14.500 · 157.202 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/toyota-corolla-corolla-hybrid-200-business-gr-sport-plus/o/1836457",
+"foto": "https://www.schadeautos.nl/cache/picture/361/1836457/4fc02e0610fd3d54148252eb7c19a61f~v197409971.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797410435.0464418,
+"laatst": 1797410435.0464418,
 "keer": 0,
 "fout": ""
 }
