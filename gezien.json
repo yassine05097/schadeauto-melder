@@ -14820,11 +14820,11 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1836760",
-"1833302",
-"1836742",
-"1836706",
-"1836732"
+"1836774",
+"1833152",
+"1835387",
+"1836771",
+"1836770"
 ]
 },
 "wachtrij": {
@@ -14839,24 +14839,9 @@
 "WhatsApp"
 ],
 "sinds": 1797435642.4630842,
-"laatst": 1797435642.4630842,
-"keer": 0,
-"fout": ""
-},
-"1836722": {
-"melding": {
-"titel": "Cupra Born (2022)",
-"bericht": "62Kwh Essential 204Pk 3Fase 83% Soh *Navi/Clima\n€ 13.599 · 226.915 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/cupra-born-62kwh-essential-204pk-3fase-83-soh-navi-clima/o/1836722",
-"foto": "https://www.schadeautos.nl/cache/picture/711/1836722/8c03dbdfa712fdcbbdc072cc817980f6~v197435127.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797435642.4937594,
-"laatst": 1797435642.4937594,
-"keer": 0,
-"fout": ""
+"laatst": 1797446445.280233,
+"keer": 1,
+"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
 },
 "1836726": {
 "melding": {
@@ -15028,7 +15013,7 @@
 "kanaal_storing": {
 "WhatsApp": {
 "sinds": 1791487272.8609586,
-"geprobeerd": 1797442527.2532191
+"geprobeerd": 1797446441.5766952
 }
 },
 "zoekpagina_leeg": {
