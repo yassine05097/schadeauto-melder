@@ -14737,53 +14737,25 @@
 "1836649",
 "1836645",
 "1836652",
-"1836615"
+"1836615",
+"1836655",
+"1836643"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836652,
+"hoogste_id": 1836655,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1836655",
+"1836643",
 "1836652",
 "1836615",
-"1836644",
-"1836649",
-"1836639"
+"1836644"
 ]
 },
 "wachtrij": {
-"1836523": {
-"melding": {
-"titel": "Dacia Duster (2024)",
-"bericht": "AUTOMAAT 1.6 HYBRIDE NAVI CLIMA CAMERA PDC LED B.J 12-2024\n€ 13.990 · 14.000 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/dacia-duster-automaat-1-6-hybride-navi-clima-camera-pdc-led-b-j-12-2024/o/1836523",
-"foto": "https://www.schadeautos.nl/cache/picture/947/1836523/b87b323e2e7692d40f623ea12efc2583~v197417848.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797417940.0901086,
-"laatst": 1797417940.0901086,
-"keer": 0,
-"fout": ""
-},
-"1836294": {
-"melding": {
-"titel": "Kia e-Niro (2023)",
-"bericht": "1.6 GDI Edition-7 PHEV AUT\n€ 17.500 · 69.201 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-e-niro-1-6-gdi-edition-7-phev-aut/o/1836294",
-"foto": "https://www.schadeautos.nl/cache/picture/375/1836294/fa4c67eec0937cd77f66690dcd56e4fb~v197412065.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797418233.4954333,
-"laatst": 1797418233.4954333,
-"keer": 0,
-"fout": ""
-},
 "1836522": {
 "melding": {
 "titel": "Dacia Sandero (2023)",
