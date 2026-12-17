@@ -14973,38 +14973,24 @@
 "1837046",
 "1837053",
 "1837056",
-"1837048"
+"1837048",
+"1837061"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837056,
+"hoogste_id": 1837061,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1837061",
+"1818339",
 "1837048",
 "1837029",
-"1818330",
-"1837056",
-"1833765"
+"1818330"
 ]
 },
 "wachtrij": {
-"1836933": {
-"melding": {
-"titel": "Skoda Kamiq (2022)",
-"bericht": "Style 1.5 150pk LED VIRTUAL ACHTERUITRIJCAMERA\n44.000 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/skoda-kamiq-style-1-5-150pk-led-virtual-achteruitrijcamera/o/1836933",
-"foto": "https://www.schadeautos.nl/cache/picture/777/1836933/3a84fe11d0aa330d9144e9cfc8000795~v197506422.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797506725.7429864,
-"laatst": 1797506725.7429864,
-"keer": 0,
-"fout": ""
-},
 "1836935": {
 "melding": {
 "titel": "BYD Seal U (2025)",
@@ -15362,6 +15348,21 @@
 ],
 "sinds": 1797516337.6287155,
 "laatst": 1797516337.6287155,
+"keer": 0,
+"fout": ""
+},
+"1837061": {
+"melding": {
+"titel": "Volkswagen ID.4 (2025)",
+"bericht": "Pro 210 KW\n€ 17.850 · 35.595 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-id-4-pro-210-kw/o/1837061",
+"foto": "https://www.schadeautos.nl/cache/picture/451/1837061/def71fd9202bc6185da862847376162e~v197517603.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797517849.8962061,
+"laatst": 1797517849.8962061,
 "keer": 0,
 "fout": ""
 }
