@@ -14829,15 +14829,15 @@
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836791,
+"hoogste_id": 1836794,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1836794",
 "1835918",
 "1836791",
-"1836788",
-"1836128",
-"1836787"
+"1836790",
+"1836788"
 ]
 },
 "wachtrij": {
@@ -14960,6 +14960,22 @@
 "laatst": 1797493837.1879716,
 "keer": 0,
 "fout": ""
+},
+"1836794": {
+"melding": {
+"titel": "BMW (2026)",
+"bericht": "",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw/o/1836794",
+"foto": "https://www.schadeautos.nl/cache/picture/257/1836794/13e2f82e86cb46fb76aa6c9935ae08b0~v197494132.jpg"
+},
+"kanalen": [
+"WhatsApp",
+"ntfy"
+],
+"sinds": 1797494478.006684,
+"laatst": 1797494478.006684,
+"keer": 1,
+"fout": "HTTP Error 429: Too Many Requests"
 }
 },
 "storing": {},
