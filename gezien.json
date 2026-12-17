@@ -14906,15 +14906,15 @@
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836933,
+"hoogste_id": 1836936,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1836935",
+"1836936",
 "1836932",
 "1836933",
-"1836931",
-"1810551",
-"1836928"
+"1836931"
 ]
 },
 "wachtrij": {
@@ -14929,9 +14929,9 @@
 "WhatsApp"
 ],
 "sinds": 1797496532.7631204,
-"laatst": 1797496532.7631204,
-"keer": 0,
-"fout": ""
+"laatst": 1797507055.0373437,
+"keer": 1,
+"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
 },
 "1836831": {
 "melding": {
@@ -15337,13 +15337,45 @@
 "laatst": 1797506725.7429864,
 "keer": 0,
 "fout": ""
+},
+"1836935": {
+"melding": {
+"titel": "BYD Seal U (2025)",
+"bericht": "71.8 KWH / Panorama / Leer\n€ 19.850 · 34.247 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/byd-seal-u-71-8-kwh-panorama-leer/o/1836935",
+"foto": "https://www.schadeautos.nl/cache/picture/451/1836935/71aec6d439520c9628dc53ea2a86f5ea~v197506727.jpg"
+},
+"kanalen": [
+"WhatsApp",
+"ntfy"
+],
+"sinds": 1797507056.0032876,
+"laatst": 1797507056.0032876,
+"keer": 1,
+"fout": "HTTP Error 429: Too Many Requests"
+},
+"1836936": {
+"melding": {
+"titel": "Hyundai I-30 (2024)",
+"bericht": "280pk Kuipstoelen Panoramadak LED Full\n13.850 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/hyundai-i-30-280pk-kuipstoelen-panoramadak-led-full/o/1836936",
+"foto": "https://www.schadeautos.nl/cache/picture/777/1836936/234374be36cb6d66005e861541732771~v197506776.jpg"
+},
+"kanalen": [
+"WhatsApp",
+"ntfy"
+],
+"sinds": 1797507056.0062191,
+"laatst": 1797507056.0062191,
+"keer": 0,
+"fout": ""
 }
 },
 "storing": {},
 "kanaal_storing": {
 "WhatsApp": {
 "sinds": 1791487272.8609586,
-"geprobeerd": 1797503134.7870429
+"geprobeerd": 1797507051.367528
 }
 },
 "zoekpagina_leeg": {
