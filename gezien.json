@@ -14872,20 +14872,24 @@
 "1836871",
 "1836872",
 "1836873",
-"1836874"
+"1836874",
+"1836881",
+"1836880",
+"1836875",
+"1795730"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836874,
+"hoogste_id": 1836881,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1830930",
-"1836874",
-"1836873",
-"1836871",
-"1813025"
+"1836881",
+"1836880",
+"1816996",
+"1836875",
+"1795730"
 ]
 },
 "wachtrij": {
@@ -15291,6 +15295,36 @@
 ],
 "sinds": 1797500733.6701345,
 "laatst": 1797500733.6701345,
+"keer": 0,
+"fout": ""
+},
+"1836881": {
+"melding": {
+"titel": "BMW iX1 (2024)",
+"bericht": "eDrive20 M Sport PANO/HUD/360/H&K/NAVI\n€ 24.900 · 46.681 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-ix1-edrive20-m-sport-pano-hud-360-h-k-navi/o/1836881",
+"foto": "https://www.schadeautos.nl/cache/picture/1018/1836881/4e73eebaf257ba6a9979faa0acac4e9b~v197501905.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797501927.771969,
+"laatst": 1797501927.771969,
+"keer": 0,
+"fout": ""
+},
+"1836880": {
+"melding": {
+"titel": "BMW X1 (2024)",
+"bericht": "xDrive25e M Sport AHK/KAM/NAVI\n€ 27.900 · 66.842 km · hybride",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-x1-xdrive25e-m-sport-ahk-kam-navi/o/1836880",
+"foto": "https://www.schadeautos.nl/picture/1018/m/1836880/ze49tkikrqar82vn70bbkm427ti3guf9~v197501903.jpeg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797501927.9489443,
+"laatst": 1797501927.9489443,
 "keer": 0,
 "fout": ""
 }
