@@ -14831,7 +14831,11 @@
 ]
 },
 "wachtrij": {},
-"storing": {},
+"storing": {
+"sinds": 1797486387.5933335,
+"keer": 1,
+"laatst": 1797486387.5933335
+},
 "kanaal_storing": {
 "WhatsApp": {
 "sinds": 1791487272.8609586,
