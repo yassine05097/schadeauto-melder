@@ -15039,38 +15039,24 @@
 "1837147",
 "1837146",
 "1837145",
-"1837144"
+"1837144",
+"1837150"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837148,
+"hoogste_id": 1837150,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1837139",
-"1837137",
-"1837136",
-"1837134",
-"1837131"
+"1837150",
+"1837148",
+"1837147",
+"1837146",
+"1837145"
 ]
 },
 "wachtrij": {
-"1837061": {
-"melding": {
-"titel": "Volkswagen ID.4 (2025)",
-"bericht": "Pro 210 KW\n€ 17.850 · 35.595 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-id-4-pro-210-kw/o/1837061",
-"foto": "https://www.schadeautos.nl/cache/picture/451/1837061/def71fd9202bc6185da862847376162e~v197517603.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797517849.8962061,
-"laatst": 1797517849.8962061,
-"keer": 0,
-"fout": ""
-},
 "1747139": {
 "melding": {
 "titel": "Opnieuw geplaatst: Citroën C3 (2022)",
