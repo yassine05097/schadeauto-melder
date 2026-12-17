@@ -14850,20 +14850,23 @@
 "1836838",
 "1785613",
 "1836842",
-"1836841"
+"1836841",
+"1836847",
+"1836844",
+"1836843"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836842,
+"hoogste_id": 1836847,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1836841",
-"1835658",
-"1835744",
-"1836842",
-"1825608"
+"1836847",
+"1835184",
+"1836844",
+"1836843",
+"1836841"
 ]
 },
 "wachtrij": {
@@ -15104,6 +15107,51 @@
 ],
 "sinds": 1797498061.92239,
 "laatst": 1797498061.92239,
+"keer": 0,
+"fout": ""
+},
+"1836847": {
+"melding": {
+"titel": "GWM Ora 03 (2023)",
+"bericht": "Funky Cat 126 kw 300\n€ 8.900 · 24.934 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/gwm-ora-03-funky-cat-126-kw-300/o/1836847",
+"foto": "https://www.schadeautos.nl/gfx/build-year.png"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797498632.8201437,
+"laatst": 1797498632.8201437,
+"keer": 0,
+"fout": ""
+},
+"1836844": {
+"melding": {
+"titel": "BMW M2 (2026)",
+"bericht": "HUD/KAM/H&K/NAVI\n€ 56.900 · 2.558 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-m2-hud-kam-h-k-navi/o/1836844",
+"foto": "https://www.schadeautos.nl/cache/picture/1018/1836844/cc6e00f2c81f8686485951a50b3232c7~v197498306.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797498632.850635,
+"laatst": 1797498632.850635,
+"keer": 0,
+"fout": ""
+},
+"1836843": {
+"melding": {
+"titel": "BMW 2-serie (2026)",
+"bericht": "0i Coupe M Sport PANO/HUD/360/H&K/NAVI\n€ 21.900 · 14.942 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-2-serie-0i-coupe-m-sport-pano-hud-360-h-k-navi/o/1836843",
+"foto": "https://www.schadeautos.nl/cache/picture/1018/1836843/edb3acdfeb9f8f9fe1940500b989dece~v197498303.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797498632.8874314,
+"laatst": 1797498632.8874314,
 "keer": 0,
 "fout": ""
 }
