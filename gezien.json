@@ -14893,20 +14893,23 @@
 "1836913",
 "1836918",
 "1808386",
-"1806377"
+"1806377",
+"1836920",
+"1836924",
+"1836919"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836918,
+"hoogste_id": 1836924,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1836918",
-"1824391",
-"1808386",
-"1806377",
-"1826621"
+"1836920",
+"1790794",
+"1836924",
+"1808769",
+"1836919"
 ]
 },
 "wachtrij": {
@@ -15282,6 +15285,36 @@
 ],
 "sinds": 1797504333.9587667,
 "laatst": 1797504333.9587667,
+"keer": 0,
+"fout": ""
+},
+"1836920": {
+"melding": {
+"titel": "Volkswagen Polo (2022)",
+"bericht": "1.0tsi 70kW E6 R-LINE\n€ 9.900 · 109.351 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-polo-1-0tsi-70kw-e6-r-line/o/1836920",
+"foto": "https://www.schadeautos.nl/cache/picture/447/1836920/5be358cc8460029338fd8c83a431ead9~v197505195.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797505263.4208555,
+"laatst": 1797505263.4208555,
+"keer": 0,
+"fout": ""
+},
+"1836919": {
+"melding": {
+"titel": "Seat Ibiza (2026)",
+"bericht": "FR Kuipstoelen 1.0 TSI 85 kW Keys entry & GO Seat Sound Led Virual\n7.400 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/seat-ibiza-fr-kuipstoelen-1-0-tsi-85-kw-keys-entry-go-seat-sound-led-virual/o/1836919",
+"foto": "https://www.schadeautos.nl/cache/picture/777/1836919/5032f2a89c90d1c11616d74554ad4423~v197504974.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797505263.4632628,
+"laatst": 1797505263.4632628,
 "keer": 0,
 "fout": ""
 }
