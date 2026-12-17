@@ -14816,20 +14816,22 @@
 "1832975",
 "1836780",
 "1836782",
-"1836781"
+"1836781",
+"1836784",
+"1836783"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836782,
+"hoogste_id": 1836784,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1836784",
+"1836783",
+"1828425",
 "1825428",
-"1833447",
-"1834660",
-"1832975",
-"1832962"
+"1833447"
 ]
 },
 "wachtrij": {
@@ -14844,7 +14846,37 @@
 "WhatsApp"
 ],
 "sinds": 1797490855.873894,
-"laatst": 1797490855.873894,
+"laatst": 1797491737.9709728,
+"keer": 1,
+"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
+},
+"1836784": {
+"melding": {
+"titel": "Hyundai Tucson (2023)",
+"bericht": "1.6 T-GDI Aut. MHEV Leder Stoeverw Navi Led\n€ 13.950 · 31.833 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/hyundai-tucson-1-6-t-gdi-aut-mhev-leder-stoeverw-navi-led/o/1836784",
+"foto": "https://www.schadeautos.nl/cache/picture/861/1836784/435a63a0e11ebd9c7b8cdc74f4c6c9e0~v197491674.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797491738.644238,
+"laatst": 1797491738.644238,
+"keer": 0,
+"fout": ""
+},
+"1836783": {
+"melding": {
+"titel": "Fisker Ocean (2024)",
+"bericht": "Ultra 113Kwh AWD Pano Stoelverw. Led Navi Camera\n€ 14.950 · 37.146 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/fisker-ocean-ultra-113kwh-awd-pano-stoelverw-led-navi-camera/o/1836783",
+"foto": "https://www.schadeautos.nl/cache/picture/861/1836783/7a48a6ed51c8b521f53cbedf8ef64b8c~v197491498.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797491738.683733,
+"laatst": 1797491738.683733,
 "keer": 0,
 "fout": ""
 }
@@ -14853,7 +14885,7 @@
 "kanaal_storing": {
 "WhatsApp": {
 "sinds": 1791487272.8609586,
-"geprobeerd": 1797488132.5952823
+"geprobeerd": 1797491734.482669
 }
 },
 "zoekpagina_leeg": {
