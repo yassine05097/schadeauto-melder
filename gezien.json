@@ -15016,7 +15016,8 @@
 "1837122",
 "1837121",
 "1837118",
-"1837117"
+"1837117",
+"1837119"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -15025,11 +15026,11 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1837119",
 "1837122",
 "1837121",
 "1837118",
-"1837117",
-"1837112"
+"1837117"
 ]
 },
 "wachtrij": {
@@ -15480,6 +15481,21 @@
 ],
 "sinds": 1797523262.1158922,
 "laatst": 1797523262.1158922,
+"keer": 0,
+"fout": ""
+},
+"1837119": {
+"melding": {
+"titel": "Volkswagen ID.3 (2022)",
+"bericht": "PRO / 107KW 63KWh / 36.dkm\n€ 15.500 · 36.545 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-id-3-pro-107kw-63kwh-36-dkm/o/1837119",
+"foto": "https://www.schadeautos.nl/cache/picture/72/1837119/a22635e544f08343796ba564e5e0f33f~v197523256.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797523531.8833969,
+"laatst": 1797523531.8833969,
 "keer": 0,
 "fout": ""
 }
