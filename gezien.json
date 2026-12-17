@@ -14931,20 +14931,21 @@
 "1836983",
 "1836986",
 "1836992",
-"1836991"
+"1836991",
+"1836994"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836992,
+"hoogste_id": 1836994,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1836994",
+"1835683",
 "1836992",
 "1836991",
-"1836986",
-"1827401",
-"1823462"
+"1836986"
 ]
 },
 "wachtrij": {
@@ -15245,6 +15246,21 @@
 ],
 "sinds": 1797511833.9067028,
 "laatst": 1797511833.9067028,
+"keer": 0,
+"fout": ""
+},
+"1836994": {
+"melding": {
+"titel": "Skoda Kamiq (2025)",
+"bericht": "1.0 TSI 12V SUV BENZ 999 CC 85 KW 116 PK\n€ 10.950 · 18.929 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/skoda-kamiq-1-0-tsi-12v-suv-benz-999-cc-85-kw-116-pk/o/1836994",
+"foto": "https://www.schadeautos.nl/cache/picture/489/1836994/77bc9fae2491bf8bdc0ace320c378ef7~v197511867.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797512135.4635906,
+"laatst": 1797512135.4635906,
 "keer": 0,
 "fout": ""
 }
