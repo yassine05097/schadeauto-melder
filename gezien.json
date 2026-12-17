@@ -15026,38 +15026,27 @@
 "1837125",
 "1837131",
 "1837127",
-"1837133"
+"1837133",
+"1837138",
+"1837136",
+"1837135",
+"1837134"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837133,
+"hoogste_id": 1837138,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1837133",
-"1837131",
-"1837127",
-"1837128",
-"1837124"
+"1837138",
+"1837136",
+"1837135",
+"1837134",
+"1837133"
 ]
 },
 "wachtrij": {
-"1758777": {
-"melding": {
-"titel": "Opnieuw geplaatst: Volkswagen Golf (2022)",
-"bericht": "1.5 eTSI R-Line Business\n€ 14.000 · 240.350 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-golf-1-5-etsi-r-line-business/o/1758777",
-"foto": "https://www.schadeautos.nl/cache/picture/954/1758777/547bfe11e48f11f8e84e8b7d3c5d4665~v174703949.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797515133.7985303,
-"laatst": 1797515133.7985303,
-"keer": 0,
-"fout": ""
-},
 "1837039": {
 "melding": {
 "titel": "Kia EV6 (2023)",
@@ -15490,6 +15479,36 @@
 ],
 "sinds": 1797525330.6799135,
 "laatst": 1797525330.6799135,
+"keer": 0,
+"fout": ""
+},
+"1837138": {
+"melding": {
+"titel": "Toyota Yaris (2023)",
+"bericht": "1.5 HYBRIDE\n€ 5.900 · 1.000 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/toyota-yaris-1-5-hybride/o/1837138",
+"foto": "https://www.schadeautos.nl/cache/picture/909/1837138/02b890995538b5b950580aa41c097a43~v197525966.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797526235.859729,
+"laatst": 1797526235.859729,
+"keer": 0,
+"fout": ""
+},
+"1837135": {
+"melding": {
+"titel": "Ford Puma (2023)",
+"bericht": "TITANIUM DESIGN\n€ 6.500 · 90.513 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/ford-puma-titanium-design/o/1837135",
+"foto": "https://www.schadeautos.nl/cache/picture/914/1837135/9ffca5a9c02536f91934b531bb103031~v197525906.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797526236.024951,
+"laatst": 1797526236.024951,
 "keer": 0,
 "fout": ""
 }
