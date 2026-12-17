@@ -14901,20 +14901,23 @@
 "1836928",
 "1836931",
 "1836932",
-"1836933"
+"1836933",
+"1836935",
+"1836936",
+"1836938"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836936,
+"hoogste_id": 1836938,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1836938",
 "1836935",
 "1836936",
 "1836932",
-"1836933",
-"1836931"
+"1836933"
 ]
 },
 "wachtrij": {
@@ -15346,8 +15349,7 @@
 "foto": "https://www.schadeautos.nl/cache/picture/451/1836935/71aec6d439520c9628dc53ea2a86f5ea~v197506727.jpg"
 },
 "kanalen": [
-"WhatsApp",
-"ntfy"
+"WhatsApp"
 ],
 "sinds": 1797507056.0032876,
 "laatst": 1797507056.0032876,
@@ -15362,8 +15364,7 @@
 "foto": "https://www.schadeautos.nl/cache/picture/777/1836936/234374be36cb6d66005e861541732771~v197506776.jpg"
 },
 "kanalen": [
-"WhatsApp",
-"ntfy"
+"WhatsApp"
 ],
 "sinds": 1797507056.0062191,
 "laatst": 1797507056.0062191,
