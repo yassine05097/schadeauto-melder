@@ -14970,38 +14970,24 @@
 "1837050",
 "1837051",
 "1837029",
-"1837046"
+"1837046",
+"1837053"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837051,
+"hoogste_id": 1837053,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1833765",
+"1837053",
 "1837050",
 "1837051",
-"1837029",
-"1835263",
-"1837046"
+"1837029"
 ]
 },
 "wachtrij": {
-"1836923": {
-"melding": {
-"titel": "Cupra Formentor (2025)",
-"bericht": "1.5 eTSI 110 kW LED KUIPSTOELEN achteruitrijcamera\n17.500 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/cupra-formentor-1-5-etsi-110-kw-led-kuipstoelen-achteruitrijcamera/o/1836923",
-"foto": "https://www.schadeautos.nl/cache/picture/777/1836923/bb1af92af937386604bfa6caaae5a69c~v197505572.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797505834.3845336,
-"laatst": 1797505834.3845336,
-"keer": 0,
-"fout": ""
-},
 "1836928": {
 "melding": {
 "titel": "Skoda Kodiaq (2022)",
