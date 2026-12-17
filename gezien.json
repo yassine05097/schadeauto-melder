@@ -15005,20 +15005,22 @@
 "1837057",
 "1711560",
 "1837104",
-"1837096"
+"1837096",
+"1837106",
+"1837108"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837104,
+"hoogste_id": 1837108,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1837106",
+"1837108",
 "1837104",
 "1837096",
-"1828177",
-"1828183",
-"1828179"
+"1828177"
 ]
 },
 "wachtrij": {
@@ -15424,6 +15426,21 @@
 ],
 "sinds": 1797522049.9800954,
 "laatst": 1797522049.9800954,
+"keer": 0,
+"fout": ""
+},
+"1837106": {
+"melding": {
+"titel": "Audi A5 (2026)",
+"bericht": "AVANT 2.0 e-Hybrid quattro S-Edition\n€ 8.900 · 9.000 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-a5-avant-2-0-e-hybrid-quattro-s-edition/o/1837106",
+"foto": "https://www.schadeautos.nl/cache/picture/7/1837106/984a04e9622066cc625d2a0c07455726~v197522061.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797522332.811052,
+"laatst": 1797522332.811052,
 "keer": 0,
 "fout": ""
 }
