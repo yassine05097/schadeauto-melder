@@ -14956,20 +14956,25 @@
 "1837027",
 "1837026",
 "1758777",
-"1732167"
+"1732167",
+"1837039",
+"1837028",
+"1837035",
+"1837033",
+"1837032"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837027,
+"hoogste_id": 1837039,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1809067",
-"1732167",
-"1815661",
-"1768961",
-"1834100"
+"1837039",
+"1837028",
+"1837035",
+"1837033",
+"1837032"
 ]
 },
 "wachtrij": {
@@ -15285,6 +15290,66 @@
 ],
 "sinds": 1797515133.7985303,
 "laatst": 1797515133.7985303,
+"keer": 0,
+"fout": ""
+},
+"1837039": {
+"melding": {
+"titel": "Kia EV6 (2023)",
+"bericht": "Plus Advanced 77.4 kWh SOH 93% Meridian Pano ACC Navi Virtual Memory Leder SBL LrHZ Apple/Android Camera PDC Clima\n€ 20.950 · 80.166 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-ev6-plus-advanced-77-4-kwh-soh-93-meridian-pano-acc-navi-virtual-memory-leder-sbl-lrhz-apple-android-camera-pdc-clima/o/1837039",
+"foto": "https://www.schadeautos.nl/gfx/build-year.png"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797515727.9806604,
+"laatst": 1797515727.9806604,
+"keer": 0,
+"fout": ""
+},
+"1837028": {
+"melding": {
+"titel": "BMW 3-serie (2026)",
+"bericht": "318i M-pakket 156pk\n€ 34.500 · 6.062 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-3-serie-318i-m-pakket-156pk/o/1837028",
+"foto": "https://www.schadeautos.nl/cache/picture/7/1837028/85fb4ed9a973d5cc2f108d915f939a55~v197515548.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797515728.2017863,
+"laatst": 1797515728.2017863,
+"keer": 0,
+"fout": ""
+},
+"1837035": {
+"melding": {
+"titel": "BMW iX3 (2026)",
+"bericht": "xDrive50 113 kWh M-Sport Pano HUD H/K 360° LrHZ Leder SHZ\n€ 49.950 · 3.738 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-ix3-xdrive50-113-kwh-m-sport-pano-hud-h-k-360-lrhz-leder-shz/o/1837035",
+"foto": "https://www.schadeautos.nl/cache/picture/366/1837035/8745685fb1c37cabac3bac492cca46f7~v197515616.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797515728.4222546,
+"laatst": 1797515728.4222546,
+"keer": 0,
+"fout": ""
+},
+"1837032": {
+"melding": {
+"titel": "Porsche Panamera (2026)",
+"bericht": "2.9 4 E-Hybrid Chrono Pano Bose Memory 360° Bose HUD ACC SHZ\n€ 92.950 · 2.417 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/porsche-panamera-2-9-4-e-hybrid-chrono-pano-bose-memory-360-bose-hud-acc-shz/o/1837032",
+"foto": "https://www.schadeautos.nl/cache/picture/366/1837032/e8549c8c52d1e4d47fd325e7a43c71c5~v197515543.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797515728.68275,
+"laatst": 1797515728.68275,
 "keer": 0,
 "fout": ""
 }
