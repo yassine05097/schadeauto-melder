@@ -14853,20 +14853,21 @@
 "1836841",
 "1836847",
 "1836844",
-"1836843"
+"1836843",
+"1836848"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836847,
+"hoogste_id": 1836848,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1834500",
+"1836848",
 "1836847",
 "1835184",
-"1836844",
-"1836843",
-"1836841"
+"1836844"
 ]
 },
 "wachtrij": {
@@ -15152,6 +15153,21 @@
 ],
 "sinds": 1797498632.8874314,
 "laatst": 1797498632.8874314,
+"keer": 0,
+"fout": ""
+},
+"1836848": {
+"melding": {
+"titel": "Kia Picanto (2023)",
+"bericht": "1.0 DPI Comfortline\n€ 5.200 · 62.862 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-picanto-1-0-dpi-comfortline/o/1836848",
+"foto": "https://www.schadeautos.nl/gfx/build-year.png"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797498932.310449,
+"laatst": 1797498932.310449,
 "keer": 0,
 "fout": ""
 }
