@@ -15023,20 +15023,22 @@
 "1837128",
 "1837124",
 "1837120",
-"1837125"
+"1837125",
+"1837131",
+"1837127"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837128,
+"hoogste_id": 1837131,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1837131",
+"1837127",
 "1837128",
 "1837124",
-"1837120",
-"1837125",
-"1837126"
+"1837120"
 ]
 },
 "wachtrij": {
@@ -15517,6 +15519,21 @@
 ],
 "sinds": 1797523833.5071661,
 "laatst": 1797523833.5071661,
+"keer": 0,
+"fout": ""
+},
+"1837127": {
+"melding": {
+"titel": "Polestar 4 (2026)",
+"bericht": "200kw / 100KWh - LONG RANGE / PANO 11.DKM\n€ 27.700 · 11.997 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/polestar-4-200kw-100kwh-long-range-pano-11-dkm/o/1837127",
+"foto": "https://www.schadeautos.nl/cache/picture/72/1837127/0e1a37f5ef29143781deee11318160ae~v197523973.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797524447.1043074,
+"laatst": 1797524447.1043074,
 "keer": 0,
 "fout": ""
 }
