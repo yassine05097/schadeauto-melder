@@ -14983,20 +14983,23 @@
 "1837065",
 "1837071",
 "1837069",
-"1837068"
+"1837068",
+"1829854",
+"1837073",
+"1837067"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837071,
+"hoogste_id": 1837073,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1837071",
-"1828161",
-"1837069",
-"1837068",
-"1828158"
+"1828160",
+"1829854",
+"1837073",
+"1837067",
+"1837071"
 ]
 },
 "wachtrij": {
@@ -15372,6 +15375,21 @@
 ],
 "sinds": 1797518432.728323,
 "laatst": 1797518432.728323,
+"keer": 0,
+"fout": ""
+},
+"1837067": {
+"melding": {
+"titel": "Dacia Jogger (2023)",
+"bericht": "1.0 TCE 100 ECO-G Extreme\n€ 7.950 · 36.364 km · benzine - GNC",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/dacia-jogger-1-0-tce-100-eco-g-extreme/o/1837067",
+"foto": "https://www.schadeautos.nl/cache/picture/1063/1837067/84e866079beb1e8d959b8af73c422d92~v197518568.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797519035.333267,
+"laatst": 1797519035.333267,
 "keer": 0,
 "fout": ""
 }
