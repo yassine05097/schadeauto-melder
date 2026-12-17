@@ -15030,83 +15030,25 @@
 "1837138",
 "1837136",
 "1837135",
-"1837134"
+"1837134",
+"1837139",
+"1837137"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837138,
+"hoogste_id": 1837139,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1837139",
+"1837137",
 "1837138",
 "1837136",
-"1837135",
-"1837134",
-"1837133"
+"1837135"
 ]
 },
 "wachtrij": {
-"1837039": {
-"melding": {
-"titel": "Kia EV6 (2023)",
-"bericht": "Plus Advanced 77.4 kWh SOH 93% Meridian Pano ACC Navi Virtual Memory Leder SBL LrHZ Apple/Android Camera PDC Clima\n€ 20.950 · 80.166 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-ev6-plus-advanced-77-4-kwh-soh-93-meridian-pano-acc-navi-virtual-memory-leder-sbl-lrhz-apple-android-camera-pdc-clima/o/1837039",
-"foto": "https://www.schadeautos.nl/gfx/build-year.png"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797515727.9806604,
-"laatst": 1797515727.9806604,
-"keer": 0,
-"fout": ""
-},
-"1837028": {
-"melding": {
-"titel": "BMW 3-serie (2026)",
-"bericht": "318i M-pakket 156pk\n€ 34.500 · 6.062 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-3-serie-318i-m-pakket-156pk/o/1837028",
-"foto": "https://www.schadeautos.nl/cache/picture/7/1837028/85fb4ed9a973d5cc2f108d915f939a55~v197515548.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797515728.2017863,
-"laatst": 1797515728.2017863,
-"keer": 0,
-"fout": ""
-},
-"1837035": {
-"melding": {
-"titel": "BMW iX3 (2026)",
-"bericht": "xDrive50 113 kWh M-Sport Pano HUD H/K 360° LrHZ Leder SHZ\n€ 49.950 · 3.738 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-ix3-xdrive50-113-kwh-m-sport-pano-hud-h-k-360-lrhz-leder-shz/o/1837035",
-"foto": "https://www.schadeautos.nl/cache/picture/366/1837035/8745685fb1c37cabac3bac492cca46f7~v197515616.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797515728.4222546,
-"laatst": 1797515728.4222546,
-"keer": 0,
-"fout": ""
-},
-"1837032": {
-"melding": {
-"titel": "Porsche Panamera (2026)",
-"bericht": "2.9 4 E-Hybrid Chrono Pano Bose Memory 360° Bose HUD ACC SHZ\n€ 92.950 · 2.417 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/porsche-panamera-2-9-4-e-hybrid-chrono-pano-bose-memory-360-bose-hud-acc-shz/o/1837032",
-"foto": "https://www.schadeautos.nl/cache/picture/366/1837032/e8549c8c52d1e4d47fd325e7a43c71c5~v197515543.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797515728.68275,
-"laatst": 1797515728.68275,
-"keer": 0,
-"fout": ""
-},
 "1837045": {
 "melding": {
 "titel": "Tesla Model 3 (2024)",
@@ -15118,9 +15060,9 @@
 "WhatsApp"
 ],
 "sinds": 1797516065.301926,
-"laatst": 1797516065.301926,
-"keer": 0,
-"fout": ""
+"laatst": 1797526538.873766,
+"keer": 1,
+"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
 },
 "1837042": {
 "melding": {
@@ -15511,13 +15453,43 @@
 "laatst": 1797526236.024951,
 "keer": 0,
 "fout": ""
+},
+"1837139": {
+"melding": {
+"titel": "Mitsubishi Outlander (2025)",
+"bericht": "2.4 PHEV 100-KW Automaat 4-WD First-Edition\n€ 21.950 · 33.000 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mitsubishi-outlander-2-4-phev-100-kw-automaat-4-wd-first-edition/o/1837139",
+"foto": "https://www.schadeautos.nl/cache/picture/28/1837139/002867627881dbdfdda40451d07c74ed~v197526309.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797526539.4047635,
+"laatst": 1797526539.4047635,
+"keer": 0,
+"fout": ""
+},
+"1837137": {
+"melding": {
+"titel": "Volkswagen Golf (2022)",
+"bericht": "2.0 TSI 300Pk GTI Clubsport Pano\n€ 20.750 · 77.324 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-golf-2-0-tsi-300pk-gti-clubsport-pano/o/1837137",
+"foto": "https://www.schadeautos.nl/cache/picture/899/1837137/e01900d1be5d12889c1a49d89c6cbaad~v197526315.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797526539.434991,
+"laatst": 1797526539.434991,
+"keer": 0,
+"fout": ""
 }
 },
 "storing": {},
 "kanaal_storing": {
 "WhatsApp": {
 "sinds": 1791487272.8609586,
-"geprobeerd": 1797522642.8784807
+"geprobeerd": 1797526535.4244504
 }
 },
 "zoekpagina_leeg": {
