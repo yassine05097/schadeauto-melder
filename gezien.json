@@ -14907,53 +14907,27 @@
 "1836938",
 "1836943",
 "1836942",
-"1836946"
+"1836946",
+"1836949",
+"1836954",
+"1836952",
+"1836951"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836946,
+"hoogste_id": 1836954,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1836946",
-"1835174",
-"1836943",
-"1836942",
-"1836938"
+"1836949",
+"1836954",
+"1836952",
+"1836951",
+"1836946"
 ]
 },
 "wachtrij": {
-"1836837": {
-"melding": {
-"titel": "Audi (2027)",
-"bericht": "",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi/o/1836837",
-"foto": "https://www.schadeautos.nl/cache/picture/162/1836837/6068772865da5a25185e7ac654e9fa18~v197497441.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797497486.3000522,
-"laatst": 1797497486.3000522,
-"keer": 0,
-"fout": ""
-},
-"1836834": {
-"melding": {
-"titel": "Citroën C3 (2022)",
-"bericht": "1.2I FEEL\n€ 3.630 · 134.000 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/citroen-c3-1-2i-feel/o/1836834",
-"foto": "https://www.schadeautos.nl/cache/picture/915/1836834/c2d153b8cc8aee2a3ded905c92272bd5~v197497116.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797497486.3819168,
-"laatst": 1797497486.3819168,
-"keer": 0,
-"fout": ""
-},
 "1836842": {
 "melding": {
 "titel": "BMW M2 (2026)",
@@ -15326,6 +15300,36 @@
 ],
 "sinds": 1797507056.0062191,
 "laatst": 1797507056.0062191,
+"keer": 0,
+"fout": ""
+},
+"1836954": {
+"melding": {
+"titel": "BMW iX3 (2025)",
+"bericht": "exportprijs € 13.800 · 55.348 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-ix3/o/1836954",
+"foto": "https://www.schadeautos.nl/cache/picture/819/1836954/8f43232d2549071e03f61186ab8ae0be~v197508424.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797508527.268512,
+"laatst": 1797508527.268512,
+"keer": 0,
+"fout": ""
+},
+"1836952": {
+"melding": {
+"titel": "Kia Picanto (2023)",
+"bericht": "1.0 DPi DynamicLine\n€ 3.900 · 119.572 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-picanto-1-0-dpi-dynamicline/o/1836952",
+"foto": "https://www.schadeautos.nl/cache/picture/49/1836952/9860383eaa2db9a9fa460abfe5bbad37~v197508361.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797508527.447811,
+"laatst": 1797508527.447811,
 "keer": 0,
 "fout": ""
 }
