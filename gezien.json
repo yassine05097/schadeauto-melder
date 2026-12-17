@@ -15059,27 +15059,12 @@
 "personenautos": [
 "1830797",
 "1835440",
-"1837162",
-"1837160",
-"1837161"
+"1837155",
+"1837139",
+"1837134"
 ]
 },
 "wachtrij": {
-"1837127": {
-"melding": {
-"titel": "Polestar 4 (2026)",
-"bericht": "200kw / 100KWh - LONG RANGE / PANO 11.DKM\n€ 27.700 · 11.997 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/polestar-4-200kw-100kwh-long-range-pano-11-dkm/o/1837127",
-"foto": "https://www.schadeautos.nl/cache/picture/72/1837127/0e1a37f5ef29143781deee11318160ae~v197523973.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797524447.1043074,
-"laatst": 1797524447.1043074,
-"keer": 0,
-"fout": ""
-},
 "1837133": {
 "melding": {
 "titel": "Ford Mustang (2023)",
@@ -15299,6 +15284,6 @@
 }
 },
 "zoekpagina_leeg": {
-"personenautos": 1797531925.3408558
+"personenautos": 1797535545.0468764
 }
 }
