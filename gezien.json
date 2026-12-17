@@ -15044,38 +15044,25 @@
 "1837156",
 "1837155",
 "1837154",
-"1837158"
+"1837158",
+"1837161",
+"1837159"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837158,
+"hoogste_id": 1837161,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1837158",
+"1837161",
+"1837159",
 "1837156",
 "1837155",
-"1837154",
-"1837150"
+"1837154"
 ]
 },
 "wachtrij": {
-"1837057": {
-"melding": {
-"titel": "Porsche Taycan (2022)",
-"bericht": "Cross Turismo - 4 93 kWh (SUV 5-dr.)\n€ 38.500 · 75.114 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/porsche-taycan-cross-turismo-4-93-kwh-suv-5-dr/o/1837057",
-"foto": "https://www.schadeautos.nl/cache/picture/180/1837057/9b9782a3e9a1f99bce642b3b41b937d1~v197520444.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797521128.763587,
-"laatst": 1797521128.763587,
-"keer": 0,
-"fout": ""
-},
 "1837104": {
 "melding": {
 "titel": "MG 4 (2023)",
@@ -15373,6 +15360,36 @@
 ],
 "sinds": 1797531032.278302,
 "laatst": 1797531032.278302,
+"keer": 0,
+"fout": ""
+},
+"1837161": {
+"melding": {
+"titel": "Toyota Yaris (2025)",
+"bericht": "CROSS\n€ 6.350 · 13.599 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/toyota-yaris-cross/o/1837161",
+"foto": "https://www.schadeautos.nl/cache/picture/965/1837161/1c0c378c18372a85cecc924e60cd567e~v197532208.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797532242.7473323,
+"laatst": 1797532242.7473323,
+"keer": 0,
+"fout": ""
+},
+"1837159": {
+"melding": {
+"titel": "Mercedes GLB (2022)",
+"bericht": "200 7Persoons! AMG Pakket Pano\n€ 27.500 · 52.043 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-glb-200-7persoons-amg-pakket-pano/o/1837159",
+"foto": "https://www.schadeautos.nl/cache/picture/899/1837159/5bc1b92a052feb9208cffa5186370ac2~v197531968.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797532242.829959,
+"laatst": 1797532242.829959,
 "keer": 0,
 "fout": ""
 }
