@@ -15048,20 +15048,23 @@
 "1837161",
 "1837159",
 "1837160",
-"1837162"
+"1837162",
+"1837165",
+"1837166",
+"1837164"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837162,
+"hoogste_id": 1837166,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1837165",
+"1837166",
+"1837164",
 "1830797",
-"1835440",
-"1837155",
-"1837139",
-"1837134"
+"1835440"
 ]
 },
 "wachtrij": {
@@ -15272,6 +15275,21 @@
 ],
 "sinds": 1797534052.6498785,
 "laatst": 1797534052.6498785,
+"keer": 0,
+"fout": ""
+},
+"1837164": {
+"melding": {
+"titel": "Hyundai Tucson (2024)",
+"bericht": "Plug-in Hybride AWD\n€ 19.990 · 37.720 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/hyundai-tucson-plug-in-hybride-awd/o/1837164",
+"foto": "https://www.schadeautos.nl/cache/picture/13/1837164/aa3a90ccb910716181e93700239956f1~v197535070.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797535853.9070842,
+"laatst": 1797535853.9070842,
 "keer": 0,
 "fout": ""
 }
