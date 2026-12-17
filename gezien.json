@@ -14961,53 +14961,28 @@
 "1837028",
 "1837035",
 "1837033",
-"1837032"
+"1837032",
+"1837045",
+"1837044",
+"1837043",
+"1837042",
+"1836436"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837039,
+"hoogste_id": 1837045,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1837039",
-"1837028",
-"1837035",
-"1837033",
-"1837032"
+"1837045",
+"1837044",
+"1837043",
+"1837042",
+"1836436"
 ]
 },
 "wachtrij": {
-"1836920": {
-"melding": {
-"titel": "Volkswagen Polo (2022)",
-"bericht": "1.0tsi 70kW E6 R-LINE\n€ 9.900 · 109.351 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-polo-1-0tsi-70kw-e6-r-line/o/1836920",
-"foto": "https://www.schadeautos.nl/cache/picture/447/1836920/5be358cc8460029338fd8c83a431ead9~v197505195.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797505263.4208555,
-"laatst": 1797505263.4208555,
-"keer": 0,
-"fout": ""
-},
-"1836919": {
-"melding": {
-"titel": "Seat Ibiza (2026)",
-"bericht": "FR Kuipstoelen 1.0 TSI 85 kW Keys entry & GO Seat Sound Led Virual\n7.400 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/seat-ibiza-fr-kuipstoelen-1-0-tsi-85-kw-keys-entry-go-seat-sound-led-virual/o/1836919",
-"foto": "https://www.schadeautos.nl/cache/picture/777/1836919/5032f2a89c90d1c11616d74554ad4423~v197504974.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797505263.4632628,
-"laatst": 1797505263.4632628,
-"keer": 0,
-"fout": ""
-},
 "1836923": {
 "melding": {
 "titel": "Cupra Formentor (2025)",
@@ -15350,6 +15325,36 @@
 ],
 "sinds": 1797515728.68275,
 "laatst": 1797515728.68275,
+"keer": 0,
+"fout": ""
+},
+"1837045": {
+"melding": {
+"titel": "Tesla Model 3 (2024)",
+"bericht": "Premium Long Range AWD 78kWh Fahrbar Pano SBL 360° FSD Memory AHK Leder\n€ 26.950 · 75.693 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/tesla-model-3-premium-long-range-awd-78kwh-fahrbar-pano-sbl-360-fsd-memory-ahk-leder/o/1837045",
+"foto": "https://www.schadeautos.nl/cache/picture/366/1837045/8231e7fa6b6392f65290364a6d0eccb5~v197515841.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797516065.301926,
+"laatst": 1797516065.301926,
+"keer": 0,
+"fout": ""
+},
+"1837042": {
+"melding": {
+"titel": "Mini Countryman (2025)",
+"bericht": "E Blackyard 66.5 kWh SOH 100% HUD Camera SHZ Navi Apple/Android\n€ 23.950 · 16.557 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mini-countryman-e-blackyard-66-5-kwh-soh-100-hud-camera-shz-navi-apple-android/o/1837042",
+"foto": "https://www.schadeautos.nl/cache/picture/366/1837042/bfc2841fb52658149a5c755f676c000c~v197515757.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797516065.5658634,
+"laatst": 1797516065.5658634,
 "keer": 0,
 "fout": ""
 }
