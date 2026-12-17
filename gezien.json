@@ -14917,38 +14917,24 @@
 "1836961",
 "1836960",
 "1836966",
-"1836962"
+"1836962",
+"1836967"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836966,
+"hoogste_id": 1836967,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1836967",
 "1836966",
 "1836962",
 "1813072",
-"1836326",
-"1754078"
+"1836326"
 ]
 },
 "wachtrij": {
-"1836848": {
-"melding": {
-"titel": "Kia Picanto (2023)",
-"bericht": "1.0 DPI Comfortline\n€ 5.200 · 62.862 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-picanto-1-0-dpi-comfortline/o/1836848",
-"foto": "https://www.schadeautos.nl/gfx/build-year.png"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797498932.310449,
-"laatst": 1797498932.310449,
-"keer": 0,
-"fout": ""
-},
 "1836855": {
 "melding": {
 "titel": "BMW 5-serie (2026)",
