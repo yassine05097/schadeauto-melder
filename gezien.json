@@ -15053,7 +15053,8 @@
 "1837166",
 "1837164",
 "1837167",
-"1837169"
+"1837169",
+"1784676"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -15062,14 +15063,30 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1784676",
 "1792902",
 "1837169",
 "1837167",
-"1837165",
-"1837166"
+"1837165"
 ]
 },
-"wachtrij": {},
+"wachtrij": {
+"1784676": {
+"melding": {
+"titel": "Opnieuw geplaatst: Hyundai Kona (2025)",
+"bericht": "1.6 GDI Hybrid Comfort Smart - nap - 1e eig - nav - cam - keyless - front + line + side assist - stuurverw\n€ 24.950 · 25.940 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/hyundai-kona-1-6-gdi-hybrid-comfort-smart-nap-1e-eig-nav-cam-keyless-front-line-side-assist-stuurverw/o/1784676",
+"foto": "https://www.schadeautos.nl/cache/picture/707/1784676/b4de2b3435eb36bd4ea6d05b65eda79f~v182386621.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797548727.0409026,
+"laatst": 1797548727.0409026,
+"keer": 0,
+"fout": ""
+}
+},
 "storing": {},
 "kanaal_storing": {
 "WhatsApp": {
