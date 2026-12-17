@@ -14923,38 +14923,25 @@
 "1836970",
 "1836968",
 "1836926",
-"1836975"
+"1836975",
+"1836982",
+"1836976"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836975,
+"hoogste_id": 1836982,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1836926",
-"1836975",
-"1835578",
-"1836972",
-"1836970"
+"1836982",
+"1836976",
+"1836935",
+"1803511",
+"1744635"
 ]
 },
 "wachtrij": {
-"1836853": {
-"melding": {
-"titel": "Mercedes V-klasse (2025)",
-"bericht": "V-300 extra lang /facelift\n€ 69.900 · 6.629 km · diesel",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-v-klasse-v-300-extra-lang-facelift/o/1836853",
-"foto": "https://www.schadeautos.nl/gfx/build-year.png"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797499852.6715384,
-"laatst": 1797499852.6715384,
-"keer": 0,
-"fout": ""
-},
 "1836858": {
 "melding": {
 "titel": "Honda e:Ny1 (2024)",
@@ -14966,9 +14953,9 @@
 "WhatsApp"
 ],
 "sinds": 1797500439.530013,
-"laatst": 1797500439.530013,
-"keer": 0,
-"fout": ""
+"laatst": 1797510940.6812115,
+"keer": 1,
+"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
 },
 "1836867": {
 "melding": {
@@ -15320,7 +15307,7 @@
 "kanaal_storing": {
 "WhatsApp": {
 "sinds": 1791487272.8609586,
-"geprobeerd": 1797507051.367528
+"geprobeerd": 1797510937.0081928
 }
 },
 "zoekpagina_leeg": {
