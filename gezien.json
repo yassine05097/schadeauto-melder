@@ -14814,29 +14814,42 @@
 "1836774",
 "1836776",
 "1832975",
-"1836780"
+"1836780",
+"1836782",
+"1836781"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836780,
+"hoogste_id": 1836782,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1836782",
+"1836781",
 "1823612",
 "1836780",
-"1834004",
-"1834660",
-"1832975"
+"1834004"
 ]
 },
-"wachtrij": {},
-"storing": {
-"sinds": 1797487036.6023746,
-"keer": 13,
-"laatst": 1797490632.000356,
-"gemeld": true
+"wachtrij": {
+"1836781": {
+"melding": {
+"titel": "Volvo EX30 (2024)",
+"bericht": "Core 69kWh Extended Range Electric\n€ 12.900 · 51.746 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volvo-ex30-core-69kwh-extended-range-electric/o/1836781",
+"foto": "https://www.schadeautos.nl/cache/picture/998/1836781/bf01761dd2238a8cc01a7773bad04fbb~v197489904.jpg"
 },
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797490855.873894,
+"laatst": 1797490855.873894,
+"keer": 0,
+"fout": ""
+}
+},
+"storing": {},
 "kanaal_storing": {
 "WhatsApp": {
 "sinds": 1791487272.8609586,
