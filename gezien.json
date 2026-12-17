@@ -14966,20 +14966,24 @@
 "1837044",
 "1837043",
 "1837042",
-"1836436"
+"1836436",
+"1837050",
+"1837051",
+"1837029",
+"1837046"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837045,
+"hoogste_id": 1837051,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1837045",
-"1837044",
-"1837043",
-"1837042",
-"1836436"
+"1837050",
+"1837051",
+"1837029",
+"1835263",
+"1837046"
 ]
 },
 "wachtrij": {
@@ -15357,6 +15361,36 @@
 "laatst": 1797516065.5658634,
 "keer": 0,
 "fout": ""
+},
+"1837050": {
+"melding": {
+"titel": "Kia Sportage (2023)",
+"bericht": "1.6 T-GDI 154KW Plug-in Hybrid AWD Dynamicline Clima Navi NAP\n€ 12.950 · 39.570 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-sportage-1-6-t-gdi-154kw-plug-in-hybrid-awd-dynamicline-clima-navi-nap/o/1837050",
+"foto": "https://www.schadeautos.nl/cache/picture/585/1837050/6971109c737cef95adae7f7cb31edd0a~v197516267.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797516337.5996547,
+"laatst": 1797516337.5996547,
+"keer": 0,
+"fout": ""
+},
+"1837029": {
+"melding": {
+"titel": "Aiways U5 (2023)",
+"bericht": "XCITE 63 kWh\n€ 13.500 · 56.198 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/aiways-u5-xcite-63-kwh/o/1837029",
+"foto": "https://www.schadeautos.nl/cache/picture/230/1837029/9062a7ba834a36c775c5607821e838c8~v197515785.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797516337.6287155,
+"laatst": 1797516337.6287155,
+"keer": 0,
+"fout": ""
 }
 },
 "storing": {},
@@ -15367,6 +15401,6 @@
 }
 },
 "zoekpagina_leeg": {
-"personenautos": 1797512727.972489
+"personenautos": 1797516335.091838
 }
 }
