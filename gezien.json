@@ -14818,20 +14818,22 @@
 "1836782",
 "1836781",
 "1836784",
-"1836783"
+"1836783",
+"1836786",
+"1836785"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836784,
+"hoogste_id": 1836786,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1836786",
+"1819794",
+"1836785",
 "1836784",
-"1836783",
-"1828425",
-"1825428",
-"1833447"
+"1836783"
 ]
 },
 "wachtrij": {
@@ -14877,6 +14879,21 @@
 ],
 "sinds": 1797491738.683733,
 "laatst": 1797491738.683733,
+"keer": 0,
+"fout": ""
+},
+"1836786": {
+"melding": {
+"titel": "Hyundai Tucson (2022)",
+"bericht": "1.6 T-GDI PHEV AWD N-Line\n€ 12.500 · 107.164 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/hyundai-tucson-1-6-t-gdi-phev-awd-n-line/o/1836786",
+"foto": "https://www.schadeautos.nl/cache/picture/861/1836786/567383b7299072cbf31ccf99cd5ff5ec~v197491900.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797492076.8085716,
+"laatst": 1797492076.8085716,
 "keer": 0,
 "fout": ""
 }
