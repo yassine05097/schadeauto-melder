@@ -14884,53 +14884,25 @@
 "1836886",
 "1836885",
 "1836889",
-"1836894"
+"1836894",
+"1836905",
+"1808627"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836894,
+"hoogste_id": 1836905,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1836223",
+"1836905",
+"1808627",
 "1836894",
-"1822591",
-"1827533",
-"1828221",
-"1831516"
+"1822591"
 ]
 },
 "wachtrij": {
-"1836788": {
-"melding": {
-"titel": "Ford Tourneo Courier (2024)",
-"bericht": "Active 1.0 Ecoboost\n€ 13.650 · 11.863 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/ford-tourneo-courier-active-1-0-ecoboost/o/1836788",
-"foto": "https://www.schadeautos.nl/cache/picture/861/1836788/80c147be2e818e84262a85a8e9fcca0b~v197492264.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797492368.5693529,
-"laatst": 1797503138.4570954,
-"keer": 1,
-"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
-},
-"1836787": {
-"melding": {
-"titel": "Volkswagen Taigo (2025)",
-"bericht": "Rline 1.0 TSI Led Stoelverw\n€ 14.500 · 14.644 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-taigo-rline-1-0-tsi-led-stoelverw/o/1836787",
-"foto": "https://www.schadeautos.nl/cache/picture/861/1836787/016e5a6177c2382d5e0a808b9dcc7cbe~v197492020.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797492368.806419,
-"laatst": 1797492368.806419,
-"keer": 0,
-"fout": ""
-},
 "1836791": {
 "melding": {
 "titel": "Suzuki Swift (2025)",
