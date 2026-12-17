@@ -14822,20 +14822,22 @@
 "1836786",
 "1836785",
 "1836788",
-"1836787"
+"1836787",
+"1836791",
+"1836790"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836788,
+"hoogste_id": 1836791,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1836791",
+"1836790",
 "1836788",
 "1836128",
-"1836787",
-"1836786",
-"1819794"
+"1836787"
 ]
 },
 "wachtrij": {
@@ -14926,6 +14928,36 @@
 ],
 "sinds": 1797492368.806419,
 "laatst": 1797492368.806419,
+"keer": 0,
+"fout": ""
+},
+"1836791": {
+"melding": {
+"titel": "Suzuki Swift (2025)",
+"bericht": "1.2 Smart Hybrid Comfort\n€ 10.250 · 41.457 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/suzuki-swift-1-2-smart-hybrid-comfort/o/1836791",
+"foto": "https://www.schadeautos.nl/gfx/build-year.png"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797493837.160049,
+"laatst": 1797493837.160049,
+"keer": 0,
+"fout": ""
+},
+"1836790": {
+"melding": {
+"titel": "Citroën Jumper (2026)",
+"bericht": "2.2 HDI\n€ 8.900 · 14.053 km · diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/citroen-jumper-2-2-hdi/o/1836790",
+"foto": "https://www.schadeautos.nl/cache/picture/909/1836790/a4cf44058801ddca468d603b298d0d32~v197493546.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797493837.1879716,
+"laatst": 1797493837.1879716,
 "keer": 0,
 "fout": ""
 }
