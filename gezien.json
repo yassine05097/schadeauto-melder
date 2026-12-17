@@ -15003,20 +15003,22 @@
 "1837078",
 "1837097",
 "1837057",
-"1711560"
+"1711560",
+"1837104",
+"1837096"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837097,
+"hoogste_id": 1837104,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1837104",
+"1837096",
 "1828177",
 "1828183",
-"1828179",
-"1832754",
-"1805361"
+"1828179"
 ]
 },
 "wachtrij": {
@@ -15407,6 +15409,21 @@
 ],
 "sinds": 1797521128.763587,
 "laatst": 1797521128.763587,
+"keer": 0,
+"fout": ""
+},
+"1837104": {
+"melding": {
+"titel": "MG 4 (2023)",
+"bericht": "64 KWH 150 KW\n€ 10.850 · 117.979 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mg-4-64-kwh-150-kw/o/1837104",
+"foto": "https://www.schadeautos.nl/cache/picture/451/1837104/df62759dae42f0427969d26623da7680~v197521931.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797522049.9800954,
+"laatst": 1797522049.9800954,
 "keer": 0,
 "fout": ""
 }
