@@ -15062,30 +15062,14 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1792902",
 "1837169",
 "1837167",
 "1837165",
-"1837166",
-"1837164"
+"1837166"
 ]
 },
-"wachtrij": {
-"1837167": {
-"melding": {
-"titel": "Kia EV9 (2024)",
-"bericht": "Lounge Edition AWD 98 Kw/h 7 persoons\n€ 37.500 · 50.632 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-ev9-lounge-edition-awd-98-kw-h-7-persoons/o/1837167",
-"foto": "https://www.schadeautos.nl/cache/picture/13/1837167/859bef3fda08c08126abb8d5b5b53a70~v197536141.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797536432.9518108,
-"laatst": 1797536432.9518108,
-"keer": 0,
-"fout": ""
-}
-},
+"wachtrij": {},
 "storing": {},
 "kanaal_storing": {
 "WhatsApp": {
