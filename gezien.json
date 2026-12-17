@@ -15025,53 +15025,24 @@
 "1837120",
 "1837125",
 "1837131",
-"1837127"
+"1837127",
+"1837133"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837131,
+"hoogste_id": 1837133,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1837133",
 "1837131",
 "1837127",
-"1837124",
-"1837120",
-"1837125"
+"1837128",
+"1837124"
 ]
 },
 "wachtrij": {
-"1837017": {
-"melding": {
-"titel": "Audi A3 (2023)",
-"bericht": "2.0 35TDI Automaat\n€ 14.250 · diesel",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-a3-2-0-35tdi-automaat/o/1837017",
-"foto": "https://www.schadeautos.nl/cache/picture/7/1837017/50290943d249069e973f361f41185fbf~v197514111.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797514526.3816514,
-"laatst": 1797514526.3816514,
-"keer": 0,
-"fout": ""
-},
-"1837018": {
-"melding": {
-"titel": "Audi A3 (2023)",
-"bericht": "1.5 tfsi S-tronic 3x S-line 2023 81.000km! Stoelverwarming camera\n€ 17.900 · 81.892 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-a3-1-5-tfsi-s-tronic-3x-s-line-2023-81-000km-stoelverwarming-camera/o/1837018",
-"foto": "https://www.schadeautos.nl/cache/picture/1048/1837018/1dabc610de6377de136ed7a2fa5e9572~v197514149.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797514526.5093381,
-"laatst": 1797514526.5093381,
-"keer": 0,
-"fout": ""
-},
 "1758777": {
 "melding": {
 "titel": "Opnieuw geplaatst: Volkswagen Golf (2022)",
@@ -15504,6 +15475,21 @@
 ],
 "sinds": 1797524447.1043074,
 "laatst": 1797524447.1043074,
+"keer": 0,
+"fout": ""
+},
+"1837133": {
+"melding": {
+"titel": "Ford Mustang (2023)",
+"bericht": "MACH-E 601PK\n€ 19.905 · 101.651 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/ford-mustang-mach-e-601pk/o/1837133",
+"foto": "https://www.schadeautos.nl/cache/picture/965/1837133/61343d0145df3d7d301fcbe8b55e91ab~v197525022.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797525330.6799135,
+"laatst": 1797525330.6799135,
 "keer": 0,
 "fout": ""
 }
