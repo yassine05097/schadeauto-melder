@@ -14928,83 +14928,24 @@
 "1836976",
 "1836985",
 "1836984",
-"1836983"
+"1836983",
+"1836986"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836985,
+"hoogste_id": 1836986,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1836985",
-"1836984",
-"1832629",
-"1836983",
-"1834843"
+"1836986",
+"1827401",
+"1823462",
+"1816564",
+"1823459"
 ]
 },
 "wachtrij": {
-"1836867": {
-"melding": {
-"titel": "BMW i5 (2025)",
-"bericht": "xDrive40 Touring M Sport PANO/HUD/360/AHK/B&W\n€ 35.900 · 57.080 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-i5-xdrive40-touring-m-sport-pano-hud-360-ahk-b-w/o/1836867",
-"foto": "https://www.schadeautos.nl/cache/picture/1018/1836867/46a2a3965980b62844a36f4881caed33~v197500708.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797500733.5766098,
-"laatst": 1797500733.5766098,
-"keer": 0,
-"fout": ""
-},
-"1836868": {
-"melding": {
-"titel": "Seat Arona (2024)",
-"bericht": "DSG\n63.094 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/seat-arona-dsg/o/1836868",
-"foto": "https://www.schadeautos.nl/cache/picture/926/1836868/54ca43c13efd3f40623bd370dfca721c~v197500709.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797500733.6080139,
-"laatst": 1797500733.6080139,
-"keer": 0,
-"fout": ""
-},
-"1836865": {
-"melding": {
-"titel": "BMW 5-serie (2025)",
-"bericht": "d M Sport Pro PANO/HUD/360/B&W/NAVI\n€ 32.900 · 42.134 km · diesel",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-5-serie-d-m-sport-pro-pano-hud-360-b-w-navi/o/1836865",
-"foto": "https://www.schadeautos.nl/cache/picture/1018/1836865/1b219d04ae5fb97d1a93eaaceb6c9fea~v197500704.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797500733.6391885,
-"laatst": 1797500733.6391885,
-"keer": 0,
-"fout": ""
-},
-"1836866": {
-"melding": {
-"titel": "Fiat 500 (2023)",
-"bericht": "45.999 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/fiat-500/o/1836866",
-"foto": "https://www.schadeautos.nl/cache/picture/926/1836866/944ca79614bcaa9ef24d7ce51418b433~v197500707.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797500733.6701345,
-"laatst": 1797500733.6701345,
-"keer": 0,
-"fout": ""
-},
 "1836881": {
 "melding": {
 "titel": "BMW iX1 (2024)",
