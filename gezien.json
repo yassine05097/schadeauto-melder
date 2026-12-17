@@ -14986,53 +14986,25 @@
 "1837068",
 "1829854",
 "1837073",
-"1837067"
+"1837067",
+"1769155",
+"1837075"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837073,
+"hoogste_id": 1837075,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1828160",
-"1829854",
-"1837073",
-"1837067",
-"1837071"
+"1769155",
+"1753714",
+"1830624",
+"1837075",
+"1828166"
 ]
 },
 "wachtrij": {
-"1836954": {
-"melding": {
-"titel": "BMW iX3 (2025)",
-"bericht": "exportprijs € 13.800 · 55.348 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-ix3/o/1836954",
-"foto": "https://www.schadeautos.nl/cache/picture/819/1836954/8f43232d2549071e03f61186ab8ae0be~v197508424.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797508527.268512,
-"laatst": 1797518737.9532733,
-"keer": 1,
-"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
-},
-"1836952": {
-"melding": {
-"titel": "Kia Picanto (2023)",
-"bericht": "1.0 DPi DynamicLine\n€ 3.900 · 119.572 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-picanto-1-0-dpi-dynamicline/o/1836952",
-"foto": "https://www.schadeautos.nl/cache/picture/49/1836952/9860383eaa2db9a9fa460abfe5bbad37~v197508361.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797508527.447811,
-"laatst": 1797508527.447811,
-"keer": 0,
-"fout": ""
-},
 "1836950": {
 "melding": {
 "titel": "Dacia Spring (2022)",
@@ -15390,6 +15362,21 @@
 ],
 "sinds": 1797519035.333267,
 "laatst": 1797519035.333267,
+"keer": 0,
+"fout": ""
+},
+"1837075": {
+"melding": {
+"titel": "Audi A3 (2023)",
+"bericht": "exportprijs € 7.400 · 46.077 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-a3/o/1837075",
+"foto": "https://www.schadeautos.nl/cache/picture/819/1837075/962ad4ded81699d7dc6b3ad7deb5edb5~v197519233.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797519351.2662637,
+"laatst": 1797519351.2662637,
 "keer": 0,
 "fout": ""
 }
