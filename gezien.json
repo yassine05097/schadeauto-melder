@@ -14993,68 +14993,25 @@
 "1836900",
 "1836898",
 "1836901",
-"1836902"
+"1836902",
+"1837081",
+"1837080"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837075,
+"hoogste_id": 1837081,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1836903",
-"1836900",
-"1836898",
-"1836901",
-"1836902"
+"1828187",
+"1837081",
+"1825600",
+"1822631",
+"1837080"
 ]
 },
 "wachtrij": {
-"1836950": {
-"melding": {
-"titel": "Dacia Spring (2022)",
-"bericht": "Spring Hatchback 45\n€ 8.200 · 55.759 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/dacia-spring-spring-hatchback-45/o/1836950",
-"foto": "https://www.schadeautos.nl/cache/picture/570/1836950/1baa1e157cb27af1ab8c47064370d2c6~v197508718.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797508858.9871144,
-"laatst": 1797508858.9871144,
-"keer": 0,
-"fout": ""
-},
-"1836961": {
-"melding": {
-"titel": "Nissan Qashqai (2024)",
-"bericht": "exportprijs € 9.900 · 85.271 km · hybride",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/nissan-qashqai/o/1836961",
-"foto": "https://www.schadeautos.nl/cache/picture/819/1836961/d88063d7f27c5a74da55c90f146457a2~v197508767.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797508859.2101924,
-"laatst": 1797508859.2101924,
-"keer": 0,
-"fout": ""
-},
-"1836960": {
-"melding": {
-"titel": "MG 3 (2025)",
-"bericht": "MG\nexportprijs € 3.800 · 5.360 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/mg-3-mg/o/1836960",
-"foto": "https://www.schadeautos.nl/cache/picture/819/1836960/41c2c19570b414100ca37174d34b3843~v197508738.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797508859.4400523,
-"laatst": 1797508859.4400523,
-"keer": 0,
-"fout": ""
-},
 "1836966": {
 "melding": {
 "titel": "Ford Transit (2026)",
@@ -15382,6 +15339,21 @@
 ],
 "sinds": 1797519351.2662637,
 "laatst": 1797519351.2662637,
+"keer": 0,
+"fout": ""
+},
+"1837081": {
+"melding": {
+"titel": "Peugeot 2008 (2022)",
+"bericht": "1.2 PureTexh Allure -CLIMA-PDC-CRUISE\n€ 7.750 · 85.157 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/peugeot-2008-1-2-puretexh-allure-clima-pdc-cruise/o/1837081",
+"foto": "https://www.schadeautos.nl/gfx/build-year.png"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797519926.2445247,
+"laatst": 1797519926.2445247,
 "keer": 0,
 "fout": ""
 }
