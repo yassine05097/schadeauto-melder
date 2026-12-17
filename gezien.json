@@ -14915,68 +14915,25 @@
 "1836958",
 "1836950",
 "1836961",
-"1836960"
+"1836960",
+"1836966",
+"1836962"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836961,
+"hoogste_id": 1836966,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1836958",
-"1836950",
-"1836961",
-"1833405",
-"1836960"
+"1836966",
+"1836962",
+"1813072",
+"1836326",
+"1754078"
 ]
 },
 "wachtrij": {
-"1836847": {
-"melding": {
-"titel": "GWM Ora 03 (2023)",
-"bericht": "Funky Cat 126 kw 300\n€ 8.900 · 24.934 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/gwm-ora-03-funky-cat-126-kw-300/o/1836847",
-"foto": "https://www.schadeautos.nl/gfx/build-year.png"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797498632.8201437,
-"laatst": 1797498632.8201437,
-"keer": 0,
-"fout": ""
-},
-"1836844": {
-"melding": {
-"titel": "BMW M2 (2026)",
-"bericht": "HUD/KAM/H&K/NAVI\n€ 56.900 · 2.558 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-m2-hud-kam-h-k-navi/o/1836844",
-"foto": "https://www.schadeautos.nl/cache/picture/1018/1836844/cc6e00f2c81f8686485951a50b3232c7~v197498306.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797498632.850635,
-"laatst": 1797498632.850635,
-"keer": 0,
-"fout": ""
-},
-"1836843": {
-"melding": {
-"titel": "BMW 2-serie (2026)",
-"bericht": "0i Coupe M Sport PANO/HUD/360/H&K/NAVI\n€ 21.900 · 14.942 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-2-serie-0i-coupe-m-sport-pano-hud-360-h-k-navi/o/1836843",
-"foto": "https://www.schadeautos.nl/cache/picture/1018/1836843/edb3acdfeb9f8f9fe1940500b989dece~v197498303.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797498632.8874314,
-"laatst": 1797498632.8874314,
-"keer": 0,
-"fout": ""
-},
 "1836848": {
 "melding": {
 "titel": "Kia Picanto (2023)",
@@ -15364,6 +15321,21 @@
 ],
 "sinds": 1797508859.4400523,
 "laatst": 1797508859.4400523,
+"keer": 0,
+"fout": ""
+},
+"1836966": {
+"melding": {
+"titel": "Ford Transit (2026)",
+"bericht": "exportprijs € 11.750 · 2.621 km · diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/ford-transit/o/1836966",
+"foto": "https://www.schadeautos.nl/cache/picture/819/1836966/74166f065fc460e6ce06c918b0ba08a8~v197509367.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797509441.5122793,
+"laatst": 1797509441.5122793,
 "keer": 0,
 "fout": ""
 }
