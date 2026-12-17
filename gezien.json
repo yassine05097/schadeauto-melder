@@ -14929,20 +14929,22 @@
 "1836985",
 "1836984",
 "1836983",
-"1836986"
+"1836986",
+"1836992",
+"1836991"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836986,
+"hoogste_id": 1836992,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1836992",
+"1836991",
 "1836986",
 "1827401",
-"1823462",
-"1816564",
-"1823459"
+"1823462"
 ]
 },
 "wachtrij": {
@@ -15228,6 +15230,21 @@
 ],
 "sinds": 1797510033.5849366,
 "laatst": 1797510033.5849366,
+"keer": 0,
+"fout": ""
+},
+"1836991": {
+"melding": {
+"titel": "Mercedes A-klasse (2023)",
+"bericht": "€ 11.858 · 76.362 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-a-klasse/o/1836991",
+"foto": "https://www.schadeautos.nl/cache/picture/914/1836991/57ea66530f71bc99caa17c4265927a5f~v197511509.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797511833.9067028,
+"laatst": 1797511833.9067028,
 "keer": 0,
 "fout": ""
 }
