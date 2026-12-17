@@ -14859,7 +14859,8 @@
 "1836849",
 "1836855",
 "1836850",
-"1836854"
+"1836854",
+"1836853"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -14868,11 +14869,11 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1836853",
+"1814317",
 "1836855",
 "1818581",
-"1758087",
-"1836850",
-"1836854"
+"1758087"
 ]
 },
 "wachtrij": {
@@ -15203,6 +15204,21 @@
 ],
 "sinds": 1797499527.6449656,
 "laatst": 1797499527.6449656,
+"keer": 0,
+"fout": ""
+},
+"1836853": {
+"melding": {
+"titel": "Mercedes V-klasse (2025)",
+"bericht": "V-300 extra lang /facelift\n€ 69.900 · 6.629 km · diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-v-klasse-v-300-extra-lang-facelift/o/1836853",
+"foto": "https://www.schadeautos.nl/gfx/build-year.png"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797499852.6715384,
+"laatst": 1797499852.6715384,
 "keer": 0,
 "fout": ""
 }
