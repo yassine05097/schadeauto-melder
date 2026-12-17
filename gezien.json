@@ -14825,20 +14825,22 @@
 "1836787",
 "1836791",
 "1836790",
-"1836794"
+"1836794",
+"1836806",
+"1836797"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836794,
+"hoogste_id": 1836806,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1836806",
+"1836797",
 "1832636",
 "1819575",
-"1817387",
-"1836794",
-"1835918"
+"1817387"
 ]
 },
 "wachtrij": {
@@ -14976,6 +14978,21 @@
 "laatst": 1797494478.006684,
 "keer": 1,
 "fout": "HTTP Error 429: Too Many Requests"
+},
+"1836806": {
+"melding": {
+"titel": "Renault Arkana (2023)",
+"bericht": "1.6 E-Tech Hybrid 145 R.S. Line\n€ 11.500 · 105.750 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-arkana-1-6-e-tech-hybrid-145-r-s-line/o/1836806",
+"foto": "https://www.schadeautos.nl/cache/picture/2/1836806/43f0c8d61d41382bb4f89dbcb4d7fd41~v197495246.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797495334.1000333,
+"laatst": 1797495334.1000333,
+"keer": 0,
+"fout": ""
 }
 },
 "storing": {},
