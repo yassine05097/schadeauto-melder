@@ -15010,20 +15010,22 @@
 "1837108",
 "1837111",
 "1837109",
-"1837101"
+"1837101",
+"1837112",
+"1837110"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837111,
+"hoogste_id": 1837112,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1837111",
-"1837109",
-"1837101",
+"1837112",
+"1837110",
 "1837106",
-"1837108"
+"1837104",
+"1828177"
 ]
 },
 "wachtrij": {
@@ -15444,6 +15446,21 @@
 ],
 "sinds": 1797522646.7412941,
 "laatst": 1797522646.7412941,
+"keer": 0,
+"fout": ""
+},
+"1837110": {
+"melding": {
+"titel": "Mini Aceman (2026)",
+"bericht": "E John Cooper Works L 42.5kWh\n€ 19.900 · 14.020 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mini-aceman-e-john-cooper-works-l-42-5kwh/o/1837110",
+"foto": "https://www.schadeautos.nl/cache/picture/7/1837110/adb562c1ec7c66dc02d12a441c4e8570~v197522593.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797522927.5230873,
+"laatst": 1797522927.5230873,
 "keer": 0,
 "fout": ""
 }
