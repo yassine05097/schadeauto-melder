@@ -14999,20 +14999,23 @@
 "1837086",
 "1837085",
 "1837084",
-"1828198"
+"1828198",
+"1837078",
+"1837097",
+"1837057"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837086,
+"hoogste_id": 1837097,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1828208",
-"1828201",
-"1828197",
-"1828198",
-"1828169"
+"1837078",
+"1828185",
+"1837097",
+"1837057",
+"1828208"
 ]
 },
 "wachtrij": {
@@ -15388,6 +15391,21 @@
 ],
 "sinds": 1797520235.8145554,
 "laatst": 1797520235.8145554,
+"keer": 0,
+"fout": ""
+},
+"1837057": {
+"melding": {
+"titel": "Porsche Taycan (2022)",
+"bericht": "Cross Turismo - 4 93 kWh (SUV 5-dr.)\n€ 38.500 · 75.114 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/porsche-taycan-cross-turismo-4-93-kwh-suv-5-dr/o/1837057",
+"foto": "https://www.schadeautos.nl/cache/picture/180/1837057/9b9782a3e9a1f99bce642b3b41b937d1~v197520444.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797521128.763587,
+"laatst": 1797521128.763587,
 "keer": 0,
 "fout": ""
 }
