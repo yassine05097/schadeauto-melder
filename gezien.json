@@ -14856,20 +14856,23 @@
 "1836843",
 "1836848",
 "1833072",
-"1836849"
+"1836849",
+"1836855",
+"1836850",
+"1836854"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836849,
+"hoogste_id": 1836855,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1833072",
-"1836849",
-"1834325",
-"1834500",
-"1836848"
+"1836855",
+"1818581",
+"1758087",
+"1836850",
+"1836854"
 ]
 },
 "wachtrij": {
@@ -15170,6 +15173,36 @@
 ],
 "sinds": 1797498932.310449,
 "laatst": 1797498932.310449,
+"keer": 0,
+"fout": ""
+},
+"1836855": {
+"melding": {
+"titel": "BMW 5-serie (2026)",
+"bericht": "i Touring M Sport HUD/AHK/360/H&K/NAVI\n€ 29.900 · 21.307 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-5-serie-i-touring-m-sport-hud-ahk-360-h-k-navi/o/1836855",
+"foto": "https://www.schadeautos.nl/cache/picture/1018/1836855/478113797ad4ad7e4ec8909d6ecf1858~v197499504.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797499527.4643297,
+"laatst": 1797499527.4643297,
+"keer": 0,
+"fout": ""
+},
+"1836850": {
+"melding": {
+"titel": "Cupra Formentor (2024)",
+"bericht": "VZ 2.0 TSI 228kw\n€ 15.500 · 113.385 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/cupra-formentor-vz-2-0-tsi-228kw/o/1836850",
+"foto": "https://www.schadeautos.nl/cache/picture/1060/1836850/91358d64b4fdcda8e23a58966d4f4294~v197499357.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797499527.6449656,
+"laatst": 1797499527.6449656,
 "keer": 0,
 "fout": ""
 }
