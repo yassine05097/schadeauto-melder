@@ -14848,20 +14848,21 @@
 "1836837",
 "1836834",
 "1836838",
-"1785613"
+"1785613",
+"1836842"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1836838,
+"hoogste_id": 1836842,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1835743",
-"1836838",
-"1785613",
-"1827249",
-"1824595"
+"1835658",
+"1835744",
+"1836842",
+"1825608",
+"1836640"
 ]
 },
 "wachtrij": {
@@ -15087,6 +15088,21 @@
 ],
 "sinds": 1797497486.3819168,
 "laatst": 1797497486.3819168,
+"keer": 0,
+"fout": ""
+},
+"1836842": {
+"melding": {
+"titel": "BMW M2 (2026)",
+"bericht": "exportprijs € 37.900 · 4.670 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-m2/o/1836842",
+"foto": "https://www.schadeautos.nl/cache/picture/819/1836842/10116ea4ee040b6ecb311ee19184f9a2~v197497914.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797498061.92239,
+"laatst": 1797498061.92239,
 "keer": 0,
 "fout": ""
 }
