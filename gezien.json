@@ -14946,7 +14946,12 @@
 "1837021",
 "1837020",
 "1837012",
-"1837014"
+"1837014",
+"1693590",
+"1837019",
+"1836956",
+"1837017",
+"1837018"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -14955,11 +14960,11 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1837021",
-"1837020",
-"1793915",
-"1837012",
-"1837014"
+"1693590",
+"1837019",
+"1836956",
+"1837017",
+"1837018"
 ]
 },
 "wachtrij": {
@@ -15260,6 +15265,36 @@
 ],
 "sinds": 1797514245.7175927,
 "laatst": 1797514245.7175927,
+"keer": 0,
+"fout": ""
+},
+"1837017": {
+"melding": {
+"titel": "Audi A3 (2023)",
+"bericht": "2.0 35TDI Automaat\n€ 14.250 · diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-a3-2-0-35tdi-automaat/o/1837017",
+"foto": "https://www.schadeautos.nl/cache/picture/7/1837017/50290943d249069e973f361f41185fbf~v197514111.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797514526.3816514,
+"laatst": 1797514526.3816514,
+"keer": 0,
+"fout": ""
+},
+"1837018": {
+"melding": {
+"titel": "Audi A3 (2023)",
+"bericht": "1.5 tfsi S-tronic 3x S-line 2023 81.000km! Stoelverwarming camera\n€ 17.900 · 81.892 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-a3-1-5-tfsi-s-tronic-3x-s-line-2023-81-000km-stoelverwarming-camera/o/1837018",
+"foto": "https://www.schadeautos.nl/cache/picture/1048/1837018/1dabc610de6377de136ed7a2fa5e9572~v197514149.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797514526.5093381,
+"laatst": 1797514526.5093381,
 "keer": 0,
 "fout": ""
 }
