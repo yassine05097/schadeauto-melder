@@ -14952,20 +14952,23 @@
 "1836956",
 "1837017",
 "1837018",
-"1836807"
+"1836807",
+"1837027",
+"1837026",
+"1758777"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837021,
+"hoogste_id": 1837027,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1836807",
-"1693590",
-"1837019",
-"1836956",
-"1837017"
+"1837027",
+"1837026",
+"1825602",
+"1758777",
+"1821567"
 ]
 },
 "wachtrij": {
@@ -15281,6 +15284,21 @@
 ],
 "sinds": 1797514526.5093381,
 "laatst": 1797514526.5093381,
+"keer": 0,
+"fout": ""
+},
+"1758777": {
+"melding": {
+"titel": "Opnieuw geplaatst: Volkswagen Golf (2022)",
+"bericht": "1.5 eTSI R-Line Business\n€ 14.000 · 240.350 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-golf-1-5-etsi-r-line-business/o/1758777",
+"foto": "https://www.schadeautos.nl/cache/picture/954/1758777/547bfe11e48f11f8e84e8b7d3c5d4665~v174703949.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797515133.7985303,
+"laatst": 1797515133.7985303,
 "keer": 0,
 "fout": ""
 }
