@@ -15232,36 +15232,6 @@
 ]
 },
 "wachtrij": {
-"1837421": {
-"melding": {
-"titel": "Tesla Model 3 (2024)",
-"bericht": "RWD 60 kWh\n€ 22.950 · 75.850 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/tesla-model-3-rwd-60-kwh/o/1837421",
-"foto": "https://www.schadeautos.nl/cache/picture/49/1837421/a79da2e5691a6b3f09c6de0d86f89217~v197599619.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797599740.1527019,
-"laatst": 1797599740.1527019,
-"keer": 0,
-"fout": ""
-},
-"1837415": {
-"melding": {
-"titel": "Audi A4 (2023)",
-"bericht": "Avant 4.0 TDI Quattro 204pk S-Tronic\n€ 12.900 · 141.410 km · diesel",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-a4-avant-4-0-tdi-quattro-204pk-s-tronic/o/1837415",
-"foto": "https://www.schadeautos.nl/cache/picture/7/1837415/7b6beb690fe19efb9ad67a2785a8c576~v197599305.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797599740.2654018,
-"laatst": 1797599740.2654018,
-"keer": 0,
-"fout": ""
-},
 "1837423": {
 "melding": {
 "titel": "Mini Countryman (2026)",
@@ -15436,6 +15406,6 @@
 }
 },
 "zoekpagina_leeg": {
-"personenautos": 1797607236.595589
+"personenautos": 1797610837.8102067
 }
 }
