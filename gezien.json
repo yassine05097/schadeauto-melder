@@ -15185,7 +15185,9 @@
 "1837434",
 "1837405",
 "1837433",
-"1837449"
+"1837449",
+"1837152",
+"1837420"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -15194,29 +15196,14 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1837152",
+"1831171",
+"1837420",
 "1815540",
-"1821023",
-"1829188",
-"1837449",
-"1815473"
+"1821023"
 ]
 },
 "wachtrij": {
-"1837334": {
-"melding": {
-"titel": "Volvo XC40 (2024)",
-"bericht": "Core Recharge Pure Electric 175KW\n€ 8.900 · 77.156 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/volvo-xc40-core-recharge-pure-electric-175kw/o/1837334",
-"foto": "https://www.schadeautos.nl/gfx/build-year.png"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797591932.5963688,
-"laatst": 1797601542.5896297,
-"keer": 1,
-"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
-},
 "1837359": {
 "melding": {
 "titel": "Citroën C4 (2024)",
