@@ -15090,20 +15090,21 @@
 "1837263",
 "1746101",
 "1837266",
-"1837267"
+"1837267",
+"1837276"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837267,
+"hoogste_id": 1837276,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1837276",
+"1813302",
+"1837270",
 "1833921",
-"1835121",
-"1834526",
-"1836958",
-"1836970"
+"1835121"
 ]
 },
 "wachtrij": {
@@ -15286,6 +15287,22 @@
 "laatst": 1797584755.4281545,
 "keer": 0,
 "fout": ""
+},
+"1837270": {
+"melding": {
+"titel": "Mercedes EQA (2022)",
+"bericht": "250 AMG LINE CAMERA NAVI LED NIGHT\n€ 19.200 · 134.181 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-eqa-250-amg-line-camera-navi-led-night/o/1837270",
+"foto": "https://www.schadeautos.nl/cache/picture/945/1837270/ab316c3bfc24049663218f0b548308cc~v197585122.jpg"
+},
+"kanalen": [
+"WhatsApp",
+"ntfy"
+],
+"sinds": 1797585654.6577115,
+"laatst": 1797585654.6577115,
+"keer": 1,
+"fout": "HTTP Error 429: Too Many Requests"
 }
 },
 "storing": {},
