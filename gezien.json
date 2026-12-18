@@ -15057,20 +15057,21 @@
 "1784676",
 "1837173",
 "1837175",
-"1837174"
+"1837174",
+"1837176"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837175,
+"hoogste_id": 1837176,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1834592",
+"1837176",
 "1837175",
 "1835833",
-"1822549",
-"1837174",
-"1824530"
+"1822549"
 ]
 },
 "wachtrij": {
@@ -15086,6 +15087,21 @@
 ],
 "sinds": 1797576057.2560654,
 "laatst": 1797576057.2560654,
+"keer": 0,
+"fout": ""
+},
+"1837176": {
+"melding": {
+"titel": "Mercedes EQB (2025)",
+"bericht": "250+ Pano Led Stoelverw.\n€ 19.950 · 71.884 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-eqb-250-pano-led-stoelverw/o/1837176",
+"foto": "https://www.schadeautos.nl/cache/picture/861/1837176/96de812dc177f5ff9a422e352f95140e~v197576064.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797576337.0977724,
+"laatst": 1797576337.0977724,
 "keer": 0,
 "fout": ""
 }
