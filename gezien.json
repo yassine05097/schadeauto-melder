@@ -15120,20 +15120,22 @@
 "1837323",
 "1837332",
 "1837331",
-"1837103"
+"1837103",
+"1837334",
+"1836987"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837332,
+"hoogste_id": 1837334,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1790794",
-"1837332",
-"1837331",
-"1837103",
-"1835644"
+"1837334",
+"1836776",
+"1835513",
+"1836987",
+"1835500"
 ]
 },
 "wachtrij": {
@@ -15359,6 +15361,21 @@
 ],
 "sinds": 1797590433.8834531,
 "laatst": 1797590433.8834531,
+"keer": 0,
+"fout": ""
+},
+"1837334": {
+"melding": {
+"titel": "Volvo XC40 (2024)",
+"bericht": "Core Recharge Pure Electric 175KW\n€ 8.900 · 77.156 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volvo-xc40-core-recharge-pure-electric-175kw/o/1837334",
+"foto": "https://www.schadeautos.nl/gfx/build-year.png"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797591932.5963688,
+"laatst": 1797591932.5963688,
 "keer": 0,
 "fout": ""
 }
