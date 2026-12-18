@@ -15187,20 +15187,21 @@
 "1837433",
 "1837449",
 "1837152",
-"1837420"
+"1837420",
+"1837453"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837449,
+"hoogste_id": 1837453,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1801134",
+"1837453",
 "1837152",
 "1831171",
-"1837420",
-"1815540",
-"1821023"
+"1837420"
 ]
 },
 "wachtrij": {
@@ -15441,6 +15442,21 @@
 ],
 "sinds": 1797600930.3727727,
 "laatst": 1797600930.3727727,
+"keer": 0,
+"fout": ""
+},
+"1837453": {
+"melding": {
+"titel": "Nissan Micra (2026)",
+"bericht": "EV NEW! 40kWh 123PK Aut. ENGAGE\n€ 17.950 · 3.127 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/nissan-micra-ev-new-40kwh-123pk-aut-engage/o/1837453",
+"foto": "https://www.schadeautos.nl/cache/picture/871/1837453/238441c2a19cf730f4492168f853fdd1~v197603055.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797603637.4792523,
+"laatst": 1797603637.4792523,
 "keer": 0,
 "fout": ""
 }
