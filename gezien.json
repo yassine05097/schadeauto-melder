@@ -15194,20 +15194,23 @@
 "1837461",
 "1837463",
 "1837454",
-"1837469"
+"1837469",
+"1837475",
+"1837240",
+"1837476"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837469,
+"hoogste_id": 1837476,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1837469",
-"1809419",
-"1837463",
-"1837454",
-"1837461"
+"1835643",
+"1834004",
+"1837475",
+"1837240",
+"1837476"
 ]
 },
 "wachtrij": {
@@ -15448,6 +15451,21 @@
 ],
 "sinds": 1797603637.4792523,
 "laatst": 1797603637.4792523,
+"keer": 0,
+"fout": ""
+},
+"1837476": {
+"melding": {
+"titel": "Toyota Yaris (2025)",
+"bericht": "CROSS\n€ 6.650 · 13.599 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/toyota-yaris-cross/o/1837476",
+"foto": "https://www.schadeautos.nl/cache/picture/965/1837476/a54f9863be5113db6f8d82b283e5a548~v197606009.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797606061.6006472,
+"laatst": 1797606061.6006472,
 "keer": 0,
 "fout": ""
 }
