@@ -15123,38 +15123,24 @@
 "1837103",
 "1837334",
 "1836987",
-"1706345"
+"1706345",
+"1837335"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837334,
+"hoogste_id": 1837335,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1837322",
-"1706345",
-"1837304",
-"1682182",
-"1837297"
+"1836774",
+"1837335",
+"1837137",
+"1837334",
+"1836776"
 ]
 },
 "wachtrij": {
-"1726721": {
-"melding": {
-"titel": "Opnieuw geplaatst: Renault Arkana (2022)",
-"bericht": "1.6 E-Tech 69kW Hybrid 145 Evolution\n€ 7.950 · 221.689 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-arkana-1-6-e-tech-69kw-hybrid-145-evolution/o/1726721",
-"foto": "https://www.schadeautos.nl/cache/picture/345/1726721/55b79ea38cc6bd0e78f2d490baacaef1~v164931621.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797581744.1440697,
-"laatst": 1797581744.1440697,
-"keer": 0,
-"fout": ""
-},
 "1837212": {
 "melding": {
 "titel": "Peugeot e-208 (2026)",
