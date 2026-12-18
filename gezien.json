@@ -15175,20 +15175,24 @@
 "1837422",
 "1837426",
 "1791529",
-"1675395"
+"1675395",
+"1837427",
+"1837431",
+"1837428",
+"1837430"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837426,
+"hoogste_id": 1837431,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1791529",
-"1675395",
-"1833431",
-"1827477",
-"1837098"
+"1837427",
+"1837431",
+"1837428",
+"1837430",
+"1837426"
 ]
 },
 "wachtrij": {
@@ -15459,6 +15463,21 @@
 ],
 "sinds": 1797600053.4069076,
 "laatst": 1797600053.4069076,
+"keer": 0,
+"fout": ""
+},
+"1837428": {
+"melding": {
+"titel": "Renault Zoé (2022)",
+"bericht": "R110 52 Kwh Drive Motor Broken\n€ 8.000 · 67.228 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-zoe-r110-52-kwh-drive-motor-broken/o/1837428",
+"foto": "https://www.schadeautos.nl/cache/picture/173/1837428/f3e9e33f6b18ae9fbe48a94226fd4859~v197600325.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797600930.3727727,
+"laatst": 1797600930.3727727,
 "keer": 0,
 "fout": ""
 }
