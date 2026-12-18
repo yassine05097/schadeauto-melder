@@ -15085,20 +15085,22 @@
 "1669708",
 "1762305",
 "1837249",
-"1837246"
+"1837246",
+"1837264",
+"1837263"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837249,
+"hoogste_id": 1837264,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1837264",
+"1837263",
 "1837249",
 "1837246",
-"1834157",
-"1835134",
-"1746102"
+"1834157"
 ]
 },
 "wachtrij": {
@@ -15234,6 +15236,36 @@
 ],
 "sinds": 1797582330.9015799,
 "laatst": 1797582330.9015799,
+"keer": 0,
+"fout": ""
+},
+"1837264": {
+"melding": {
+"titel": "Seat Ibiza (2025)",
+"bericht": "exportprijs € 10.600 · 6.597 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/seat-ibiza/o/1837264",
+"foto": "https://www.schadeautos.nl/cache/picture/819/1837264/8d6fe86665479c7289a80d3537f0210a~v197584030.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797584130.0978086,
+"laatst": 1797584130.0978086,
+"keer": 0,
+"fout": ""
+},
+"1837263": {
+"melding": {
+"titel": "Suzuki SX4 (2023)",
+"bericht": "exportprijs € 2.650 · 45.967 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/suzuki-sx4/o/1837263",
+"foto": "https://www.schadeautos.nl/cache/picture/819/1837263/a746da95330c0a33db6ea44ec4feb1ad~v197584026.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797584130.3094082,
+"laatst": 1797584130.3094082,
 "keer": 0,
 "fout": ""
 }
