@@ -15169,20 +15169,23 @@
 "1837408",
 "1837421",
 "1837415",
-"1837418"
+"1837418",
+"1837098",
+"1837423",
+"1837422"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837421,
+"hoogste_id": 1837423,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1837408",
-"1837421",
-"1837415",
-"1837418",
-"1837411"
+"1837098",
+"1834482",
+"1837423",
+"1837422",
+"1837408"
 ]
 },
 "wachtrij": {
@@ -15438,6 +15441,21 @@
 ],
 "sinds": 1797599740.2654018,
 "laatst": 1797599740.2654018,
+"keer": 0,
+"fout": ""
+},
+"1837423": {
+"melding": {
+"titel": "Mini Countryman (2026)",
+"bericht": "John Cooper Works XL 66.5kwh\n€ 32.900 · 5.744 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mini-countryman-john-cooper-works-xl-66-5kwh/o/1837423",
+"foto": "https://www.schadeautos.nl/cache/picture/7/1837423/026d2b722b13f6f36c5f5b9140a01b33~v197599909.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797600053.4069076,
+"laatst": 1797600053.4069076,
 "keer": 0,
 "fout": ""
 }
