@@ -15114,20 +15114,22 @@
 "1837318",
 "1769855",
 "1837322",
-"1837319"
+"1837319",
+"1837324",
+"1837320"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837322,
+"hoogste_id": 1837324,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1837324",
+"1837320",
 "1837322",
 "1837319",
-"1689500",
-"1837318",
-"1769855"
+"1689500"
 ]
 },
 "wachtrij": {
@@ -15353,6 +15355,21 @@
 ],
 "sinds": 1797590133.8619683,
 "laatst": 1797590133.8619683,
+"keer": 0,
+"fout": ""
+},
+"1837324": {
+"melding": {
+"titel": "Renault Mégane (2022)",
+"bericht": "E-Tech EV60 Optimum Charge Iconic\n€ 16.800 · 140.005 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-megane-e-tech-ev60-optimum-charge-iconic/o/1837324",
+"foto": "https://www.schadeautos.nl/cache/picture/49/1837324/b3c60e44c7a5a659d74075f97ac6c20c~v197590254.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797590433.8834531,
+"laatst": 1797590433.8834531,
 "keer": 0,
 "fout": ""
 }
