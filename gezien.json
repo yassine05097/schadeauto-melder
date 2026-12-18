@@ -15224,23 +15224,40 @@
 "1837521",
 "1837522",
 "1837523",
-"1837524"
+"1837524",
+"1837525"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837524,
+"hoogste_id": 1837525,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1837525",
 "1837524",
 "1837523",
-"1837514",
-"1837513",
-"1828425"
+"1837522",
+"1833931"
 ]
 },
-"wachtrij": {},
+"wachtrij": {
+"1837525": {
+"melding": {
+"titel": "Volkswagen Golf (2022)",
+"bericht": "Life 1.5 TSI\n€ 9.900 · 61.010 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-golf-life-1-5-tsi/o/1837525",
+"foto": "https://www.schadeautos.nl/cache/picture/323/1837525/5aa0e9f7d0164ccd67dac407f58bec24~v197628590.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797629128.9212089,
+"laatst": 1797629128.9212089,
+"keer": 0,
+"fout": ""
+}
+},
 "storing": {},
 "kanaal_storing": {
 "WhatsApp": {
