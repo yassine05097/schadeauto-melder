@@ -15138,20 +15138,23 @@
 "1837365",
 "1837364",
 "1837377",
-"1837372"
+"1837372",
+"1837381",
+"1837383",
+"1837382"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837377,
+"hoogste_id": 1837383,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1837377",
-"1837372",
-"1837367",
-"1837361",
-"1837365"
+"1837381",
+"1819673",
+"1837383",
+"1837382",
+"1837377"
 ]
 },
 "wachtrij": {
@@ -15302,6 +15305,21 @@
 ],
 "sinds": 1797595844.5810447,
 "laatst": 1797595844.5810447,
+"keer": 0,
+"fout": ""
+},
+"1837383": {
+"melding": {
+"titel": "BMW 1-serie (2023)",
+"bericht": "€ 11.850 · 60.000 km · diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-1-serie/o/1837383",
+"foto": "https://www.schadeautos.nl/cache/picture/977/1837383/27e905838d675bbe0cbafb68ef80c216~v197596111.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797596438.6633866,
+"laatst": 1797596438.6633866,
 "keer": 0,
 "fout": ""
 }
