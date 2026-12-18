@@ -15157,38 +15157,24 @@
 "1837403",
 "1837398",
 "1801663",
-"1837401"
+"1837401",
+"1837404"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837403,
+"hoogste_id": 1837404,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1837404",
 "1835667",
 "1837403",
 "1837398",
-"1801663",
-"1837401"
+"1801663"
 ]
 },
 "wachtrij": {
-"1837304": {
-"melding": {
-"titel": "Porsche Cayenne (2024)",
-"bericht": "PORSCHE Cayenne GTS PANORAMIC Rear Entertaiment System 460PK\n€ 54.500 · 62.023 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/porsche-cayenne-porsche-cayenne-gts-panoramic-rear-entertaiment-system-460pk/o/1837304",
-"foto": "https://www.schadeautos.nl/cache/picture/1024/1837304/1a5fb5377f5671e730aba44fe230d7da~v197587582.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797587735.1061008,
-"laatst": 1797587735.1061008,
-"keer": 0,
-"fout": ""
-},
 "1733304": {
 "melding": {
 "titel": "Opnieuw geplaatst: BMW 2-serie (2023)",
@@ -15411,6 +15397,21 @@
 ],
 "sinds": 1797598529.0930536,
 "laatst": 1797598529.0930536,
+"keer": 0,
+"fout": ""
+},
+"1837404": {
+"melding": {
+"titel": "Renault Clio (2023)",
+"bericht": "1.0 TCE 90 Techno 91pk\n€ 8.950 · 89.972 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-clio-1-0-tce-90-techno-91pk/o/1837404",
+"foto": "https://www.schadeautos.nl/cache/picture/7/1837404/8dffb51c6e12e14129d378d8a09ddd02~v197598471.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797598860.4231453,
+"laatst": 1797598860.4231453,
 "keer": 0,
 "fout": ""
 }
