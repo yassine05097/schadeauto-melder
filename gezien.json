@@ -15213,20 +15213,22 @@
 "1837500",
 "1837501",
 "1706344",
-"1837507"
+"1837507",
+"1837512",
+"1837511"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837507,
+"hoogste_id": 1837512,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1837512",
+"1837511",
 "1828425",
 "1828852",
-"1828842",
-"1837507",
-"1837501"
+"1828842"
 ]
 },
 "wachtrij": {
@@ -15407,6 +15409,21 @@
 ],
 "sinds": 1797609335.8534193,
 "laatst": 1797609335.8534193,
+"keer": 0,
+"fout": ""
+},
+"1837511": {
+"melding": {
+"titel": "Leapmotor B10 (2025)",
+"bericht": "Design ProMax 67.1kWh 218PK Aut. PANO VOL!\n€ 15.950 · 46.072 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/leapmotor-b10-design-promax-67-1kwh-218pk-aut-pano-vol/o/1837511",
+"foto": "https://www.schadeautos.nl/cache/picture/871/1837511/ccc663e7d5050f549111c5a0d56fa1d2~v197610176.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797610541.4492834,
+"laatst": 1797610541.4492834,
 "keer": 0,
 "fout": ""
 }
