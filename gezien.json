@@ -15153,20 +15153,24 @@
 "1837394",
 "1837395",
 "1837400",
-"1837396"
+"1837396",
+"1837403",
+"1837398",
+"1801663",
+"1837401"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837400,
+"hoogste_id": 1837403,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1837395",
-"1837400",
-"1837399",
-"1837394",
-"1837396"
+"1835667",
+"1837403",
+"1837398",
+"1801663",
+"1837401"
 ]
 },
 "wachtrij": {
@@ -15377,6 +15381,36 @@
 ],
 "sinds": 1797597945.7098122,
 "laatst": 1797597945.7098122,
+"keer": 0,
+"fout": ""
+},
+"1837403": {
+"melding": {
+"titel": "Alfa Romeo Tonale (2023)",
+"bericht": "1.5 hybride\n€ 6.600 · 88.806 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/alfa-romeo-tonale-1-5-hybride/o/1837403",
+"foto": "https://www.schadeautos.nl/cache/picture/1010/1837403/5be0ad8e3bf69ee535b189c0c0b618ee~v197598397.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797598529.0642896,
+"laatst": 1797598529.0642896,
+"keer": 0,
+"fout": ""
+},
+"1837401": {
+"melding": {
+"titel": "Citroën C5 Aircross (2024)",
+"bericht": "1.6 Plug-in Hybrid\nexportprijs € 12.850 · 150.150 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/citroen-c5-aircross-1-6-plug-in-hybrid/o/1837401",
+"foto": "https://www.schadeautos.nl/cache/picture/451/1837401/57f3a6e194b9b4ddb7b4c5b33a8e2549~v197598248.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797598529.0930536,
+"laatst": 1797598529.0930536,
 "keer": 0,
 "fout": ""
 }
