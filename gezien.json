@@ -15124,53 +15124,24 @@
 "1837334",
 "1836987",
 "1706345",
-"1837335"
+"1837335",
+"1837341"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837335,
+"hoogste_id": 1837341,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1837341",
+"1835141",
+"1834408",
 "1836774",
-"1837335",
-"1837137",
-"1837334",
-"1836776"
+"1837335"
 ]
 },
 "wachtrij": {
-"1837212": {
-"melding": {
-"titel": "Peugeot e-208 (2026)",
-"bericht": "Allure 51 kWh Cruise Virtual Apple/Android SHZ PDC Clima\n€ 23.450 · 62 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/peugeot-e-208-allure-51-kwh-cruise-virtual-apple-android-shz-pdc-clima/o/1837212",
-"foto": "https://www.schadeautos.nl/gfx/build-year.png"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797582037.4658508,
-"laatst": 1797582037.4658508,
-"keer": 0,
-"fout": ""
-},
-"1837209": {
-"melding": {
-"titel": "Opel Corsa (2022)",
-"bericht": "1.2 Edition Airco Cruise PDC Navi Apple/Android\n€ 4.750 · 18.775 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-corsa-1-2-edition-airco-cruise-pdc-navi-apple-android/o/1837209",
-"foto": "https://www.schadeautos.nl/cache/picture/366/1837209/6d660092f69114dad7f92a1568aa6ce7~v197581934.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797582037.56869,
-"laatst": 1797582037.56869,
-"keer": 0,
-"fout": ""
-},
 "1837222": {
 "melding": {
 "titel": "Hyundai ioniq 5 (2024)",
