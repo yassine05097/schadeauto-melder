@@ -15284,20 +15284,22 @@
 "1837660",
 "1837661",
 "1837663",
-"1837662"
+"1837662",
+"1837664",
+"1837665"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837663,
+"hoogste_id": 1837665,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1837663",
-"1837662",
-"1837661",
-"1837660",
-"1837648"
+"1721224",
+"1774640",
+"1837664",
+"1837665",
+"1837663"
 ]
 },
 "wachtrij": {
@@ -15478,6 +15480,21 @@
 ],
 "sinds": 1797691546.6590402,
 "laatst": 1797691546.6590402,
+"keer": 0,
+"fout": ""
+},
+"1837665": {
+"melding": {
+"titel": "Skoda (2026)",
+"bericht": "TOUR 1.5 150Pk Automaat Stoelverwarming Achteruitrij camera\n15.500 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/skoda-tour-1-5-150pk-automaat-stoelverwarming-achteruitrij-camera/o/1837665",
+"foto": "https://www.schadeautos.nl/cache/picture/777/1837665/ebac2a11884626958841056ecd9d7f14~v197693421.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797693647.4236095,
+"laatst": 1797693647.4236095,
 "keer": 0,
 "fout": ""
 }
