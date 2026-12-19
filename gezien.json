@@ -15290,7 +15290,9 @@
 "1837669",
 "1837593",
 "1837617",
-"1837608"
+"1837608",
+"1837602",
+"1837597"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -15299,44 +15301,14 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1837602",
+"1837597",
 "1837605",
 "1837593",
-"1837617",
-"1837608",
-"1837669"
+"1837617"
 ]
 },
 "wachtrij": {
-"1837626": {
-"melding": {
-"titel": "Kia Picanto (2024)",
-"bericht": "1.0 DPi Comfortline -PDC-AIRCO-CAMERA-CRUISE\nexportprijs € 4.950 · 30.949 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-picanto-1-0-dpi-comfortline-pdc-airco-camera-cruise/o/1837626",
-"foto": "https://www.schadeautos.nl/gfx/build-year.png"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797684928.8648229,
-"laatst": 1797684928.8648229,
-"keer": 0,
-"fout": ""
-},
-"1837605": {
-"melding": {
-"titel": "Nissan Ariya (2022)",
-"bericht": "Evolve 91 kWh Pano Navi Clima NAP !\n€ 19.950 · 101.253 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/nissan-ariya-evolve-91-kwh-pano-navi-clima-nap/o/1837605",
-"foto": "https://www.schadeautos.nl/cache/picture/364/1837605/9e4ccf97d7b78243841c90664a87d6f6~v197678330.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797684928.9911451,
-"laatst": 1797684928.9911451,
-"keer": 0,
-"fout": ""
-},
 "1837629": {
 "melding": {
 "titel": "Peugeot 2008 (2022)",
@@ -15499,6 +15471,36 @@
 ],
 "sinds": 1797695729.4424145,
 "laatst": 1797695729.4424145,
+"keer": 0,
+"fout": ""
+},
+"1837602": {
+"melding": {
+"titel": "Dacia Jogger (2025)",
+"bericht": "1.6 Hybrid 140 Expression 7P Automaat Navi Clima 40498 Km NAP !\n€ 13.950 · 40.498 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/dacia-jogger-1-6-hybrid-140-expression-7p-automaat-navi-clima-40498-km-nap/o/1837602",
+"foto": "https://www.schadeautos.nl/cache/picture/364/1837602/e5770a0d2460dfc1287d31a441f3ae5e~v197677662.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797696053.2579782,
+"laatst": 1797696053.2579782,
+"keer": 0,
+"fout": ""
+},
+"1837597": {
+"melding": {
+"titel": "Toyota Yaris (2026)",
+"bericht": "1.5 Hybrid 115 Dynamic Navi Clima NAP !\n€ 16.950 · 16.907 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/toyota-yaris-1-5-hybrid-115-dynamic-navi-clima-nap/o/1837597",
+"foto": "https://www.schadeautos.nl/cache/picture/364/1837597/d1c74494ad986e4b0efc2447a9d63c5a~v197677249.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797696053.350758,
+"laatst": 1797696053.350758,
 "keer": 0,
 "fout": ""
 }
