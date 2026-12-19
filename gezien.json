@@ -15295,20 +15295,21 @@
 "1837597",
 "1837673",
 "1837674",
-"1837675"
+"1837675",
+"1837676"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837675,
+"hoogste_id": 1837676,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1837676",
 "1835439",
 "1837675",
 "1837673",
-"1837674",
-"1837602"
+"1837674"
 ]
 },
 "wachtrij": {
@@ -15414,6 +15415,21 @@
 ],
 "sinds": 1797702039.7601948,
 "laatst": 1797702039.7601948,
+"keer": 0,
+"fout": ""
+},
+"1837676": {
+"melding": {
+"titel": "Volkswagen Golf (2026)",
+"bericht": "8.5 Facelift 1.5 Etsi 2026\n€ 19.995 · 16.029 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-golf-8-5-facelift-1-5-etsi-2026/o/1837676",
+"foto": "https://www.schadeautos.nl/cache/picture/1056/1837676/942da554a3116555ec7d9e0d7bb94690~v197702313.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797702641.6900995,
+"laatst": 1797702641.6900995,
 "keer": 0,
 "fout": ""
 }
