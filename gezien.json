@@ -15274,20 +15274,21 @@
 "1837644",
 "1837647",
 "1837646",
-"1837645"
+"1837645",
+"1837648"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837647,
+"hoogste_id": 1837648,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1822190",
-"1831042",
-"1813348",
-"1830700",
-"1837646"
+"1837648",
+"1837646",
+"1837644",
+"1837642",
+"1837641"
 ]
 },
 "wachtrij": {
@@ -15498,6 +15499,21 @@
 ],
 "sinds": 1797690649.0715847,
 "laatst": 1797690649.0715847,
+"keer": 0,
+"fout": ""
+},
+"1837648": {
+"melding": {
+"titel": "Tesla Model Y (2022)",
+"bericht": "Long Range Dual AWD\n€ 15.488 · 165.233 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/tesla-model-y-long-range-dual-awd/o/1837648",
+"foto": "https://www.schadeautos.nl/cache/picture/814/1837648/b103b3eeee274842a05a1ee20ffe1ee8~v197690872.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797691237.710054,
+"laatst": 1797691237.710054,
 "keer": 0,
 "fout": ""
 }
