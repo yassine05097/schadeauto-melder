@@ -15296,20 +15296,21 @@
 "1837673",
 "1837674",
 "1837675",
-"1837676"
+"1837676",
+"1837677"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837676,
+"hoogste_id": 1837677,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1837677",
 "1837676",
 "1835439",
 "1837675",
-"1837673",
-"1837674"
+"1837673"
 ]
 },
 "wachtrij": {
@@ -15340,6 +15341,21 @@
 ],
 "sinds": 1797702641.6900995,
 "laatst": 1797702641.6900995,
+"keer": 0,
+"fout": ""
+},
+"1837677": {
+"melding": {
+"titel": "Mercedes GLE (2026)",
+"bericht": "MERCEDES-BENZ GLE 400 e 4Matic AMG Panorama AHK Ambiance VOLLL\n€ 59.500 · 44.121 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-gle-mercedes-benz-gle-400-e-4matic-amg-panorama-ahk-ambiance-volll/o/1837677",
+"foto": "https://www.schadeautos.nl/cache/picture/1024/1837677/d00dfb157929bd15568b259235d2bce3~v197708020.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797708647.4301708,
+"laatst": 1797708647.4301708,
 "keer": 0,
 "fout": ""
 }
