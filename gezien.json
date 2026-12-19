@@ -15253,20 +15253,21 @@
 "1837603",
 "1837604",
 "1837610",
-"1837609"
+"1837609",
+"1837611"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837610,
+"hoogste_id": 1837611,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1837604",
-"1837601",
-"1778357",
-"1808729",
-"1785957"
+"1837611",
+"1837609",
+"1837610",
+"1837319",
+"1832190"
 ]
 },
 "wachtrij": {
@@ -15342,6 +15343,21 @@
 ],
 "sinds": 1797678059.3042924,
 "laatst": 1797678059.3042924,
+"keer": 0,
+"fout": ""
+},
+"1837611": {
+"melding": {
+"titel": "Nissan Qashqai (2023)",
+"bericht": "1.5 E-POWER PANORAMADAK N-CONNECTA AUTOMAAT NAVI CLIMA CAMERA LED B.J 06-2023\n€ 14.750 · 74.000 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/nissan-qashqai-1-5-e-power-panoramadak-n-connecta-automaat-navi-clima-camera-led-b-j-06-2023/o/1837611",
+"foto": "https://www.schadeautos.nl/cache/picture/947/1837611/605cc3a0ae83e3fc489de98ef148122d~v197680873.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797681036.250711,
+"laatst": 1797681036.250711,
 "keer": 0,
 "fout": ""
 }
