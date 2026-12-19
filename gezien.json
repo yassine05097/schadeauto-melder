@@ -15256,20 +15256,21 @@
 "1837609",
 "1837611",
 "1837612",
-"1837614"
+"1837614",
+"1837615"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837614,
+"hoogste_id": 1837615,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1835070",
+"1837018",
+"1837615",
 "1835937",
-"1837614",
-"1837612",
-"1837611",
-"1837609"
+"1837614"
 ]
 },
 "wachtrij": {
@@ -15360,6 +15361,21 @@
 ],
 "sinds": 1797681654.123516,
 "laatst": 1797681654.123516,
+"keer": 0,
+"fout": ""
+},
+"1837615": {
+"melding": {
+"titel": "Volkswagen Golf (2023)",
+"bericht": "8 1.5 DSG SPORT 130 PK NAVI CLIMA CAMERA LED B.J 2023\n€ 12.500 · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-golf-8-1-5-dsg-sport-130-pk-navi-clima-camera-led-b-j-2023/o/1837615",
+"foto": "https://www.schadeautos.nl/cache/picture/947/1837615/082bb252c7a009da16c7d3b396314fda~v197682041.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797682250.3786132,
+"laatst": 1797682250.3786132,
 "keer": 0,
 "fout": ""
 }
