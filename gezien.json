@@ -15292,38 +15292,25 @@
 "1837617",
 "1837608",
 "1837602",
-"1837597"
+"1837597",
+"1837673",
+"1837674"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837669,
+"hoogste_id": 1837674,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1837673",
+"1837674",
 "1837602",
 "1837597",
-"1837605",
-"1837593",
-"1837617"
+"1837605"
 ]
 },
 "wachtrij": {
-"1837629": {
-"melding": {
-"titel": "Peugeot 2008 (2022)",
-"bericht": "1.2 PureTech Allure -CRUISE-NAVI-PDC-CLIMA-CAMERA\nexportprijs € 6.950 · 85.157 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/peugeot-2008-1-2-puretech-allure-cruise-navi-pdc-clima-camera/o/1837629",
-"foto": "https://www.schadeautos.nl/gfx/build-year.png"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797685265.2498035,
-"laatst": 1797685265.2498035,
-"keer": 0,
-"fout": ""
-},
 "1837640": {
 "melding": {
 "titel": "Toyota Aygo (2024)",
