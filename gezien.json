@@ -15262,20 +15262,22 @@
 "1837616",
 "1837618",
 "1837622",
-"1837619"
+"1837619",
+"1837626",
+"1837605"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837622,
+"hoogste_id": 1837626,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1837622",
-"1837619",
-"1837618",
-"1837246",
-"1837616"
+"1837626",
+"1836438",
+"1837605",
+"1836667",
+"1822358"
 ]
 },
 "wachtrij": {
@@ -15426,6 +15428,36 @@
 ],
 "sinds": 1797684635.1642385,
 "laatst": 1797684635.1642385,
+"keer": 0,
+"fout": ""
+},
+"1837626": {
+"melding": {
+"titel": "Kia Picanto (2024)",
+"bericht": "1.0 DPi Comfortline -PDC-AIRCO-CAMERA-CRUISE\nexportprijs € 4.950 · 30.949 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-picanto-1-0-dpi-comfortline-pdc-airco-camera-cruise/o/1837626",
+"foto": "https://www.schadeautos.nl/gfx/build-year.png"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797684928.8648229,
+"laatst": 1797684928.8648229,
+"keer": 0,
+"fout": ""
+},
+"1837605": {
+"melding": {
+"titel": "Nissan Ariya (2022)",
+"bericht": "Evolve 91 kWh Pano Navi Clima NAP !\n€ 19.950 · 101.253 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/nissan-ariya-evolve-91-kwh-pano-navi-clima-nap/o/1837605",
+"foto": "https://www.schadeautos.nl/cache/picture/364/1837605/9e4ccf97d7b78243841c90664a87d6f6~v197678330.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797684928.9911451,
+"laatst": 1797684928.9911451,
 "keer": 0,
 "fout": ""
 }
