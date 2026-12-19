@@ -15239,20 +15239,21 @@
 "1808729",
 "1745626",
 "1837569",
-"1837579"
+"1837579",
+"1837580"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837579,
+"hoogste_id": 1837580,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1837580",
 "1837579",
 "1837569",
 "1778357",
-"1808729",
-"1785957"
+"1808729"
 ]
 },
 "wachtrij": {
@@ -15300,6 +15301,21 @@
 "laatst": 1797670548.1604264,
 "keer": 0,
 "fout": ""
+},
+"1837580": {
+"melding": {
+"titel": "Mercedes A-klasse (2025)",
+"bericht": "A200\n€ 13.995 · 24.407 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-a-klasse-a200/o/1837580",
+"foto": "https://www.schadeautos.nl/cache/picture/1068/1837580/f05dff3d53eb9ccc69eae18ac5e98c0d~v197675090.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797675355.3386493,
+"laatst": 1797675355.3386493,
+"keer": 0,
+"fout": ""
 }
 },
 "storing": {},
@@ -15310,6 +15326,6 @@
 }
 },
 "zoekpagina_leeg": {
-"personenautos": 1797671736.9578586
+"personenautos": 1797675352.4156053
 }
 }
