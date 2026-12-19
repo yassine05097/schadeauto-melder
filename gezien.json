@@ -15255,53 +15255,24 @@
 "1837610",
 "1837609",
 "1837611",
-"1837612"
+"1837612",
+"1837614"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837612,
+"hoogste_id": 1837614,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1837614",
 "1837612",
 "1837611",
 "1837609",
-"1837610",
-"1837319"
+"1837610"
 ]
 },
 "wachtrij": {
-"1837560": {
-"melding": {
-"titel": "Volkswagen Tiguan (2024)",
-"bericht": "e-hybrid\n€ 7.750 · 43.280 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-tiguan-e-hybrid/o/1837560",
-"foto": "https://www.schadeautos.nl/cache/picture/603/1837560/f2592be8807edbc0ed715e5447370959~v197670461.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797670548.1323302,
-"laatst": 1797670548.1323302,
-"keer": 0,
-"fout": ""
-},
-"1837558": {
-"melding": {
-"titel": "BMW 3-serie (2025)",
-"bericht": "M340i xDrive 3.0 Turbo 24V Mild hybrid Combi/o Elektrisch Benzine 2.998cc 275kW (374pk) 4x4 2020-11 (6N11; 6N12; 81FY; 82FY) B58B30B; JA1\n€ 45.750 · 20.793 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-3-serie-m340i-xdrive-3-0-turbo-24v-mild-hybrid-combi-o-elektrisch-benzine-2-998cc-275kw-374pk-4x4-2020-11-6n11-6n12-81fy-82fy-b58b30b-ja1/o/1837558",
-"foto": "https://www.schadeautos.nl/cache/picture/146/1837558/f4f78c0667c792ad090330960504b2c3~v197670146.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797670548.1604264,
-"laatst": 1797670548.1604264,
-"keer": 0,
-"fout": ""
-},
 "1837580": {
 "melding": {
 "titel": "Mercedes A-klasse (2025)",
@@ -15374,6 +15345,21 @@
 ],
 "sinds": 1797681331.5118122,
 "laatst": 1797681331.5118122,
+"keer": 0,
+"fout": ""
+},
+"1837614": {
+"melding": {
+"titel": "Seat Arona (2024)",
+"bericht": "TSI NAVI CLIMA CAMERA CRUISE VIRT DASH B.J 2024\n€ 10.950 · 42.000 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/seat-arona-tsi-navi-clima-camera-cruise-virt-dash-b-j-2024/o/1837614",
+"foto": "https://www.schadeautos.nl/cache/picture/947/1837614/cfab32244789c2e4ecb8d417694aeae7~v197681572.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797681654.123516,
+"laatst": 1797681654.123516,
 "keer": 0,
 "fout": ""
 }
