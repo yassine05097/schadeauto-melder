@@ -15281,38 +15281,24 @@
 "1837657",
 "1837656",
 "1837655",
-"1837660"
+"1837660",
+"1837661"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837660,
+"hoogste_id": 1837661,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1837661",
 "1837660",
-"1837648",
-"1837646",
-"1837644",
-"1837642"
+"1836338",
+"1837659",
+"1837658"
 ]
 },
 "wachtrij": {
-"1837615": {
-"melding": {
-"titel": "Volkswagen Golf (2023)",
-"bericht": "8 1.5 DSG SPORT 130 PK NAVI CLIMA CAMERA LED B.J 2023\n€ 12.500 · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-golf-8-1-5-dsg-sport-130-pk-navi-clima-camera-led-b-j-2023/o/1837615",
-"foto": "https://www.schadeautos.nl/cache/picture/947/1837615/082bb252c7a009da16c7d3b396314fda~v197682041.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797682250.3786132,
-"laatst": 1797682250.3786132,
-"keer": 0,
-"fout": ""
-},
 "1837616": {
 "melding": {
 "titel": "Volkswagen Polo (2023)",
@@ -15324,9 +15310,9 @@
 "WhatsApp"
 ],
 "sinds": 1797683731.8687272,
-"laatst": 1797683731.8687272,
-"keer": 0,
-"fout": ""
+"laatst": 1797693055.194655,
+"keer": 1,
+"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
 },
 "1837618": {
 "melding": {
@@ -15498,7 +15484,7 @@
 "kanaal_storing": {
 "WhatsApp": {
 "sinds": 1791487272.8609586,
-"geprobeerd": 1797689131.642561
+"geprobeerd": 1797693051.756201
 }
 },
 "zoekpagina_leeg": {
