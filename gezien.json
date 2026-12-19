@@ -15301,20 +15301,21 @@
 "1837678",
 "1837679",
 "1837680",
-"1837681"
+"1837681",
+"1837682"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837681,
+"hoogste_id": 1837682,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1837682",
 "1837681",
 "1834961",
 "1837680",
-"1835644",
-"1837679"
+"1835644"
 ]
 },
 "wachtrij": {
@@ -15345,6 +15346,21 @@
 ],
 "sinds": 1797718838.2578218,
 "laatst": 1797718838.2578218,
+"keer": 0,
+"fout": ""
+},
+"1837682": {
+"melding": {
+"titel": "Hyundai Kona (2022)",
+"bericht": "1.6 GDI AUTOMAAT / NAVI / 360CAM / 200PK\n€ 22.950 · 16.635 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/hyundai-kona-1-6-gdi-automaat-navi-360cam-200pk/o/1837682",
+"foto": "https://www.schadeautos.nl/cache/picture/302/1837682/9884f4b8639cd398cc75456395d6c66e~v197721098.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797721850.4965956,
+"laatst": 1797721850.4965956,
 "keer": 0,
 "fout": ""
 }
