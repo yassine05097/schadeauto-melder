@@ -15270,20 +15270,21 @@
 "1837630",
 "1837641",
 "1837642",
-"1837640"
+"1837640",
+"1837644"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837642,
+"hoogste_id": 1837644,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1837644",
 "1837642",
 "1837640",
 "1837641",
-"1835290",
-"1820319"
+"1835290"
 ]
 },
 "wachtrij": {
@@ -15451,6 +15452,21 @@
 "laatst": 1797689439.9968405,
 "keer": 0,
 "fout": ""
+},
+"1837644": {
+"melding": {
+"titel": "Volkswagen ID.7 (2026)",
+"bericht": "Tourer Pro S 210 kW\n€ 33.638 · 3.237 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-id-7-tourer-pro-s-210-kw/o/1837644",
+"foto": "https://www.schadeautos.nl/cache/picture/814/1837644/59ad6032e86565a79ead001df54b63ea~v197689930.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797690331.676669,
+"laatst": 1797690331.676669,
+"keer": 0,
+"fout": ""
 }
 },
 "storing": {},
@@ -15461,6 +15477,6 @@
 }
 },
 "zoekpagina_leeg": {
-"personenautos": 1797686450.1202426
+"personenautos": 1797690329.164276
 }
 }
