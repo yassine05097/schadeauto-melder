@@ -15286,38 +15286,24 @@
 "1837663",
 "1837662",
 "1837664",
-"1837665"
+"1837665",
+"1837669"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837665,
+"hoogste_id": 1837669,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1721224",
-"1774640",
-"1837664",
-"1837663",
-"1837662"
+"1837669",
+"1835263",
+"1831071",
+"1836923",
+"1836936"
 ]
 },
 "wachtrij": {
-"1837622": {
-"melding": {
-"titel": "Mercedes Sprinter (2022)",
-"bericht": "315 1.9 CDI L3 -AUTOMAAT 150 PK -CLIMA-NAVI-CRUISE\nexportprijs € 11.750 · 237.873 km · diesel",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-sprinter-315-1-9-cdi-l3-automaat-150-pk-clima-navi-cruise/o/1837622",
-"foto": "https://www.schadeautos.nl/cache/picture/898/1837622/86d36b22c08e0ef78e61fa3cbfa1cc1e~v197684527.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797684635.1642385,
-"laatst": 1797684635.1642385,
-"keer": 0,
-"fout": ""
-},
 "1837626": {
 "melding": {
 "titel": "Kia Picanto (2024)",
@@ -15465,6 +15451,21 @@
 ],
 "sinds": 1797693647.4236095,
 "laatst": 1797693647.4236095,
+"keer": 0,
+"fout": ""
+},
+"1837669": {
+"melding": {
+"titel": "Cupra Formentor (2025)",
+"bericht": "1.5 e tsi Tribe Edition 150PK keyless go LED\n18.200 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/cupra-formentor-1-5-e-tsi-tribe-edition-150pk-keyless-go-led/o/1837669",
+"foto": "https://www.schadeautos.nl/cache/picture/777/1837669/9a987333760dab763ae39b2d99b4734d~v197694118.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797695435.9231803,
+"laatst": 1797695435.9231803,
 "keer": 0,
 "fout": ""
 }
