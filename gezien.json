@@ -15268,38 +15268,24 @@
 "1837629",
 "1785357",
 "1837630",
-"1837641"
+"1837641",
+"1837642"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837641,
+"hoogste_id": 1837642,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1837642",
 "1837641",
-"1835290",
-"1820319",
-"1820839",
-"1833181"
+"1837246",
+"1837601",
+"1778357"
 ]
 },
 "wachtrij": {
-"1837601": {
-"melding": {
-"titel": "Volkswagen Golf (2023)",
-"bericht": "VIII Variant Life\n€ 7.502 · 123.008 km · diesel",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-golf-viii-variant-life/o/1837601",
-"foto": "https://www.schadeautos.nl/cache/picture/814/1837601/c923231c5dafe69185cf6e852b6169f3~v197677556.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797678059.3042924,
-"laatst": 1797678059.3042924,
-"keer": 0,
-"fout": ""
-},
 "1837611": {
 "melding": {
 "titel": "Nissan Qashqai (2023)",
@@ -15311,9 +15297,9 @@
 "WhatsApp"
 ],
 "sinds": 1797681036.250711,
-"laatst": 1797681036.250711,
-"keer": 0,
-"fout": ""
+"laatst": 1797689135.0656097,
+"keer": 1,
+"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
 },
 "1837612": {
 "melding": {
@@ -15455,7 +15441,7 @@
 "kanaal_storing": {
 "WhatsApp": {
 "sinds": 1791487272.8609586,
-"geprobeerd": 1797685530.033923
+"geprobeerd": 1797689131.642561
 }
 },
 "zoekpagina_leeg": {
