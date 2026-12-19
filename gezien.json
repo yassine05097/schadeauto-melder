@@ -15247,20 +15247,21 @@
 "1837596",
 "1837595",
 "1837590",
-"1837598"
+"1837598",
+"1837600"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837598,
+"hoogste_id": 1837600,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1787271",
+"1837600",
 "1837598",
 "1837596",
-"1837595",
-"1837594",
-"1837592"
+"1837595"
 ]
 },
 "wachtrij": {
@@ -15321,6 +15322,21 @@
 ],
 "sinds": 1797675355.3386493,
 "laatst": 1797675355.3386493,
+"keer": 0,
+"fout": ""
+},
+"1837600": {
+"melding": {
+"titel": "Audi Q5 (2024)",
+"bericht": "Q5 plug in 300pk quatro exlusiev line leer\n€ 14.850 · 20.000 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-q5-q5-plug-in-300pk-quatro-exlusiev-line-leer/o/1837600",
+"foto": "https://www.schadeautos.nl/gfx/build-year.png"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797677728.7275658,
+"laatst": 1797677728.7275658,
 "keer": 0,
 "fout": ""
 }
