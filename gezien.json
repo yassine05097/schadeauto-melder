@@ -15308,20 +15308,21 @@
 "1837686",
 "1837687",
 "1837689",
-"1837690"
+"1837690",
+"1837691"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837690,
+"hoogste_id": 1837691,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1837593",
-"1837617",
-"1837597",
-"1837608",
-"1830786"
+"1830345",
+"1835759",
+"1836742",
+"1837691",
+"1837593"
 ]
 },
 "wachtrij": {
@@ -15367,6 +15368,21 @@
 ],
 "sinds": 1797760242.7333636,
 "laatst": 1797760242.7333636,
+"keer": 0,
+"fout": ""
+},
+"1837691": {
+"melding": {
+"titel": "Cupra Born (2024)",
+"bericht": "63 KWh NAP Nederlandse Auto\n€ 17.500 · 33.674 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/cupra-born-63-kwh-nap-nederlandse-auto/o/1837691",
+"foto": "https://www.schadeautos.nl/cache/picture/899/1837691/f30121641b3c367a424fb8b08a00aad6~v197762936.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797763241.6249318,
+"laatst": 1797763241.6249318,
 "keer": 0,
 "fout": ""
 }
