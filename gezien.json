@@ -15316,7 +15316,8 @@
 "1837697",
 "1836241",
 "1833812",
-"1837698"
+"1837698",
+"1758031"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -15325,29 +15326,14 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1758031",
 "1795114",
 "1721499",
 "1825500",
-"1833077",
-"1837698"
+"1833077"
 ]
 },
 "wachtrij": {
-"1837690": {
-"melding": {
-"titel": "Hyundai I-20 (2025)",
-"bericht": "TECHNO 90\n€ 9.400 · 13.866 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/hyundai-i-20-techno-90/o/1837690",
-"foto": "https://www.schadeautos.nl/cache/picture/734/1837690/74e8437c906f1ab37e4c98472ceb23d9~v197760053.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797760242.7333636,
-"laatst": 1797769535.6078494,
-"keer": 1,
-"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
-},
 "1837691": {
 "melding": {
 "titel": "Cupra Born (2024)",
