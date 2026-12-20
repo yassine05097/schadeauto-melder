@@ -15325,29 +15325,14 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1825500",
+"1833077",
 "1837698",
 "1825408",
-"1836253",
-"1836241",
-"1833812"
+"1836253"
 ]
 },
 "wachtrij": {
-"1837687": {
-"melding": {
-"titel": "Seat Leon (2024)",
-"bericht": "XCELLENCE ACC LED VIRTUAL COCKPIT\n€ 12.200 · 31.777 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/seat-leon-xcellence-acc-led-virtual-cockpit/o/1837687",
-"foto": "https://www.schadeautos.nl/cache/picture/734/1837687/922fdc319e34209aa4daa787f6edbda0~v197757652.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797758451.3995492,
-"laatst": 1797758451.3995492,
-"keer": 0,
-"fout": ""
-},
 "1837690": {
 "melding": {
 "titel": "Hyundai I-20 (2025)",
@@ -15359,9 +15344,9 @@
 "WhatsApp"
 ],
 "sinds": 1797760242.7333636,
-"laatst": 1797760242.7333636,
-"keer": 0,
-"fout": ""
+"laatst": 1797769535.6078494,
+"keer": 1,
+"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
 },
 "1837691": {
 "melding": {
@@ -15428,7 +15413,7 @@
 "kanaal_storing": {
 "WhatsApp": {
 "sinds": 1791487272.8609586,
-"geprobeerd": 1797765637.7338758
+"geprobeerd": 1797769532.1573937
 }
 },
 "zoekpagina_leeg": {
