@@ -15312,20 +15312,21 @@
 "1837691",
 "1837696",
 "1837695",
-"1837694"
+"1837694",
+"1837697"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837696,
+"hoogste_id": 1837697,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1837697",
 "1837696",
 "1837695",
 "1837694",
-"1830345",
-"1835759"
+"1830345"
 ]
 },
 "wachtrij": {
@@ -15386,6 +15387,21 @@
 ],
 "sinds": 1797763537.4785268,
 "laatst": 1797763537.4785268,
+"keer": 0,
+"fout": ""
+},
+"1837697": {
+"melding": {
+"titel": "Skoda Elroq (2026)",
+"bericht": "85 Business\n€ 16.900 · 8.348 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/skoda-elroq-85-business/o/1837697",
+"foto": "https://www.schadeautos.nl/cache/picture/13/1837697/fd7c299ae97a479dd932a5dad4e41c4a~v197766489.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797766835.6836743,
+"laatst": 1797766835.6836743,
 "keer": 0,
 "fout": ""
 }
