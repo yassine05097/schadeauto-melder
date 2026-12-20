@@ -15309,20 +15309,23 @@
 "1837687",
 "1837689",
 "1837690",
-"1837691"
+"1837691",
+"1837696",
+"1837695",
+"1837694"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837691,
+"hoogste_id": 1837696,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1837696",
+"1837695",
+"1837694",
 "1830345",
-"1835759",
-"1836742",
-"1837691",
-"1837593"
+"1835759"
 ]
 },
 "wachtrij": {
@@ -15383,6 +15386,21 @@
 ],
 "sinds": 1797763241.6249318,
 "laatst": 1797763241.6249318,
+"keer": 0,
+"fout": ""
+},
+"1837694": {
+"melding": {
+"titel": "Volkswagen T-Cross (2023)",
+"bericht": "AUTOMAAT NAVI CLIMA CAMERA CRUISE B.J 09-2023\n€ 11.950 · 57.000 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-t-cross-automaat-navi-clima-camera-cruise-b-j-09-2023/o/1837694",
+"foto": "https://www.schadeautos.nl/cache/picture/947/1837694/1849ede092c76a910758b13384eebfc4~v197763154.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797763537.4785268,
+"laatst": 1797763537.4785268,
 "keer": 0,
 "fout": ""
 }
