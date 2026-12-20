@@ -15331,30 +15331,14 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1821215",
 "1832794",
 "1837704",
 "1837702",
-"1698899",
-"1837699"
+"1698899"
 ]
 },
-"wachtrij": {
-"1837702": {
-"melding": {
-"titel": "Kia Picanto (2025)",
-"bericht": "automaat 998cc 48kw\n€ 8.950 · 6.068 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-picanto-automaat-998cc-48kw/o/1837702",
-"foto": "https://www.schadeautos.nl/cache/picture/799/1837702/e649cac12ae1e31c376423893d9dc07d~v197774644.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797774940.2520683,
-"laatst": 1797784535.1331418,
-"keer": 1,
-"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
-}
-},
+"wachtrij": {},
 "storing": {},
 "kanaal_storing": {
 "WhatsApp": {
