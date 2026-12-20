@@ -15320,20 +15320,21 @@
 "1758031",
 "1837699",
 "1837701",
-"1837700"
+"1837700",
+"1837702"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837701,
+"hoogste_id": 1837702,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1837702",
 "1698899",
 "1837699",
 "1837701",
-"1836011",
-"1807892"
+"1836011"
 ]
 },
 "wachtrij": {
@@ -15379,6 +15380,21 @@
 ],
 "sinds": 1797773139.0804303,
 "laatst": 1797773139.0804303,
+"keer": 0,
+"fout": ""
+},
+"1837702": {
+"melding": {
+"titel": "Kia Picanto (2025)",
+"bericht": "automaat 998cc 48kw\n€ 8.950 · 6.068 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-picanto-automaat-998cc-48kw/o/1837702",
+"foto": "https://www.schadeautos.nl/cache/picture/799/1837702/e649cac12ae1e31c376423893d9dc07d~v197774644.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797774940.2520683,
+"laatst": 1797774940.2520683,
 "keer": 0,
 "fout": ""
 }
