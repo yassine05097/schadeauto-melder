@@ -15478,20 +15478,24 @@
 "1837993",
 "1837937",
 "1837997",
-"1837229"
+"1837229",
+"1838001",
+"1837998",
+"1838000",
+"1837994"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837997,
+"hoogste_id": 1838001,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1837997",
-"1837229",
-"1828199",
-"1823263",
-"1833765"
+"1838001",
+"1837998",
+"1838000",
+"1837994",
+"1837997"
 ]
 },
 "wachtrij": {
@@ -15867,6 +15871,21 @@
 ],
 "sinds": 1797867639.4414768,
 "laatst": 1797867639.4414768,
+"keer": 0,
+"fout": ""
+},
+"1837994": {
+"melding": {
+"titel": "Audi Q5 (2023)",
+"bericht": "Sportback 3x S-line Pano bomvol 50 E-tfsi hybride PLUG IN\n€ 39.900 · 33.865 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-q5-sportback-3x-s-line-pano-bomvol-50-e-tfsi-hybride-plug-in/o/1837994",
+"foto": "https://www.schadeautos.nl/cache/picture/1048/1837994/eb892e8c4e258ffb89a930ab7ab3a112~v197867812.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797867937.2940989,
+"laatst": 1797867937.2940989,
 "keer": 0,
 "fout": ""
 }
