@@ -15448,38 +15448,26 @@
 "1837951",
 "1837947",
 "1837949",
-"1837952"
+"1837952",
+"1837950",
+"1837953",
+"1836237"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837952,
+"hoogste_id": 1837953,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1837950",
+"1837953",
+"1836237",
 "1837952",
-"1837951",
-"1837947",
-"1837949",
-"1836193"
+"1837951"
 ]
 },
 "wachtrij": {
-"1834085": {
-"melding": {
-"titel": "Opel Astra (2023)",
-"bericht": "1.2 SPORTS TOURER 131Pk Business Elegance *Navi/Clima/Camera/Stoelverwarming\n€ 12.250 · 143.414 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-astra-1-2-sports-tourer-131pk-business-elegance-navi-clima-camera-stoelverwarming/o/1834085",
-"foto": "https://www.schadeautos.nl/cache/picture/711/1834085/bfb4370fdbb69c744400ac973b7107f3~v196741255.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797851735.442807,
-"laatst": 1797851735.442807,
-"keer": 0,
-"fout": ""
-},
 "1837870": {
 "melding": {
 "titel": "Peugeot 208 (2025)",
@@ -15762,6 +15750,36 @@
 ],
 "sinds": 1797862535.8153167,
 "laatst": 1797862535.8153167,
+"keer": 0,
+"fout": ""
+},
+"1837950": {
+"melding": {
+"titel": "Hyundai Kona (2023)",
+"bericht": "1.6 GDI HEV Comfort\n€ 11.950 · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/hyundai-kona-1-6-gdi-hev-comfort/o/1837950",
+"foto": "https://www.schadeautos.nl/cache/picture/49/1837950/b2a08ee75230c1296a4f1ca5b3e35f48~v197862506.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797862838.8155112,
+"laatst": 1797862838.8155112,
+"keer": 0,
+"fout": ""
+},
+"1836237": {
+"melding": {
+"titel": "Kia EV6 (2023)",
+"bericht": "58kWh 125kW AIR\n€ 18.750 · 64.910 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-ev6-58kwh-125kw-air/o/1836237",
+"foto": "https://www.schadeautos.nl/cache/picture/345/1836237/273ab3ee3f214f324c622eff60baaf72~v197345381.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797862839.030949,
+"laatst": 1797862839.030949,
 "keer": 0,
 "fout": ""
 }
