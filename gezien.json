@@ -15371,38 +15371,25 @@
 "1837817",
 "1837719",
 "1837821",
-"1837823"
+"1837823",
+"1834219",
+"1837829"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837823,
+"hoogste_id": 1837829,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1834219",
+"1837829",
 "1834635",
 "1832097",
-"1830624",
-"1719742",
-"1757766"
+"1830624"
 ]
 },
 "wachtrij": {
-"1837730": {
-"melding": {
-"titel": "Skoda Superb (2023)",
-"bericht": "1.5 TSI Aut. Bussines Ed\n€ 15.950 · 118.622 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/skoda-superb-1-5-tsi-aut-bussines-ed/o/1837730",
-"foto": "https://www.schadeautos.nl/cache/picture/861/1837730/4896261256dd036db6be5dbea06a5c6d~v197836661.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797837048.9208546,
-"laatst": 1797837048.9208546,
-"keer": 0,
-"fout": ""
-},
 "1837737": {
 "melding": {
 "titel": "Audi A5 (2023)",
@@ -15595,6 +15582,21 @@
 ],
 "sinds": 1797845445.3137188,
 "laatst": 1797845445.3137188,
+"keer": 0,
+"fout": ""
+},
+"1837829": {
+"melding": {
+"titel": "Opel Astra (2023)",
+"bericht": "1.5 cdti\n134.743 km · diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-astra-1-5-cdti/o/1837829",
+"foto": "https://www.schadeautos.nl/cache/picture/909/1837829/7048fad7db7bf21a80ddd22ee8241acd~v197847987.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797848139.6405468,
+"laatst": 1797848139.6405468,
 "keer": 0,
 "fout": ""
 }
