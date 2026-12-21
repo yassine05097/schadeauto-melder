@@ -15334,23 +15334,56 @@
 "1837716",
 "1837717",
 "1837718",
-"1837720"
+"1837720",
+"1837721",
+"1837728"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837720,
+"hoogste_id": 1837728,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1837721",
+"1837728",
 "1837720",
 "1837718",
-"1837717",
-"1837716",
-"1837715"
+"1837717"
 ]
 },
-"wachtrij": {},
+"wachtrij": {
+"1837721": {
+"melding": {
+"titel": "Dacia Duster (2026)",
+"bericht": "1.2 Eco-G 120 limited edition | 7.336 km!!\n€ 17.500 · 7.336 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/dacia-duster-1-2-eco-g-120-limited-edition-7-336-km/o/1837721",
+"foto": "https://www.schadeautos.nl/cache/picture/341/1837721/327816510739928cc007ef7124e710e2~v197801909.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797836463.4879673,
+"laatst": 1797836463.4879673,
+"keer": 0,
+"fout": ""
+},
+"1837728": {
+"melding": {
+"titel": "Kia Ceed (2022)",
+"bericht": "1.0 T-GDi DynPlusL\n€ 5.750 · 90.930 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-ceed-1-0-t-gdi-dynplusl/o/1837728",
+"foto": "https://www.schadeautos.nl/cache/picture/861/1837728/ca3f3c6afcb536d4014e0b78d1b6ed96~v197836322.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797836463.61611,
+"laatst": 1797836463.61611,
+"keer": 0,
+"fout": ""
+}
+},
 "storing": {},
 "kanaal_storing": {
 "WhatsApp": {
