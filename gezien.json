@@ -15393,38 +15393,25 @@
 "1834085",
 "1837848",
 "1837849",
-"1837850"
+"1837850",
+"1837856",
+"1837858"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837850,
+"hoogste_id": 1837858,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1837475",
+"1837856",
+"1837858",
 "1832797",
-"1837850",
-"1837848",
-"1832401",
-"1837849"
+"1837850"
 ]
 },
 "wachtrij": {
-"1837772": {
-"melding": {
-"titel": "Toyota Corolla (2023)",
-"bericht": "1.8 Hybrid Automaat Stationcar Business\n€ 15.250 · 45.471 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/toyota-corolla-1-8-hybrid-automaat-stationcar-business/o/1837772",
-"foto": "https://www.schadeautos.nl/gfx/build-year.png"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797841858.5927224,
-"laatst": 1797841858.5927224,
-"keer": 0,
-"fout": ""
-},
 "1837775": {
 "melding": {
 "titel": "Volkswagen Golf (2023)",
