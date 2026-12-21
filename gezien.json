@@ -15447,20 +15447,21 @@
 "1837945",
 "1837951",
 "1837947",
-"1837949"
+"1837949",
+"1837952"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837951,
+"hoogste_id": 1837952,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1837952",
 "1837951",
 "1837947",
 "1837949",
-"1836193",
-"1837946"
+"1836193"
 ]
 },
 "wachtrij": {
@@ -15746,6 +15747,21 @@
 ],
 "sinds": 1797862237.0288136,
 "laatst": 1797862237.0288136,
+"keer": 0,
+"fout": ""
+},
+"1837952": {
+"melding": {
+"titel": "Mercedes Cla-klasse (2023)",
+"bericht": "200D AMG LINE\n€ 6.200 · 95.000 km · diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-cla-klasse-200d-amg-line/o/1837952",
+"foto": "https://www.schadeautos.nl/cache/picture/909/1837952/ed28a014caf9f593e043c56f8e3b4c15~v197862250.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797862535.8153167,
+"laatst": 1797862535.8153167,
 "keer": 0,
 "fout": ""
 }
