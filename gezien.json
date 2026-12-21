@@ -15455,38 +15455,25 @@
 "1837960",
 "1837959",
 "1837958",
-"1837956"
+"1837956",
+"1837964",
+"1837961"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837960,
+"hoogste_id": 1837964,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1837964",
+"1837961",
 "1822591",
 "1835644",
-"1837956",
-"1819146",
-"1822602"
+"1837956"
 ]
 },
 "wachtrij": {
-"1837870": {
-"melding": {
-"titel": "Peugeot 208 (2025)",
-"bericht": "STYLE - 100PS - 18.500.KM\nexportprijs € 6.600 · 18.578 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/peugeot-208-style-100ps-18-500-km/o/1837870",
-"foto": "https://www.schadeautos.nl/cache/picture/967/1837870/28536bde1eceab94e8dca66b6594d96b~v197853212.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797853246.097978,
-"laatst": 1797853246.097978,
-"keer": 0,
-"fout": ""
-},
 "1837878": {
 "melding": {
 "titel": "Renault Arkana (2023)",
