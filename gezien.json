@@ -15385,68 +15385,24 @@
 "1837842",
 "1837841",
 "1837843",
-"1837831"
+"1837831",
+"1837845"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837843,
+"hoogste_id": 1837845,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1837841",
-"1837843",
-"1835070",
-"1834931",
-"1837831"
+"1828049",
+"1830471",
+"1829685",
+"1833287",
+"1837845"
 ]
 },
 "wachtrij": {
-"1837742": {
-"melding": {
-"titel": "Tesla Model Y (2026)",
-"bericht": "220-KW 60kwh Automaat RWD\n€ 21.500 · 29.000 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/tesla-model-y-220-kw-60kwh-automaat-rwd/o/1837742",
-"foto": "https://www.schadeautos.nl/cache/picture/28/1837742/302cc0939f82a25f02d4fc9c95c90f05~v197839318.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797839436.9972513,
-"laatst": 1797849641.184131,
-"keer": 1,
-"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
-},
-"1837741": {
-"melding": {
-"titel": "Land Rover Defender (2025)",
-"bericht": "110 X-Dynamic SE Panorama LED AHK\n€ 42.600 · 40.266 km · hybride diesel",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/land-rover-defender-110-x-dynamic-se-panorama-led-ahk/o/1837741",
-"foto": "https://www.schadeautos.nl/cache/picture/998/1837741/973db8ee1520c39be54395f88af300c5~v197839124.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797839437.0994139,
-"laatst": 1797839437.0994139,
-"keer": 0,
-"fout": ""
-},
-"1837745": {
-"melding": {
-"titel": "Ford Kuga (2024)",
-"bericht": "2.5 PHEV ST-Line X B&O ACC Navi Virtual Apple/Android SHZ LrHZ 360° PDC Clima\n€ 9.950 · 34.055 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/ford-kuga-2-5-phev-st-line-x-b-o-acc-navi-virtual-apple-android-shz-lrhz-360-pdc-clima/o/1837745",
-"foto": "https://www.schadeautos.nl/cache/picture/366/1837745/46a8fb52c891a42c2bf516f3f1003a23~v197839407.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797839731.1572073,
-"laatst": 1797839731.1572073,
-"keer": 0,
-"fout": ""
-},
 "1837749": {
 "melding": {
 "titel": "Mercedes C-klasse (2025)",
@@ -15624,6 +15580,21 @@
 ],
 "sinds": 1797850236.4526958,
 "laatst": 1797850236.4526958,
+"keer": 0,
+"fout": ""
+},
+"1837845": {
+"melding": {
+"titel": "Audi A3 (2023)",
+"bericht": "Sportback 30 TFSI S edition AUTOMAAT\n€ 16.200 · 77.443 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-a3-sportback-30-tfsi-s-edition-automaat/o/1837845",
+"foto": "https://www.schadeautos.nl/cache/picture/2/1837845/1674e676bfa9d3ac435b5e7ce56944f4~v197850335.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797850541.4832947,
+"laatst": 1797850541.4832947,
 "keer": 0,
 "fout": ""
 }
