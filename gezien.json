@@ -15340,20 +15340,22 @@
 "1837729",
 "1837724",
 "1837730",
-"1762192"
+"1762192",
+"1837737",
+"1614940"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837730,
+"hoogste_id": 1837737,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1837737",
+"1614940",
 "1762192",
 "1793797",
-"1834945",
-"1833557",
-"1836637"
+"1834945"
 ]
 },
 "wachtrij": {
@@ -15414,6 +15416,21 @@
 ],
 "sinds": 1797837048.9208546,
 "laatst": 1797837048.9208546,
+"keer": 0,
+"fout": ""
+},
+"1837737": {
+"melding": {
+"titel": "Audi A5 (2023)",
+"bericht": "Sportback 35 TFSI S Edition Competition Automaat ( Panoramadak )\n€ 23.500 · 89.820 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-a5-sportback-35-tfsi-s-edition-competition-automaat-panoramadak/o/1837737",
+"foto": "https://www.schadeautos.nl/gfx/build-year.png"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797838836.38575,
+"laatst": 1797838836.38575,
 "keer": 0,
 "fout": ""
 }
