@@ -15389,7 +15389,8 @@
 "1837845",
 "1837587",
 "1831727",
-"1837847"
+"1837847",
+"1834085"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -15398,11 +15399,11 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1836931",
+"1834085",
+"1834533",
 "1832629",
-"1836983",
-"1836975",
-"1835578",
-"1837847"
+"1836983"
 ]
 },
 "wachtrij": {
@@ -15598,6 +15599,21 @@
 ],
 "sinds": 1797851131.7750137,
 "laatst": 1797851131.7750137,
+"keer": 0,
+"fout": ""
+},
+"1834085": {
+"melding": {
+"titel": "Opel Astra (2023)",
+"bericht": "1.2 SPORTS TOURER 131Pk Business Elegance *Navi/Clima/Camera/Stoelverwarming\n€ 12.250 · 143.414 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-astra-1-2-sports-tourer-131pk-business-elegance-navi-clima-camera-stoelverwarming/o/1834085",
+"foto": "https://www.schadeautos.nl/cache/picture/711/1834085/bfb4370fdbb69c744400ac973b7107f3~v196741255.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797851735.442807,
+"laatst": 1797851735.442807,
 "keer": 0,
 "fout": ""
 }
