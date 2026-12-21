@@ -15428,20 +15428,21 @@
 "1836826",
 "1837918",
 "1837914",
-"1837919"
+"1837919",
+"1837924"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837919,
+"hoogste_id": 1837924,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1837924",
 "1822590",
 "1837919",
 "1837783",
-"1837918",
-"1823810"
+"1837918"
 ]
 },
 "wachtrij": {
@@ -15697,6 +15698,21 @@
 ],
 "sinds": 1797858638.5178223,
 "laatst": 1797858638.5178223,
+"keer": 0,
+"fout": ""
+},
+"1837924": {
+"melding": {
+"titel": "Skoda Octavia (2023)",
+"bericht": "1.0 e-TSI Sport Business\n€ 9.500 · 131.355 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/skoda-octavia-1-0-e-tsi-sport-business/o/1837924",
+"foto": "https://www.schadeautos.nl/cache/picture/230/1837924/b3e6026e1d90d0e83baa4a342f44ad45~v197859149.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797859527.8976104,
+"laatst": 1797859527.8976104,
 "keer": 0,
 "fout": ""
 }
