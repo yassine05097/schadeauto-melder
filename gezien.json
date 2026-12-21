@@ -15476,20 +15476,22 @@
 "1837985",
 "1837989",
 "1837993",
-"1837937"
+"1837937",
+"1837997",
+"1837229"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837993,
+"hoogste_id": 1837997,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1837997",
+"1837229",
 "1828199",
 "1823263",
-"1833765",
-"1837993",
-"1837937"
+"1833765"
 ]
 },
 "wachtrij": {
@@ -15850,6 +15852,21 @@
 ],
 "sinds": 1797867071.2707791,
 "laatst": 1797867071.2707791,
+"keer": 0,
+"fout": ""
+},
+"1837997": {
+"melding": {
+"titel": "Mercedes (2026)",
+"bericht": "",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes/o/1837997",
+"foto": "https://www.schadeautos.nl/cache/picture/479/1837997/55ce1417e4ba943eb7c1549eae06f584~v197867547.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797867639.4414768,
+"laatst": 1797867639.4414768,
 "keer": 0,
 "fout": ""
 }
