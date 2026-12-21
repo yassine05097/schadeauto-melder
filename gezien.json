@@ -15355,20 +15355,21 @@
 "1837761",
 "1837763",
 "1837769",
-"1837764"
+"1837764",
+"1837772"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837769,
+"hoogste_id": 1837772,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1837772",
+"1831437",
 "1822591",
 "1822238",
-"1837769",
-"1837764",
-"1837763"
+"1837769"
 ]
 },
 "wachtrij": {
@@ -15383,8 +15384,8 @@
 "WhatsApp"
 ],
 "sinds": 1797836463.4879673,
-"laatst": 1797838252.0112596,
-"keer": 1,
+"laatst": 1797841852.4557223,
+"keer": 2,
 "fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
 },
 "1837728": {
@@ -15551,16 +15552,31 @@
 "laatst": 1797841238.602724,
 "keer": 0,
 "fout": ""
+},
+"1837772": {
+"melding": {
+"titel": "Toyota Corolla (2023)",
+"bericht": "1.8 Hybrid Automaat Stationcar Business\n€ 15.250 · 45.471 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/toyota-corolla-1-8-hybrid-automaat-stationcar-business/o/1837772",
+"foto": "https://www.schadeautos.nl/gfx/build-year.png"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797841858.5927224,
+"laatst": 1797841858.5927224,
+"keer": 0,
+"fout": ""
 }
 },
 "storing": {},
 "kanaal_storing": {
 "WhatsApp": {
 "sinds": 1791487272.8609586,
-"geprobeerd": 1797838248.554963
+"geprobeerd": 1797841848.8744633
 }
 },
 "zoekpagina_leeg": {
-"personenautos": 1797838252.429823
+"personenautos": 1797841855.8938808
 }
 }
