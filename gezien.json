@@ -15474,20 +15474,22 @@
 "1837977",
 "1837979",
 "1837985",
-"1837989"
+"1837989",
+"1837993",
+"1837937"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837989,
+"hoogste_id": 1837993,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1837993",
+"1833765",
+"1837937",
 "1837989",
-"1837985",
-"1837979",
-"1837984",
-"1837982"
+"1837985"
 ]
 },
 "wachtrij": {
@@ -15833,6 +15835,21 @@
 ],
 "sinds": 1797866732.300897,
 "laatst": 1797866732.300897,
+"keer": 0,
+"fout": ""
+},
+"1837993": {
+"melding": {
+"titel": "Renault Kangoo (2023)",
+"bericht": "Dci 75 Airco Navi\nexportprijs € 7.650 · 83.142 km · diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-kangoo-dci-75-airco-navi/o/1837993",
+"foto": "https://www.schadeautos.nl/cache/picture/861/1837993/43c5a75566f124539e64cdaf25b80667~v197866941.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797867071.2707791,
+"laatst": 1797867071.2707791,
 "keer": 0,
 "fout": ""
 }
