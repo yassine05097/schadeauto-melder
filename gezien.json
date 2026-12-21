@@ -15451,20 +15451,23 @@
 "1837952",
 "1837950",
 "1837953",
-"1836237"
+"1836237",
+"1837960",
+"1837959",
+"1837958"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837953,
+"hoogste_id": 1837960,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1833765",
-"1837950",
-"1837953",
-"1836237",
-"1837952"
+"1822602",
+"1835917",
+"1837960",
+"1837959",
+"1837958"
 ]
 },
 "wachtrij": {
@@ -15780,6 +15783,36 @@
 ],
 "sinds": 1797862839.030949,
 "laatst": 1797862839.030949,
+"keer": 0,
+"fout": ""
+},
+"1837960": {
+"melding": {
+"titel": "Renault Captur (2024)",
+"bericht": "17.944 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-captur/o/1837960",
+"foto": "https://www.schadeautos.nl/cache/picture/964/1837960/00ec4f8fd3e40dc8c14885b87f07200f~v197863417.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797863731.983078,
+"laatst": 1797863731.983078,
+"keer": 0,
+"fout": ""
+},
+"1837959": {
+"melding": {
+"titel": "Opel Astra (2024)",
+"bericht": "27.663 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-astra/o/1837959",
+"foto": "https://www.schadeautos.nl/cache/picture/964/1837959/a7839ea3097835316bf6712814474ee9~v197863416.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797863732.2041938,
+"laatst": 1797863732.2041938,
 "keer": 0,
 "fout": ""
 }
