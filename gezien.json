@@ -15390,38 +15390,25 @@
 "1837587",
 "1831727",
 "1837847",
-"1834085"
+"1834085",
+"1837848",
+"1837849"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837847,
+"hoogste_id": 1837849,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1837848",
+"1832401",
+"1837849",
 "1836931",
-"1834085",
-"1834533",
-"1832629",
-"1836983"
+"1834085"
 ]
 },
 "wachtrij": {
-"1837763": {
-"melding": {
-"titel": "Toyota Aygo (2025)",
-"bericht": "X 1.0 VVT-i MT Play\n€ 8.250 · 30.365 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/toyota-aygo-x-1-0-vvt-i-mt-play/o/1837763",
-"foto": "https://www.schadeautos.nl/gfx/build-year.png"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797840936.345686,
-"laatst": 1797840936.345686,
-"keer": 0,
-"fout": ""
-},
 "1837769": {
 "melding": {
 "titel": "Toyota Aygo (2026)",
