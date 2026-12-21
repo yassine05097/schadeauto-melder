@@ -15347,20 +15347,23 @@
 "1837742",
 "1837741",
 "1837740",
-"1837745"
+"1837745",
+"1837758",
+"1837757",
+"1837749"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837745,
+"hoogste_id": 1837758,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1837758",
+"1837757",
 "1825727",
 "1837740",
-"1837745",
-"1837742",
-"1837741"
+"1837749"
 ]
 },
 "wachtrij": {
@@ -15481,6 +15484,21 @@
 ],
 "sinds": 1797839731.1572073,
 "laatst": 1797839731.1572073,
+"keer": 0,
+"fout": ""
+},
+"1837749": {
+"melding": {
+"titel": "Mercedes C-klasse (2025)",
+"bericht": "300 Sedan Automaat\n€ 28.250 · 35.270 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-c-klasse-300-sedan-automaat/o/1837749",
+"foto": "https://www.schadeautos.nl/gfx/build-year.png"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797840065.6999152,
+"laatst": 1797840065.6999152,
 "keer": 0,
 "fout": ""
 }
