@@ -15343,20 +15343,22 @@
 "1762192",
 "1837737",
 "1614940",
-"1767448"
+"1767448",
+"1837742",
+"1837741"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837737,
+"hoogste_id": 1837742,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1837742",
+"1837741",
 "1767448",
 "1832420",
-"1837737",
-"1614940",
-"1762192"
+"1837737"
 ]
 },
 "wachtrij": {
@@ -15432,6 +15434,36 @@
 ],
 "sinds": 1797838836.38575,
 "laatst": 1797838836.38575,
+"keer": 0,
+"fout": ""
+},
+"1837742": {
+"melding": {
+"titel": "Tesla Model Y (2026)",
+"bericht": "220-KW 60kwh Automaat RWD\n€ 21.500 · 29.000 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/tesla-model-y-220-kw-60kwh-automaat-rwd/o/1837742",
+"foto": "https://www.schadeautos.nl/cache/picture/28/1837742/302cc0939f82a25f02d4fc9c95c90f05~v197839318.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797839436.9972513,
+"laatst": 1797839436.9972513,
+"keer": 0,
+"fout": ""
+},
+"1837741": {
+"melding": {
+"titel": "Land Rover Defender (2025)",
+"bericht": "110 X-Dynamic SE Panorama LED AHK\n€ 42.600 · 40.266 km · hybride diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/land-rover-defender-110-x-dynamic-se-panorama-led-ahk/o/1837741",
+"foto": "https://www.schadeautos.nl/cache/picture/998/1837741/973db8ee1520c39be54395f88af300c5~v197839124.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797839437.0994139,
+"laatst": 1797839437.0994139,
 "keer": 0,
 "fout": ""
 }
