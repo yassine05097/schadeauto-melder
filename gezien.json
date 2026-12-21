@@ -15439,38 +15439,25 @@
 "1837933",
 "1837932",
 "1837930",
-"1837938"
+"1837938",
+"1837940",
+"1837943"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837938,
+"hoogste_id": 1837943,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1837940",
+"1809817",
+"1837943",
 "1837930",
-"1837938",
-"1835422",
-"1809820",
-"1820942"
+"1835422"
 ]
 },
 "wachtrij": {
-"1837845": {
-"melding": {
-"titel": "Audi A3 (2023)",
-"bericht": "Sportback 30 TFSI S edition AUTOMAAT\n€ 16.200 · 77.443 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-a3-sportback-30-tfsi-s-edition-automaat/o/1837845",
-"foto": "https://www.schadeautos.nl/cache/picture/2/1837845/1674e676bfa9d3ac435b5e7ce56944f4~v197850335.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797850541.4832947,
-"laatst": 1797850541.4832947,
-"keer": 0,
-"fout": ""
-},
 "1831727": {
 "melding": {
 "titel": "Opnieuw geplaatst: Lexus LBX (2025)",
