@@ -15433,20 +15433,24 @@
 "1834501",
 "1837926",
 "1837928",
-"1837927"
+"1837927",
+"1836812",
+"1837931",
+"1837933",
+"1837932"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837928,
+"hoogste_id": 1837933,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1801631",
-"1794078",
-"1837928",
-"1837927",
-"1834501"
+"1836812",
+"1837931",
+"1837933",
+"1837932",
+"1801631"
 ]
 },
 "wachtrij": {
@@ -15461,9 +15465,9 @@
 "WhatsApp"
 ],
 "sinds": 1797850236.351705,
-"laatst": 1797850236.351705,
-"keer": 0,
-"fout": ""
+"laatst": 1797860743.478195,
+"keer": 1,
+"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
 },
 "1837831": {
 "melding": {
@@ -15734,16 +15738,31 @@
 "laatst": 1797860130.7126532,
 "keer": 0,
 "fout": ""
+},
+"1837933": {
+"melding": {
+"titel": "Cupra Leon (2025)",
+"bericht": "Sportstourer. 1.5 eTSI 2025\n€ 21.450 · 40.569 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/cupra-leon-sportstourer-1-5-etsi-2025/o/1837933",
+"foto": "https://www.schadeautos.nl/gfx/build-year.png"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797860747.044632,
+"laatst": 1797860747.044632,
+"keer": 0,
+"fout": ""
 }
 },
 "storing": {},
 "kanaal_storing": {
 "WhatsApp": {
 "sinds": 1791487272.8609586,
-"geprobeerd": 1797857136.5861933
+"geprobeerd": 1797860739.803226
 }
 },
 "zoekpagina_leeg": {
-"personenautos": 1797857140.5282643
+"personenautos": 1797860744.1349263
 }
 }
