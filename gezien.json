@@ -15506,53 +15506,28 @@
 "1838028",
 "1838030",
 "1838031",
-"1837591"
+"1837591",
+"1838038",
+"1838037",
+"1838036",
+"1838035",
+"1838034"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838031,
+"hoogste_id": 1838038,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1838031",
-"1837591",
-"1838030",
-"1837817",
-"1838023"
+"1838038",
+"1838037",
+"1838036",
+"1838035",
+"1838034"
 ]
 },
 "wachtrij": {
-"1836328": {
-"melding": {
-"titel": "Volvo XC40 (2023)",
-"bericht": "82kWh Extended Range 185kW Single Motor Ultimate\n€ 18.950 · 83.637 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/volvo-xc40-82kwh-extended-range-185kw-single-motor-ultimate/o/1836328",
-"foto": "https://www.schadeautos.nl/cache/picture/345/1836328/19e0178f92765678482711435aa2568c~v197348976.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797864642.7963278,
-"laatst": 1797864642.7963278,
-"keer": 0,
-"fout": ""
-},
-"1829174": {
-"melding": {
-"titel": "Opnieuw geplaatst: Opel Corsa-E (2024)",
-"bericht": "Yes 50 kWh Cruise Virtual Apple/Android PDC Clima\n€ 10.950 · 32.447 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-corsa-e-yes-50-kwh-cruise-virtual-apple-android-pdc-clima/o/1829174",
-"foto": "https://www.schadeautos.nl/cache/picture/366/1829174/fcbd0c3ffd877ec10f015448380ea452~v197864571.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797864642.9202185,
-"laatst": 1797864642.9202185,
-"keer": 0,
-"fout": ""
-},
 "1837976": {
 "melding": {
 "titel": "Skoda Fabia (2024)",
@@ -15850,6 +15825,66 @@
 ],
 "sinds": 1797875439.004776,
 "laatst": 1797875439.004776,
+"keer": 0,
+"fout": ""
+},
+"1838038": {
+"melding": {
+"titel": "Citroën C3 Aircross (2023)",
+"bericht": "exportprijs € 2.950 · 30.997 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/citroen-c3-aircross/o/1838038",
+"foto": "https://www.schadeautos.nl/picture/819/m/1838038/exsbrveqc2q5doc3jlu99us9f159r4zi~v197875691.jpeg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797875731.8237808,
+"laatst": 1797875731.8237808,
+"keer": 0,
+"fout": ""
+},
+"1838036": {
+"melding": {
+"titel": "Peugeot 5008 (2022)",
+"bericht": "exportprijs € 7.500 · 48.487 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/peugeot-5008/o/1838036",
+"foto": "https://www.schadeautos.nl/cache/picture/819/1838036/f0ee0e65ef8edca904d94d09fb5703ac~v197875685.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797875732.04662,
+"laatst": 1797875732.04662,
+"keer": 0,
+"fout": ""
+},
+"1838035": {
+"melding": {
+"titel": "BMW 3-serie (2024)",
+"bericht": "318\nexportprijs € 18.800 · 17.542 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-3-serie-318/o/1838035",
+"foto": "https://www.schadeautos.nl/cache/picture/819/1838035/c15dab8c5873cd8815d021d0ade9e98f~v197875677.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797875732.2594552,
+"laatst": 1797875732.2594552,
+"keer": 0,
+"fout": ""
+},
+"1838034": {
+"melding": {
+"titel": "BMW 1-serie (2024)",
+"bericht": "116\nexportprijs € 6.950 · 28.378 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-1-serie-116/o/1838034",
+"foto": "https://www.schadeautos.nl/cache/picture/819/1838034/2a72fb16239f163836be04992e24a556~v197875664.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797875732.4825654,
+"laatst": 1797875732.4825654,
 "keer": 0,
 "fout": ""
 }
