@@ -15395,38 +15395,25 @@
 "1837849",
 "1837850",
 "1837856",
-"1837858"
+"1837858",
+"1837860",
+"1837870"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837858,
+"hoogste_id": 1837870,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1837860",
+"1832833",
+"1837870",
 "1837475",
-"1837856",
-"1837858",
-"1832797",
-"1837850"
+"1837856"
 ]
 },
 "wachtrij": {
-"1837775": {
-"melding": {
-"titel": "Volkswagen Golf (2023)",
-"bericht": "TSI 110 PK NAVI CLIMA CAMERA LED PDC PRIVACY GLASS B.J 04-2023\n€ 11.990 · 50.800 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-golf-tsi-110-pk-navi-clima-camera-led-pdc-privacy-glass-b-j-04-2023/o/1837775",
-"foto": "https://www.schadeautos.nl/cache/picture/947/1837775/4bdc532392c4adf09c2f064730b22e21~v197841915.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797842130.1742623,
-"laatst": 1797842130.1742623,
-"keer": 0,
-"fout": ""
-},
 "1837774": {
 "melding": {
 "titel": "Toyota Corolla (2023)",
@@ -15438,9 +15425,9 @@
 "WhatsApp"
 ],
 "sinds": 1797842736.3911512,
-"laatst": 1797842736.3911512,
-"keer": 0,
-"fout": ""
+"laatst": 1797853242.447495,
+"keer": 1,
+"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
 },
 "1837819": {
 "melding": {
@@ -15576,16 +15563,31 @@
 "laatst": 1797851735.442807,
 "keer": 0,
 "fout": ""
+},
+"1837870": {
+"melding": {
+"titel": "Peugeot 208 (2025)",
+"bericht": "STYLE - 100PS - 18.500.KM\nexportprijs € 6.600 · 18.578 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/peugeot-208-style-100ps-18-500-km/o/1837870",
+"foto": "https://www.schadeautos.nl/cache/picture/967/1837870/28536bde1eceab94e8dca66b6594d96b~v197853212.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797853246.097978,
+"laatst": 1797853246.097978,
+"keer": 0,
+"fout": ""
 }
 },
 "storing": {},
 "kanaal_storing": {
 "WhatsApp": {
 "sinds": 1791487272.8609586,
-"geprobeerd": 1797849637.7086654
+"geprobeerd": 1797853238.8728018
 }
 },
 "zoekpagina_leeg": {
-"personenautos": 1797849641.626485
+"personenautos": 1797853243.369596
 }
 }
