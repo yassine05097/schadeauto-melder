@@ -15485,38 +15485,24 @@
 "1837994",
 "1837248",
 "1838006",
-"1838005"
+"1838005",
+"1838007"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838006,
+"hoogste_id": 1838007,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1838007",
 "1837248",
 "1838006",
 "1838005",
-"1828425",
-"1836584"
+"1828425"
 ]
 },
 "wachtrij": {
-"1837906": {
-"melding": {
-"titel": "Fiat 600 (2024)",
-"bericht": "RED 54 kWh\n€ 9.250 · 65.413 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/fiat-600-red-54-kwh/o/1837906",
-"foto": "https://www.schadeautos.nl/cache/picture/230/1837906/303178b73bf654fc5beaf45b45c7fd57~v197857681.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797858330.477927,
-"laatst": 1797858330.477927,
-"keer": 0,
-"fout": ""
-},
 "1837917": {
 "melding": {
 "titel": "Tesla Model Y (2025)",
