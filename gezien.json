@@ -15501,20 +15501,22 @@
 "1838025",
 "1838024",
 "1838023",
-"1838027"
+"1838027",
+"1838029",
+"1838028"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838027,
+"hoogste_id": 1838029,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1838016",
-"1838002",
-"1838011",
-"1838010",
-"1838007"
+"1837817",
+"1838029",
+"1838028",
+"1838027",
+"1838026"
 ]
 },
 "wachtrij": {
@@ -15830,6 +15832,36 @@
 ],
 "sinds": 1797872466.0107453,
 "laatst": 1797872466.0107453,
+"keer": 0,
+"fout": ""
+},
+"1838029": {
+"melding": {
+"titel": "Alfa Romeo Junior (2026)",
+"bericht": "1.2 HYBIRDE\n€ 8.650 · 2.854 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/alfa-romeo-junior-1-2-hybirde/o/1838029",
+"foto": "https://www.schadeautos.nl/cache/picture/909/1838029/145ba6a45a6a77b7f9362b20d1959466~v197873738.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797874270.5797067,
+"laatst": 1797874270.5797067,
+"keer": 0,
+"fout": ""
+},
+"1838028": {
+"melding": {
+"titel": "BMW 2-serie (2023)",
+"bericht": "218I PACK M SPORT\n€ 8.750 · 50.049 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-2-serie-218i-pack-m-sport/o/1838028",
+"foto": "https://www.schadeautos.nl/cache/picture/909/1838028/a565d16eef33680ba429d13d46037d0b~v197873680.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797874270.6090884,
+"laatst": 1797874270.6090884,
 "keer": 0,
 "fout": ""
 }
