@@ -15337,20 +15337,22 @@
 "1837720",
 "1837721",
 "1837728",
-"1837729"
+"1837729",
+"1837724",
+"1837730"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837729,
+"hoogste_id": 1837730,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1837724",
+"1837730",
 "1832818",
 "1837729",
-"1837721",
-"1837728",
-"1837720"
+"1837721"
 ]
 },
 "wachtrij": {
@@ -15396,6 +15398,21 @@
 ],
 "sinds": 1797836731.9508855,
 "laatst": 1797836731.9508855,
+"keer": 0,
+"fout": ""
+},
+"1837730": {
+"melding": {
+"titel": "Skoda Superb (2023)",
+"bericht": "1.5 TSI Aut. Bussines Ed\n€ 15.950 · 118.622 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/skoda-superb-1-5-tsi-aut-bussines-ed/o/1837730",
+"foto": "https://www.schadeautos.nl/cache/picture/861/1837730/4896261256dd036db6be5dbea06a5c6d~v197836661.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797837048.9208546,
+"laatst": 1797837048.9208546,
 "keer": 0,
 "fout": ""
 }
