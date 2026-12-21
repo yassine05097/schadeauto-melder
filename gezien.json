@@ -15416,20 +15416,23 @@
 "1837899",
 "1837900",
 "1837901",
-"1837903"
+"1837903",
+"1826379",
+"1794352",
+"1837904"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837903,
+"hoogste_id": 1837904,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1837901",
-"1837903",
-"1837900",
-"1818258",
-"1837899"
+"1831146",
+"1826379",
+"1794352",
+"1837904",
+"1836559"
 ]
 },
 "wachtrij": {
@@ -15655,6 +15658,21 @@
 ],
 "sinds": 1797855639.853149,
 "laatst": 1797855639.853149,
+"keer": 0,
+"fout": ""
+},
+"1837904": {
+"melding": {
+"titel": "Skoda Octavia (2022)",
+"bericht": "SKODA OCTAVIA 2.0D 2022\n€ 9.000 · 96.147 km · diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/skoda-octavia-skoda-octavia-2-0d-2022/o/1837904",
+"foto": "https://www.schadeautos.nl/cache/picture/982/1837904/fd9d2badc3f516b085f2cb527bfa6e2d~v197857566.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797857733.0097005,
+"laatst": 1797857733.0097005,
 "keer": 0,
 "fout": ""
 }
