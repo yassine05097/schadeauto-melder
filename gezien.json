@@ -15486,38 +15486,24 @@
 "1837248",
 "1838006",
 "1838005",
-"1838007"
+"1838007",
+"1838010"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838007,
+"hoogste_id": 1838010,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1838010",
 "1838007",
 "1837248",
 "1838006",
-"1838005",
-"1828425"
+"1838005"
 ]
 },
 "wachtrij": {
-"1837917": {
-"melding": {
-"titel": "Tesla Model Y (2025)",
-"bericht": "58 kWh 188KW RWD Pano Clima Navi\n€ 25.450 · 33.265 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/tesla-model-y-58-kwh-188kw-rwd-pano-clima-navi/o/1837917",
-"foto": "https://www.schadeautos.nl/gfx/build-year.png"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797858638.5178223,
-"laatst": 1797858638.5178223,
-"keer": 0,
-"fout": ""
-},
 "1837924": {
 "melding": {
 "titel": "Skoda Octavia (2023)",
