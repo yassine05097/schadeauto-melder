@@ -15353,20 +15353,22 @@
 "1837749",
 "1837760",
 "1837761",
-"1837763"
+"1837763",
+"1837769",
+"1837764"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837763,
+"hoogste_id": 1837769,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1837769",
+"1837764",
 "1837763",
 "1837760",
-"1837758",
-"1837757",
-"1825727"
+"1837758"
 ]
 },
 "wachtrij": {
@@ -15532,6 +15534,21 @@
 ],
 "sinds": 1797840936.345686,
 "laatst": 1797840936.345686,
+"keer": 0,
+"fout": ""
+},
+"1837769": {
+"melding": {
+"titel": "Toyota Aygo (2026)",
+"bericht": "X 1.5 Hybrid Automaat\n€ 14.250 · 10.638 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/toyota-aygo-x-1-5-hybrid-automaat/o/1837769",
+"foto": "https://www.schadeautos.nl/gfx/build-year.png"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797841238.602724,
+"laatst": 1797841238.602724,
 "keer": 0,
 "fout": ""
 }
