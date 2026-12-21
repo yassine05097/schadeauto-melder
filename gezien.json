@@ -15491,20 +15491,25 @@
 "1838011",
 "1838002",
 "1838017",
-"1838015"
+"1838015",
+"1838021",
+"1838020",
+"1838019",
+"1838016",
+"1832221"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838017,
+"hoogste_id": 1838021,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1838015",
-"1838017",
-"1836715",
-"1838002",
-"1838011"
+"1838021",
+"1838020",
+"1838019",
+"1838016",
+"1832221"
 ]
 },
 "wachtrij": {
@@ -15850,6 +15855,66 @@
 ],
 "sinds": 1797869738.7580547,
 "laatst": 1797869738.7580547,
+"keer": 0,
+"fout": ""
+},
+"1838021": {
+"melding": {
+"titel": "BMW 3-serie (2024)",
+"bericht": "E TOURING\n€ 11.979 · 77.179 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-3-serie-e-touring/o/1838021",
+"foto": "https://www.schadeautos.nl/cache/picture/914/1838021/cd25eae4c21d75e27afb8f8b18e5550f~v197871514.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797871537.4982052,
+"laatst": 1797871537.4982052,
+"keer": 0,
+"fout": ""
+},
+"1838020": {
+"melding": {
+"titel": "Ford Puma (2023)",
+"bericht": "TITANIUM DESIGN\n€ 7.700 · 72.362 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/ford-puma-titanium-design/o/1838020",
+"foto": "https://www.schadeautos.nl/cache/picture/914/1838020/508d0ca5756222394872f02ece752658~v197871512.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797871537.585142,
+"laatst": 1797871537.585142,
+"keer": 0,
+"fout": ""
+},
+"1838019": {
+"melding": {
+"titel": "Volkswagen Taigo (2022)",
+"bericht": "LIFE\n€ 10.285 · 47.856 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-taigo-life/o/1838019",
+"foto": "https://www.schadeautos.nl/cache/picture/914/1838019/5ce66129c6994ef6f78c435adee0c7cc~v197871510.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797871537.662901,
+"laatst": 1797871537.662901,
+"keer": 0,
+"fout": ""
+},
+"1832221": {
+"melding": {
+"titel": "Opnieuw geplaatst: Kia Pro cee'd (2025)",
+"bericht": "1.5 T-GDi 140PK Aut. GT-Line\n€ 15.950 · 14.739 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-pro-ceed-1-5-t-gdi-140pk-aut-gt-line/o/1832221",
+"foto": "https://www.schadeautos.nl/cache/picture/871/1832221/d095dd53848563eb4ed07dfd6ce69c2e~v196218681.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797871537.7579627,
+"laatst": 1797871537.7579627,
 "keer": 0,
 "fout": ""
 }
