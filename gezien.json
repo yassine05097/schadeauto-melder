@@ -15511,83 +15511,27 @@
 "1838037",
 "1838036",
 "1838035",
-"1838034"
+"1838034",
+"1838041",
+"1838040",
+"1838039",
+"1838032"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838038,
+"hoogste_id": 1838041,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1838038",
-"1838037",
-"1838036",
-"1838035",
-"1838034"
+"1838041",
+"1838040",
+"1838039",
+"1838032",
+"1838038"
 ]
 },
 "wachtrij": {
-"1837976": {
-"melding": {
-"titel": "Skoda Fabia (2024)",
-"bericht": "exportprijs € 6.950 · 25.202 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/skoda-fabia/o/1837976",
-"foto": "https://www.schadeautos.nl/cache/picture/819/1837976/2c60b4484eaccb96aa45972b19451f7d~v197864848.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797864931.3584192,
-"laatst": 1797864931.3584192,
-"keer": 0,
-"fout": ""
-},
-"1837975": {
-"melding": {
-"titel": "BMW i5 (2024)",
-"bericht": "exportprijs € 19.800 · 28.572 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-i5/o/1837975",
-"foto": "https://www.schadeautos.nl/cache/picture/819/1837975/e755e9761a61de77c301ddc8149bae06~v197864844.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797864931.5417676,
-"laatst": 1797864931.5417676,
-"keer": 0,
-"fout": ""
-},
-"1837974": {
-"melding": {
-"titel": "Fiat 500 (2024)",
-"bericht": "exportprijs € 6.500 · 12.574 km · hybride",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/fiat-500/o/1837974",
-"foto": "https://www.schadeautos.nl/cache/picture/819/1837974/69a44e8cfc976d8f91df95a58343bfeb~v197864840.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797864931.7211535,
-"laatst": 1797864931.7211535,
-"keer": 0,
-"fout": ""
-},
-"1837973": {
-"melding": {
-"titel": "Citroën C5 Aircross (2025)",
-"bericht": "exportprijs € 6.950 · 1.102 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/citroen-c5-aircross/o/1837973",
-"foto": "https://www.schadeautos.nl/cache/picture/819/1837973/9666aebd850979ac638afb4eb551fbe2~v197864836.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797864931.9004142,
-"laatst": 1797864931.9004142,
-"keer": 0,
-"fout": ""
-},
 "1837984": {
 "melding": {
 "titel": "Volkswagen Taigo (2024)",
@@ -15599,9 +15543,9 @@
 "WhatsApp"
 ],
 "sinds": 1797865841.8015711,
-"laatst": 1797865841.8015711,
-"keer": 0,
-"fout": ""
+"laatst": 1797876063.4618368,
+"keer": 1,
+"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
 },
 "1837989": {
 "melding": {
@@ -15887,16 +15831,61 @@
 "laatst": 1797875732.4825654,
 "keer": 0,
 "fout": ""
+},
+"1838041": {
+"melding": {
+"titel": "Dacia Sandero (2022)",
+"bericht": "exportprijs € 2.950 · 12.083 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/dacia-sandero/o/1838041",
+"foto": "https://www.schadeautos.nl/cache/picture/819/1838041/e3656a2ee1e67f6661160fb71583e019~v197875975.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797876066.6010962,
+"laatst": 1797876066.6010962,
+"keer": 0,
+"fout": ""
+},
+"1838040": {
+"melding": {
+"titel": "Renault Symbioz (2025)",
+"bericht": "exportprijs € 8.500 · 37.802 km · hybride",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-symbioz/o/1838040",
+"foto": "https://www.schadeautos.nl/cache/picture/819/1838040/d028aa0ac1766e54c00f649bfa0e8549~v197875968.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797876066.6910732,
+"laatst": 1797876066.6910732,
+"keer": 0,
+"fout": ""
+},
+"1838039": {
+"melding": {
+"titel": "Mazda 6e (2025)",
+"bericht": "exportprijs € 6.500 · 5.627 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mazda-6e/o/1838039",
+"foto": "https://www.schadeautos.nl/cache/picture/819/1838039/dfcb2faa706ae57a418963a55fc7d876~v197875965.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797876066.772605,
+"laatst": 1797876066.772605,
+"keer": 0,
+"fout": ""
 }
 },
 "storing": {},
 "kanaal_storing": {
 "WhatsApp": {
 "sinds": 1791487272.8609586,
-"geprobeerd": 1797872458.444021
+"geprobeerd": 1797876059.7524586
 }
 },
 "zoekpagina_leeg": {
-"personenautos": 1797872462.7636616
+"personenautos": 1797876063.9102588
 }
 }
