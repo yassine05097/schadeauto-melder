@@ -15504,20 +15504,22 @@
 "1838027",
 "1838029",
 "1838028",
-"1838030"
+"1838030",
+"1838031",
+"1837591"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838030,
+"hoogste_id": 1838031,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1838031",
+"1837591",
 "1838030",
 "1837817",
-"1838016",
-"1838002",
-"1838011"
+"1838023"
 ]
 },
 "wachtrij": {
@@ -15833,6 +15835,21 @@
 ],
 "sinds": 1797874270.6090884,
 "laatst": 1797874270.6090884,
+"keer": 0,
+"fout": ""
+},
+"1838031": {
+"melding": {
+"titel": "Seat Arona (2024)",
+"bericht": "€ 12.463 · 59.000 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/seat-arona/o/1838031",
+"foto": "https://www.schadeautos.nl/cache/picture/987/1838031/f6bdc906274df035fef6ce84a027001c~v197875108.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797875439.004776,
+"laatst": 1797875439.004776,
 "keer": 0,
 "fout": ""
 }
