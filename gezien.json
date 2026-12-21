@@ -15350,20 +15350,22 @@
 "1837745",
 "1837758",
 "1837757",
-"1837749"
+"1837749",
+"1837760",
+"1837761"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837758,
+"hoogste_id": 1837761,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1837760",
+"1837761",
 "1837758",
 "1837757",
-"1825727",
-"1837740",
-"1837749"
+"1825727"
 ]
 },
 "wachtrij": {
@@ -15499,6 +15501,21 @@
 ],
 "sinds": 1797840065.6999152,
 "laatst": 1797840065.6999152,
+"keer": 0,
+"fout": ""
+},
+"1837760": {
+"melding": {
+"titel": "Volkswagen Passat (2025)",
+"bericht": "Stationcar 1.5 TSI e Hybrid Automaat Business\n€ 18.250 · 17.211 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-passat-stationcar-1-5-tsi-e-hybrid-automaat-business/o/1837760",
+"foto": "https://www.schadeautos.nl/gfx/build-year.png"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797840330.8743145,
+"laatst": 1797840330.8743145,
 "keer": 0,
 "fout": ""
 }
