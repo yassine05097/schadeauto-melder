@@ -15419,20 +15419,22 @@
 "1837903",
 "1826379",
 "1794352",
-"1837904"
+"1837904",
+"1837906",
+"1810810"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837904,
+"hoogste_id": 1837906,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1822381",
-"1831146",
-"1826379",
-"1794352",
-"1837904"
+"1824258",
+"1837906",
+"1516158",
+"1810810",
+"1822381"
 ]
 },
 "wachtrij": {
@@ -15673,6 +15675,21 @@
 ],
 "sinds": 1797857733.0097005,
 "laatst": 1797857733.0097005,
+"keer": 0,
+"fout": ""
+},
+"1837906": {
+"melding": {
+"titel": "Fiat 600 (2024)",
+"bericht": "RED 54 kWh\n€ 9.250 · 65.413 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/fiat-600-red-54-kwh/o/1837906",
+"foto": "https://www.schadeautos.nl/cache/picture/230/1837906/303178b73bf654fc5beaf45b45c7fd57~v197857681.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797858330.477927,
+"laatst": 1797858330.477927,
 "keer": 0,
 "fout": ""
 }
