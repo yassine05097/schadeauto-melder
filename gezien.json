@@ -15411,7 +15411,8 @@
 "1836176",
 "1837887",
 "1837889",
-"1837888"
+"1837888",
+"1829189"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -15420,44 +15421,14 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1829189",
 "1837887",
 "1837889",
 "1830375",
-"1837888",
-"1836176"
+"1837888"
 ]
 },
 "wachtrij": {
-"1837819": {
-"melding": {
-"titel": "Opel Astra (2023)",
-"bericht": "1.5 cdti AUTOMATIQUE\n€ 4.950 · 134.743 km · diesel",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-astra-1-5-cdti-automatique/o/1837819",
-"foto": "https://www.schadeautos.nl/gfx/build-year.png"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797845445.2852638,
-"laatst": 1797845445.2852638,
-"keer": 0,
-"fout": ""
-},
-"1837817": {
-"melding": {
-"titel": "Renault 5 (2026)",
-"bericht": "Urban range techno 40kwh\nexportprijs € 9.950 · 2.531 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-5-urban-range-techno-40kwh/o/1837817",
-"foto": "https://www.schadeautos.nl/cache/picture/984/1837817/d2f96c246e790f614216cc1e3debcae4~v197844664.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797845445.3137188,
-"laatst": 1797845445.3137188,
-"keer": 0,
-"fout": ""
-},
 "1837829": {
 "melding": {
 "titel": "Opel Astra (2023)",
