@@ -15408,20 +15408,23 @@
 "1837886",
 "1837885",
 "1837884",
-"1836176"
+"1836176",
+"1837887",
+"1837889",
+"1837888"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837886,
+"hoogste_id": 1837889,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1836176",
-"1836454",
-"1836455",
-"1837886",
-"1837885"
+"1837887",
+"1837889",
+"1830375",
+"1837888",
+"1836176"
 ]
 },
 "wachtrij": {
@@ -15647,6 +15650,36 @@
 ],
 "sinds": 1797855035.3993626,
 "laatst": 1797855035.3993626,
+"keer": 0,
+"fout": ""
+},
+"1837887": {
+"melding": {
+"titel": "BMW iX3 (2025)",
+"bericht": "Executive 80 kWh\n€ 23.950 · 50.299 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-ix3-executive-80-kwh/o/1837887",
+"foto": "https://www.schadeautos.nl/cache/picture/230/1837887/8c07e8649eb822037daae7ed1016b362~v197855373.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797855639.641231,
+"laatst": 1797855639.641231,
+"keer": 0,
+"fout": ""
+},
+"1837888": {
+"melding": {
+"titel": "Skoda Kamiq (2025)",
+"bericht": "1.0 TSI DSG FACELIFT Full options.\n€ 16.490 · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/skoda-kamiq-1-0-tsi-dsg-facelift-full-options/o/1837888",
+"foto": "https://www.schadeautos.nl/cache/picture/1048/1837888/abf04be9dff58d72929d35902bc78ee2~v197855401.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797855639.853149,
+"laatst": 1797855639.853149,
 "keer": 0,
 "fout": ""
 }
