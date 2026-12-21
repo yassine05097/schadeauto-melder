@@ -15431,20 +15431,21 @@
 "1837919",
 "1837924",
 "1834501",
-"1837926"
+"1837926",
+"1837928"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837926,
+"hoogste_id": 1837928,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1837928",
 "1834501",
 "1837926",
 "1837924",
-"1822590",
-"1837919"
+"1822590"
 ]
 },
 "wachtrij": {
@@ -15715,6 +15716,21 @@
 ],
 "sinds": 1797859527.8976104,
 "laatst": 1797859527.8976104,
+"keer": 0,
+"fout": ""
+},
+"1837928": {
+"melding": {
+"titel": "Tesla Model Y (2026)",
+"bericht": "Dual Motor 378-KW Automaat AWD\n€ 35.500 · 355 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/tesla-model-y-dual-motor-378-kw-automaat-awd/o/1837928",
+"foto": "https://www.schadeautos.nl/cache/picture/28/1837928/5c62f49563c7a859214a32af32960103~v197860076.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797860130.7126532,
+"laatst": 1797860130.7126532,
 "keer": 0,
 "fout": ""
 }
