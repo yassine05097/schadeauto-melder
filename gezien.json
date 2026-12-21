@@ -15377,38 +15377,26 @@
 "1837833",
 "1837830",
 "1837836",
-"1837837"
+"1837837",
+"1837840",
+"1837838",
+"1837835"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1837837,
+"hoogste_id": 1837840,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1799399",
-"1837837",
-"1821907",
-"1833888",
-"1837836"
+"1837840",
+"1837838",
+"1837835",
+"1822602",
+"1827533"
 ]
 },
 "wachtrij": {
-"1837737": {
-"melding": {
-"titel": "Audi A5 (2023)",
-"bericht": "Sportback 35 TFSI S Edition Competition Automaat ( Panoramadak )\n€ 23.500 · 89.820 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-a5-sportback-35-tfsi-s-edition-competition-automaat-panoramadak/o/1837737",
-"foto": "https://www.schadeautos.nl/gfx/build-year.png"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797838836.38575,
-"laatst": 1797838836.38575,
-"keer": 0,
-"fout": ""
-},
 "1837742": {
 "melding": {
 "titel": "Tesla Model Y (2026)",
@@ -15420,9 +15408,9 @@
 "WhatsApp"
 ],
 "sinds": 1797839436.9972513,
-"laatst": 1797839436.9972513,
-"keer": 0,
-"fout": ""
+"laatst": 1797849641.184131,
+"keer": 1,
+"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
 },
 "1837741": {
 "melding": {
@@ -15609,10 +15597,10 @@
 "kanaal_storing": {
 "WhatsApp": {
 "sinds": 1791487272.8609586,
-"geprobeerd": 1797845730.4281104
+"geprobeerd": 1797849637.7086654
 }
 },
 "zoekpagina_leeg": {
-"personenautos": 1797845734.805583
+"personenautos": 1797849641.626485
 }
 }
