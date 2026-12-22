@@ -15624,20 +15624,22 @@
 "1838229",
 "1838228",
 "1838231",
-"1838232"
+"1838232",
+"1837197",
+"1838235"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838232,
+"hoogste_id": 1838235,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1821453",
-"1838232",
-"1838231",
-"1838230",
-"1838229"
+"1834660",
+"1837197",
+"1837112",
+"1838235",
+"1821453"
 ]
 },
 "wachtrij": {
@@ -15998,6 +16000,21 @@
 ],
 "sinds": 1797942651.471248,
 "laatst": 1797942651.471248,
+"keer": 0,
+"fout": ""
+},
+"1838235": {
+"melding": {
+"titel": "Toyota Auris (2026)",
+"bericht": "€ 6.750 · 212.444 km",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/toyota-auris/o/1838235",
+"foto": "https://www.schadeautos.nl/cache/picture/585/1838235/51a1c16845ff2be28fdfc72e9985125d~v197943171.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797943542.3318696,
+"laatst": 1797943542.3318696,
 "keer": 0,
 "fout": ""
 }
