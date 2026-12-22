@@ -15574,20 +15574,23 @@
 "1838142",
 "1829877",
 "1838152",
-"1838154"
+"1838154",
+"1838159",
+"1829550",
+"1825666"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838154,
+"hoogste_id": 1838159,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1838159",
+"1829550",
+"1825666",
 "1820500",
-"1835070",
-"1754730",
-"1838154",
-"1836935"
+"1835070"
 ]
 },
 "wachtrij": {
@@ -15918,6 +15921,51 @@
 ],
 "sinds": 1797932131.8695061,
 "laatst": 1797932131.8695061,
+"keer": 0,
+"fout": ""
+},
+"1838159": {
+"melding": {
+"titel": "Skoda Kamiq (2022)",
+"bericht": "Style 1.5 150pk LED VIRTUAL ACHTERUITRIJCAMERA\n44.000 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/skoda-kamiq-style-1-5-150pk-led-virtual-achteruitrijcamera/o/1838159",
+"foto": "https://www.schadeautos.nl/cache/picture/777/1838159/22b22db60c34aae55948b05d65040d10~v197933434.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797933659.5997193,
+"laatst": 1797933659.5997193,
+"keer": 0,
+"fout": ""
+},
+"1829550": {
+"melding": {
+"titel": "Opnieuw geplaatst: Suzuki Swift (2025)",
+"bericht": "1.2 SMART HYBRID / AUTOMAAT / NAVI / CAMERA / CRUISE\n€ 11.450 · 24.620 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/suzuki-swift-1-2-smart-hybrid-automaat-navi-camera-cruise/o/1829550",
+"foto": "https://www.schadeautos.nl/cache/picture/302/1829550/82c4135208c8eb92f3c130f6904a4a77~v195559835.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797933659.6447203,
+"laatst": 1797933659.6447203,
+"keer": 0,
+"fout": ""
+},
+"1825666": {
+"melding": {
+"titel": "Opnieuw geplaatst: Hyundai Kona (2022)",
+"bericht": "1.6GDI 77kW Automaat HEV Comfort\n€ 12.750 · 92.183 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/hyundai-kona-1-6gdi-77kw-automaat-hev-comfort/o/1825666",
+"foto": "https://www.schadeautos.nl/cache/picture/345/1825666/32f7370e66908e4a3dc32e69a37495b2~v194508877.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797933659.6871817,
+"laatst": 1797933659.6871817,
 "keer": 0,
 "fout": ""
 }
