@@ -15551,20 +15551,25 @@
 "1838101",
 "1838100",
 "1838094",
-"1838099"
+"1838099",
+"1838098",
+"1838102",
+"1838111",
+"1838110",
+"1838107"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838103,
+"hoogste_id": 1838111,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1838103",
-"1838101",
-"1838100",
-"1838094",
-"1838099"
+"1838098",
+"1838102",
+"1838111",
+"1838110",
+"1838107"
 ]
 },
 "wachtrij": {
@@ -15760,6 +15765,21 @@
 ],
 "sinds": 1797927343.3854983,
 "laatst": 1797927343.3854983,
+"keer": 0,
+"fout": ""
+},
+"1838110": {
+"melding": {
+"titel": "BMW iX1 (2024)",
+"bericht": "eDrive20 67 kWh Camera Cruise Clima LED Apple/Android\n€ 19.950 · 38.247 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-ix1-edrive20-67-kwh-camera-cruise-clima-led-apple-android/o/1838110",
+"foto": "https://www.schadeautos.nl/cache/picture/366/1838110/2caac4f91e028b24f4ac4838d8ff543b~v197927371.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797927640.910209,
+"laatst": 1797927640.910209,
 "keer": 0,
 "fout": ""
 }
