@@ -15638,38 +15638,28 @@
 "1838250",
 "1838256",
 "1838261",
-"1723032"
+"1723032",
+"1838269",
+"1838268",
+"1838267",
+"1838266",
+"1838260"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838261,
+"hoogste_id": 1838269,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1838261",
-"1723032",
-"1838256",
-"1772454",
-"1771930"
+"1838269",
+"1838268",
+"1838267",
+"1838266",
+"1838260"
 ]
 },
 "wachtrij": {
-"1838175": {
-"melding": {
-"titel": "Peugeot e-2008 (2022)",
-"bericht": "EV GT Pack 50 kWh Camera Navi Cruise Clima\n€ 10.950 · 134.448 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/peugeot-e-2008-ev-gt-pack-50-kwh-camera-navi-cruise-clima/o/1838175",
-"foto": "https://www.schadeautos.nl/cache/picture/644/1838175/e719840d6f90ba3a94c0798d1aec43fd~v197935450.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797935732.664072,
-"laatst": 1797935732.664072,
-"keer": 0,
-"fout": ""
-},
 "1838188": {
 "melding": {
 "titel": "Hyundai Kona (2025)",
