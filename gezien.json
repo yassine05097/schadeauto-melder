@@ -15607,38 +15607,25 @@
 "1838198",
 "1838196",
 "1838200",
-"1838204"
+"1838204",
+"1838205",
+"1838203"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838204,
+"hoogste_id": 1838205,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1838205",
+"1838203",
 "1838204",
 "1837154",
-"1830066",
-"1799348",
-"1838196"
+"1830066"
 ]
 },
 "wachtrij": {
-"1838115": {
-"melding": {
-"titel": "Nissan Qashqai (2022)",
-"bericht": "1.3 MHEV N-Connecta\n€ 13.300 · 72.074 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/nissan-qashqai-1-3-mhev-n-connecta/o/1838115",
-"foto": "https://www.schadeautos.nl/cache/picture/2/1838115/b81bce9891ba4b2ad31f016202901540~v197928130.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797928249.7418566,
-"laatst": 1797928249.7418566,
-"keer": 0,
-"fout": ""
-},
 "1838127": {
 "melding": {
 "titel": "Ford Custom (2022)",
@@ -15936,6 +15923,21 @@
 ],
 "sinds": 1797938439.6737595,
 "laatst": 1797938439.6737595,
+"keer": 0,
+"fout": ""
+},
+"1838203": {
+"melding": {
+"titel": "Opel Corsa (2025)",
+"bericht": "BENZINE - 100.PS - KLIMA\nexportprijs € 5.800 · 21.586 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-corsa-benzine-100-ps-klima/o/1838203",
+"foto": "https://www.schadeautos.nl/cache/picture/967/1838203/1f8a2a4a095e7cb9f5e140e6c795afe6~v197938797.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797939050.8198233,
+"laatst": 1797939050.8198233,
 "keer": 0,
 "fout": ""
 }
