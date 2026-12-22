@@ -15675,20 +15675,25 @@
 "1838123",
 "1838118",
 "1838124",
-"1838119"
+"1838119",
+"1838331",
+"1829807",
+"1829806",
+"1829803",
+"1829793"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838323,
+"hoogste_id": 1838331,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1745833",
-"1838123",
-"1838118",
-"1838124",
-"1838119"
+"1838331",
+"1829807",
+"1829806",
+"1829803",
+"1829793"
 ]
 },
 "wachtrij": {
@@ -16019,6 +16024,51 @@
 ],
 "sinds": 1797951355.244743,
 "laatst": 1797951355.244743,
+"keer": 0,
+"fout": ""
+},
+"1838331": {
+"melding": {
+"titel": "Audi Q5 (2022)",
+"bericht": "Sportback 55 Tfsi e S Edition Competition *Navi/clima/Pano/Leder/Stoelverwarming\n€ 22.450 · 149.636 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-q5-sportback-55-tfsi-e-s-edition-competition-navi-clima-pano-leder-stoelverwarming/o/1838331",
+"foto": "https://www.schadeautos.nl/cache/picture/711/1838331/d2be2f60c58df3a7b59c75f12cb5b69a~v197951675.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797951935.5440457,
+"laatst": 1797951935.5440457,
+"keer": 0,
+"fout": ""
+},
+"1829807": {
+"melding": {
+"titel": "Opnieuw geplaatst: Opel Corsa (2022)",
+"bericht": "1.2 Edition Airco Cruise PDC Navi Apple/Android\n€ 7.450 · 77.533 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-corsa-1-2-edition-airco-cruise-pdc-navi-apple-android/o/1829807",
+"foto": "https://www.schadeautos.nl/cache/picture/366/1829807/ded432cda90ab12bb8a3ede453b4c7d3~v197951858.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797951935.7669322,
+"laatst": 1797951935.7669322,
+"keer": 0,
+"fout": ""
+},
+"1829793": {
+"melding": {
+"titel": "Opnieuw geplaatst: Peugeot 208 (2025)",
+"bericht": "1.2 Hybrid 110 e-DCS6 Allure Cruise Virtual Apple/Android PDC Clima\n€ 13.150 · 7.818 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/peugeot-208-1-2-hybrid-110-e-dcs6-allure-cruise-virtual-apple-android-pdc-clima/o/1829793",
+"foto": "https://www.schadeautos.nl/cache/picture/366/1829793/c118681206877ae5dc32dca4111a237a~v197951788.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797951935.994979,
+"laatst": 1797951935.994979,
 "keer": 0,
 "fout": ""
 }
