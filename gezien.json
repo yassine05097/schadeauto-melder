@@ -15735,9 +15735,9 @@
 "WhatsApp"
 ],
 "sinds": 1797948333.3989804,
-"laatst": 1797948333.3989804,
-"keer": 0,
-"fout": ""
+"laatst": 1797958871.965493,
+"keer": 1,
+"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
 },
 "1838294": {
 "melding": {
@@ -16014,10 +16014,10 @@
 "kanaal_storing": {
 "WhatsApp": {
 "sinds": 1791487272.8609586,
-"geprobeerd": 1797955261.1343217
+"geprobeerd": 1797958868.5339007
 }
 },
 "zoekpagina_leeg": {
-"personenautos": 1797955265.342092
+"personenautos": 1797958873.1528478
 }
 }
