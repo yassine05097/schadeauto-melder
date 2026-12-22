@@ -15635,20 +15635,21 @@
 "1838248",
 "1838247",
 "1838249",
-"1838250"
+"1838250",
+"1838256"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838250,
+"hoogste_id": 1838256,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1832422",
-"1838250",
-"1838249",
-"1831391",
-"1838245"
+"1838256",
+"1772454",
+"1771930",
+"1771948",
+"1832422"
 ]
 },
 "wachtrij": {
@@ -15934,6 +15935,21 @@
 ],
 "sinds": 1797945932.9875364,
 "laatst": 1797945932.9875364,
+"keer": 0,
+"fout": ""
+},
+"1838256": {
+"melding": {
+"titel": "Peugeot e-2008 (2022)",
+"bericht": "Ev Act.pack50 kWh\n€ 11.950 · 96.059 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/peugeot-e-2008-ev-act-pack50-kwh/o/1838256",
+"foto": "https://www.schadeautos.nl/cache/picture/49/1838256/0ac7b9d2882036a9c9446d271db5a129~v197946083.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797946262.4367127,
+"laatst": 1797946262.4367127,
 "keer": 0,
 "fout": ""
 }
