@@ -15662,7 +15662,10 @@
 "1838304",
 "1838305",
 "1829770",
-"1838303"
+"1838303",
+"1829786",
+"1829792",
+"1838219"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -15671,29 +15674,14 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1829770",
-"1838303",
-"1819790",
-"1819684",
-"1838304"
+"1829786",
+"1829792",
+"1838219",
+"1822238",
+"1822593"
 ]
 },
 "wachtrij": {
-"1838208": {
-"melding": {
-"titel": "Opel Corsa (2022)",
-"bericht": "1.2 Edition 102pk\n€ 6.500 · 74.503 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-corsa-1-2-edition-102pk/o/1838208",
-"foto": "https://www.schadeautos.nl/cache/picture/7/1838208/9baa57b3041e9eb7a80df65719c6b778~v197939166.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797939332.4930506,
-"laatst": 1797939332.4930506,
-"keer": 0,
-"fout": ""
-},
 "1838214": {
 "melding": {
 "titel": "Ford Fiesta (2023)",
