@@ -15567,20 +15567,21 @@
 "1838128",
 "1832717",
 "1838136",
-"1838138"
+"1838138",
+"1838141"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838138,
+"hoogste_id": 1838141,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1838141",
 "1834782",
 "1838136",
 "1822238",
-"1835901",
-"1838138"
+"1835901"
 ]
 },
 "wachtrij": {
@@ -15851,6 +15852,21 @@
 ],
 "sinds": 1797929729.9053662,
 "laatst": 1797929729.9053662,
+"keer": 0,
+"fout": ""
+},
+"1838141": {
+"melding": {
+"titel": "Hyundai I-30 (2022)",
+"bericht": "i30\nexportprijs € 3.350 · 39.883 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/hyundai-i-30-i30/o/1838141",
+"foto": "https://www.schadeautos.nl/cache/picture/819/1838141/2724f75b7cf73fcd655f88c22d0ce830~v197930572.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797930643.4988496,
+"laatst": 1797930643.4988496,
 "keer": 0,
 "fout": ""
 }
