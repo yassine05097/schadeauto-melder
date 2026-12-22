@@ -15612,20 +15612,21 @@
 "1838203",
 "1838208",
 "1838214",
-"1838211"
+"1838211",
+"1838220"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838214,
+"hoogste_id": 1838220,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1832110",
-"1819031",
-"1829567",
-"1838214",
-"1838211"
+"1838220",
+"1831159",
+"1833798",
+"1835414",
+"1837066"
 ]
 },
 "wachtrij": {
@@ -15941,6 +15942,21 @@
 ],
 "sinds": 1797940531.359617,
 "laatst": 1797940531.359617,
+"keer": 0,
+"fout": ""
+},
+"1838220": {
+"melding": {
+"titel": "Ford Puma (2025)",
+"bericht": "exportprijs € 9.900 · 40.359 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/ford-puma/o/1838220",
+"foto": "https://www.schadeautos.nl/cache/picture/819/1838220/217d237e642949edef5d71c4cc39bad4~v197941381.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797941439.7369652,
+"laatst": 1797941439.7369652,
 "keer": 0,
 "fout": ""
 }
