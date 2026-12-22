@@ -15646,53 +15646,25 @@
 "1838260",
 "1838272",
 "1838273",
-"1838270"
+"1838270",
+"1838192",
+"1838276"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838273,
+"hoogste_id": 1838276,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1838272",
-"1838273",
-"1838270",
-"1838269",
-"1838268"
+"1834004",
+"1838192",
+"1838276",
+"1821864",
+"1834983"
 ]
 },
 "wachtrij": {
-"1838188": {
-"melding": {
-"titel": "Hyundai Kona (2025)",
-"bericht": "Select 102 kW T-GDI Automatik Navi LED\n€ 13.900 · 28.412 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/hyundai-kona-select-102-kw-t-gdi-automatik-navi-led/o/1838188",
-"foto": "https://www.schadeautos.nl/cache/picture/998/1838188/067ece157ade4e375b7a6480c2c1d1cf~v197936303.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797936359.9923246,
-"laatst": 1797936359.9923246,
-"keer": 0,
-"fout": ""
-},
-"1838184": {
-"melding": {
-"titel": "BMW 5-serie (2026)",
-"bericht": "€ 10.950 · 242.016 km",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-5-serie/o/1838184",
-"foto": "https://www.schadeautos.nl/cache/picture/585/1838184/ef565e1c236a340fb484add80aac5eab~v197936150.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797936360.2289352,
-"laatst": 1797936360.2289352,
-"keer": 0,
-"fout": ""
-},
 "1838130": {
 "melding": {
 "titel": "Toyota C-HR (2023)",
