@@ -15556,20 +15556,21 @@
 "1838102",
 "1838111",
 "1838110",
-"1838107"
+"1838107",
+"1838113"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838111,
+"hoogste_id": 1838113,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1838113",
+"1837527",
 "1838098",
 "1838102",
-"1838111",
-"1838110",
-"1838107"
+"1838111"
 ]
 },
 "wachtrij": {
@@ -15780,6 +15781,21 @@
 ],
 "sinds": 1797927640.910209,
 "laatst": 1797927640.910209,
+"keer": 0,
+"fout": ""
+},
+"1838113": {
+"melding": {
+"titel": "BMW X5 (2024)",
+"bericht": "xDrive50e Launch Edition PANO AUTOMAAT\n€ 53.000 · 74.480 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-x5-xdrive50e-launch-edition-pano-automaat/o/1838113",
+"foto": "https://www.schadeautos.nl/cache/picture/2/1838113/d0e5afe55ca17eab4144c302d9d3c180~v197927858.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797927929.2137127,
+"laatst": 1797927929.2137127,
 "keer": 0,
 "fout": ""
 }
