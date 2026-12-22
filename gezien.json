@@ -15530,20 +15530,21 @@
 "1838059",
 "1829581",
 "1838061",
-"1838060"
+"1838060",
+"1838062"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838061,
+"hoogste_id": 1838062,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1838061",
-"1838060",
-"1829581",
-"1838056",
-"1830378"
+"1838062",
+"1819069",
+"1835426",
+"1829549",
+"1838061"
 ]
 },
 "wachtrij": {
@@ -15559,6 +15560,21 @@
 ],
 "sinds": 1797922875.863006,
 "laatst": 1797922875.863006,
+"keer": 0,
+"fout": ""
+},
+"1838062": {
+"melding": {
+"titel": "Ford Tourneo Courier (2024)",
+"bericht": "Active 1.0 Ecoboost\n€ 13.650 · 11.863 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/ford-tourneo-courier-active-1-0-ecoboost/o/1838062",
+"foto": "https://www.schadeautos.nl/cache/picture/861/1838062/7140df34932b3256b2383c3e51050593~v197922988.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797923137.7452617,
+"laatst": 1797923137.7452617,
 "keer": 0,
 "fout": ""
 }
