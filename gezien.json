@@ -15687,20 +15687,22 @@
 "1838339",
 "1838338",
 "1838342",
-"1838332"
+"1838332",
+"1838350",
+"1838349"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838342,
+"hoogste_id": 1838350,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1838342",
-"1822143",
-"1821108",
-"1836907",
-"1838332"
+"1838350",
+"1835403",
+"1822938",
+"1838349",
+"1818122"
 ]
 },
 "wachtrij": {
@@ -16076,6 +16078,21 @@
 ],
 "sinds": 1797952840.969074,
 "laatst": 1797952840.969074,
+"keer": 0,
+"fout": ""
+},
+"1838350": {
+"melding": {
+"titel": "Opel Corsa (2023)",
+"bericht": "1.2 Airco\n€ 4.850 · 122.130 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-corsa-1-2-airco/o/1838350",
+"foto": "https://www.schadeautos.nl/cache/picture/861/1838350/f322f86134f265590f6e91f09df3ce12~v197953042.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797953133.7100809,
+"laatst": 1797953133.7100809,
 "keer": 0,
 "fout": ""
 }
