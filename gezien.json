@@ -15613,38 +15613,27 @@
 "1838208",
 "1838214",
 "1838211",
-"1838220"
+"1838220",
+"1838225",
+"1838224",
+"1838223",
+"1838222"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838220,
+"hoogste_id": 1838225,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1838220",
-"1831159",
-"1833798",
-"1835414",
-"1837066"
+"1838225",
+"1838224",
+"1838223",
+"1838222",
+"1838220"
 ]
 },
 "wachtrij": {
-"1838141": {
-"melding": {
-"titel": "Hyundai I-30 (2022)",
-"bericht": "i30\nexportprijs € 3.350 · 39.883 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/hyundai-i-30-i30/o/1838141",
-"foto": "https://www.schadeautos.nl/cache/picture/819/1838141/2724f75b7cf73fcd655f88c22d0ce830~v197930572.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797930643.4988496,
-"laatst": 1797930643.4988496,
-"keer": 0,
-"fout": ""
-},
 "1838143": {
 "melding": {
 "titel": "Hyundai I-30 (2026)",
@@ -15957,6 +15946,66 @@
 ],
 "sinds": 1797941439.7369652,
 "laatst": 1797941439.7369652,
+"keer": 0,
+"fout": ""
+},
+"1838225": {
+"melding": {
+"titel": "KGM Torres EVX (2024)",
+"bericht": "exportprijs € 11.800 · 63.535 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/kgm-torres-evx/o/1838225",
+"foto": "https://www.schadeautos.nl/cache/picture/819/1838225/d0a5f95d9b2a4e1a80dc38696e8fcfc1~v197941436.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797941736.6417296,
+"laatst": 1797941736.6417296,
+"keer": 0,
+"fout": ""
+},
+"1838224": {
+"melding": {
+"titel": "Toyota Corolla (2025)",
+"bericht": "exportprijs € 4.400 · 44.864 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/toyota-corolla/o/1838224",
+"foto": "https://www.schadeautos.nl/cache/picture/819/1838224/67c3abf4520d51ce7237b3d4e9b61698~v197941434.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797941736.6835468,
+"laatst": 1797941736.6835468,
+"keer": 0,
+"fout": ""
+},
+"1838223": {
+"melding": {
+"titel": "Peugeot Boxer (2025)",
+"bericht": "exportprijs € 7.200 · 158.883 km · diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/peugeot-boxer/o/1838223",
+"foto": "https://www.schadeautos.nl/cache/picture/819/1838223/be190f616ccc2823a80eaf8b17ac60f2~v197941422.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797941736.726511,
+"laatst": 1797941736.726511,
+"keer": 0,
+"fout": ""
+},
+"1838222": {
+"melding": {
+"titel": "Renault Trafic (2025)",
+"bericht": "exportprijs € 16.500 · 21.215 km · diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-trafic/o/1838222",
+"foto": "https://www.schadeautos.nl/cache/picture/819/1838222/ef08e801d09b588a6beeccf6f0dd995d~v197941411.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797941736.7688255,
+"laatst": 1797941736.7688255,
 "keer": 0,
 "fout": ""
 }
