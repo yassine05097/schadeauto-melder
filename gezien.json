@@ -15585,20 +15585,21 @@
 "1838166",
 "1838158",
 "1838167",
-"1838147"
+"1838147",
+"1838169"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838167,
+"hoogste_id": 1838169,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1838167",
-"1768965",
-"1809678",
-"1838147",
-"1835422"
+"1798798",
+"1779801",
+"1769155",
+"1753714",
+"1838169"
 ]
 },
 "wachtrij": {
@@ -15989,6 +15990,21 @@
 ],
 "sinds": 1797934543.9438186,
 "laatst": 1797934543.9438186,
+"keer": 0,
+"fout": ""
+},
+"1838169": {
+"melding": {
+"titel": "Opel Combo (2023)",
+"bericht": "Life E Ultimate Automaat Stoelverwarming 7 zits\n94.322 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-combo-life-e-ultimate-automaat-stoelverwarming-7-zits/o/1838169",
+"foto": "https://www.schadeautos.nl/cache/picture/777/1838169/084e4fadf89e35324f08f8099652c7d3~v197935015.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797935131.351472,
+"laatst": 1797935131.351472,
 "keer": 0,
 "fout": ""
 }
