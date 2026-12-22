@@ -15700,38 +15700,25 @@
 "1837227",
 "1838364",
 "1837344",
-"1838367"
+"1838367",
+"1838368",
+"1838366"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838367,
+"hoogste_id": 1838368,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1838368",
+"1838366",
 "1838367",
 "1838365",
-"1831420",
-"1837227",
-"1838364"
+"1831420"
 ]
 },
 "wachtrij": {
-"1838256": {
-"melding": {
-"titel": "Peugeot e-2008 (2022)",
-"bericht": "Ev Act.pack50 kWh\n€ 11.950 · 96.059 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/peugeot-e-2008-ev-act-pack50-kwh/o/1838256",
-"foto": "https://www.schadeautos.nl/cache/picture/49/1838256/0ac7b9d2882036a9c9446d271db5a129~v197946083.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797946262.4367127,
-"laatst": 1797946262.4367127,
-"keer": 0,
-"fout": ""
-},
 "1838272": {
 "melding": {
 "titel": "Land Rover Range Rover Velar (2025)",
