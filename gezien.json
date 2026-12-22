@@ -15583,53 +15583,25 @@
 "1838164",
 "1838161",
 "1838166",
-"1838158"
+"1838158",
+"1838167",
+"1838147"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838166,
+"hoogste_id": 1838167,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1835422",
-"1838161",
-"1838166",
-"1836972",
-"1838158"
+"1838167",
+"1768965",
+"1809678",
+"1838147",
+"1835422"
 ]
 },
 "wachtrij": {
-"1838064": {
-"melding": {
-"titel": "Mercedes EQB (2025)",
-"bericht": "250+ Pano Led Stoelverw.\n€ 19.995 · 71.884 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-eqb-250-pano-led-stoelverw/o/1838064",
-"foto": "https://www.schadeautos.nl/cache/picture/861/1838064/e8635c3fa28a36202927c77811d64329~v197923242.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797923441.8750777,
-"laatst": 1797923441.8750777,
-"keer": 0,
-"fout": ""
-},
-"1838063": {
-"melding": {
-"titel": "BMW X2 (2023)",
-"bericht": "Sdrive 16d Aut. Navi Led Camera\n€ 13.950 · 143.332 km · diesel",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-x2-sdrive-16d-aut-navi-led-camera/o/1838063",
-"foto": "https://www.schadeautos.nl/cache/picture/861/1838063/883f3c8ebebabba95403bdb5f6d79e97~v197923124.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797923441.980445,
-"laatst": 1797923441.980445,
-"keer": 0,
-"fout": ""
-},
 "1838071": {
 "melding": {
 "titel": "Mercedes EQE (2023)",
@@ -16002,6 +15974,21 @@
 ],
 "sinds": 1797934241.783614,
 "laatst": 1797934241.783614,
+"keer": 0,
+"fout": ""
+},
+"1838167": {
+"melding": {
+"titel": "Skoda Kodiaq (2022)",
+"bericht": "4x4 WD 190pk Sportline 2.0 Pano led kuipstoelen Leder\n64.000 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/skoda-kodiaq-4x4-wd-190pk-sportline-2-0-pano-led-kuipstoelen-leder/o/1838167",
+"foto": "https://www.schadeautos.nl/cache/picture/777/1838167/e82519b600fc7206a380fd1819e34840~v197934385.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797934543.9438186,
+"laatst": 1797934543.9438186,
 "keer": 0,
 "fout": ""
 }
