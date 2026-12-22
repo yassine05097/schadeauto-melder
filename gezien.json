@@ -15660,7 +15660,9 @@
 "1838283",
 "1838291",
 "1838304",
-"1838305"
+"1838305",
+"1829770",
+"1838303"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -15669,29 +15671,14 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1829770",
+"1838303",
 "1819790",
 "1819684",
-"1838304",
-"1838305",
-"1724708"
+"1838304"
 ]
 },
 "wachtrij": {
-"1838203": {
-"melding": {
-"titel": "Opel Corsa (2025)",
-"bericht": "BENZINE - 100.PS - KLIMA\nexportprijs € 5.800 · 21.586 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-corsa-benzine-100-ps-klima/o/1838203",
-"foto": "https://www.schadeautos.nl/cache/picture/967/1838203/1f8a2a4a095e7cb9f5e140e6c795afe6~v197938797.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797939050.8198233,
-"laatst": 1797939050.8198233,
-"keer": 0,
-"fout": ""
-},
 "1838208": {
 "melding": {
 "titel": "Opel Corsa (2022)",
@@ -16004,6 +15991,21 @@
 ],
 "sinds": 1797949851.469649,
 "laatst": 1797949851.469649,
+"keer": 0,
+"fout": ""
+},
+"1838303": {
+"melding": {
+"titel": "Xpeng G6 (2024)",
+"bericht": "RWD PANORAMADAK LEER LED ACC\n€ 18.900 · 36.085 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/xpeng-g6-rwd-panoramadak-leer-led-acc/o/1838303",
+"foto": "https://www.schadeautos.nl/cache/picture/734/1838303/07bac118c4fd0a58f8a9bd695a80e9a8~v197949574.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797950132.8466613,
+"laatst": 1797950132.8466613,
 "keer": 0,
 "fout": ""
 }
