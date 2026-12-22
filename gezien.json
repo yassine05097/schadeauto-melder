@@ -15719,20 +15719,21 @@
 "1838388",
 "1838390",
 "1838391",
-"1838392"
+"1838392",
+"1838393"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838392,
+"hoogste_id": 1838393,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1838393",
 "1837998",
 "1784676",
 "1836741",
-"1834004",
-"1838392"
+"1834004"
 ]
 },
 "wachtrij": {
@@ -15763,6 +15764,21 @@
 ],
 "sinds": 1797971728.5863965,
 "laatst": 1797971728.5863965,
+"keer": 0,
+"fout": ""
+},
+"1838393": {
+"melding": {
+"titel": "BYD Seal U (2025)",
+"bericht": "EV Design 87kWh 218PK Aut. PANO HUD VOL!\n€ 19.999 · 40.357 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/byd-seal-u-ev-design-87kwh-218pk-aut-pano-hud-vol/o/1838393",
+"foto": "https://www.schadeautos.nl/cache/picture/871/1838393/db0ee0251ee1b534ee817ef8b41f6f33~v197972554.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797973267.3851457,
+"laatst": 1797973267.3851457,
 "keer": 0,
 "fout": ""
 }
