@@ -15558,20 +15558,22 @@
 "1838110",
 "1838107",
 "1838113",
-"1838115"
+"1838115",
+"1838127",
+"1838126"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838115,
+"hoogste_id": 1838127,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1838127",
+"1838126",
 "1818822",
 "1835667",
-"1838115",
-"1837888",
-"1836931"
+"1838115"
 ]
 },
 "wachtrij": {
@@ -15812,6 +15814,21 @@
 ],
 "sinds": 1797928249.7418566,
 "laatst": 1797928249.7418566,
+"keer": 0,
+"fout": ""
+},
+"1838127": {
+"melding": {
+"titel": "Ford Custom (2022)",
+"bericht": "L2 2.0 TDCi 96KW\nexportprijs € 5.300 · 259.000 km · diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/ford-custom-l2-2-0-tdci-96kw/o/1838127",
+"foto": "https://www.schadeautos.nl/cache/picture/173/1838127/406ac49dddd236678c0ce312dcc19425~v197929341.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797929437.1446059,
+"laatst": 1797929437.1446059,
 "keer": 0,
 "fout": ""
 }
