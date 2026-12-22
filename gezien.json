@@ -15577,38 +15577,26 @@
 "1838154",
 "1838159",
 "1829550",
-"1825666"
+"1825666",
+"1838162",
+"1838165",
+"1838164"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838159,
+"hoogste_id": 1838165,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1838159",
-"1829550",
-"1825666",
-"1820500",
-"1835070"
+"1838162",
+"1838165",
+"1838164",
+"1827228",
+"1838159"
 ]
 },
 "wachtrij": {
-"1838060": {
-"melding": {
-"titel": "Kia Cee'd (2023)",
-"bericht": "1.0 T-GDI GT-Line Pano Navi Stoelverw.\n€ 12.950 · 75.347 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-ceed-1-0-t-gdi-gt-line-pano-navi-stoelverw/o/1838060",
-"foto": "https://www.schadeautos.nl/cache/picture/861/1838060/fc3473f4f668be152bb59638e8c8dda8~v197922730.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797922875.863006,
-"laatst": 1797932442.476735,
-"keer": 3,
-"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
-},
 "1838062": {
 "melding": {
 "titel": "Ford Tourneo Courier (2024)",
@@ -15966,6 +15954,36 @@
 ],
 "sinds": 1797933659.6871817,
 "laatst": 1797933659.6871817,
+"keer": 0,
+"fout": ""
+},
+"1838165": {
+"melding": {
+"titel": "Opel Ampera (2026)",
+"bericht": "€ 1.950 · 298.323 km",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-ampera/o/1838165",
+"foto": "https://www.schadeautos.nl/cache/picture/585/1838165/fb66963c29c86ac03f8261473d98994a~v197933780.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797933931.3222868,
+"laatst": 1797933931.3222868,
+"keer": 0,
+"fout": ""
+},
+"1838164": {
+"melding": {
+"titel": "Volkswagen Taigo (2026)",
+"bericht": "R-Line 1.5 150pk LED Automaat achteruitrijcamera\n2.400 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-taigo-r-line-1-5-150pk-led-automaat-achteruitrijcamera/o/1838164",
+"foto": "https://www.schadeautos.nl/cache/picture/777/1838164/9a134b2be14ee18e125dc35af743096f~v197933797.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797933931.434256,
+"laatst": 1797933931.434256,
 "keer": 0,
 "fout": ""
 }
