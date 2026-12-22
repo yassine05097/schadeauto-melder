@@ -15528,23 +15528,41 @@
 "1838055",
 "1838056",
 "1838059",
-"1829581"
+"1829581",
+"1838061",
+"1838060"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838059,
+"hoogste_id": 1838061,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1838061",
+"1838060",
 "1829581",
 "1838056",
-"1830378",
-"1835421",
-"1837169"
+"1830378"
 ]
 },
-"wachtrij": {},
+"wachtrij": {
+"1838060": {
+"melding": {
+"titel": "Kia Cee'd (2023)",
+"bericht": "1.0 T-GDI GT-Line Pano Navi Stoelverw.\n€ 12.950 · 75.347 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-ceed-1-0-t-gdi-gt-line-pano-navi-stoelverw/o/1838060",
+"foto": "https://www.schadeautos.nl/cache/picture/861/1838060/fc3473f4f668be152bb59638e8c8dda8~v197922730.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797922875.863006,
+"laatst": 1797922875.863006,
+"keer": 0,
+"fout": ""
+}
+},
 "storing": {},
 "kanaal_storing": {
 "WhatsApp": {
