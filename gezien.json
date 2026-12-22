@@ -15531,20 +15531,22 @@
 "1829581",
 "1838061",
 "1838060",
-"1838062"
+"1838062",
+"1838064",
+"1838063"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838062,
+"hoogste_id": 1838064,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1829554",
+"1838064",
+"1838063",
 "1838062",
-"1819069",
-"1835426",
-"1829549",
-"1838061"
+"1819069"
 ]
 },
 "wachtrij": {
@@ -15575,6 +15577,36 @@
 ],
 "sinds": 1797923137.7452617,
 "laatst": 1797923137.7452617,
+"keer": 0,
+"fout": ""
+},
+"1838064": {
+"melding": {
+"titel": "Mercedes EQB (2025)",
+"bericht": "250+ Pano Led Stoelverw.\n€ 19.995 · 71.884 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-eqb-250-pano-led-stoelverw/o/1838064",
+"foto": "https://www.schadeautos.nl/cache/picture/861/1838064/e8635c3fa28a36202927c77811d64329~v197923242.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797923441.8750777,
+"laatst": 1797923441.8750777,
+"keer": 0,
+"fout": ""
+},
+"1838063": {
+"melding": {
+"titel": "BMW X2 (2023)",
+"bericht": "Sdrive 16d Aut. Navi Led Camera\n€ 13.950 · 143.332 km · diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-x2-sdrive-16d-aut-navi-led-camera/o/1838063",
+"foto": "https://www.schadeautos.nl/cache/picture/861/1838063/883f3c8ebebabba95403bdb5f6d79e97~v197923124.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797923441.980445,
+"laatst": 1797923441.980445,
 "keer": 0,
 "fout": ""
 }
