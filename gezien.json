@@ -15568,20 +15568,23 @@
 "1832717",
 "1838136",
 "1838138",
-"1838141"
+"1838141",
+"1838143",
+"1838140",
+"1838142"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838141,
+"hoogste_id": 1838143,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1838143",
+"1838140",
+"1838142",
 "1838141",
-"1834782",
-"1838136",
-"1822238",
-"1835901"
+"1834782"
 ]
 },
 "wachtrij": {
@@ -15867,6 +15870,36 @@
 ],
 "sinds": 1797930643.4988496,
 "laatst": 1797930643.4988496,
+"keer": 0,
+"fout": ""
+},
+"1838143": {
+"melding": {
+"titel": "Hyundai I-30 (2026)",
+"bericht": "€ 3.100 · 170.554 km",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/hyundai-i-30/o/1838143",
+"foto": "https://www.schadeautos.nl/cache/picture/585/1838143/c7c0dd6a328f91be0780dd3c135b257b~v197930733.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797930955.7695038,
+"laatst": 1797930955.7695038,
+"keer": 0,
+"fout": ""
+},
+"1838142": {
+"melding": {
+"titel": "Opel Corsa (2024)",
+"bericht": "exportprijs € 3.450 · 43.657 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-corsa/o/1838142",
+"foto": "https://www.schadeautos.nl/cache/picture/819/1838142/ca6fd64a3d182de604c2ccedb6936bd6~v197930605.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797930956.0050833,
+"laatst": 1797930956.0050833,
 "keer": 0,
 "fout": ""
 }
