@@ -15685,20 +15685,22 @@
 "1838330",
 "1838340",
 "1838339",
-"1838338"
+"1838338",
+"1838342",
+"1838332"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838340,
+"hoogste_id": 1838342,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1838309",
-"1838330",
-"1838340",
-"1838339",
-"1838338"
+"1838342",
+"1822143",
+"1821108",
+"1836907",
+"1838332"
 ]
 },
 "wachtrij": {
@@ -16059,6 +16061,21 @@
 ],
 "sinds": 1797952555.8858128,
 "laatst": 1797952555.8858128,
+"keer": 0,
+"fout": ""
+},
+"1838342": {
+"melding": {
+"titel": "Seat (2024)",
+"bericht": "TSI NAVI CLIMA CAMERA CRUISE VIRT DASH B.J 2024 facelift\n€ 10.950 · 42.000 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/seat-tsi-navi-clima-camera-cruise-virt-dash-b-j-2024-facelift/o/1838342",
+"foto": "https://www.schadeautos.nl/cache/picture/947/1838342/0e2125f15b497dfe2ee9bc6ab598c529~v197952712.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797952840.969074,
+"laatst": 1797952840.969074,
 "keer": 0,
 "fout": ""
 }
