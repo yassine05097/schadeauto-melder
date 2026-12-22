@@ -15546,20 +15546,25 @@
 "1838091",
 "1838090",
 "1838089",
-"1838088"
+"1838088",
+"1838103",
+"1838101",
+"1838100",
+"1838094",
+"1838099"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838091,
+"hoogste_id": 1838103,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1838091",
-"1838090",
-"1838089",
-"1838088",
-"1833830"
+"1838103",
+"1838101",
+"1838100",
+"1838094",
+"1838099"
 ]
 },
 "wachtrij": {
@@ -15725,6 +15730,36 @@
 ],
 "sinds": 1797927057.1512601,
 "laatst": 1797927057.1512601,
+"keer": 0,
+"fout": ""
+},
+"1838101": {
+"melding": {
+"titel": "Jeep Avenger (2026)",
+"bericht": "1.2 e-Hybrid Summit JBL ACC SHZ Camera Apple/Android 980km!\n€ 15.450 · 980 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/jeep-avenger-1-2-e-hybrid-summit-jbl-acc-shz-camera-apple-android-980km/o/1838101",
+"foto": "https://www.schadeautos.nl/cache/picture/366/1838101/5c516fc1496eda5e9eb612f1a8173b41~v197927256.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797927343.1652806,
+"laatst": 1797927343.1652806,
+"keer": 0,
+"fout": ""
+},
+"1838099": {
+"melding": {
+"titel": "Peugeot e-208 (2023)",
+"bericht": "Allure 50 kWh Clima SHZ PDC Cruis Apple/Android LMV\n€ 9.950 · 35.698 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/peugeot-e-208-allure-50-kwh-clima-shz-pdc-cruis-apple-android-lmv/o/1838099",
+"foto": "https://www.schadeautos.nl/cache/picture/366/1838099/638f072d19b6923a46412fcb243246ef~v197927204.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797927343.3854983,
+"laatst": 1797927343.3854983,
 "keer": 0,
 "fout": ""
 }
