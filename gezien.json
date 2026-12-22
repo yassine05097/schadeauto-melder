@@ -15622,38 +15622,24 @@
 "1838218",
 "1838230",
 "1838229",
-"1838228"
+"1838228",
+"1838231"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838230,
+"hoogste_id": 1838231,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1838231",
 "1838230",
 "1838229",
 "1838228",
-"1838218",
-"1838221"
+"1838218"
 ]
 },
 "wachtrij": {
-"1829877": {
-"melding": {
-"titel": "Opnieuw geplaatst: Dacia Spring (2025)",
-"bericht": "Expression AUTOMAAT 65 26.8 kWh\n€ 7.150 · 52.857 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/dacia-spring-expression-automaat-65-26-8-kwh/o/1829877",
-"foto": "https://www.schadeautos.nl/cache/picture/49/1829877/a0b59d08557917211a30cab2082c2fe0~v195616819.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797932131.8695061,
-"laatst": 1797932131.8695061,
-"keer": 0,
-"fout": ""
-},
 "1838159": {
 "melding": {
 "titel": "Skoda Kamiq (2022)",
