@@ -15557,20 +15557,21 @@
 "1838111",
 "1838110",
 "1838107",
-"1838113"
+"1838113",
+"1838115"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838113,
+"hoogste_id": 1838115,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1838115",
+"1837888",
+"1836931",
 "1838113",
-"1837527",
-"1838098",
-"1838102",
-"1838111"
+"1837527"
 ]
 },
 "wachtrij": {
@@ -15796,6 +15797,21 @@
 ],
 "sinds": 1797927929.2137127,
 "laatst": 1797927929.2137127,
+"keer": 0,
+"fout": ""
+},
+"1838115": {
+"melding": {
+"titel": "Nissan Qashqai (2022)",
+"bericht": "1.3 MHEV N-Connecta\n€ 13.300 · 72.074 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/nissan-qashqai-1-3-mhev-n-connecta/o/1838115",
+"foto": "https://www.schadeautos.nl/cache/picture/2/1838115/b81bce9891ba4b2ad31f016202901540~v197928130.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797928249.7418566,
+"laatst": 1797928249.7418566,
 "keer": 0,
 "fout": ""
 }
