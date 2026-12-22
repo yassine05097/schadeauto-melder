@@ -15586,38 +15586,25 @@
 "1838158",
 "1838167",
 "1838147",
-"1838169"
+"1838169",
+"1838174",
+"1838171"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838169,
+"hoogste_id": 1838174,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1798798",
-"1779801",
-"1769155",
-"1753714",
-"1838169"
+"1838174",
+"1790719",
+"1838171",
+"1816191",
+"1751647"
 ]
 },
 "wachtrij": {
-"1838071": {
-"melding": {
-"titel": "Mercedes EQE (2023)",
-"bericht": "350 215KW Avantgarde 89KWH LED\n€ 21.900 · 78.641 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-eqe-350-215kw-avantgarde-89kwh-led/o/1838071",
-"foto": "https://www.schadeautos.nl/gfx/build-year.png"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797924650.7078657,
-"laatst": 1797924650.7078657,
-"keer": 0,
-"fout": ""
-},
 "1838072": {
 "melding": {
 "titel": "Toyota Corolla Touring Sports (2023)",
