@@ -15709,18 +15709,19 @@
 "1838371",
 "1838374",
 "1838376",
-"1838377"
+"1838377",
+"1838378"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838377,
+"hoogste_id": 1838378,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1838378",
 "1837645",
 "1838377",
-"1838376",
 "1838374",
 "1838371"
 ]
@@ -15963,6 +15964,21 @@
 ],
 "sinds": 1797956749.1241024,
 "laatst": 1797956749.1241024,
+"keer": 0,
+"fout": ""
+},
+"1838378": {
+"melding": {
+"titel": "BMW i4 (2025)",
+"bericht": "Gran Coupe 35 eDrive M Sport\n€ 25.652 · 16.498 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-i4-gran-coupe-35-edrive-m-sport/o/1838378",
+"foto": "https://www.schadeautos.nl/cache/picture/814/1838378/6963e622249efa60a48213f048624e08~v197960285.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797960650.8920782,
+"laatst": 1797960650.8920782,
 "keer": 0,
 "fout": ""
 }
