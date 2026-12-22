@@ -15536,20 +15536,21 @@
 "1838063",
 "1838070",
 "1838069",
-"1838071"
+"1838071",
+"1838072"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838071,
+"hoogste_id": 1838072,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1838072",
 "1835544",
 "1835594",
 "1838071",
-"1838070",
-"1838069"
+"1838070"
 ]
 },
 "wachtrij": {
@@ -15564,9 +15565,9 @@
 "WhatsApp"
 ],
 "sinds": 1797922875.863006,
-"laatst": 1797922875.863006,
-"keer": 0,
-"fout": ""
+"laatst": 1797924936.7586653,
+"keer": 1,
+"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
 },
 "1838062": {
 "melding": {
@@ -15627,16 +15628,31 @@
 "laatst": 1797924650.7078657,
 "keer": 0,
 "fout": ""
+},
+"1838072": {
+"melding": {
+"titel": "Toyota Corolla Touring Sports (2023)",
+"bericht": "1.8Hybrid Automaat Active\n€ 11.600 · 112.314 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/toyota-corolla-touring-sports-1-8hybrid-automaat-active/o/1838072",
+"foto": "https://www.schadeautos.nl/cache/picture/49/1838072/f15230e7af78a236e76cefa9631c60ea~v197924733.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797924940.349863,
+"laatst": 1797924940.349863,
+"keer": 0,
+"fout": ""
 }
 },
 "storing": {},
 "kanaal_storing": {
 "WhatsApp": {
 "sinds": 1791487272.8609586,
-"geprobeerd": 1797921331.4340084
+"geprobeerd": 1797924933.154066
 }
 },
 "zoekpagina_leeg": {
-"personenautos": 1797921332.0742023
+"personenautos": 1797924937.5202355
 }
 }
