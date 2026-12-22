@@ -15601,20 +15601,22 @@
 "1838182",
 "1825631",
 "1838193",
-"1838186"
+"1838186",
+"1838195",
+"1838130"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838193,
+"hoogste_id": 1838195,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1813680",
-"1827811",
-"1822548",
-"1838193",
-"1838186"
+"1835676",
+"1832717",
+"1815532",
+"1838195",
+"1838130"
 ]
 },
 "wachtrij": {
@@ -16005,6 +16007,21 @@
 ],
 "sinds": 1797936360.2289352,
 "laatst": 1797936360.2289352,
+"keer": 0,
+"fout": ""
+},
+"1838130": {
+"melding": {
+"titel": "Toyota C-HR (2023)",
+"bericht": "1.8 HYBRID NAP NL AUTO NAVI CAMERA PDC\n€ 13.850 · 52.000 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/toyota-c-hr-1-8-hybrid-nap-nl-auto-navi-camera-pdc/o/1838130",
+"foto": "https://www.schadeautos.nl/cache/picture/121/1838130/8f1788aa82d37f14219abcf37b0a5755~v197929661.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797937530.0161269,
+"laatst": 1797937530.0161269,
 "keer": 0,
 "fout": ""
 }
