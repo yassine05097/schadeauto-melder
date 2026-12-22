@@ -15618,7 +15618,8 @@
 "1838224",
 "1838223",
 "1838222",
-"1838221"
+"1838221",
+"1838218"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -15627,11 +15628,11 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1838218",
 "1838221",
 "1838225",
 "1838224",
-"1838223",
-"1838222"
+"1838223"
 ]
 },
 "wachtrij": {
@@ -15977,6 +15978,21 @@
 ],
 "sinds": 1797941736.7688255,
 "laatst": 1797941736.7688255,
+"keer": 0,
+"fout": ""
+},
+"1838218": {
+"melding": {
+"titel": "BYD Atto (2026)",
+"bericht": "2 1.5 DM-i Boost PHEV 212PK Aut. PANO VOL!\n€ 15.950 · 8.828 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/byd-atto-2-1-5-dm-i-boost-phev-212pk-aut-pano-vol/o/1838218",
+"foto": "https://www.schadeautos.nl/cache/picture/871/1838218/7b8602e1a06c2852e4bfef04f538b68c~v197941576.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797942333.8491428,
+"laatst": 1797942333.8491428,
 "keer": 0,
 "fout": ""
 }
