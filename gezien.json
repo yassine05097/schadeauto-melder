@@ -15654,20 +15654,24 @@
 "1838274",
 "1838281",
 "1838279",
-"1838286"
+"1838286",
+"1838294",
+"1838287",
+"1838283",
+"1838291"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838286,
+"hoogste_id": 1838294,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1835932",
-"1838274",
-"1838286",
-"1821819",
-"1838281"
+"1838294",
+"1836664",
+"1838287",
+"1838283",
+"1838291"
 ]
 },
 "wachtrij": {
@@ -15968,6 +15972,36 @@
 ],
 "sinds": 1797948333.3989804,
 "laatst": 1797948333.3989804,
+"keer": 0,
+"fout": ""
+},
+"1838294": {
+"melding": {
+"titel": "Volkswagen Taigo (2023)",
+"bericht": "1.0 TSI OPF MOVE 2023 VOL OPTIES!!\n€ 13.450 · 37.072 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-taigo-1-0-tsi-opf-move-2023-vol-opties/o/1838294",
+"foto": "https://www.schadeautos.nl/gfx/build-year.png"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797948961.0285516,
+"laatst": 1797948961.0285516,
+"keer": 0,
+"fout": ""
+},
+"1838283": {
+"melding": {
+"titel": "Cupra (2025)",
+"bericht": "€ 26.950 · 30.574 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/cupra/o/1838283",
+"foto": "https://www.schadeautos.nl/cache/picture/49/1838283/7348280b8e987774cadc9561930b1e7f~v197948731.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797948961.2648287,
+"laatst": 1797948961.2648287,
 "keer": 0,
 "fout": ""
 }
