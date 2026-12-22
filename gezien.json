@@ -15604,53 +15604,25 @@
 "1838186",
 "1838195",
 "1838130",
-"1838198"
+"1838198",
+"1838196",
+"1838200"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838198,
+"hoogste_id": 1838200,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1837617",
-"1830775",
-"1837602",
-"1838198",
-"1813817"
+"1799348",
+"1838196",
+"1838200",
+"1803924",
+"1814599"
 ]
 },
 "wachtrij": {
-"1838101": {
-"melding": {
-"titel": "Jeep Avenger (2026)",
-"bericht": "1.2 e-Hybrid Summit JBL ACC SHZ Camera Apple/Android 980km!\n€ 15.450 · 980 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/jeep-avenger-1-2-e-hybrid-summit-jbl-acc-shz-camera-apple-android-980km/o/1838101",
-"foto": "https://www.schadeautos.nl/cache/picture/366/1838101/5c516fc1496eda5e9eb612f1a8173b41~v197927256.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797927343.1652806,
-"laatst": 1797927343.1652806,
-"keer": 0,
-"fout": ""
-},
-"1838099": {
-"melding": {
-"titel": "Peugeot e-208 (2023)",
-"bericht": "Allure 50 kWh Clima SHZ PDC Cruis Apple/Android LMV\n€ 9.950 · 35.698 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/peugeot-e-208-allure-50-kwh-clima-shz-pdc-cruis-apple-android-lmv/o/1838099",
-"foto": "https://www.schadeautos.nl/cache/picture/366/1838099/638f072d19b6923a46412fcb243246ef~v197927204.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1797927343.3854983,
-"laatst": 1797927343.3854983,
-"keer": 0,
-"fout": ""
-},
 "1838110": {
 "melding": {
 "titel": "BMW iX1 (2024)",
@@ -15978,6 +15950,21 @@
 ],
 "sinds": 1797937530.0161269,
 "laatst": 1797937530.0161269,
+"keer": 0,
+"fout": ""
+},
+"1838200": {
+"melding": {
+"titel": "Fiat 500C (2023)",
+"bericht": "ABARTH 1.4 T-Jet Abarth 135pk\n€ 4.950 · 172.231 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/fiat-500c-abarth-1-4-t-jet-abarth-135pk/o/1838200",
+"foto": "https://www.schadeautos.nl/cache/picture/7/1838200/cd11eb81a58694b7d28198b7f8809f8f~v197938145.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1797938439.6737595,
+"laatst": 1797938439.6737595,
 "keer": 0,
 "fout": ""
 }
