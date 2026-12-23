@@ -15803,53 +15803,24 @@
 "1838590",
 "1838578",
 "1838589",
-"1838588"
+"1838588",
+"1838592"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838591,
+"hoogste_id": 1838592,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1833152",
-"1833164",
-"1742849",
-"1838591",
-"1838590"
+"1820686",
+"1820270",
+"1820269",
+"1838592",
+"1833152"
 ]
 },
 "wachtrij": {
-"1838500": {
-"melding": {
-"titel": "Peugeot 208 (2024)",
-"bericht": "1.2 PURE TECH 100 AC\n€ 9.250 · 47.676 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/peugeot-208-1-2-pure-tech-100-ac/o/1838500",
-"foto": "https://www.schadeautos.nl/cache/picture/125/1838500/a79dcb58d51c57006b3d8b0c179a1605~v198021989.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1798022147.2804427,
-"laatst": 1798022147.2804427,
-"keer": 0,
-"fout": ""
-},
-"1838503": {
-"melding": {
-"titel": "Audi (2024)",
-"bericht": "A1 S LINE SPORT EDITION NAVI CLIMA LED CRUISE B.J 08/2024\n€ 15.750 · 45.000 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-a1-s-line-sport-edition-navi-clima-led-cruise-b-j-08-2024/o/1838503",
-"foto": "https://www.schadeautos.nl/cache/picture/947/1838503/15d8c25f1729010c8b35972457c032d1~v198022302.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1798022440.8569155,
-"laatst": 1798022440.8569155,
-"keer": 0,
-"fout": ""
-},
 "1838505": {
 "melding": {
 "titel": "BMW 3-serie (2022)",
