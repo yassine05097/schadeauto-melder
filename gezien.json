@@ -15739,20 +15739,24 @@
 "1838461",
 "1838463",
 "1838464",
-"1838465"
+"1838465",
+"1838468",
+"1838467",
+"1838466",
+"1461932"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838465,
+"hoogste_id": 1838468,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1827200",
-"1838463",
-"1838464",
-"1838465",
-"1838460"
+"1838468",
+"1836492",
+"1838467",
+"1838466",
+"1461932"
 ]
 },
 "wachtrij": {
@@ -15873,6 +15877,21 @@
 ],
 "sinds": 1798017640.233394,
 "laatst": 1798017640.233394,
+"keer": 0,
+"fout": ""
+},
+"1838467": {
+"melding": {
+"titel": "Audi Q5 (2022)",
+"bericht": "40 TFSI S edition\n€ 24.000 · 99.345 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-q5-40-tfsi-s-edition/o/1838467",
+"foto": "https://www.schadeautos.nl/cache/picture/257/1838467/279a699b9b142719df40e6e11fac715d~v198017607.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798017934.2608705,
+"laatst": 1798017934.2608705,
 "keer": 0,
 "fout": ""
 }
