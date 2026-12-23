@@ -15770,20 +15770,21 @@
 "1838503",
 "1838480",
 "1838498",
-"1838504"
+"1838504",
+"1838505"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838504,
+"hoogste_id": 1838505,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1821287",
+"1838505",
 "1838504",
 "1838305",
-"1838503",
-"1838480",
-"1838498"
+"1838503"
 ]
 },
 "wachtrij": {
@@ -15798,8 +15799,8 @@
 "WhatsApp"
 ],
 "sinds": 1798012530.35443,
-"laatst": 1798019442.183526,
-"keer": 2,
+"laatst": 1798023044.258126,
+"keer": 3,
 "fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
 },
 "1838441": {
@@ -16086,16 +16087,31 @@
 "laatst": 1798022440.8569155,
 "keer": 0,
 "fout": ""
+},
+"1838505": {
+"melding": {
+"titel": "BMW 3-serie (2022)",
+"bericht": "TOURING\n€ 13.100 · 123.000 km · diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-3-serie-touring/o/1838505",
+"foto": "https://www.schadeautos.nl/cache/picture/977/1838505/7c75882c2011d8dd4e106b3529813dee~v198022710.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798023047.1758337,
+"laatst": 1798023047.1758337,
+"keer": 0,
+"fout": ""
 }
 },
 "storing": {},
 "kanaal_storing": {
 "WhatsApp": {
 "sinds": 1791487272.8609586,
-"geprobeerd": 1798019438.5484347
+"geprobeerd": 1798023040.8450348
 }
 },
 "zoekpagina_leeg": {
-"personenautos": 1798019443.0341806
+"personenautos": 1798023044.6597402
 }
 }
