@@ -15862,68 +15862,25 @@
 "1838691",
 "1838698",
 "1838699",
-"1838700"
+"1838700",
+"1838703",
+"1838702"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838700,
+"hoogste_id": 1838703,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1838703",
+"1838702",
 "1838700",
 "1838699",
-"1838687",
-"1838694",
-"1838691"
+"1838687"
 ]
 },
 "wachtrij": {
-"1838591": {
-"melding": {
-"titel": "Kia Cee'd (2024)",
-"bericht": "82.062 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-ceed/o/1838591",
-"foto": "https://www.schadeautos.nl/cache/picture/964/1838591/e6243a7b6e23eb2df11de4703a055db0~v198032610.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1798032662.9597464,
-"laatst": 1798032662.9597464,
-"keer": 0,
-"fout": ""
-},
-"1838589": {
-"melding": {
-"titel": "Audi Q3 (2025)",
-"bericht": "Sportback S-Line 1.5 35 TFSI 150 PK S-Tronic\n€ 27.450 · 31.978 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-q3-sportback-s-line-1-5-35-tfsi-150-pk-s-tronic/o/1838589",
-"foto": "https://www.schadeautos.nl/cache/picture/1006/1838589/a900f25b852df1ff6eec0b21bdbfc9f5~v198032461.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1798032663.1423383,
-"laatst": 1798032663.1423383,
-"keer": 0,
-"fout": ""
-},
-"1838588": {
-"melding": {
-"titel": "Mercedes S-klasse (2026)",
-"bericht": "€ 84.900 · 451 km · diesel",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-s-klasse/o/1838588",
-"foto": "https://www.schadeautos.nl/cache/picture/1018/1838588/85948c6b0ff51c234f3cc80d7c3fbdf5~v198032311.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1798032663.328927,
-"laatst": 1798032663.328927,
-"keer": 0,
-"fout": ""
-},
 "1838550": {
 "melding": {
 "titel": "Opel Corsa (2023)",
@@ -16161,6 +16118,21 @@
 ],
 "sinds": 1798043134.6990528,
 "laatst": 1798043134.6990528,
+"keer": 0,
+"fout": ""
+},
+"1838703": {
+"melding": {
+"titel": "Mercedes Vito (2024)",
+"bericht": "106.491 km · diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-vito/o/1838703",
+"foto": "https://www.schadeautos.nl/cache/picture/964/1838703/4dd5027b4caed6877017e1f7c8e44d6a~v198043499.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798043729.7123804,
+"laatst": 1798043729.7123804,
 "keer": 0,
 "fout": ""
 }
