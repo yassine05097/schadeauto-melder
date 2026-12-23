@@ -15822,20 +15822,22 @@
 "1838627",
 "1787327",
 "1047783",
-"1838632"
+"1838632",
+"1838640",
+"1838639"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838632,
+"hoogste_id": 1838640,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1838640",
+"1800413",
+"1838639",
 "1047783",
-"1838632",
-"1714140",
-"1835585",
-"1835593"
+"1838632"
 ]
 },
 "wachtrij": {
@@ -16166,6 +16168,21 @@
 ],
 "sinds": 1798034743.9576688,
 "laatst": 1798034743.9576688,
+"keer": 0,
+"fout": ""
+},
+"1838640": {
+"melding": {
+"titel": "Volkswagen Tiguan (2025)",
+"bericht": "1.5 TSI e-Hybrid R-Line PANO/360/NAVI\n€ 28.900 · 12.568 km · hybride",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-tiguan-1-5-tsi-e-hybrid-r-line-pano-360-navi/o/1838640",
+"foto": "https://www.schadeautos.nl/picture/1018/m/1838640/dknew3ivk56k8wcgb09bjbq3okrfccxs~v198035903.jpeg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798035930.7327666,
+"laatst": 1798035930.7327666,
 "keer": 0,
 "fout": ""
 }
