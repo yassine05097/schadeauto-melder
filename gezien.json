@@ -15793,68 +15793,26 @@
 "1838542",
 "1838562",
 "1838565",
-"1838573"
+"1838573",
+"1838572",
+"1838577",
+"1838576"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838573,
+"hoogste_id": 1838577,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1838572",
+"1838577",
+"1838576",
 "1838477",
-"1837066",
-"1838573",
-"1838565",
-"1826555"
+"1837066"
 ]
 },
 "wachtrij": {
-"1838482": {
-"melding": {
-"titel": "Hyundai I-20 (2023)",
-"bericht": "1.2 MPI Comfort Smart\n€ 9.650 · 85.853 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/hyundai-i-20-1-2-mpi-comfort-smart/o/1838482",
-"foto": "https://www.schadeautos.nl/cache/picture/7/1838482/a11b1ca55b347458c43cacb7dab25534~v198020161.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1798020333.5994751,
-"laatst": 1798030865.138517,
-"keer": 1,
-"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
-},
-"1838181": {
-"melding": {
-"titel": "Volvo V-90 (2022)",
-"bericht": "2.0 T6 AWD + DARK\n€ 13.350 · 206.000 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/volvo-v-90-2-0-t6-awd-dark/o/1838181",
-"foto": "https://www.schadeautos.nl/cache/picture/5/1838181/1c956319ac497293e1c096c5f451c82d~v197936021.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1798020333.630362,
-"laatst": 1798020333.630362,
-"keer": 0,
-"fout": ""
-},
-"1838485": {
-"melding": {
-"titel": "Renault (2023)",
-"bericht": "ARKANA 1.6 E-TECH INTENSE AUTOMAAT NAVI CLIMA CAMERA LED B.J 2023\n€ 12.750 · 36.000 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-arkana-1-6-e-tech-intense-automaat-navi-clima-camera-led-b-j-2023/o/1838485",
-"foto": "https://www.schadeautos.nl/cache/picture/947/1838485/a80deaec7ad29aaea43ee43a2a383410~v198020268.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1798020333.7386558,
-"laatst": 1798020333.7386558,
-"keer": 0,
-"fout": ""
-},
 "1838489": {
 "melding": {
 "titel": "Dacia (2024)",
@@ -16197,6 +16155,36 @@
 ],
 "sinds": 1798030532.919849,
 "laatst": 1798030532.919849,
+"keer": 0,
+"fout": ""
+},
+"1838577": {
+"melding": {
+"titel": "BMW X1 (2025)",
+"bericht": "xDrive25e PANO/KAM/NAVI\n€ 29.900 · 12.166 km · hybride",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-x1-xdrive25e-pano-kam-navi/o/1838577",
+"foto": "https://www.schadeautos.nl/cache/picture/1018/1838577/b0d9794e078a85131e27e7837564c4c5~v198031111.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798031442.303806,
+"laatst": 1798031442.303806,
+"keer": 0,
+"fout": ""
+},
+"1838576": {
+"melding": {
+"titel": "BMW X1 (2026)",
+"bericht": "xDrive23i M Sport PANO/HUD/AHK/360/H&K/NAVI\n€ 21.900 · 5.551 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-x1-xdrive23i-m-sport-pano-hud-ahk-360-h-k-navi/o/1838576",
+"foto": "https://www.schadeautos.nl/cache/picture/1018/1838576/3de240f539f92807c7c83f4976163100~v198031109.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798031442.4823353,
+"laatst": 1798031442.4823353,
 "keer": 0,
 "fout": ""
 }
