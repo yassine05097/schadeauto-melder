@@ -15751,20 +15751,24 @@
 "1838473",
 "1838483",
 "1838481",
-"1838478"
+"1838478",
+"1838482",
+"1838181",
+"1838485",
+"1838479"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838483,
+"hoogste_id": 1838485,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1836459",
-"1838483",
-"1838481",
-"1838478",
-"1838477"
+"1838482",
+"1838181",
+"1838485",
+"1830223",
+"1838479"
 ]
 },
 "wachtrij": {
@@ -15915,6 +15919,51 @@
 ],
 "sinds": 1798018273.2531161,
 "laatst": 1798018273.2531161,
+"keer": 0,
+"fout": ""
+},
+"1838482": {
+"melding": {
+"titel": "Hyundai I-20 (2023)",
+"bericht": "1.2 MPI Comfort Smart\n€ 9.650 · 85.853 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/hyundai-i-20-1-2-mpi-comfort-smart/o/1838482",
+"foto": "https://www.schadeautos.nl/cache/picture/7/1838482/a11b1ca55b347458c43cacb7dab25534~v198020161.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798020333.5994751,
+"laatst": 1798020333.5994751,
+"keer": 0,
+"fout": ""
+},
+"1838181": {
+"melding": {
+"titel": "Volvo V-90 (2022)",
+"bericht": "2.0 T6 AWD + DARK\n€ 13.350 · 206.000 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volvo-v-90-2-0-t6-awd-dark/o/1838181",
+"foto": "https://www.schadeautos.nl/cache/picture/5/1838181/1c956319ac497293e1c096c5f451c82d~v197936021.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798020333.630362,
+"laatst": 1798020333.630362,
+"keer": 0,
+"fout": ""
+},
+"1838485": {
+"melding": {
+"titel": "Renault (2023)",
+"bericht": "ARKANA 1.6 E-TECH INTENSE AUTOMAAT NAVI CLIMA CAMERA LED B.J 2023\n€ 12.750 · 36.000 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-arkana-1-6-e-tech-intense-automaat-navi-clima-camera-led-b-j-2023/o/1838485",
+"foto": "https://www.schadeautos.nl/cache/picture/947/1838485/a80deaec7ad29aaea43ee43a2a383410~v198020268.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798020333.7386558,
+"laatst": 1798020333.7386558,
 "keer": 0,
 "fout": ""
 }
