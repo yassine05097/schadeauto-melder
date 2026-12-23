@@ -15722,7 +15722,8 @@
 "1838392",
 "1838393",
 "1838394",
-"1838395"
+"1838395",
+"1831031"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -15731,14 +15732,30 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1831031",
+"1800461",
+"1837640",
 "1838006",
-"1828425",
-"1833938",
-"1834833",
-"1834617"
+"1828425"
 ]
 },
-"wachtrij": {},
+"wachtrij": {
+"1831031": {
+"melding": {
+"titel": "Opnieuw geplaatst: Porsche Taycan (2023)",
+"bericht": "GTS 93 kWh Chrono Pano PASM HUD PDLS Memory Bose ACC\n€ 52.750 · 58.553 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/porsche-taycan-gts-93-kwh-chrono-pano-pasm-hud-pdls-memory-bose-acc/o/1831031",
+"foto": "https://www.schadeautos.nl/cache/picture/366/1831031/ca86a38f2cf52721cce76be0e13eac2b~v198012332.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798012530.35443,
+"laatst": 1798012530.35443,
+"keer": 0,
+"fout": ""
+}
+},
 "storing": {},
 "kanaal_storing": {
 "WhatsApp": {
