@@ -15853,20 +15853,21 @@
 "1838671",
 "1838673",
 "1838677",
-"1838674"
+"1838674",
+"1838688"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838677,
+"hoogste_id": 1838688,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1838688",
+"1836907",
 "1838674",
 "1830661",
-"1828819",
-"1838677",
-"1838673"
+"1828819"
 ]
 },
 "wachtrij": {
@@ -16167,6 +16168,21 @@
 ],
 "sinds": 1798040131.298884,
 "laatst": 1798040131.298884,
+"keer": 0,
+"fout": ""
+},
+"1838688": {
+"melding": {
+"titel": "Porsche Macan (2025)",
+"bericht": "4 100 kWh PB+ Pano PDLS+ Memory Camera SHZ AHK\n€ 41.950 · 12.619 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/porsche-macan-4-100-kwh-pb-pano-pdls-memory-camera-shz-ahk/o/1838688",
+"foto": "https://www.schadeautos.nl/cache/picture/366/1838688/3e2df9d96beb19c6ff2b20f4456225b8~v198041576.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798041659.9656131,
+"laatst": 1798041659.9656131,
 "keer": 0,
 "fout": ""
 }
