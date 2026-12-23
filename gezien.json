@@ -15733,20 +15733,23 @@
 "1838452",
 "1838453",
 "1828051",
-"1838458"
+"1838458",
+"1838460",
+"1838462",
+"1838461"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838458,
+"hoogste_id": 1838462,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1838458",
-"1835859",
-"1837223",
-"1835627",
-"1838453"
+"1838460",
+"1831820",
+"1838462",
+"1838461",
+"1838458"
 ]
 },
 "wachtrij": {
@@ -15837,6 +15840,21 @@
 ],
 "sinds": 1798016130.0561602,
 "laatst": 1798016130.0561602,
+"keer": 0,
+"fout": ""
+},
+"1838460": {
+"melding": {
+"titel": "Volkswagen Polo (2026)",
+"bericht": "1.0 TSI Energy\n€ 11.900 · 9.949 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-polo-1-0-tsi-energy/o/1838460",
+"foto": "https://www.schadeautos.nl/gfx/build-year.png"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798017041.4900136,
+"laatst": 1798017041.4900136,
 "keer": 0,
 "fout": ""
 }
