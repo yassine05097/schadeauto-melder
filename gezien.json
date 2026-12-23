@@ -15787,20 +15787,22 @@
 "1838537",
 "1838536",
 "1789656",
-"1782457"
+"1782457",
+"1838544",
+"1838543"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838539,
+"hoogste_id": 1838544,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1838544",
+"1838543",
+"1835671",
 "1827512",
-"1828002",
-"1789656",
-"1782457",
-"1833053"
+"1828002"
 ]
 },
 "wachtrij": {
@@ -16146,6 +16148,36 @@
 ],
 "sinds": 1798027841.466347,
 "laatst": 1798027841.466347,
+"keer": 0,
+"fout": ""
+},
+"1838544": {
+"melding": {
+"titel": "BMW i4 (2025)",
+"bericht": "eDrive40 M Sport PANO/KAM/NAVI\n€ 36.900 · 31.970 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-i4-edrive40-m-sport-pano-kam-navi/o/1838544",
+"foto": "https://www.schadeautos.nl/cache/picture/1018/1838544/8e648855f93f5a7e8ab9334596b4cc3d~v198028705.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798028734.0984066,
+"laatst": 1798028734.0984066,
+"keer": 0,
+"fout": ""
+},
+"1838543": {
+"melding": {
+"titel": "BMW 3-serie (2026)",
+"bericht": "20i M Sport PANO/HUD/60/NAVI\n€ 21.900 · 20.518 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-3-serie-20i-m-sport-pano-hud-60-navi/o/1838543",
+"foto": "https://www.schadeautos.nl/cache/picture/1018/1838543/0c10bd6a44bbff1ae65fba52783c96bc~v198028704.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798028734.2743647,
+"laatst": 1798028734.2743647,
 "keer": 0,
 "fout": ""
 }
