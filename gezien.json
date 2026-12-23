@@ -15757,20 +15757,21 @@
 "1838485",
 "1838479",
 "1838486",
-"1743910"
+"1743910",
+"1838489"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838486,
+"hoogste_id": 1838489,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1838489",
 "1838486",
 "1815880",
 "1743910",
-"1838482",
-"1838181"
+"1838482"
 ]
 },
 "wachtrij": {
@@ -15966,6 +15967,21 @@
 ],
 "sinds": 1798020333.7386558,
 "laatst": 1798020333.7386558,
+"keer": 0,
+"fout": ""
+},
+"1838489": {
+"melding": {
+"titel": "Dacia (2024)",
+"bericht": "JOGGER EXTREEM EDITION 110 PK LED PDC NAVI CLIMA CAMERA 5 P B.J 06-2024 FULL OPTION\n€ 11.950 · 38.000 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/dacia-jogger-extreem-edition-110-pk-led-pdc-navi-clima-camera-5-p-b-j-06-2024-full-option/o/1838489",
+"foto": "https://www.schadeautos.nl/cache/picture/947/1838489/bb3c3d93e47391f4cf86ea215a67d561~v198020862.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798020941.7303958,
+"laatst": 1798020941.7303958,
 "keer": 0,
 "fout": ""
 }
