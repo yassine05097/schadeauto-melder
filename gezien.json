@@ -15872,20 +15872,23 @@
 "1838713",
 "1838712",
 "1838711",
-"1838710"
+"1838710",
+"1838715",
+"1838717",
+"1838716"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838713,
+"hoogste_id": 1838717,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1838708",
-"1838704",
-"1838700",
-"1838699",
-"1838687"
+"1838715",
+"1838717",
+"1838716",
+"1838713",
+"1838712"
 ]
 },
 "wachtrij": {
@@ -16141,6 +16144,51 @@
 ],
 "sinds": 1798045532.4219353,
 "laatst": 1798045532.4219353,
+"keer": 0,
+"fout": ""
+},
+"1838715": {
+"melding": {
+"titel": "Hyundai I-20 (2022)",
+"bericht": "Edition 30 1.0-Turbo 101pk Climatecontrol CruiseControl Digital Cockpit Navigatie Bose-sound Stoelverwarming stuurwiel met verwarming Achteruitrijcamera 4xElektrische ramen\n€ 7.500 · 46.000 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/hyundai-i-20-edition-30-1-0-turbo-101pk-climatecontrol-cruisecontrol-digital-cockpit-navigatie-bose-sound-stoelverwarming-stuurwiel-met-verwarming-achteruitrijcamera-4xelektrische-ramen/o/1838715",
+"foto": "https://www.schadeautos.nl/cache/picture/885/1838715/519b34cd8dc54a0ed776b4d2454d15b0~v198046107.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798046440.645883,
+"laatst": 1798046440.645883,
+"keer": 0,
+"fout": ""
+},
+"1838717": {
+"melding": {
+"titel": "Kia Niro (2024)",
+"bericht": "€ 12.705 · 67.101 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-niro/o/1838717",
+"foto": "https://www.schadeautos.nl/cache/picture/914/1838717/8dc1e1582063e28124a1294b530a4d79~v198046113.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798046440.6770816,
+"laatst": 1798046440.6770816,
+"keer": 0,
+"fout": ""
+},
+"1838716": {
+"melding": {
+"titel": "Kia Niro (2025)",
+"bericht": "/E-\n€ 17.243 · 48.376 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-niro-e/o/1838716",
+"foto": "https://www.schadeautos.nl/cache/picture/914/1838716/f61eb3f93b6b3062d9ae45598004b83a~v198046110.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798046440.7093437,
+"laatst": 1798046440.7093437,
 "keer": 0,
 "fout": ""
 }
