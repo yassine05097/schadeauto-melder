@@ -15736,20 +15736,23 @@
 "1838458",
 "1838460",
 "1838462",
-"1838461"
+"1838461",
+"1838463",
+"1838464",
+"1838465"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838462,
+"hoogste_id": 1838465,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1838460",
-"1831820",
-"1838462",
-"1838461",
-"1838458"
+"1827200",
+"1838463",
+"1838464",
+"1838465",
+"1838460"
 ]
 },
 "wachtrij": {
@@ -15855,6 +15858,21 @@
 ],
 "sinds": 1798017041.4900136,
 "laatst": 1798017041.4900136,
+"keer": 0,
+"fout": ""
+},
+"1838463": {
+"melding": {
+"titel": "Ford Transit (2022)",
+"bericht": "350 2.0 TDCI L3H2 --AIRCO-NAVI\nexportprijs € 6.250 · 202.500 km · diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/ford-transit-350-2-0-tdci-l3h2-airco-navi/o/1838463",
+"foto": "https://www.schadeautos.nl/cache/picture/898/1838463/d30c34403b766efa4a0a9e8a7a370a2e~v198017253.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798017640.233394,
+"laatst": 1798017640.233394,
 "keer": 0,
 "fout": ""
 }
