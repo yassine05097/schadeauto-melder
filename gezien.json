@@ -15841,38 +15841,27 @@
 "1829593",
 "1802428",
 "1838656",
-"1838653"
+"1838653",
+"1838668",
+"1838666",
+"1838665",
+"1838662"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838656,
+"hoogste_id": 1838668,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1838653",
-"1802727",
-"1838656",
-"1829589",
-"1829593"
+"1838668",
+"1838666",
+"1838665",
+"1838662",
+"1838653"
 ]
 },
 "wachtrij": {
-"1838538": {
-"melding": {
-"titel": "Nissan Juke (2026)",
-"bericht": "exportprijs € 9.400 · 3.669 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/nissan-juke/o/1838538",
-"foto": "https://www.schadeautos.nl/picture/819/m/1838538/lkguiu3lail4xujl6amk70u8kd7r943d~v198027821.jpeg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1798027840.9932241,
-"laatst": 1798038642.8024838,
-"keer": 1,
-"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
-},
 "1838544": {
 "melding": {
 "titel": "BMW i4 (2025)",
@@ -16200,6 +16189,21 @@
 ],
 "sinds": 1798038064.032403,
 "laatst": 1798038064.032403,
+"keer": 0,
+"fout": ""
+},
+"1838668": {
+"melding": {
+"titel": "Porsche 911 (2025)",
+"bericht": "4.0 GT3 RS Weissach Sport Chrono PDLS+ Lift Bose Cruise Camera\n€ 207.950 · 4.717 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/porsche-911-4-0-gt3-rs-weissach-sport-chrono-pdls-lift-bose-cruise-camera/o/1838668",
+"foto": "https://www.schadeautos.nl/cache/picture/366/1838668/caa7f9939b3914dd48238e4785451cec~v198038894.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798038941.1141303,
+"laatst": 1798038941.1141303,
 "keer": 0,
 "fout": ""
 }
