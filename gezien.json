@@ -15824,20 +15824,23 @@
 "1047783",
 "1838632",
 "1838640",
-"1838639"
+"1838639",
+"1838641",
+"1838638",
+"1838633"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838640,
+"hoogste_id": 1838641,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1838640",
-"1800413",
-"1838639",
-"1047783",
-"1838632"
+"1838641",
+"1828022",
+"1838638",
+"1838633",
+"1838640"
 ]
 },
 "wachtrij": {
@@ -16183,6 +16186,21 @@
 ],
 "sinds": 1798035930.7327666,
 "laatst": 1798035930.7327666,
+"keer": 0,
+"fout": ""
+},
+"1838633": {
+"melding": {
+"titel": "Hyundai Tucson (2022)",
+"bericht": "1.6 T 180pk GDI PHEV 4X4 Hybride Automaat Electrich 61.000km Leer Schuifdak Camera Navigatie Nieuwstaat\n€ 9.650 · 61.000 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/hyundai-tucson-1-6-t-180pk-gdi-phev-4x4-hybride-automaat-electrich-61-000km-leer-schuifdak-camera-navigatie-nieuwstaat/o/1838633",
+"foto": "https://www.schadeautos.nl/cache/picture/360/1838633/f9ecaad632dad28b5bf408e533fe9fdc~v198035257.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798036269.1220055,
+"laatst": 1798036269.1220055,
 "keer": 0,
 "fout": ""
 }
