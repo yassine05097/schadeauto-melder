@@ -15758,20 +15758,22 @@
 "1838479",
 "1838486",
 "1743910",
-"1838489"
+"1838489",
+"1837589",
+"1838491"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838489,
+"hoogste_id": 1838491,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1838489",
-"1838486",
-"1815880",
-"1743910",
-"1838482"
+"1837590",
+"1837580",
+"1837589",
+"1792354",
+"1838491"
 ]
 },
 "wachtrij": {
@@ -15982,6 +15984,21 @@
 ],
 "sinds": 1798020941.7303958,
 "laatst": 1798020941.7303958,
+"keer": 0,
+"fout": ""
+},
+"1838491": {
+"melding": {
+"titel": "Nissan Juke (2025)",
+"bericht": "BUSINESS\n€ 11.750 · 22.000 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/nissan-juke-business/o/1838491",
+"foto": "https://www.schadeautos.nl/cache/picture/977/1838491/54f0b4c30f904a115d16f9c1d9766095~v198020913.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798021240.7114398,
+"laatst": 1798021240.7114398,
 "keer": 0,
 "fout": ""
 }
