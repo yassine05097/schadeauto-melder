@@ -15785,7 +15785,9 @@
 "1838539",
 "1838538",
 "1838537",
-"1838536"
+"1838536",
+"1789656",
+"1782457"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -15794,29 +15796,14 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1838530",
-"1838539",
-"1838538",
-"1838537",
-"1838536"
+"1828002",
+"1789656",
+"1782457",
+"1833053",
+"1837101"
 ]
 },
 "wachtrij": {
-"1838460": {
-"melding": {
-"titel": "Volkswagen Polo (2026)",
-"bericht": "1.0 TSI Energy\n€ 11.900 · 9.949 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-polo-1-0-tsi-energy/o/1838460",
-"foto": "https://www.schadeautos.nl/gfx/build-year.png"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1798017041.4900136,
-"laatst": 1798026953.0076845,
-"keer": 1,
-"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
-},
 "1838463": {
 "melding": {
 "titel": "Ford Transit (2022)",
