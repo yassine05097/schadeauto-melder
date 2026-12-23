@@ -15762,20 +15762,22 @@
 "1837589",
 "1838491",
 "1755371",
-"1831156"
+"1831156",
+"1838172",
+"1838494"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838491,
+"hoogste_id": 1838494,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1755371",
-"1798227",
-"1831156",
-"1752964",
-"1837590"
+"1836270",
+"1838172",
+"1838494",
+"1790172",
+"1836188"
 ]
 },
 "wachtrij": {
@@ -16031,6 +16033,21 @@
 ],
 "sinds": 1798021534.0095165,
 "laatst": 1798021534.0095165,
+"keer": 0,
+"fout": ""
+},
+"1838494": {
+"melding": {
+"titel": "Skoda Fabia (2025)",
+"bericht": "1.0 TSI Monte Carlo AUTOMAAT\n€ 14.150 · 24.288 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/skoda-fabia-1-0-tsi-monte-carlo-automaat/o/1838494",
+"foto": "https://www.schadeautos.nl/cache/picture/2/1838494/b413afe14def90f47ce04408d2879500~v198021700.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798021853.500298,
+"laatst": 1798021853.500298,
 "keer": 0,
 "fout": ""
 }
