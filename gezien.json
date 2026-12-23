@@ -15854,20 +15854,23 @@
 "1838673",
 "1838677",
 "1838674",
-"1838688"
+"1838688",
+"1838694",
+"1838690",
+"1838689"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838688,
+"hoogste_id": 1838694,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1838694",
+"1838690",
+"1838689",
 "1838688",
-"1836907",
-"1838674",
-"1830661",
-"1828819"
+"1836907"
 ]
 },
 "wachtrij": {
@@ -16183,6 +16186,21 @@
 ],
 "sinds": 1798041659.9656131,
 "laatst": 1798041659.9656131,
+"keer": 0,
+"fout": ""
+},
+"1838694": {
+"melding": {
+"titel": "Seat (2024)",
+"bericht": "FACELIFT NAVI CLIMA CAMERA LED PDC VIRT DASH\n€ 10.750",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/seat-facelift-navi-clima-camera-led-pdc-virt-dash/o/1838694",
+"foto": "https://www.schadeautos.nl/gfx/build-year.png"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798041935.418504,
+"laatst": 1798041935.418504,
 "keer": 0,
 "fout": ""
 }
