@@ -15812,20 +15812,25 @@
 "1829799",
 "1838597",
 "1838550",
-"1838605"
+"1838605",
+"1838624",
+"1838611",
+"1838598",
+"1838620",
+"1838619"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838605,
+"hoogste_id": 1838624,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1830194",
-"1838597",
-"1838550",
-"1838605",
-"1838604"
+"1838624",
+"1838611",
+"1838598",
+"1838620",
+"1838619"
 ]
 },
 "wachtrij": {
@@ -16171,6 +16176,21 @@
 ],
 "sinds": 1798034133.8100083,
 "laatst": 1798034133.8100083,
+"keer": 0,
+"fout": ""
+},
+"1838619": {
+"melding": {
+"titel": "Mini Aceman (2025)",
+"bericht": "E Essential XS 42.5 kWh SHZ Camera Cruise Clima LED Navi Apple/Android\n€ 12.950 · 22.024 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mini-aceman-e-essential-xs-42-5-kwh-shz-camera-cruise-clima-led-navi-apple-android/o/1838619",
+"foto": "https://www.schadeautos.nl/cache/picture/366/1838619/7209c491ab71df9d33b3d89b2f0d8667~v198034379.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798034459.588256,
+"laatst": 1798034459.588256,
 "keer": 0,
 "fout": ""
 }
