@@ -15888,38 +15888,24 @@
 "1838729",
 "1838734",
 "1799423",
-"1799416"
+"1799416",
+"1838766"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838734,
+"hoogste_id": 1838766,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1838766",
 "1834300",
 "1799423",
 "1799416",
-"1820833",
-"1811936"
+"1820833"
 ]
 },
 "wachtrij": {
-"1838707": {
-"melding": {
-"titel": "Opel Corsa (2025)",
-"bericht": "EDITION\n€ 9.801 · 21.781 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-corsa-edition/o/1838707",
-"foto": "https://www.schadeautos.nl/cache/picture/914/1838707/5435a842e4d3db7d8121dfdc534d2610~v198045210.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1798045261.7450337,
-"laatst": 1798045261.7450337,
-"keer": 0,
-"fout": ""
-},
 "1838713": {
 "melding": {
 "titel": "Renault Captur (2023)",
