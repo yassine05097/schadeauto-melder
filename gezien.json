@@ -15883,53 +15883,24 @@
 "1838726",
 "1838725",
 "1838724",
-"1838723"
+"1838723",
+"1838728"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838727,
+"hoogste_id": 1838728,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1838728",
 "1838727",
 "1838726",
 "1838725",
-"1838724",
-"1838723"
+"1838724"
 ]
 },
 "wachtrij": {
-"1830198": {
-"melding": {
-"titel": "Opnieuw geplaatst: BMW i4 (2026)",
-"bericht": "M-Sport 84kWh ACC Camera SHZ LrHZ Navi SoH 100%\n€ 37.950 · 779 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-i4-m-sport-84kwh-acc-camera-shz-lrhz-navi-soh-100/o/1830198",
-"foto": "https://www.schadeautos.nl/cache/picture/366/1830198/1253262bb5bfb68950fa2e75b3ec3eba~v198037602.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1798037736.2766564,
-"laatst": 1798037736.2766564,
-"keer": 0,
-"fout": ""
-},
-"1802428": {
-"melding": {
-"titel": "Opnieuw geplaatst: Renault Mégane E-Tech (2025)",
-"bericht": "40 kWh 18.775 km NAP Urban Range Evolution\n€ 11.280 · 18.776 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-megane-e-tech-40-kwh-18-775-km-nap-urban-range-evolution/o/1802428",
-"foto": "https://www.schadeautos.nl/cache/picture/66/1802428/1001742af6cab1c8422bbc45652ab267~v198037684.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1798038064.032403,
-"laatst": 1798038064.032403,
-"keer": 0,
-"fout": ""
-},
 "1838668": {
 "melding": {
 "titel": "Porsche 911 (2025)",
