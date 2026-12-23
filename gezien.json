@@ -15865,53 +15865,26 @@
 "1838700",
 "1838703",
 "1838702",
-"1838704"
+"1838704",
+"1838709",
+"1838708",
+"1838707"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838704,
+"hoogste_id": 1838709,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1838709",
+"1838708",
+"1838707",
 "1838704",
-"1838703",
-"1838702",
-"1838700",
-"1838699"
+"1838703"
 ]
 },
 "wachtrij": {
-"1838550": {
-"melding": {
-"titel": "Opel Corsa (2023)",
-"bericht": "1.2 Airco\n€ 4.850 · 122.130 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-corsa-1-2-airco/o/1838550",
-"foto": "https://www.schadeautos.nl/cache/picture/861/1838550/275b2bef9ed4dadbc115c5adc2bc4934~v198029188.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1798034133.8100083,
-"laatst": 1798034133.8100083,
-"keer": 0,
-"fout": ""
-},
-"1838619": {
-"melding": {
-"titel": "Mini Aceman (2025)",
-"bericht": "E Essential XS 42.5 kWh SHZ Camera Cruise Clima LED Navi Apple/Android\n€ 12.950 · 22.024 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/mini-aceman-e-essential-xs-42-5-kwh-shz-camera-cruise-clima-led-navi-apple-android/o/1838619",
-"foto": "https://www.schadeautos.nl/cache/picture/366/1838619/7209c491ab71df9d33b3d89b2f0d8667~v198034379.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1798034459.588256,
-"laatst": 1798034459.588256,
-"keer": 0,
-"fout": ""
-},
 "1838628": {
 "melding": {
 "titel": "Volkswagen ID.4 (2026)",
@@ -16149,6 +16122,21 @@
 ],
 "sinds": 1798044932.046761,
 "laatst": 1798044932.046761,
+"keer": 0,
+"fout": ""
+},
+"1838707": {
+"melding": {
+"titel": "Opel Corsa (2025)",
+"bericht": "EDITION\n€ 9.801 · 21.781 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-corsa-edition/o/1838707",
+"foto": "https://www.schadeautos.nl/cache/picture/914/1838707/5435a842e4d3db7d8121dfdc534d2610~v198045210.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798045261.7450337,
+"laatst": 1798045261.7450337,
 "keer": 0,
 "fout": ""
 }
