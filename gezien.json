@@ -15852,7 +15852,8 @@
 "1838672",
 "1838671",
 "1838673",
-"1838677"
+"1838677",
+"1838674"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -15861,29 +15862,14 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1838674",
 "1830661",
 "1828819",
 "1838677",
-"1838673",
-"1838672"
+"1838673"
 ]
 },
 "wachtrij": {
-"1838565": {
-"melding": {
-"titel": "Toyota Aygo (2024)",
-"bericht": "X 1.0 VVT-i MT Play -AIRCO-CRUISE\n€ 7.450 · 162.163 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/toyota-aygo-x-1-0-vvt-i-mt-play-airco-cruise/o/1838565",
-"foto": "https://www.schadeautos.nl/cache/picture/898/1838565/0a19c6aba48199eddae3a4f1c4ef8626~v198030323.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1798030532.919849,
-"laatst": 1798030532.919849,
-"keer": 0,
-"fout": ""
-},
 "1838577": {
 "melding": {
 "titel": "BMW X1 (2025)",
