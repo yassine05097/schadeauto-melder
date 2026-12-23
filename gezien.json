@@ -15796,53 +15796,24 @@
 "1838573",
 "1838572",
 "1838577",
-"1838576"
+"1838576",
+"1838581"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838577,
+"hoogste_id": 1838581,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1837914",
+"1838581",
 "1788498",
 "1788511",
-"1770155",
-"1838572",
-"1838577"
+"1770155"
 ]
 },
 "wachtrij": {
-"1838489": {
-"melding": {
-"titel": "Dacia (2024)",
-"bericht": "JOGGER EXTREEM EDITION 110 PK LED PDC NAVI CLIMA CAMERA 5 P B.J 06-2024 FULL OPTION\n€ 11.950 · 38.000 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/dacia-jogger-extreem-edition-110-pk-led-pdc-navi-clima-camera-5-p-b-j-06-2024-full-option/o/1838489",
-"foto": "https://www.schadeautos.nl/cache/picture/947/1838489/bb3c3d93e47391f4cf86ea215a67d561~v198020862.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1798020941.7303958,
-"laatst": 1798020941.7303958,
-"keer": 0,
-"fout": ""
-},
-"1838491": {
-"melding": {
-"titel": "Nissan Juke (2025)",
-"bericht": "BUSINESS\n€ 11.750 · 22.000 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/nissan-juke-business/o/1838491",
-"foto": "https://www.schadeautos.nl/cache/picture/977/1838491/54f0b4c30f904a115d16f9c1d9766095~v198020913.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1798021240.7114398,
-"laatst": 1798021240.7114398,
-"keer": 0,
-"fout": ""
-},
 "1755371": {
 "melding": {
 "titel": "Opnieuw geplaatst: Peugeot 308 (2023)",
@@ -16185,6 +16156,21 @@
 ],
 "sinds": 1798031442.4823353,
 "laatst": 1798031442.4823353,
+"keer": 0,
+"fout": ""
+},
+"1838581": {
+"melding": {
+"titel": "BMW X5 (2026)",
+"bericht": "40i High Exe M-PAKKET-280 KW-PANO-LEDER-360 CAMERA-NAVI\nexportprijs € 75.750 · 1.050 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-x5-40i-high-exe-m-pakket-280-kw-pano-leder-360-camera-navi/o/1838581",
+"foto": "https://www.schadeautos.nl/cache/picture/898/1838581/0c8385ce8dc837c8aaabea2da209129d~v198031741.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798032044.3188865,
+"laatst": 1798032044.3188865,
 "keer": 0,
 "fout": ""
 }
