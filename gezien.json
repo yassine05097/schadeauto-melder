@@ -15790,20 +15790,21 @@
 "1782457",
 "1838544",
 "1838543",
-"1838542"
+"1838542",
+"1838562"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838544,
+"hoogste_id": 1838562,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1797368",
-"1834592",
-"1838542",
-"1826452",
-"1838544"
+"1837063",
+"1838562",
+"1837067",
+"1835416",
+"1831155"
 ]
 },
 "wachtrij": {
@@ -16164,6 +16165,21 @@
 ],
 "sinds": 1798029053.3199122,
 "laatst": 1798029053.3199122,
+"keer": 0,
+"fout": ""
+},
+"1838562": {
+"melding": {
+"titel": "BMW 5-serie (2026)",
+"bericht": "€ 37.900 · 1.651 km · hybride",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-5-serie/o/1838562",
+"foto": "https://www.schadeautos.nl/cache/picture/1018/1838562/bf2b3eb41b9fc799adcf53c4782820f2~v198029903.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798029941.7357483,
+"laatst": 1798029941.7357483,
 "keer": 0,
 "fout": ""
 }
