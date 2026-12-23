@@ -15730,20 +15730,22 @@
 "1838430",
 "1838449",
 "1838451",
-"1838452"
+"1838452",
+"1838453",
+"1828051"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838452,
+"hoogste_id": 1838453,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1838453",
+"1828051",
+"1833762",
 "1838451",
-"1838452",
-"1838449",
-"1838430",
-"1762510"
+"1838452"
 ]
 },
 "wachtrij": {
@@ -15819,6 +15821,21 @@
 ],
 "sinds": 1798015240.5450828,
 "laatst": 1798015240.5450828,
+"keer": 0,
+"fout": ""
+},
+"1838453": {
+"melding": {
+"titel": "Volvo EX30 (2024)",
+"bericht": "Singel Motor Extended RANGE Core 69 kWh 272 PK-CAMERA-NAVI-PDC-CLIMA\nexportprijs € 16.500 · 44.900 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volvo-ex30-singel-motor-extended-range-core-69-kwh-272-pk-camera-navi-pdc-clima/o/1838453",
+"foto": "https://www.schadeautos.nl/cache/picture/898/1838453/75ca968e6be9137c6b8c76ce6b5c2c64~v198015997.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798016130.0561602,
+"laatst": 1798016130.0561602,
 "keer": 0,
 "fout": ""
 }
