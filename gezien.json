@@ -15889,53 +15889,24 @@
 "1838734",
 "1799423",
 "1799416",
-"1838766"
+"1838766",
+"1838767"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838766,
+"hoogste_id": 1838767,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1838767",
 "1838766",
 "1834300",
 "1799423",
-"1799416",
-"1820833"
+"1799416"
 ]
 },
 "wachtrij": {
-"1838713": {
-"melding": {
-"titel": "Renault Captur (2023)",
-"bericht": "II TECHNO\n€ 8.800 · 76.407 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-captur-ii-techno/o/1838713",
-"foto": "https://www.schadeautos.nl/cache/picture/914/1838713/4a7fc596e60ee5a9cfe4b100a48f211c~v198045225.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1798045532.2897267,
-"laatst": 1798045532.2897267,
-"keer": 0,
-"fout": ""
-},
-"1838711": {
-"melding": {
-"titel": "Kia Cee'd (2023)",
-"bericht": "/PRO\n€ 6.500 · 41.999 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-ceed-pro/o/1838711",
-"foto": "https://www.schadeautos.nl/cache/picture/914/1838711/6b3ce2b0b4d2ccdf0a91744be0756817~v198045219.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1798045532.4219353,
-"laatst": 1798045532.4219353,
-"keer": 0,
-"fout": ""
-},
 "1838715": {
 "melding": {
 "titel": "Hyundai I-20 (2022)",
