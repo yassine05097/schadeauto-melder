@@ -15774,20 +15774,21 @@
 "1838505",
 "1838512",
 "1838509",
-"1838508"
+"1838508",
+"1838513"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838512,
+"hoogste_id": 1838513,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1838513",
 "1838512",
 "1834317",
 "1837475",
-"1838509",
-"1838508"
+"1838509"
 ]
 },
 "wachtrij": {
@@ -16118,6 +16119,21 @@
 ],
 "sinds": 1798023660.4147031,
 "laatst": 1798023660.4147031,
+"keer": 0,
+"fout": ""
+},
+"1838513": {
+"melding": {
+"titel": "Toyota Yaris Cross (2024)",
+"bericht": "1.5 Hybrid Executive\n€ 16.950 · 35.761 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/toyota-yaris-cross-1-5-hybrid-executive/o/1838513",
+"foto": "https://www.schadeautos.nl/cache/picture/1028/1838513/3a4f48c5b86b337f59bb79a20e403d5a~v198023713.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798023932.3509884,
+"laatst": 1798023932.3509884,
 "keer": 0,
 "fout": ""
 }
