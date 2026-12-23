@@ -15861,38 +15861,24 @@
 "1838687",
 "1838691",
 "1838698",
-"1838699"
+"1838699",
+"1838700"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838699,
+"hoogste_id": 1838700,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1838700",
 "1838699",
-"1838698",
 "1838687",
 "1838694",
 "1838691"
 ]
 },
 "wachtrij": {
-"1838582": {
-"melding": {
-"titel": "BMW X7 (2022)",
-"bericht": "xDrive 40i High Exe M-PAKKET-SKY LOUNCH-360 CAMERA-7p\n€ 67.500 · 115.000 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-x7-xdrive-40i-high-exe-m-pakket-sky-lounch-360-camera-7p/o/1838582",
-"foto": "https://www.schadeautos.nl/cache/picture/898/1838582/3ee275bea52177e90c127a5fcade90dc~v198032049.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1798032335.3067617,
-"laatst": 1798032335.3067617,
-"keer": 0,
-"fout": ""
-},
 "1838591": {
 "melding": {
 "titel": "Kia Cee'd (2024)",
