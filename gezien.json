@@ -15860,38 +15860,24 @@
 "1838689",
 "1838687",
 "1838691",
-"1838698"
+"1838698",
+"1838699"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838698,
+"hoogste_id": 1838699,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1838691",
+"1838699",
 "1838698",
 "1838687",
 "1838694",
-"1838690"
+"1838691"
 ]
 },
 "wachtrij": {
-"1838581": {
-"melding": {
-"titel": "BMW X5 (2026)",
-"bericht": "40i High Exe M-PAKKET-280 KW-PANO-LEDER-360 CAMERA-NAVI\nexportprijs € 75.750 · 1.050 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-x5-40i-high-exe-m-pakket-280-kw-pano-leder-360-camera-navi/o/1838581",
-"foto": "https://www.schadeautos.nl/cache/picture/898/1838581/0c8385ce8dc837c8aaabea2da209129d~v198031741.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1798032044.3188865,
-"laatst": 1798042259.52875,
-"keer": 1,
-"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
-},
 "1838582": {
 "melding": {
 "titel": "BMW X7 (2022)",
@@ -16174,6 +16160,21 @@
 ],
 "sinds": 1798041935.418504,
 "laatst": 1798041935.418504,
+"keer": 0,
+"fout": ""
+},
+"1838699": {
+"melding": {
+"titel": "Porsche (2026)",
+"bericht": "",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/porsche/o/1838699",
+"foto": "https://www.schadeautos.nl/cache/picture/141/1838699/118c9d246535e1fc6ff9f878d102c010~v198042692.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798043134.6990528,
+"laatst": 1798043134.6990528,
 "keer": 0,
 "fout": ""
 }
