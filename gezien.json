@@ -15877,20 +15877,21 @@
 "1838717",
 "1838716",
 "1838719",
-"1838720"
+"1838720",
+"1838721"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838720,
+"hoogste_id": 1838721,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1838721",
 "1838720",
 "1838715",
 "1838717",
-"1838716",
-"1838713"
+"1838716"
 ]
 },
 "wachtrij": {
@@ -16146,6 +16147,21 @@
 ],
 "sinds": 1798046440.7093437,
 "laatst": 1798046440.7093437,
+"keer": 0,
+"fout": ""
+},
+"1838721": {
+"melding": {
+"titel": "Tesla Model 3 (2023)",
+"bericht": "exportprijs € 4.950 · 48.980 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/tesla-model-3/o/1838721",
+"foto": "https://www.schadeautos.nl/cache/picture/819/1838721/205e93d691d3d07002ee117eceda2258~v198047951.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798048241.258697,
+"laatst": 1798048241.258697,
 "keer": 0,
 "fout": ""
 }
