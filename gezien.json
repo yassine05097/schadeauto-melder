@@ -15727,20 +15727,21 @@
 "1838421",
 "1838441",
 "1838444",
-"1838430"
+"1838430",
+"1838449"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838444,
+"hoogste_id": 1838449,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1838449",
 "1838430",
 "1762510",
 "1755254",
-"1762408",
-"1825602"
+"1762408"
 ]
 },
 "wachtrij": {
@@ -15801,6 +15802,21 @@
 ],
 "sinds": 1798014931.6471004,
 "laatst": 1798014931.6471004,
+"keer": 0,
+"fout": ""
+},
+"1838449": {
+"melding": {
+"titel": "Opel Corsa (2024)",
+"bericht": "1.2 Turbo Hybrid GS Camera Navi Cruise\n€ 8.650 · 43.982 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-corsa-1-2-turbo-hybrid-gs-camera-navi-cruise/o/1838449",
+"foto": "https://www.schadeautos.nl/cache/picture/644/1838449/ce17e66945ed8f0828316f1f1c1a950e~v198015195.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798015240.5450828,
+"laatst": 1798015240.5450828,
 "keer": 0,
 "fout": ""
 }
