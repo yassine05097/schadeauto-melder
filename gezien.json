@@ -15851,38 +15851,24 @@
 "1838667",
 "1838672",
 "1838671",
-"1838673"
+"1838673",
+"1838677"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838673,
+"hoogste_id": 1838677,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1838677",
 "1838673",
 "1838672",
 "1838671",
-"1838669",
-"1838670"
+"1838669"
 ]
 },
 "wachtrij": {
-"1838542": {
-"melding": {
-"titel": "Skoda Octavia (2024)",
-"bericht": "€ 4.700 · 110.000 km · diesel",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/skoda-octavia/o/1838542",
-"foto": "https://www.schadeautos.nl/cache/picture/734/1838542/e35ab062cc4b528a55edabfaf0a2001d~v198028754.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1798029053.3199122,
-"laatst": 1798029053.3199122,
-"keer": 0,
-"fout": ""
-},
 "1838562": {
 "melding": {
 "titel": "BMW 5-serie (2026)",
@@ -16195,6 +16181,21 @@
 ],
 "sinds": 1798039240.6049175,
 "laatst": 1798039240.6049175,
+"keer": 0,
+"fout": ""
+},
+"1838677": {
+"melding": {
+"titel": "Kia Picanto (2023)",
+"bericht": "58.308 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-picanto/o/1838677",
+"foto": "https://www.schadeautos.nl/cache/picture/964/1838677/24de273a07efa3daa2b33c2e01dfacd0~v198039904.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798040131.298884,
+"laatst": 1798040131.298884,
 "keer": 0,
 "fout": ""
 }
