@@ -15961,7 +15961,8 @@
 "1838878",
 "1838884",
 "1838886",
-"1838885"
+"1838885",
+"1838883"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -15970,29 +15971,14 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1838883",
+"1834004",
+"1830567",
 "1838884",
-"1838886",
-"1838885",
-"1838882",
-"1838878"
+"1838886"
 ]
 },
 "wachtrij": {
-"1838799": {
-"melding": {
-"titel": "Renault Clio (2022)",
-"bericht": "1.0 TCe Zen\n€ 6.750 · 107.333 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-clio-1-0-tce-zen/o/1838799",
-"foto": "https://www.schadeautos.nl/cache/picture/230/1838799/400eab529cc44048f7f3315d36f295c4~v198102545.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1798102865.6086783,
-"laatst": 1798102865.6086783,
-"keer": 0,
-"fout": ""
-},
 "1838802": {
 "melding": {
 "titel": "Seat Leon (2022)",
