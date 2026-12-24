@@ -15934,7 +15934,8 @@
 "1838845",
 "1838851",
 "1838852",
-"1838853"
+"1838853",
+"1838793"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -15943,29 +15944,14 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1838793",
 "1838852",
 "1838853",
 "1779888",
-"1833986",
-"1824928"
+"1838851"
 ]
 },
 "wachtrij": {
-"1838786": {
-"melding": {
-"titel": "BMW 5-serie (2026)",
-"bericht": "i M Sport PANO/HUD/360/H&K/NAVI\n€ 39.900 · 2.437 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-5-serie-i-m-sport-pano-hud-360-h-k-navi/o/1838786",
-"foto": "https://www.schadeautos.nl/cache/picture/1018/1838786/91f6b9d257ad67b11f275268cdf8732a~v198098303.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1798098341.0887775,
-"laatst": 1798098341.0887775,
-"keer": 0,
-"fout": ""
-},
 "1838785": {
 "melding": {
 "titel": "Cupra Born (2024)",
