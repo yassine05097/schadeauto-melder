@@ -15999,20 +15999,21 @@
 "1838966",
 "1750053",
 "1838969",
-"1838968"
+"1838968",
+"1838970"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838969,
+"hoogste_id": 1838970,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1838970",
+"1791916",
 "1811178",
 "1825879",
-"1812535",
-"1791907",
-"1812504"
+"1812535"
 ]
 },
 "wachtrij": {
@@ -16133,6 +16134,21 @@
 ],
 "sinds": 1798128060.9978194,
 "laatst": 1798128060.9978194,
+"keer": 0,
+"fout": ""
+},
+"1838970": {
+"melding": {
+"titel": "Porsche Taycan (2026)",
+"bericht": "Turbo S 105 kWh 950 PK PCCB Burmester ACC HUD Ventilatie 360°\n€ 107.950 · 3.868 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/porsche-taycan-turbo-s-105-kwh-950-pk-pccb-burmester-acc-hud-ventilatie-360/o/1838970",
+"foto": "https://www.schadeautos.nl/cache/picture/366/1838970/c2dc7f93046eb6e139594392b3d7daf8~v198128455.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798128636.3250973,
+"laatst": 1798128636.3250973,
 "keer": 0,
 "fout": ""
 }
