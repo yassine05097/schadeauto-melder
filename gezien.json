@@ -15904,20 +15904,21 @@
 "1838797",
 "1838769",
 "1838799",
-"1838800"
+"1838800",
+"1838802"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838800,
+"hoogste_id": 1838802,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1838802",
 "1818625",
 "1838800",
 "1838799",
-"1838769",
-"1825668"
+"1838769"
 ]
 },
 "wachtrij": {
@@ -16023,6 +16024,21 @@
 ],
 "sinds": 1798102865.6086783,
 "laatst": 1798102865.6086783,
+"keer": 0,
+"fout": ""
+},
+"1838802": {
+"melding": {
+"titel": "Seat Leon (2022)",
+"bericht": "FR LED ACC\n€ 6.600 · 99.341 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/seat-leon-fr-led-acc/o/1838802",
+"foto": "https://www.schadeautos.nl/cache/picture/734/1838802/44e9d9bd41c8950dc43fcb839f6a959d~v198103646.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798103760.8136141,
+"laatst": 1798103760.8136141,
 "keer": 0,
 "fout": ""
 }
