@@ -15952,20 +15952,23 @@
 "1838862",
 "1838871",
 "1838869",
-"1838870"
+"1838870",
+"1838877",
+"1838876",
+"1838874"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838871,
+"hoogste_id": 1838877,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1816937",
-"1715451",
-"1838870",
-"1838871",
-"1838869"
+"1815930",
+"1838877",
+"1838876",
+"1832222",
+"1838874"
 ]
 },
 "wachtrij": {
@@ -16131,6 +16134,21 @@
 ],
 "sinds": 1798111240.294061,
 "laatst": 1798111240.294061,
+"keer": 0,
+"fout": ""
+},
+"1838876": {
+"melding": {
+"titel": "Citroën Jumper (2024)",
+"bericht": "2.2D\n€ 15.730 · 57.780 km · diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/citroen-jumper-2-2d/o/1838876",
+"foto": "https://www.schadeautos.nl/cache/picture/914/1838876/22fb9d475101eab68bc36100f5a00c29~v198111810.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798111849.6952798,
+"laatst": 1798111849.6952798,
 "keer": 0,
 "fout": ""
 }
