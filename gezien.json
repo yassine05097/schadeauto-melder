@@ -15893,20 +15893,22 @@
 "1838767",
 "1838552",
 "1838680",
-"1838779"
+"1838779",
+"1838786",
+"1838781"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838779,
+"hoogste_id": 1838786,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1838786",
+"1836292",
+"1838781",
 "1838779",
-"1838680",
-"1834929",
-"1837701",
-"1838064"
+"1838680"
 ]
 },
 "wachtrij": {
@@ -15937,6 +15939,21 @@
 ],
 "sinds": 1798097732.9238942,
 "laatst": 1798097732.9238942,
+"keer": 0,
+"fout": ""
+},
+"1838786": {
+"melding": {
+"titel": "BMW 5-serie (2026)",
+"bericht": "i M Sport PANO/HUD/360/H&K/NAVI\n€ 39.900 · 2.437 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-5-serie-i-m-sport-pano-hud-360-h-k-navi/o/1838786",
+"foto": "https://www.schadeautos.nl/cache/picture/1018/1838786/91f6b9d257ad67b11f275268cdf8732a~v198098303.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798098341.0887775,
+"laatst": 1798098341.0887775,
 "keer": 0,
 "fout": ""
 }
