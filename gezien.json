@@ -16000,23 +16000,40 @@
 "1750053",
 "1838969",
 "1838968",
-"1838970"
+"1838970",
+"1838974"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838970,
+"hoogste_id": 1838974,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1838974",
 "1838937",
 "1838970",
 "1791916",
-"1811178",
-"1825879"
+"1811178"
 ]
 },
-"wachtrij": {},
+"wachtrij": {
+"1838974": {
+"melding": {
+"titel": "Kia EV3 (2025)",
+"bericht": "Plus Adv 58,3 Kw/h\n€ 15.500 · 48.758 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-ev3-plus-adv-58-3-kw-h/o/1838974",
+"foto": "https://cache.schadeautos.nl/cache/picture/13/1838974/d8cf110be6cc108d6932a75452e356c6~v198145765.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798146060.3912222,
+"laatst": 1798146060.3912222,
+"keer": 0,
+"fout": ""
+}
+},
 "storing": {},
 "kanaal_storing": {
 "WhatsApp": {
