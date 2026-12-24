@@ -15898,20 +15898,21 @@
 "1838781",
 "1838785",
 "1830318",
-"1838794"
+"1838794",
+"1838795"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838794,
+"hoogste_id": 1838795,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1838795",
+"1800922",
+"1821583",
 "1838794",
-"1836438",
-"1822358",
-"1815829",
-"1823132"
+"1836438"
 ]
 },
 "wachtrij": {
@@ -15987,6 +15988,21 @@
 ],
 "sinds": 1798100439.8848732,
 "laatst": 1798100439.8848732,
+"keer": 0,
+"fout": ""
+},
+"1838795": {
+"melding": {
+"titel": "Opel Grandland (2023)",
+"bericht": "1.2 Turbo Level 4\n€ 8.700 · 66.407 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-grandland-1-2-turbo-level-4/o/1838795",
+"foto": "https://www.schadeautos.nl/cache/picture/125/1838795/d47f517bfec40eb366177c6bf24ca391~v198100670.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798100731.0530791,
+"laatst": 1798100731.0530791,
 "keer": 0,
 "fout": ""
 }
