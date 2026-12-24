@@ -15929,20 +15929,21 @@
 "1838842",
 "1838833",
 "1838841",
-"1838844"
+"1838844",
+"1838847"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838844,
+"hoogste_id": 1838847,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1833986",
+"1838847",
+"1824928",
 "1838841",
-"1838844",
-"1838842",
-"1838833",
-"1838839"
+"1838844"
 ]
 },
 "wachtrij": {
@@ -16078,6 +16079,21 @@
 ],
 "sinds": 1798107340.1347532,
 "laatst": 1798107340.1347532,
+"keer": 0,
+"fout": ""
+},
+"1838847": {
+"melding": {
+"titel": "Mercedes Citan (2022)",
+"bericht": "112 cdi 1.5 DCI\n€ 5.350 · 115.451 km · diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-citan-112-cdi-1-5-dci/o/1838847",
+"foto": "https://www.schadeautos.nl/cache/picture/909/1838847/c20378fcee5bc085b70c7ad4af996fec~v198107659.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798107935.3354352,
+"laatst": 1798107935.3354352,
 "keer": 0,
 "fout": ""
 }
