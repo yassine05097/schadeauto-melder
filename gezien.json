@@ -15925,20 +15925,22 @@
 "1838836",
 "1838834",
 "1838839",
-"1838838"
+"1838838",
+"1838842",
+"1838833"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838839,
+"hoogste_id": 1838842,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1838842",
+"1838833",
 "1838839",
 "1838838",
-"1838836",
-"1838834",
-"1838817"
+"1838836"
 ]
 },
 "wachtrij": {
@@ -16044,6 +16046,36 @@
 ],
 "sinds": 1798103760.8136141,
 "laatst": 1798103760.8136141,
+"keer": 0,
+"fout": ""
+},
+"1838842": {
+"melding": {
+"titel": "Peugeot 3008 (2026)",
+"bericht": "1.6 plug-in Hybrid 195 GT LED ACC Apple/Android 360° LRHZ 4.494 km!\n€ 25.950 · 4.494 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/peugeot-3008-1-6-plug-in-hybrid-195-gt-led-acc-apple-android-360-lrhz-4-494-km/o/1838842",
+"foto": "https://www.schadeautos.nl/cache/picture/366/1838842/68d080be9d53d3cff9c70ed02ab948fe~v198107233.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798107340.0862164,
+"laatst": 1798107340.0862164,
+"keer": 0,
+"fout": ""
+},
+"1838833": {
+"melding": {
+"titel": "Dacia Jogger (2024)",
+"bericht": "EXTREME\n€ 7.300 · 28.807 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/dacia-jogger-extreme/o/1838833",
+"foto": "https://www.schadeautos.nl/cache/picture/734/1838833/833594fe70d8f1dd387053e5859c1915~v198106715.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798107340.1347532,
+"laatst": 1798107340.1347532,
 "keer": 0,
 "fout": ""
 }
