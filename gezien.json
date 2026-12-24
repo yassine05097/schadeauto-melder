@@ -15963,20 +15963,22 @@
 "1838886",
 "1838885",
 "1838883",
-"1838890"
+"1838890",
+"1838897",
+"1838896"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838890,
+"hoogste_id": 1838897,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1838897",
+"1838896",
 "1838890",
 "1838520",
-"1838883",
-"1834004",
-"1830567"
+"1838883"
 ]
 },
 "wachtrij": {
@@ -16142,6 +16144,21 @@
 ],
 "sinds": 1798114851.845087,
 "laatst": 1798114851.845087,
+"keer": 0,
+"fout": ""
+},
+"1838897": {
+"melding": {
+"titel": "Skoda Scala (2023)",
+"bericht": "AMBITION\n€ 7.986 · 113.522 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/skoda-scala-ambition/o/1838897",
+"foto": "https://www.schadeautos.nl/cache/picture/914/1838897/50f1544f4f445877fa114b78f9bb3d6f~v198115414.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798115450.1314886,
+"laatst": 1798115450.1314886,
 "keer": 0,
 "fout": ""
 }
