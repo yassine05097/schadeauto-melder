@@ -15951,7 +15951,8 @@
 "1794694",
 "1838862",
 "1838871",
-"1838869"
+"1838869",
+"1838870"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -15960,44 +15961,14 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1816937",
+"1715451",
+"1838870",
 "1838871",
-"1838869",
-"1838868",
-"1794694",
-"1838862"
+"1838869"
 ]
 },
 "wachtrij": {
-"1838794": {
-"melding": {
-"titel": "Volkswagen Polo (2022)",
-"bericht": "1.0 TSI\n€ 9.850 · 174.039 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-polo-1-0-tsi/o/1838794",
-"foto": "https://www.schadeautos.nl/cache/picture/707/1838794/b3a8bc3170d01cef515087a206669cfd~v198100406.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1798100439.8848732,
-"laatst": 1798110333.672318,
-"keer": 1,
-"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
-},
-"1838795": {
-"melding": {
-"titel": "Opel Grandland (2023)",
-"bericht": "1.2 Turbo Level 4\n€ 8.700 · 66.407 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-grandland-1-2-turbo-level-4/o/1838795",
-"foto": "https://www.schadeautos.nl/cache/picture/125/1838795/d47f517bfec40eb366177c6bf24ca391~v198100670.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1798100731.0530791,
-"laatst": 1798100731.0530791,
-"keer": 0,
-"fout": ""
-},
 "1838799": {
 "melding": {
 "titel": "Renault Clio (2022)",
