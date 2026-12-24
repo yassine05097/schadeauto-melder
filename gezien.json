@@ -15995,20 +15995,21 @@
 "1838962",
 "1838963",
 "1838964",
-"1838965"
+"1838965",
+"1838966"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838965,
+"hoogste_id": 1838966,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1833092",
+"1838966",
+"1823677",
 "1828415",
-"1831031",
-"1801535",
-"1814017",
-"1823721"
+"1831031"
 ]
 },
 "wachtrij": {
@@ -16069,6 +16070,21 @@
 ],
 "sinds": 1798124732.2258255,
 "laatst": 1798124732.2258255,
+"keer": 0,
+"fout": ""
+},
+"1838966": {
+"melding": {
+"titel": "Bentley Continental GTC (2025)",
+"bericht": "4.0 V8 Hybrid Mulliner keramic HUD ACC Memory 360° 4.606 km!\n€ 129.950 · 4.606 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bentley-continental-gtc-4-0-v8-hybrid-mulliner-keramic-hud-acc-memory-360-4-606-km/o/1838966",
+"foto": "https://www.schadeautos.nl/cache/picture/366/1838966/5e72f265e5257c1376224209906f4893~v198126910.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798127139.073257,
+"laatst": 1798127139.073257,
 "keer": 0,
 "fout": ""
 }
