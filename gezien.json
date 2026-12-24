@@ -15962,38 +15962,24 @@
 "1838884",
 "1838886",
 "1838885",
-"1838883"
+"1838883",
+"1838890"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838886,
+"hoogste_id": 1838890,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1838890",
 "1838520",
 "1838883",
 "1834004",
-"1830567",
-"1838884"
+"1830567"
 ]
 },
 "wachtrij": {
-"1838802": {
-"melding": {
-"titel": "Seat Leon (2022)",
-"bericht": "FR LED ACC\n€ 6.600 · 99.341 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/seat-leon-fr-led-acc/o/1838802",
-"foto": "https://www.schadeautos.nl/cache/picture/734/1838802/44e9d9bd41c8950dc43fcb839f6a959d~v198103646.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1798103760.8136141,
-"laatst": 1798114245.4580429,
-"keer": 1,
-"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
-},
 "1838842": {
 "melding": {
 "titel": "Peugeot 3008 (2026)",
@@ -16141,6 +16127,21 @@
 ],
 "sinds": 1798111849.6952798,
 "laatst": 1798111849.6952798,
+"keer": 0,
+"fout": ""
+},
+"1838890": {
+"melding": {
+"titel": "Opel Corsa (2026)",
+"bericht": "GS\n€ 11.900 · 13.011 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-corsa-gs/o/1838890",
+"foto": "https://www.schadeautos.nl/cache/picture/734/1838890/9ca0a19fe37a28c6e254bddc77ebb316~v198114598.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798114851.845087,
+"laatst": 1798114851.845087,
 "keer": 0,
 "fout": ""
 }
