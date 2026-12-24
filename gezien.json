@@ -15972,38 +15972,25 @@
 "1838911",
 "1838912",
 "1838914",
-"1838913"
+"1838913",
+"1838918",
+"1838916"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838914,
+"hoogste_id": 1838918,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1838918",
+"1838916",
 "1838913",
 "1838912",
-"1838914",
-"1838911",
-"1838907"
+"1838914"
 ]
 },
 "wachtrij": {
-"1838858": {
-"melding": {
-"titel": "Toyota Corolla Touring Sports (2026)",
-"bericht": "Hybrid 140 Active Clima Camera ACC LED 6.291km!\n€ 16.950 · 6.291 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/toyota-corolla-touring-sports-hybrid-140-active-clima-camera-acc-led-6-291km/o/1838858",
-"foto": "https://www.schadeautos.nl/cache/picture/366/1838858/41bb187b9185c16f9437d8b0b4e405c7~v198109403.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1798109437.8829114,
-"laatst": 1798109437.8829114,
-"keer": 0,
-"fout": ""
-},
 "1838757": {
 "melding": {
 "titel": "Mitsubishi Space-star (2022)",
@@ -16091,6 +16078,21 @@
 ],
 "sinds": 1798115450.1314886,
 "laatst": 1798115450.1314886,
+"keer": 0,
+"fout": ""
+},
+"1838918": {
+"melding": {
+"titel": "Porsche Cayenne (2026)",
+"bericht": "4.0 S Pano PDLS+ Sport Chrono PASM Memory 360° 10 Miles!\n€ 74.950 · 10 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/porsche-cayenne-4-0-s-pano-pdls-sport-chrono-pasm-memory-360-10-miles/o/1838918",
+"foto": "https://www.schadeautos.nl/cache/picture/366/1838918/17ee8f8160d7f20fb1e30a56b402660e~v198119942.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798120255.5849185,
+"laatst": 1798120255.5849185,
 "keer": 0,
 "fout": ""
 }
