@@ -15978,38 +15978,25 @@
 "1838927",
 "1838923",
 "1838928",
-"1838924"
+"1838924",
+"1838935",
+"1838934"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838928,
+"hoogste_id": 1838935,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1838935",
+"1838934",
 "1820669",
 "1820668",
-"1820135",
-"1811706",
-"1812261"
+"1820135"
 ]
 },
 "wachtrij": {
-"1838876": {
-"melding": {
-"titel": "Citroën Jumper (2024)",
-"bericht": "2.2D\n€ 15.730 · 57.780 km · diesel",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/citroen-jumper-2-2d/o/1838876",
-"foto": "https://www.schadeautos.nl/cache/picture/914/1838876/22fb9d475101eab68bc36100f5a00c29~v198111810.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1798111849.6952798,
-"laatst": 1798111849.6952798,
-"keer": 0,
-"fout": ""
-},
 "1838890": {
 "melding": {
 "titel": "Opel Corsa (2026)",
