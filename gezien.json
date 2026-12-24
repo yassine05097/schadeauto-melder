@@ -15980,20 +15980,22 @@
 "1838928",
 "1838924",
 "1838935",
-"1838934"
+"1838934",
+"1838940",
+"1838937"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838935,
+"hoogste_id": 1838940,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1838940",
+"1838937",
 "1821049",
 "1821040",
-"1821039",
-"1820652",
-"1838935"
+"1821039"
 ]
 },
 "wachtrij": {
@@ -16039,6 +16041,21 @@
 ],
 "sinds": 1798120255.5849185,
 "laatst": 1798120255.5849185,
+"keer": 0,
+"fout": ""
+},
+"1838937": {
+"melding": {
+"titel": "Ford Puma (2026)",
+"bericht": "PUMA ELECTRIC 47KW SPORT SOUND B&O leer lichte schade\n€ 13.600 · 3.889 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/ford-puma-puma-electric-47kw-sport-sound-b-o-leer-lichte-schade/o/1838937",
+"foto": "https://www.schadeautos.nl/cache/picture/858/1838937/3d9ce98416d25646fd553e2f7ddabff1~v198123281.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798123540.3412442,
+"laatst": 1798123540.3412442,
 "keer": 0,
 "fout": ""
 }
