@@ -15974,38 +15974,27 @@
 "1838914",
 "1838913",
 "1838918",
-"1838916"
+"1838916",
+"1838927",
+"1838923",
+"1838928",
+"1838924"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838918,
+"hoogste_id": 1838928,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1838918",
-"1838916",
-"1838913",
-"1838912",
-"1838914"
+"1838927",
+"1838923",
+"1838928",
+"1838924",
+"1838918"
 ]
 },
 "wachtrij": {
-"1838757": {
-"melding": {
-"titel": "Mitsubishi Space-star (2022)",
-"bericht": "1.2 Cool+ Airco 66.979 km NAP\n€ 3.080 · 66.979 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/mitsubishi-space-star-1-2-cool-airco-66-979-km-nap/o/1838757",
-"foto": "https://www.schadeautos.nl/cache/picture/66/1838757/9e3f925aaa0c3f7b42589acb84d83841~v198056157.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1798110059.7432706,
-"laatst": 1798110059.7432706,
-"keer": 0,
-"fout": ""
-},
 "1838862": {
 "melding": {
 "titel": "Tesla Model Y (2022)",
