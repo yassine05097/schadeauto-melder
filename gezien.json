@@ -15971,7 +15971,8 @@
 "1838907",
 "1838911",
 "1838912",
-"1838914"
+"1838914",
+"1838913"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -15980,29 +15981,14 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1838913",
 "1838912",
 "1838914",
 "1838911",
-"1838907",
-"1838902"
+"1838907"
 ]
 },
 "wachtrij": {
-"1838852": {
-"melding": {
-"titel": "Dacia Sandero (2023)",
-"bericht": "STEPWAY\n€ 8.500 · 20.390 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/dacia-sandero-stepway/o/1838852",
-"foto": "https://www.schadeautos.nl/cache/picture/991/1838852/faec960c09df93f69e8cc2b1930170b7~v198108703.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1798108854.4163475,
-"laatst": 1798108854.4163475,
-"keer": 0,
-"fout": ""
-},
 "1838858": {
 "melding": {
 "titel": "Toyota Corolla Touring Sports (2026)",
