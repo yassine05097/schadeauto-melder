@@ -15969,38 +15969,25 @@
 "1838895",
 "1838902",
 "1838907",
-"1838911"
+"1838911",
+"1838912",
+"1838914"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838911,
+"hoogste_id": 1838914,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1838912",
+"1838914",
 "1838911",
 "1838907",
-"1838902",
-"1838895",
-"1838897"
+"1838902"
 ]
 },
 "wachtrij": {
-"1838851": {
-"melding": {
-"titel": "Ford Puma (2023)",
-"bericht": "€ 9.500 · 56.333 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/ford-puma/o/1838851",
-"foto": "https://www.schadeautos.nl/cache/picture/940/1838851/ca11dd1f4ff9dc35328b1ef2afb8ed1e~v198108209.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1798108531.5014272,
-"laatst": 1798108531.5014272,
-"keer": 0,
-"fout": ""
-},
 "1838852": {
 "melding": {
 "titel": "Dacia Sandero (2023)",
