@@ -15993,38 +15993,25 @@
 "1838959",
 "1830587",
 "1838962",
-"1838963"
+"1838963",
+"1838964",
+"1838965"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838963,
+"hoogste_id": 1838965,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1838962",
-"1838963",
-"1838959",
-"1830587",
-"1830585"
+"1823721",
+"1838964",
+"1803733",
+"1838965",
+"1838962"
 ]
 },
 "wachtrij": {
-"1838897": {
-"melding": {
-"titel": "Skoda Scala (2023)",
-"bericht": "AMBITION\n€ 7.986 · 113.522 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/skoda-scala-ambition/o/1838897",
-"foto": "https://www.schadeautos.nl/cache/picture/914/1838897/50f1544f4f445877fa114b78f9bb3d6f~v198115414.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1798115450.1314886,
-"laatst": 1798115450.1314886,
-"keer": 0,
-"fout": ""
-},
 "1838918": {
 "melding": {
 "titel": "Porsche Cayenne (2026)",
