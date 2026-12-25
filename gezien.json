@@ -16009,20 +16009,21 @@
 "1839019",
 "1839021",
 "1839022",
-"1839024"
+"1839024",
+"1839025"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1839024,
+"hoogste_id": 1839025,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1839025",
 "1839024",
 "1839022",
 "1838963",
-"1836393",
-"1832629"
+"1836393"
 ]
 },
 "wachtrij": {
@@ -16053,6 +16054,21 @@
 ],
 "sinds": 1798220440.411801,
 "laatst": 1798220440.411801,
+"keer": 0,
+"fout": ""
+},
+"1839025": {
+"melding": {
+"titel": "Toyota Yaris (2023)",
+"bericht": "GR\n€ 14.900 · 78.510 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/toyota-yaris-gr/o/1839025",
+"foto": "https://www.schadeautos.nl/cache/picture/586/1839025/474cc13dd8c55b115032b7623b03ae2a~v198221139.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798221662.2888021,
+"laatst": 1798221662.2888021,
 "keer": 0,
 "fout": ""
 }
