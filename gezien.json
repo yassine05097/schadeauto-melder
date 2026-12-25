@@ -16004,20 +16004,21 @@
 "1838974",
 "1838975",
 "1839016",
-"1839017"
+"1839017",
+"1839018"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1839017,
+"hoogste_id": 1839018,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1839018",
 "1839017",
 "1839016",
 "1837154",
-"1836931",
-"1837018"
+"1836931"
 ]
 },
 "wachtrij": {
@@ -16048,6 +16049,21 @@
 ],
 "sinds": 1798206943.3652737,
 "laatst": 1798206943.3652737,
+"keer": 0,
+"fout": ""
+},
+"1839018": {
+"melding": {
+"titel": "Alfa Romeo Stelvio (2025)",
+"bericht": "ALFA ROMEO Stelvio Quadrifoglio Q4 520ps PANORAMA LEDER VOL\n€ 34.950 · 59.244 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/alfa-romeo-stelvio-alfa-romeo-stelvio-quadrifoglio-q4-520ps-panorama-leder-vol/o/1839018",
+"foto": "https://www.schadeautos.nl/cache/picture/1024/1839018/7c67085d9c6546b42352e730e51d9f0f~v198207062.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798207259.092722,
+"laatst": 1798207259.092722,
 "keer": 0,
 "fout": ""
 }
