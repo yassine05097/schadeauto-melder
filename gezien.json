@@ -16003,20 +16003,21 @@
 "1838970",
 "1838974",
 "1838975",
-"1839016"
+"1839016",
+"1839017"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1839016,
+"hoogste_id": 1839017,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1839017",
 "1839016",
 "1837154",
 "1836931",
-"1837018",
-"1838377"
+"1837018"
 ]
 },
 "wachtrij": {
@@ -16032,6 +16033,21 @@
 ],
 "sinds": 1798206640.727078,
 "laatst": 1798206640.727078,
+"keer": 0,
+"fout": ""
+},
+"1839017": {
+"melding": {
+"titel": "Mercedes EQA (2024)",
+"bericht": "MERCEDES-BENZ EQA EQA 300 4Matic AMG Ambiance ACC VOL\n€ 24.950 · 19.831 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-eqa-mercedes-benz-eqa-eqa-300-4matic-amg-ambiance-acc-vol/o/1839017",
+"foto": "https://www.schadeautos.nl/cache/picture/1024/1839017/b00869a903ea72a263e709c3d1a9d397~v198206638.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798206943.3652737,
+"laatst": 1798206943.3652737,
 "keer": 0,
 "fout": ""
 }
