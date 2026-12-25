@@ -16007,23 +16007,40 @@
 "1839017",
 "1839018",
 "1839019",
-"1839021"
+"1839021",
+"1839022"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1839021,
+"hoogste_id": 1839022,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1839022",
+"1838963",
+"1836393",
 "1832629",
-"1836236",
-"1835513",
-"1833417",
-"1837691"
+"1836236"
 ]
 },
-"wachtrij": {},
+"wachtrij": {
+"1839022": {
+"melding": {
+"titel": "Audi (2026)",
+"bericht": "",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi/o/1839022",
+"foto": "https://www.schadeautos.nl/gfx/build-year.png"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798218330.1008039,
+"laatst": 1798218330.1008039,
+"keer": 0,
+"fout": ""
+}
+},
 "storing": {},
 "kanaal_storing": {
 "WhatsApp": {
