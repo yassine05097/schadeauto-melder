@@ -16010,20 +16010,22 @@
 "1839021",
 "1839022",
 "1839024",
-"1839025"
+"1839025",
+"1839026",
+"1839027"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1839025,
+"hoogste_id": 1839027,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1839026",
+"1839027",
 "1828978",
 "1837470",
-"1833830",
-"1833931",
-"1839025"
+"1833830"
 ]
 },
 "wachtrij": {
@@ -16069,6 +16071,21 @@
 ],
 "sinds": 1798221662.2888021,
 "laatst": 1798221662.2888021,
+"keer": 0,
+"fout": ""
+},
+"1839027": {
+"melding": {
+"titel": "Hyundai Kona (2022)",
+"bericht": "EV 39 kWH SOH 100% NAVI / CRUISE / CAMERA\n€ 15.950 · 59.066 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/hyundai-kona-ev-39-kwh-soh-100-navi-cruise-camera/o/1839027",
+"foto": "https://www.schadeautos.nl/cache/picture/302/1839027/6d9c12ecb83159272aad513d1340932c~v198226336.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798226732.3247979,
+"laatst": 1798226732.3247979,
 "keer": 0,
 "fout": ""
 }
