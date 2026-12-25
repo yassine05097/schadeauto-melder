@@ -16002,23 +16002,40 @@
 "1838968",
 "1838970",
 "1838974",
-"1838975"
+"1838975",
+"1839016"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1838975,
+"hoogste_id": 1839016,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1839016",
 "1837154",
 "1836931",
 "1837018",
-"1838377",
-"1837645"
+"1838377"
 ]
 },
-"wachtrij": {},
+"wachtrij": {
+"1839016": {
+"melding": {
+"titel": "Mercedes EQS (2022)",
+"bericht": "MERCEDES-BENZ EQS EQS 450+ PANORAMA 360View Ambiance VOL\n€ 45.950 · 72.914 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mercedes-eqs-mercedes-benz-eqs-eqs-450-panorama-360view-ambiance-vol/o/1839016",
+"foto": "https://www.schadeautos.nl/cache/picture/1024/1839016/13276cd3437d99c85738689bd98e2858~v198206240.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798206640.727078,
+"laatst": 1798206640.727078,
+"keer": 0,
+"fout": ""
+}
+},
 "storing": {},
 "kanaal_storing": {
 "WhatsApp": {
