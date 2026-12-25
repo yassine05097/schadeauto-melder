@@ -16032,21 +16032,6 @@
 ]
 },
 "wachtrij": {
-"1839024": {
-"melding": {
-"titel": "Cupra Leon (2026)",
-"bericht": "Sportstourer PHEV\n€ 22.600 · 17.579 km · hybride benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/cupra-leon-sportstourer-phev/o/1839024",
-"foto": "https://www.schadeautos.nl/cache/picture/586/1839024/9eeb76b53acf2b48c115f46e67372886~v198219964.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1798220440.411801,
-"laatst": 1798220440.411801,
-"keer": 0,
-"fout": ""
-},
 "1839025": {
 "melding": {
 "titel": "Toyota Yaris (2023)",
@@ -16058,9 +16043,9 @@
 "WhatsApp"
 ],
 "sinds": 1798221662.2888021,
-"laatst": 1798221662.2888021,
-"keer": 0,
-"fout": ""
+"laatst": 1798231539.4564812,
+"keer": 1,
+"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
 },
 "1839027": {
 "melding": {
@@ -16082,7 +16067,7 @@
 "kanaal_storing": {
 "WhatsApp": {
 "sinds": 1791487272.8609586,
-"geprobeerd": 1798227638.4569333
+"geprobeerd": 1798231535.9368029
 }
 },
 "zoekpagina_leeg": {
