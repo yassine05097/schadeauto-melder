@@ -16032,23 +16032,40 @@
 "1839047",
 "1839048",
 "1839049",
-"1839050"
+"1839050",
+"1839051"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1839050,
+"hoogste_id": 1839051,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1839051",
 "1839050",
 "1839049",
 "1839045",
-"1839047",
-"1839046"
+"1839047"
 ]
 },
-"wachtrij": {},
+"wachtrij": {
+"1839051": {
+"melding": {
+"titel": "Citroën (2022)",
+"bericht": "€ 7.500 · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/citroen/o/1839051",
+"foto": "https://www.schadeautos.nl/cache/picture/885/1839051/19ee81dbd15c4804614a41a1fe3d686e~v198296255.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798296641.755712,
+"laatst": 1798296641.755712,
+"keer": 0,
+"fout": ""
+}
+},
 "storing": {},
 "kanaal_storing": {
 "WhatsApp": {
