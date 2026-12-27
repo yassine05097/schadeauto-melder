@@ -16037,7 +16037,8 @@
 "1839052",
 "1839053",
 "1839054",
-"1838327"
+"1838327",
+"1836205"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -16046,14 +16047,30 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1833934",
+"1836205",
 "1838327",
 "1824978",
-"1818210",
-"1838430",
-"1839053"
+"1818210"
 ]
 },
-"wachtrij": {},
+"wachtrij": {
+"1836205": {
+"melding": {
+"titel": "Ford Puma (2026)",
+"bericht": "Gen-E Sound Edition 44 kWh\n€ 15.650 · 33.497 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/ford-puma-gen-e-sound-edition-44-kwh/o/1836205",
+"foto": "https://www.schadeautos.nl/cache/picture/49/1836205/d2a3636b632fdda462926111b26d48d9~v197342891.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798356659.5177135,
+"laatst": 1798356659.5177135,
+"keer": 0,
+"fout": ""
+}
+},
 "storing": {},
 "kanaal_storing": {
 "WhatsApp": {
