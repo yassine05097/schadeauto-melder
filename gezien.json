@@ -16043,20 +16043,21 @@
 "1777616",
 "1838398",
 "1839068",
-"1835817"
+"1835817",
+"1839069"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1839068,
+"hoogste_id": 1839069,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1839069",
 "1837334",
 "1839068",
 "1835817",
-"1837698",
-"1837162"
+"1837698"
 ]
 },
 "wachtrij": {
@@ -16074,6 +16075,21 @@
 "laatst": 1798367144.66107,
 "keer": 0,
 "fout": ""
+},
+"1839069": {
+"melding": {
+"titel": "Peugeot 3008 (2022)",
+"bericht": "Hybrid GT\n€ 14.278 · 88.529 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/peugeot-3008-hybrid-gt/o/1839069",
+"foto": "https://www.schadeautos.nl/cache/picture/814/1839069/3b79c3c4e539b3db538d4777eaf0deef~v198368195.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798368936.1921167,
+"laatst": 1798368936.1921167,
+"keer": 0,
+"fout": ""
 }
 },
 "storing": {},
@@ -16084,6 +16100,6 @@
 }
 },
 "zoekpagina_leeg": {
-"personenautos": 1798365056.2631085
+"personenautos": 1798368933.2513804
 }
 }
