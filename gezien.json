@@ -16038,7 +16038,8 @@
 "1839053",
 "1839054",
 "1838327",
-"1836205"
+"1836205",
+"1831819"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -16047,11 +16048,11 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1838228",
-"1838211",
-"1833934",
-"1836205",
-"1838327"
+"1835242",
+"1803390",
+"1828266",
+"1835154",
+"1831819"
 ]
 },
 "wachtrij": {
@@ -16067,6 +16068,21 @@
 ],
 "sinds": 1798356659.5177135,
 "laatst": 1798356659.5177135,
+"keer": 0,
+"fout": ""
+},
+"1831819": {
+"melding": {
+"titel": "Opnieuw geplaatst: Mini Countryman (2022)",
+"bericht": "1.5 Cooper Business Edition\n€ 19.500 · 56.200 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mini-countryman-1-5-cooper-business-edition/o/1831819",
+"foto": "https://www.schadeautos.nl/cache/picture/49/1831819/c87fd01cc54dbae05209f2f28f7fc86e~v196136608.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798357238.5656419,
+"laatst": 1798357238.5656419,
 "keer": 0,
 "fout": ""
 }
