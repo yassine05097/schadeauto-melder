@@ -16048,23 +16048,40 @@
 "1839071",
 "1839072",
 "1839073",
-"1839074"
+"1839074",
+"1839075"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1839074,
+"hoogste_id": 1839075,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1839075",
 "1839074",
 "1839073",
 "1839072",
-"1839071",
-"1839069"
+"1839071"
 ]
 },
-"wachtrij": {},
+"wachtrij": {
+"1839075": {
+"melding": {
+"titel": "Suzuki Ignis (2022)",
+"bericht": "1.2 Smart Hybrid Style\n€ 10.750 · 15.055 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/suzuki-ignis-1-2-smart-hybrid-style/o/1839075",
+"foto": "https://www.schadeautos.nl/cache/picture/1041/1839075/1b1e9c5f7f508b4dd184769f89ed7b56~v198385393.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798385728.6994603,
+"laatst": 1798385728.6994603,
+"keer": 0,
+"fout": ""
+}
+},
 "storing": {},
 "kanaal_storing": {
 "WhatsApp": {
