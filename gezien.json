@@ -16118,20 +16118,23 @@
 "1839212",
 "1839218",
 "1839217",
-"1839216"
+"1839216",
+"1839225",
+"1839221",
+"1839223"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1839218,
+"hoogste_id": 1839225,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1839216",
-"1839212",
-"1839218",
-"1839217",
-"1830061"
+"1839225",
+"1818122",
+"1839221",
+"1839223",
+"1820958"
 ]
 },
 "wachtrij": {
@@ -16267,6 +16270,21 @@
 ],
 "sinds": 1798471242.059182,
 "laatst": 1798471242.059182,
+"keer": 0,
+"fout": ""
+},
+"1839223": {
+"melding": {
+"titel": "Volkswagen T-Roc (2025)",
+"bericht": "Life 1.5 150PK Keyles entry & Go Virtual cockpit Stoelverwarming\n13.200 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-t-roc-life-1-5-150pk-keyles-entry-go-virtual-cockpit-stoelverwarming/o/1839223",
+"foto": "https://www.schadeautos.nl/cache/picture/777/1839223/b2c72bee4e62dd4cb11d231f7a11f449~v198472481.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798472741.670414,
+"laatst": 1798472741.670414,
 "keer": 0,
 "fout": ""
 }
