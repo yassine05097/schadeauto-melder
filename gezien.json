@@ -16098,20 +16098,21 @@
 "1839181",
 "1839192",
 "1839188",
-"1839193"
+"1839193",
+"1839196"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1839193,
+"hoogste_id": 1839196,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1839196",
 "1839193",
 "1839192",
 "1839188",
-"1839191",
-"1839181"
+"1839191"
 ]
 },
 "wachtrij": {
@@ -16202,6 +16203,21 @@
 ],
 "sinds": 1798466745.6170607,
 "laatst": 1798466745.6170607,
+"keer": 0,
+"fout": ""
+},
+"1839196": {
+"melding": {
+"titel": "Dacia Sandero (2024)",
+"bericht": "STEPWAY EXPRESSION LED\n€ 7.400 · 85.236 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/dacia-sandero-stepway-expression-led/o/1839196",
+"foto": "https://www.schadeautos.nl/cache/picture/734/1839196/96f88551717923a2dfcd9b2acb370fc5~v198466915.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798467338.280449,
+"laatst": 1798467338.280449,
 "keer": 0,
 "fout": ""
 }
