@@ -16093,20 +16093,22 @@
 "1839186",
 "1839185",
 "1839182",
-"1839187"
+"1839187",
+"1839191",
+"1839181"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1839187,
+"hoogste_id": 1839191,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1839191",
+"1839181",
 "1832755",
 "1822585",
-"1834535",
-"1839187",
-"1839186"
+"1834535"
 ]
 },
 "wachtrij": {
@@ -16152,6 +16154,21 @@
 ],
 "sinds": 1798465543.8472385,
 "laatst": 1798465543.8472385,
+"keer": 0,
+"fout": ""
+},
+"1839181": {
+"melding": {
+"titel": "Nissan Juke (2023)",
+"bericht": "N DESIGN LEER LED BOSE\n€ 9.300 · 110.122 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/nissan-juke-n-design-leer-led-bose/o/1839181",
+"foto": "https://www.schadeautos.nl/cache/picture/734/1839181/c2cc35cc9cb091608f95394207ffe321~v198465070.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798466133.8119144,
+"laatst": 1798466133.8119144,
 "keer": 0,
 "fout": ""
 }
