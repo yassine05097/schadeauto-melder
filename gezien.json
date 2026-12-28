@@ -16081,16 +16081,17 @@
 "1811727",
 "1839149",
 "1839165",
-"1839168"
+"1839168",
+"1839169"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1839168,
+"hoogste_id": 1839169,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1839168",
+"1839169",
 "1839165",
 "1839149",
 "1833888",
@@ -16125,6 +16126,21 @@
 ],
 "sinds": 1798453852.9854827,
 "laatst": 1798453852.9854827,
+"keer": 0,
+"fout": ""
+},
+"1839169": {
+"melding": {
+"titel": "Mini Countryman (2025)",
+"bericht": "C FAVOURED TRIM PANORAMADAK LEER LED HUD HARMAN KARDON\n€ 14.600 · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mini-countryman-c-favoured-trim-panoramadak-leer-led-hud-harman-kardon/o/1839169",
+"foto": "https://www.schadeautos.nl/cache/picture/734/1839169/7e3ecd6cab13e9c797bb098cf8556ef5~v198461920.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798462242.0249774,
+"laatst": 1798462242.0249774,
 "keer": 0,
 "fout": ""
 }
