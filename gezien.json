@@ -16095,20 +16095,22 @@
 "1839182",
 "1839187",
 "1839191",
-"1839181"
+"1839181",
+"1839192",
+"1839188"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1839191,
+"hoogste_id": 1839192,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1839192",
+"1839188",
 "1839191",
 "1839181",
-"1832755",
-"1822585",
-"1834535"
+"1832755"
 ]
 },
 "wachtrij": {
@@ -16169,6 +16171,21 @@
 ],
 "sinds": 1798466133.8119144,
 "laatst": 1798466133.8119144,
+"keer": 0,
+"fout": ""
+},
+"1839192": {
+"melding": {
+"titel": "MG ZS (2024)",
+"bericht": "LUXURY LEER LED 360° APPLE\n€ 9.800 · 46.236 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mg-zs-luxury-leer-led-360-apple/o/1839192",
+"foto": "https://www.schadeautos.nl/cache/picture/734/1839192/6151a90e53cdac412374f5cdd1466e47~v198466221.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798466461.4326818,
+"laatst": 1798466461.4326818,
 "keer": 0,
 "fout": ""
 }
