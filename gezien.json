@@ -16112,7 +16112,8 @@
 "1839091",
 "1839211",
 "1839210",
-"1750556"
+"1750556",
+"1839209"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -16121,11 +16122,11 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1769145",
+"1839209",
 "1839211",
 "1839210",
-"1818870",
-"1750556",
-"1757891"
+"1818870"
 ]
 },
 "wachtrij": {
@@ -16246,6 +16247,21 @@
 ],
 "sinds": 1798468536.291576,
 "laatst": 1798468536.291576,
+"keer": 0,
+"fout": ""
+},
+"1839209": {
+"melding": {
+"titel": "Mini Cooper (2025)",
+"bericht": "1.5 Cooper C John Cooper Works XL\n€ 18.000 · 17.825 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/mini-cooper-1-5-cooper-c-john-cooper-works-xl/o/1839209",
+"foto": "https://www.schadeautos.nl/cache/picture/230/1839209/250f25f8bf4c99d5623c5b8a18360538~v198470891.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798471242.059182,
+"laatst": 1798471242.059182,
 "keer": 0,
 "fout": ""
 }
