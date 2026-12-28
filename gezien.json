@@ -16067,20 +16067,21 @@
 "1839118",
 "1839111",
 "1839126",
-"1839129"
+"1839129",
+"1839134"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1839129,
+"hoogste_id": 1839134,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1839134",
 "1839052",
 "1839129",
 "1838936",
-"1835892",
-"1835878"
+"1835892"
 ]
 },
 "wachtrij": {
@@ -16111,6 +16112,21 @@
 ],
 "sinds": 1798450255.1873884,
 "laatst": 1798450255.1873884,
+"keer": 0,
+"fout": ""
+},
+"1839134": {
+"melding": {
+"titel": "Volvo C-40 (2022)",
+"bericht": "SOH 93,73 Recharge SUV Elektrisch 170kW (231pk) FWD\n€ 29.450 · 102.450 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volvo-c-40-soh-93-73-recharge-suv-elektrisch-170kw-231pk-fwd/o/1839134",
+"foto": "https://www.schadeautos.nl/cache/picture/146/1839134/6d23c605e211f4620882a9e38d1d1622~v198453139.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798453241.4495463,
+"laatst": 1798453241.4495463,
 "keer": 0,
 "fout": ""
 }
