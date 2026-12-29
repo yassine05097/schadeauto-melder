@@ -16197,53 +16197,25 @@
 "1839334",
 "1839337",
 "1839341",
-"1839346"
+"1839346",
+"1839348",
+"1839347"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1839346,
+"hoogste_id": 1839348,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1839348",
+"1839347",
 "1839346",
 "1818415",
-"1822614",
-"1833655",
-"1818420"
+"1822614"
 ]
 },
 "wachtrij": {
-"1839278": {
-"melding": {
-"titel": "Fiat Panda (2022)",
-"bericht": "1.0 Hybrid City Life Airco 6-Hand\n€ 6.950 · 31.956 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/fiat-panda-1-0-hybrid-city-life-airco-6-hand/o/1839278",
-"foto": "https://www.schadeautos.nl/cache/picture/644/1839278/511af11c30a7f6adae753446886d5cf8~v198535408.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1798535441.560353,
-"laatst": 1798543852.9675865,
-"keer": 1,
-"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
-},
-"1839276": {
-"melding": {
-"titel": "Citroën C3 (2024)",
-"bericht": "1.2 PT C-Series\n€ 6.450 · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/citroen-c3-1-2-pt-c-series/o/1839276",
-"foto": "https://www.schadeautos.nl/cache/picture/49/1839276/1f0a67682994806c7acf25afc7f7d68a~v198535357.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1798535441.6626072,
-"laatst": 1798535441.6626072,
-"keer": 0,
-"fout": ""
-},
 "1836912": {
 "melding": {
 "titel": "Hyundai I-20 (2024)",
