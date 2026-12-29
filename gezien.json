@@ -16206,38 +16206,25 @@
 "1839355",
 "1829306",
 "1839357",
-"1839354"
+"1839354",
+"1839359",
+"1839358"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1839357,
+"hoogste_id": 1839359,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1839359",
+"1839358",
 "1837994",
 "1835070",
-"1839354",
-"1829306",
-"1839357"
+"1839354"
 ]
 },
 "wachtrij": {
-"1839319": {
-"melding": {
-"titel": "Tesla Model Y (2025)",
-"bericht": "Standard RWD 58 kHw\n€ 29.500 · 19.350 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/tesla-model-y-standard-rwd-58-khw/o/1839319",
-"foto": "https://www.schadeautos.nl/cache/picture/49/1839319/bcf79583715bdf3cd1caf85c54df9d94~v198539868.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1798539954.3954492,
-"laatst": 1798539954.3954492,
-"keer": 0,
-"fout": ""
-},
 "1839355": {
 "melding": {
 "titel": "Opel Corsa (2026)",
