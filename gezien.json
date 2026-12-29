@@ -16200,20 +16200,23 @@
 "1839346",
 "1839348",
 "1839347",
-"1839350"
+"1839350",
+"1839356",
+"1764709",
+"1839355"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1839350,
+"hoogste_id": 1839356,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1823462",
-"1839350",
+"1839356",
+"1764709",
+"1839355",
 "1839348",
-"1839347",
-"1839346"
+"1818415"
 ]
 },
 "wachtrij": {
@@ -16229,6 +16232,21 @@
 ],
 "sinds": 1798539954.3954492,
 "laatst": 1798539954.3954492,
+"keer": 0,
+"fout": ""
+},
+"1839355": {
+"melding": {
+"titel": "Opel Corsa (2026)",
+"bericht": "1.2 Turbo Hybrid GS AUTOMAAT\n€ 10.950 · 29.126 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-corsa-1-2-turbo-hybrid-gs-automaat/o/1839355",
+"foto": "https://www.schadeautos.nl/cache/picture/2/1839355/d4f7e264503d88f02631243335c2afb4~v198549589.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798549840.8989244,
+"laatst": 1798549840.8989244,
 "keer": 0,
 "fout": ""
 }
