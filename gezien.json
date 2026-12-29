@@ -16209,29 +16209,14 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1823462",
 "1839350",
 "1839348",
 "1839347",
-"1839346",
-"1818415"
+"1839346"
 ]
 },
 "wachtrij": {
-"1839307": {
-"melding": {
-"titel": "BMW 2-serie (2023)",
-"bericht": "218i Gran Coupe M Pakket\n€ 11.150 · 80.822 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-2-serie-218i-gran-coupe-m-pakket/o/1839307",
-"foto": "https://www.schadeautos.nl/cache/picture/447/1839307/08ccd520a4b4f6078d903a1908a62d05~v198538141.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1798538240.599897,
-"laatst": 1798538240.599897,
-"keer": 0,
-"fout": ""
-},
 "1839319": {
 "melding": {
 "titel": "Tesla Model Y (2025)",
@@ -16256,6 +16241,6 @@
 }
 },
 "zoekpagina_leeg": {
-"personenautos": 1798545332.2836618
+"personenautos": 1798549279.6905646
 }
 }
