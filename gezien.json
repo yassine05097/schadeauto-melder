@@ -16153,20 +16153,24 @@
 "1839271",
 "1762843",
 "1839270",
-"1839273"
+"1839273",
+"1839278",
+"1839276",
+"1839275",
+"1839272"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1839273,
+"hoogste_id": 1839278,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1839273",
-"1838171",
-"1830573",
-"1834533",
-"1839270"
+"1839278",
+"1839276",
+"1839275",
+"1839272",
+"1839273"
 ]
 },
 "wachtrij": {
@@ -16197,6 +16201,36 @@
 ],
 "sinds": 1798532137.3187208,
 "laatst": 1798532137.3187208,
+"keer": 0,
+"fout": ""
+},
+"1839278": {
+"melding": {
+"titel": "Fiat Panda (2022)",
+"bericht": "1.0 Hybrid City Life Airco 6-Hand\n€ 6.950 · 31.956 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/fiat-panda-1-0-hybrid-city-life-airco-6-hand/o/1839278",
+"foto": "https://www.schadeautos.nl/cache/picture/644/1839278/511af11c30a7f6adae753446886d5cf8~v198535408.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798535441.560353,
+"laatst": 1798535441.560353,
+"keer": 0,
+"fout": ""
+},
+"1839276": {
+"melding": {
+"titel": "Citroën C3 (2024)",
+"bericht": "1.2 PT C-Series\n€ 6.450 · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/citroen-c3-1-2-pt-c-series/o/1839276",
+"foto": "https://www.schadeautos.nl/cache/picture/49/1839276/1f0a67682994806c7acf25afc7f7d68a~v198535357.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798535441.6626072,
+"laatst": 1798535441.6626072,
 "keer": 0,
 "fout": ""
 }
