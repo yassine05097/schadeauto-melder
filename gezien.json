@@ -16165,20 +16165,23 @@
 "1839291",
 "1839288",
 "1839284",
-"1839293"
+"1839293",
+"1839297",
+"1839294",
+"1836912"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1839293,
+"hoogste_id": 1839297,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1839284",
-"1839293",
-"1839291",
-"1839288",
-"1839068"
+"1836528",
+"1837775",
+"1839297",
+"1839294",
+"1836912"
 ]
 },
 "wachtrij": {
@@ -16239,6 +16242,21 @@
 ],
 "sinds": 1798535441.6626072,
 "laatst": 1798535441.6626072,
+"keer": 0,
+"fout": ""
+},
+"1836912": {
+"melding": {
+"titel": "Hyundai I-20 (2024)",
+"bericht": "AUTOMAAT 100 PK PREMIUM SPORT BOSE NAVI CLIMA CAMERA LED B.J 12-2024\n€ 12.990 · 16.295 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/hyundai-i-20-automaat-100-pk-premium-sport-bose-navi-clima-camera-led-b-j-12-2024/o/1836912",
+"foto": "https://www.schadeautos.nl/cache/picture/947/1836912/01315599162f3e3d0dc04b2336bb6197~v197504399.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798537540.033984,
+"laatst": 1798537540.033984,
 "keer": 0,
 "fout": ""
 }
