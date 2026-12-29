@@ -16171,7 +16171,8 @@
 "1836912",
 "1783473",
 "1578238",
-"1839310"
+"1839310",
+"1839307"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -16180,11 +16181,11 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1839307",
 "1839310",
 "1750862",
 "1809698",
-"1838342",
-"1783473"
+"1838342"
 ]
 },
 "wachtrij": {
@@ -16260,6 +16261,21 @@
 ],
 "sinds": 1798537540.033984,
 "laatst": 1798537540.033984,
+"keer": 0,
+"fout": ""
+},
+"1839307": {
+"melding": {
+"titel": "BMW 2-serie (2023)",
+"bericht": "218i Gran Coupe M Pakket\n€ 11.150 · 80.822 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-2-serie-218i-gran-coupe-m-pakket/o/1839307",
+"foto": "https://www.schadeautos.nl/cache/picture/447/1839307/08ccd520a4b4f6078d903a1908a62d05~v198538141.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798538240.599897,
+"laatst": 1798538240.599897,
 "keer": 0,
 "fout": ""
 }
