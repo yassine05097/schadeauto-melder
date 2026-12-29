@@ -16230,20 +16230,21 @@
 "1839394",
 "1839393",
 "1839398",
-"1839392"
+"1839392",
+"1839399"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1839398,
+"hoogste_id": 1839399,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1839399",
 "1839398",
 "1839392",
 "1839394",
-"1839393",
-"1839388"
+"1839393"
 ]
 },
 "wachtrij": {
@@ -16274,6 +16275,21 @@
 ],
 "sinds": 1798555541.6329262,
 "laatst": 1798555541.6329262,
+"keer": 0,
+"fout": ""
+},
+"1839399": {
+"melding": {
+"titel": "Audi A5 (2025)",
+"bericht": "AVANT S-Tronic TFSI S-Line Business\n€ 30.855 · 19.091 km · hybride",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-a5-avant-s-tronic-tfsi-s-line-business/o/1839399",
+"foto": "https://www.schadeautos.nl/gfx/build-year.png"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798558253.1440794,
+"laatst": 1798558253.1440794,
 "keer": 0,
 "fout": ""
 }
