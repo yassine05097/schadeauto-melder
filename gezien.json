@@ -16311,21 +16311,6 @@
 ]
 },
 "wachtrij": {
-"1839514": {
-"melding": {
-"titel": "Dacia Spring (2024)",
-"bericht": "Extreme 26.8.Kwh bjr.2024 SOH-93%\n€ 8.400 · 28.082 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/dacia-spring-extreme-26-8-kwh-bjr-2024-soh-93/o/1839514",
-"foto": "https://www.schadeautos.nl/cache/picture/375/1839514/1baba071a1da05d1900c54d6f55d26c2~v198629864.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1798630852.6346438,
-"laatst": 1798630852.6346438,
-"keer": 0,
-"fout": ""
-},
 "1839538": {
 "melding": {
 "titel": "Volkswagen ID.7 (2026)",
@@ -16357,7 +16342,11 @@
 "fout": ""
 }
 },
-"storing": {},
+"storing": {
+"sinds": 1798641957.1771417,
+"keer": 1,
+"laatst": 1798641957.1771417
+},
 "kanaal_storing": {
 "WhatsApp": {
 "sinds": 1791487272.8609586,
