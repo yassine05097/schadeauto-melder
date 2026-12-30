@@ -16327,36 +16327,6 @@
 ]
 },
 "wachtrij": {
-"1839457": {
-"melding": {
-"titel": "Opel Corsa-E (2023)",
-"bericht": "50 kWh 42.166 km NAP Automaat Airco\n€ 8.830 · 42.166 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-corsa-e-50-kwh-42-166-km-nap-automaat-airco/o/1839457",
-"foto": "https://www.schadeautos.nl/cache/picture/66/1839457/4976db7805d1ae00bc7d7d5c90478796~v198624946.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1798642862.0376945,
-"laatst": 1798650089.2837257,
-"keer": 2,
-"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
-},
-"1837238": {
-"melding": {
-"titel": "Renault Mégane (2023)",
-"bericht": "1.3 TCe Navi Clima 118.153 km NAP 140 Equilibre\n€ 9.285 · 118.153 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-megane-1-3-tce-navi-clima-118-153-km-nap-140-equilibre/o/1837238",
-"foto": "https://www.schadeautos.nl/cache/picture/66/1837238/89c129c41b864c6c5dd5a423a82e92f2~v197583484.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1798642862.0684392,
-"laatst": 1798642862.0684392,
-"keer": 0,
-"fout": ""
-},
 "1839558": {
 "melding": {
 "titel": "Audi (2026)",
@@ -16375,8 +16345,8 @@
 },
 "storing": {
 "sinds": 1798649515.1832967,
-"keer": 15,
-"laatst": 1798653583.5871353,
+"keer": 16,
+"laatst": 1798653749.8879502,
 "gemeld": true
 },
 "kanaal_storing": {
@@ -16386,6 +16356,6 @@
 }
 },
 "zoekpagina_leeg": {
-"personenautos": 1798646463.503038
+"personenautos": 1798653746.852147
 }
 }
