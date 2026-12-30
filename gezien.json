@@ -16276,7 +16276,8 @@
 "1839505",
 "1839507",
 "1839518",
-"1839517"
+"1839517",
+"1839514"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -16285,11 +16286,11 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1839514",
 "1831344",
 "1839518",
 "1839517",
-"1812466",
-"1839507"
+"1812466"
 ]
 },
 "wachtrij": {
@@ -16304,9 +16305,9 @@
 "WhatsApp"
 ],
 "sinds": 1798621842.3396208,
-"laatst": 1798621842.3396208,
-"keer": 0,
-"fout": ""
+"laatst": 1798630851.8549051,
+"keer": 1,
+"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
 },
 "1839493": {
 "melding": {
@@ -16397,13 +16398,28 @@
 "laatst": 1798629931.5471914,
 "keer": 0,
 "fout": ""
+},
+"1839514": {
+"melding": {
+"titel": "Dacia Spring (2024)",
+"bericht": "Extreme 26.8.Kwh bjr.2024 SOH-93%\n€ 8.400 · 28.082 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/dacia-spring-extreme-26-8-kwh-bjr-2024-soh-93/o/1839514",
+"foto": "https://www.schadeautos.nl/cache/picture/375/1839514/1baba071a1da05d1900c54d6f55d26c2~v198629864.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798630852.6346438,
+"laatst": 1798630852.6346438,
+"keer": 0,
+"fout": ""
 }
 },
 "storing": {},
 "kanaal_storing": {
 "WhatsApp": {
 "sinds": 1791487272.8609586,
-"geprobeerd": 1798626932.1902828
+"geprobeerd": 1798630848.360057
 }
 },
 "zoekpagina_leeg": {
