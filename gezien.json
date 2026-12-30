@@ -16261,20 +16261,24 @@
 "1839484",
 "1757412",
 "1771605",
-"1839489"
+"1839489",
+"1839493",
+"1839492",
+"1839490",
+"1839491"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1839489,
+"hoogste_id": 1839493,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1839489",
-"1820785",
-"1819189",
-"1835858",
-"1835920"
+"1839493",
+"1839492",
+"1839490",
+"1819525",
+"1839491"
 ]
 },
 "wachtrij": {
@@ -16305,6 +16309,36 @@
 ],
 "sinds": 1798621842.3396208,
 "laatst": 1798621842.3396208,
+"keer": 0,
+"fout": ""
+},
+"1839493": {
+"melding": {
+"titel": "Audi A4 Avant (2023)",
+"bericht": "35 TFSI advanced\n€ 10.500 · 50.228 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-a4-avant-35-tfsi-advanced/o/1839493",
+"foto": "https://www.schadeautos.nl/cache/picture/323/1839493/7c3ff3ca27d52755e36eeed676fb2e26~v198624755.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798624860.2082915,
+"laatst": 1798624860.2082915,
+"keer": 0,
+"fout": ""
+},
+"1839491": {
+"melding": {
+"titel": "Volkswagen T-Cross (2026)",
+"bericht": "1.0 TSI 85 kW Life`DSG\n€ 19.500 · 18.083 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-t-cross-1-0-tsi-85-kw-life-dsg/o/1839491",
+"foto": "https://www.schadeautos.nl/cache/picture/323/1839491/ea35f73884ffe9204e5eebdd66b3dfc7~v198624572.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798624860.2586212,
+"laatst": 1798624860.2586212,
 "keer": 0,
 "fout": ""
 }
