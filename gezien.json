@@ -16310,7 +16310,8 @@
 "1839576",
 "1839570",
 "1839580",
-"1839579"
+"1839579",
+"1839567"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -16319,20 +16320,31 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1839567",
 "1839244",
 "1830863",
 "1839570",
-"1839580",
-"1839579"
+"1839580"
 ]
 },
-"wachtrij": {},
-"storing": {
-"sinds": 1798649515.1832967,
-"keer": 25,
-"laatst": 1798656444.3734658,
-"gemeld": true
+"wachtrij": {
+"1839567": {
+"melding": {
+"titel": "Xpeng G6 (2026)",
+"bericht": "Performance NEW! Long Range 80.8kWh AWD 488PS FULL OPTIONS!\n€ 23.950 · 1.824 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/xpeng-g6-performance-new-long-range-80-8kwh-awd-488ps-full-options/o/1839567",
+"foto": "https://www.schadeautos.nl/cache/picture/871/1839567/35913641729dc02b016fc5c33aa46d50~v198648733.jpg"
 },
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798656641.2316954,
+"laatst": 1798656641.2316954,
+"keer": 0,
+"fout": ""
+}
+},
+"storing": {},
 "kanaal_storing": {
 "WhatsApp": {
 "sinds": 1791487272.8609586,
