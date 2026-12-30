@@ -16265,7 +16265,8 @@
 "1839493",
 "1839492",
 "1839490",
-"1839491"
+"1839491",
+"1838788"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -16274,11 +16275,11 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1819524",
+"1838788",
+"1836438",
 "1836907",
-"1839493",
-"1839492",
-"1839490",
-"1819525"
+"1839493"
 ]
 },
 "wachtrij": {
@@ -16339,6 +16340,21 @@
 ],
 "sinds": 1798624860.2586212,
 "laatst": 1798624860.2586212,
+"keer": 0,
+"fout": ""
+},
+"1838788": {
+"melding": {
+"titel": "Ferrari 296 GTS (2026)",
+"bericht": "Fijne feestdagen",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/ferrari-296-gts-fijne-feestdagen/o/1838788",
+"foto": "https://www.schadeautos.nl/cache/picture/585/1838788/247ee018bdef253a28fdc004b9582b46~v198099104.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798625441.5144675,
+"laatst": 1798625441.5144675,
 "keer": 0,
 "fout": ""
 }
