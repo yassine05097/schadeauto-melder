@@ -16321,21 +16321,6 @@
 ]
 },
 "wachtrij": {
-"1839543": {
-"melding": {
-"titel": "Hyundai Kona (2025)",
-"bericht": "Electric 64KWH\n€ 18.750 · 26.195 km · elektrisch",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/hyundai-kona-electric-64kwh/o/1839543",
-"foto": "https://www.schadeautos.nl/cache/picture/285/1839543/3fca147686006e215410919ed18ed12e~v198634878.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1798635053.889706,
-"laatst": 1798635053.889706,
-"keer": 0,
-"fout": ""
-},
 "1839457": {
 "melding": {
 "titel": "Opel Corsa-E (2023)",
@@ -16347,9 +16332,9 @@
 "WhatsApp"
 ],
 "sinds": 1798642862.0376945,
-"laatst": 1798642862.0376945,
-"keer": 0,
-"fout": ""
+"laatst": 1798646135.709784,
+"keer": 1,
+"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
 },
 "1837238": {
 "melding": {
@@ -16382,15 +16367,11 @@
 "fout": ""
 }
 },
-"storing": {
-"sinds": 1798645651.700517,
-"keer": 2,
-"laatst": 1798645955.0040674
-},
+"storing": {},
 "kanaal_storing": {
 "WhatsApp": {
 "sinds": 1791487272.8609586,
-"geprobeerd": 1798642531.9673116
+"geprobeerd": 1798646132.1102164
 }
 },
 "zoekpagina_leeg": {
