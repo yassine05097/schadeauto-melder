@@ -16289,7 +16289,8 @@
 "1839545",
 "1839546",
 "1839544",
-"1839547"
+"1839547",
+"1746454"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -16298,29 +16299,14 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1739887",
+"1733705",
+"1746454",
 "1839547",
-"1839546",
-"1839544",
-"1839543",
-"1833272"
+"1839546"
 ]
 },
 "wachtrij": {
-"1838788": {
-"melding": {
-"titel": "Ferrari 296 GTS (2026)",
-"bericht": "Fijne feestdagen",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/ferrari-296-gts-fijne-feestdagen/o/1838788",
-"foto": "https://www.schadeautos.nl/cache/picture/585/1838788/247ee018bdef253a28fdc004b9582b46~v198099104.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1798625441.5144675,
-"laatst": 1798625441.5144675,
-"keer": 0,
-"fout": ""
-},
 "1839504": {
 "melding": {
 "titel": "Dacia Spring (2022)",
