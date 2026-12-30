@@ -16274,20 +16274,22 @@
 "1839504",
 "1839499",
 "1839505",
-"1839507"
+"1839507",
+"1839518",
+"1839517"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1839507,
+"hoogste_id": 1839518,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1839518",
+"1839517",
+"1812466",
 "1839507",
-"1839505",
-"1839499",
-"1839504",
-"1836931"
+"1839505"
 ]
 },
 "wachtrij": {
@@ -16378,6 +16380,21 @@
 ],
 "sinds": 1798627538.0865872,
 "laatst": 1798627538.0865872,
+"keer": 0,
+"fout": ""
+},
+"1839517": {
+"melding": {
+"titel": "BYD Seal U (2027)",
+"bericht": "1.5 DM-i FWD Boost\n€ 19.000 · 46.172 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/byd-seal-u-1-5-dm-i-fwd-boost/o/1839517",
+"foto": "https://www.schadeautos.nl/cache/picture/2/1839517/31e6ac1d8989195d2aba060492de7187~v198629645.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798629931.5471914,
+"laatst": 1798629931.5471914,
 "keer": 0,
 "fout": ""
 }
