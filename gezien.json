@@ -16256,20 +16256,21 @@
 "1839448",
 "1839460",
 "1839466",
-"1839469"
+"1839469",
+"1839474"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1839469,
+"hoogste_id": 1839474,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1839474",
 "1834835",
 "1839469",
 "1839466",
-"1839239",
-"1838704"
+"1839239"
 ]
 },
 "wachtrij": {
@@ -16285,6 +16286,21 @@
 ],
 "sinds": 1798616440.4642103,
 "laatst": 1798616440.4642103,
+"keer": 0,
+"fout": ""
+},
+"1839474": {
+"melding": {
+"titel": "BYD SEAL (2026)",
+"bericht": "Limited Edition RWD 61.4 kWh\n€ 23.000 · 960 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/byd-seal-limited-edition-rwd-61-4-kwh/o/1839474",
+"foto": "https://www.schadeautos.nl/cache/picture/2/1839474/a9069c28d135bc75e03ada7ef404e9cf~v198621724.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798621842.3396208,
+"laatst": 1798621842.3396208,
 "keer": 0,
 "fout": ""
 }
