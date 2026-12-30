@@ -16281,7 +16281,10 @@
 "1444800",
 "1839532",
 "1839526",
-"1839539"
+"1839539",
+"1839537",
+"1839538",
+"1839533"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -16290,11 +16293,11 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1839537",
 "1839539",
 "1832629",
-"1444800",
-"1839532",
-"1839514"
+"1839538",
+"1839533"
 ]
 },
 "wachtrij": {
@@ -16309,9 +16312,9 @@
 "WhatsApp"
 ],
 "sinds": 1798624860.2082915,
-"laatst": 1798624860.2082915,
-"keer": 0,
-"fout": ""
+"laatst": 1798634743.526429,
+"keer": 1,
+"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
 },
 "1839491": {
 "melding": {
@@ -16402,13 +16405,28 @@
 "laatst": 1798630852.6346438,
 "keer": 0,
 "fout": ""
+},
+"1839538": {
+"melding": {
+"titel": "Volkswagen ID.7 (2026)",
+"bericht": "Pro S 210 kW Navigation / LED\n€ 35.500 · 29.000 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-id-7-pro-s-210-kw-navigation-led/o/1839538",
+"foto": "https://www.schadeautos.nl/picture/669/m/1839538/t4g2bjiynd0z3tt1s4ce36y6i1dhwif5~v198634731.jpeg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798634747.4314775,
+"laatst": 1798634747.4314775,
+"keer": 0,
+"fout": ""
 }
 },
 "storing": {},
 "kanaal_storing": {
 "WhatsApp": {
 "sinds": 1791487272.8609586,
-"geprobeerd": 1798630848.360057
+"geprobeerd": 1798634739.8677568
 }
 },
 "zoekpagina_leeg": {
