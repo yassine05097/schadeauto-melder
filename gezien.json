@@ -16296,7 +16296,12 @@
 "1839556",
 "1839559",
 "1839564",
-"1839565"
+"1839565",
+"1839453",
+"1839457",
+"1839455",
+"1837238",
+"1839458"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -16305,11 +16310,11 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1839565",
-"1839564",
-"1760065",
-"1839559",
-"1839556"
+"1839453",
+"1839457",
+"1839455",
+"1837238",
+"1839458"
 ]
 },
 "wachtrij": {
@@ -16340,6 +16345,36 @@
 ],
 "sinds": 1798635053.889706,
 "laatst": 1798635053.889706,
+"keer": 0,
+"fout": ""
+},
+"1839457": {
+"melding": {
+"titel": "Opel Corsa-E (2023)",
+"bericht": "50 kWh 42.166 km NAP Automaat Airco\n€ 8.830 · 42.166 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/opel-corsa-e-50-kwh-42-166-km-nap-automaat-airco/o/1839457",
+"foto": "https://www.schadeautos.nl/cache/picture/66/1839457/4976db7805d1ae00bc7d7d5c90478796~v198624946.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798642862.0376945,
+"laatst": 1798642862.0376945,
+"keer": 0,
+"fout": ""
+},
+"1837238": {
+"melding": {
+"titel": "Renault Mégane (2023)",
+"bericht": "1.3 TCe Navi Clima 118.153 km NAP 140 Equilibre\n€ 9.285 · 118.153 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/renault-megane-1-3-tce-navi-clima-118-153-km-nap-140-equilibre/o/1837238",
+"foto": "https://www.schadeautos.nl/cache/picture/66/1837238/89c129c41b864c6c5dd5a423a82e92f2~v197583484.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798642862.0684392,
+"laatst": 1798642862.0684392,
 "keer": 0,
 "fout": ""
 }
