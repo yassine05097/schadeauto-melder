@@ -16397,7 +16397,11 @@
 "fout": ""
 }
 },
-"storing": {},
+"storing": {
+"sinds": 1798643521.7303286,
+"keer": 1,
+"laatst": 1798643521.7303286
+},
 "kanaal_storing": {
 "WhatsApp": {
 "sinds": 1791487272.8609586,
