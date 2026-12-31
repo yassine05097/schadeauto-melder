@@ -16318,7 +16318,8 @@
 "1839599",
 "1839595",
 "1839609",
-"1839608"
+"1839608",
+"1839597"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
@@ -16327,11 +16328,11 @@
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1839597",
 "1839595",
 "1839609",
 "1839608",
-"1839504",
-"1839599"
+"1839504"
 ]
 },
 "wachtrij": {
@@ -16377,6 +16378,21 @@
 ],
 "sinds": 1798703441.017584,
 "laatst": 1798703441.017584,
+"keer": 0,
+"fout": ""
+},
+"1839597": {
+"melding": {
+"titel": "Kia Cee'd (2024)",
+"bericht": "Sportswagon 1.6 GDI PHEV DynamicPlusLine\n€ 15.500 · 53.924 km · hybride benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-ceed-sportswagon-1-6-gdi-phev-dynamicplusline/o/1839597",
+"foto": "https://www.schadeautos.nl/cache/picture/2/1839597/c1bddddf43206f46ee32a2b04f4326a0~v198703526.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798703728.3887243,
+"laatst": 1798703728.3887243,
 "keer": 0,
 "fout": ""
 }
