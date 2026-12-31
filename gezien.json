@@ -16343,20 +16343,21 @@
 "1839645",
 "1839652",
 "1839646",
-"1839658"
+"1839658",
+"1839663"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1839658,
+"hoogste_id": 1839663,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1839663",
 "1839658",
 "1839646",
 "1836931",
-"1836726",
-"1837645"
+"1836726"
 ]
 },
 "wachtrij": {
@@ -16447,6 +16448,21 @@
 ],
 "sinds": 1798709730.7122846,
 "laatst": 1798709730.7122846,
+"keer": 0,
+"fout": ""
+},
+"1839663": {
+"melding": {
+"titel": "Volkswagen Polo (2022)",
+"bericht": "1.0 TSI Business AUTOMAAT-NAVI-CAMERA\n€ 9.250 · 144.393 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-polo-1-0-tsi-business-automaat-navi-camera/o/1839663",
+"foto": "https://www.schadeautos.nl/cache/picture/898/1839663/939ce43c8289832158fbbbf6cef97ce0~v198715887.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798716046.607837,
+"laatst": 1798716046.607837,
 "keer": 0,
 "fout": ""
 }
