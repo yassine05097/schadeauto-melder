@@ -16328,20 +16328,24 @@
 "1839606",
 "1839601",
 "1839607",
-"1839603"
+"1839603",
+"1839624",
+"1839622",
+"1839626",
+"1839625"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1839619,
+"hoogste_id": 1839626,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1839605",
-"1839606",
-"1839601",
-"1839607",
-"1839603"
+"1839624",
+"1839622",
+"1839626",
+"1839625",
+"1839605"
 ]
 },
 "wachtrij": {
@@ -16477,6 +16481,21 @@
 ],
 "sinds": 1798707674.1517203,
 "laatst": 1798707674.1517203,
+"keer": 0,
+"fout": ""
+},
+"1839622": {
+"melding": {
+"titel": "Kia EV6 (2024)",
+"bericht": "GT 77.4kWh AWD 585PS Aut. PANO HUD FULL OPTIONS!\n€ 24.950 · 60.097 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/kia-ev6-gt-77-4kwh-awd-585ps-aut-pano-hud-full-options/o/1839622",
+"foto": "https://www.schadeautos.nl/cache/picture/871/1839622/6d0d8c4dd19c9a8ad4da838e61990435~v198708208.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798708239.8309996,
+"laatst": 1798708239.8309996,
 "keer": 0,
 "fout": ""
 }
