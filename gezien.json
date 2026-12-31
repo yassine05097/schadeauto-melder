@@ -16354,23 +16354,40 @@
 "1839675",
 "1839676",
 "1839680",
-"1839687"
+"1839687",
+"1839690"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1839687,
+"hoogste_id": 1839690,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1839690",
 "1839687",
 "1839680",
 "1839676",
-"1839582",
-"1836919"
+"1839582"
 ]
 },
-"wachtrij": {},
+"wachtrij": {
+"1839690": {
+"melding": {
+"titel": "Ferrari (2027)",
+"bericht": "",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/ferrari/o/1839690",
+"foto": "https://www.schadeautos.nl/cache/picture/141/1839690/b343557c07871d238ea4c84d7ad84a32~v198737725.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798738254.05958,
+"laatst": 1798738254.05958,
+"keer": 0,
+"fout": ""
+}
+},
 "storing": {},
 "kanaal_storing": {
 "WhatsApp": {
