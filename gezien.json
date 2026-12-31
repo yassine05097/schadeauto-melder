@@ -16347,20 +16347,21 @@
 "1839663",
 "1839669",
 "1839651",
-"1839673"
+"1839673",
+"1839674"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1839673,
+"hoogste_id": 1839674,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1839674",
 "1839673",
 "1839669",
-"1839646",
-"1836931",
-"1836726"
+"1839663",
+"1839646"
 ]
 },
 "wachtrij": {
@@ -16406,6 +16407,21 @@
 ],
 "sinds": 1798721446.5065653,
 "laatst": 1798721446.5065653,
+"keer": 0,
+"fout": ""
+},
+"1839674": {
+"melding": {
+"titel": "Skoda Kamiq (2022)",
+"bericht": "Style 1.5 150pk LED VIRTUAL ACHTERUITRIJCAMERA\n44.000 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/skoda-kamiq-style-1-5-150pk-led-virtual-achteruitrijcamera/o/1839674",
+"foto": "https://www.schadeautos.nl/cache/picture/777/1839674/350ceb1fefa585519c68a742a70d2b77~v198721758.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798722059.2491791,
+"laatst": 1798722059.2491791,
 "keer": 0,
 "fout": ""
 }
