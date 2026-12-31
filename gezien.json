@@ -16348,20 +16348,23 @@
 "1839669",
 "1839651",
 "1839673",
-"1839674"
+"1839674",
+"1839582",
+"1837666",
+"1839675"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1839674,
+"hoogste_id": 1839675,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1839674",
-"1839673",
-"1839669",
-"1839663",
-"1839646"
+"1839582",
+"1836919",
+"1837666",
+"1838164",
+"1839675"
 ]
 },
 "wachtrij": {
@@ -16422,6 +16425,51 @@
 ],
 "sinds": 1798722059.2491791,
 "laatst": 1798722059.2491791,
+"keer": 0,
+"fout": ""
+},
+"1839582": {
+"melding": {
+"titel": "Skoda Kodiaq (2022)",
+"bericht": "4x4 WD 190pk Sportline 2.0 Pano led kuipstoelen Leder\n64.000 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/skoda-kodiaq-4x4-wd-190pk-sportline-2-0-pano-led-kuipstoelen-leder/o/1839582",
+"foto": "https://www.schadeautos.nl/cache/picture/777/1839582/cf88321c12e66faae3e7e5fa810a6b1e~v198649356.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798722350.2573931,
+"laatst": 1798722350.2573931,
+"keer": 0,
+"fout": ""
+},
+"1837666": {
+"melding": {
+"titel": "Audi Q2 (2025)",
+"bericht": "35 TFSI S line 150PK Automaat virtual cockpit Keyless go & Entry\n59.000 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-q2-35-tfsi-s-line-150pk-automaat-virtual-cockpit-keyless-go-entry/o/1837666",
+"foto": "https://www.schadeautos.nl/cache/picture/777/1837666/405974408e2f6022ea7e3fa6fcc39347~v197693636.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798722350.4924645,
+"laatst": 1798722350.4924645,
+"keer": 0,
+"fout": ""
+},
+"1839675": {
+"melding": {
+"titel": "Skoda Kamiq (2025)",
+"bericht": "Selection 1.0 116pk AUTOMAAT ACHTERUITRIJCAMERA STOELVERWARMING\n33.566 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/skoda-kamiq-selection-1-0-116pk-automaat-achteruitrijcamera-stoelverwarming/o/1839675",
+"foto": "https://www.schadeautos.nl/cache/picture/777/1839675/da9e50d92b581de450c44e2565d20e00~v198722056.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798722350.724294,
+"laatst": 1798722350.724294,
 "keer": 0,
 "fout": ""
 }
