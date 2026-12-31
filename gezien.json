@@ -16320,20 +16320,21 @@
 "1839609",
 "1839608",
 "1839597",
-"1839610"
+"1839610",
+"1839612"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1839610,
+"hoogste_id": 1839612,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1839612",
 "1839610",
 "1839597",
 "1839595",
-"1839609",
-"1839608"
+"1839609"
 ]
 },
 "wachtrij": {
@@ -16409,6 +16410,21 @@
 ],
 "sinds": 1798704332.4784353,
 "laatst": 1798704332.4784353,
+"keer": 0,
+"fout": ""
+},
+"1839612": {
+"melding": {
+"titel": "BMW i5 (2025)",
+"bericht": "xDrive40 M Sport Pro HUD/AHK/360/H&K/NAVI\n€ 34.900 · 10.221 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-i5-xdrive40-m-sport-pro-hud-ahk-360-h-k-navi/o/1839612",
+"foto": "https://www.schadeautos.nl/cache/picture/1018/1839612/c2b7b8132d9f95da9fd8b8f24ba632c5~v198705504.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798705854.8244019,
+"laatst": 1798705854.8244019,
 "keer": 0,
 "fout": ""
 }
