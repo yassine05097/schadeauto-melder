@@ -16321,20 +16321,22 @@
 "1839608",
 "1839597",
 "1839610",
-"1839612"
+"1839612",
+"1839619",
+"1839618"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1839612,
+"hoogste_id": 1839619,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1839612",
-"1839610",
-"1839597",
-"1839595",
-"1839609"
+"1822967",
+"1653173",
+"1839619",
+"1839618",
+"1839612"
 ]
 },
 "wachtrij": {
@@ -16425,6 +16427,36 @@
 ],
 "sinds": 1798705854.8244019,
 "laatst": 1798705854.8244019,
+"keer": 0,
+"fout": ""
+},
+"1839619": {
+"melding": {
+"titel": "BMW iX3 (2026)",
+"bericht": "xDrive50 360-KAM/NAVI\n€ 54.900 · 1.427 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-ix3-xdrive50-360-kam-navi/o/1839619",
+"foto": "https://www.schadeautos.nl/cache/picture/1018/1839619/a7875c7c4c0f4264d3d5aeff69f1a531~v198706734.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798707037.894816,
+"laatst": 1798707037.894816,
+"keer": 0,
+"fout": ""
+},
+"1839618": {
+"melding": {
+"titel": "BMW iX1 (2026)",
+"bericht": "eDrive20 M Sport\n€ 33.900 · 4.448 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-ix1-edrive20-m-sport/o/1839618",
+"foto": "https://www.schadeautos.nl/cache/picture/1018/1839618/b6a4cc0385a940d406b43f4f3d93d513~v198706704.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798707037.942337,
+"laatst": 1798707037.942337,
 "keer": 0,
 "fout": ""
 }
