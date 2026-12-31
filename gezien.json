@@ -16351,20 +16351,21 @@
 "1839674",
 "1839582",
 "1837666",
-"1839675"
+"1839675",
+"1839676"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1839675,
+"hoogste_id": 1839676,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1839676",
 "1839582",
 "1836919",
 "1837666",
-"1838164",
-"1839675"
+"1838164"
 ]
 },
 "wachtrij": {
@@ -16470,6 +16471,21 @@
 ],
 "sinds": 1798722350.724294,
 "laatst": 1798722350.724294,
+"keer": 0,
+"fout": ""
+},
+"1839676": {
+"melding": {
+"titel": "Volkswagen Caddy maxi (2024)",
+"bericht": "2.0 TDI DSG 122PK FULL LED CAMERA 2024 NARDO\n€ 16.490 · 141.979 km · diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/volkswagen-caddy-maxi-2-0-tdi-dsg-122pk-full-led-camera-2024-nardo/o/1839676",
+"foto": "https://www.schadeautos.nl/cache/picture/1048/1839676/d7d11a9a589dd39e76fc56536aa3e490~v198722353.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798722645.1552901,
+"laatst": 1798722645.1552901,
 "keer": 0,
 "fout": ""
 }
