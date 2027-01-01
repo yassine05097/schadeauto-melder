@@ -16356,23 +16356,40 @@
 "1839680",
 "1839687",
 "1839690",
-"1839691"
+"1839691",
+"1839699"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1839691,
+"hoogste_id": 1839699,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1839673",
-"1839646",
-"1839651",
-"1839635",
-"1839605"
+"1829493",
+"1839699",
+"1837776",
+"1818145",
+"1783724"
 ]
 },
-"wachtrij": {},
+"wachtrij": {
+"1839699": {
+"melding": {
+"titel": "Audi Q8 (2027)",
+"bericht": "Gelukkig nieuwjaar",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-q8-gelukkig-nieuwjaar/o/1839699",
+"foto": "https://www.schadeautos.nl/cache/picture/585/1839699/59853628dd544605fa01c3b0eb608004~v198801234.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798801833.2600524,
+"laatst": 1798801833.2600524,
+"keer": 0,
+"fout": ""
+}
+},
 "storing": {},
 "kanaal_storing": {
 "WhatsApp": {
