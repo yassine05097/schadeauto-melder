@@ -16361,20 +16361,21 @@
 "1839700",
 "1839701",
 "1839702",
-"1839703"
+"1839703",
+"1839704"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1839703,
+"hoogste_id": 1839704,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
+"1839704",
 "1839703",
 "1836145",
 "1839702",
-"1837821",
-"1836836"
+"1837821"
 ]
 },
 "wachtrij": {
@@ -16452,6 +16453,21 @@
 "laatst": 1798804527.6318927,
 "keer": 0,
 "fout": ""
+},
+"1839704": {
+"melding": {
+"titel": "Hyundai IONIQ 6 (2024)",
+"bericht": "Uniq Long Range\n€ 21.900 · 67.995 km · elektrisch",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/hyundai-ioniq-6-uniq-long-range/o/1839704",
+"foto": "https://www.schadeautos.nl/cache/picture/1055/1839704/77a41e7489c37dee45164c94ff11c08a~v198805335.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798805438.3567805,
+"laatst": 1798805438.3567805,
+"keer": 0,
+"fout": ""
 }
 },
 "storing": {},
@@ -16462,6 +16478,6 @@
 }
 },
 "zoekpagina_leeg": {
-"personenautos": 1798801527.9057393
+"personenautos": 1798805435.4773612
 }
 }
