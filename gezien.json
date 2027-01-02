@@ -16377,20 +16377,25 @@
 "1776621",
 "1839720",
 "1839721",
-"1800595"
+"1800595",
+"1839726",
+"1839725",
+"1839724",
+"1839723",
+"1839722"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1839721,
+"hoogste_id": 1839726,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1839720",
-"1839721",
-"1800595",
-"1839413",
-"1835644"
+"1839726",
+"1839725",
+"1839724",
+"1839723",
+"1839722"
 ]
 },
 "wachtrij": {
@@ -16421,6 +16426,51 @@
 ],
 "sinds": 1798875952.9955611,
 "laatst": 1798875952.9955611,
+"keer": 0,
+"fout": ""
+},
+"1839726": {
+"melding": {
+"titel": "BMW M2 (2025)",
+"bericht": "35 xDrive Gran Coupe M Sport Pro Paket 221KW Xdrive\n€ 29.900 · 15.100 km · benzine",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/bmw-m2-35-xdrive-gran-coupe-m-sport-pro-paket-221kw-xdrive/o/1839726",
+"foto": "https://www.schadeautos.nl/cache/picture/998/1839726/fd0603286d06e2b1d45b8a2ce6f814e3~v198877113.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798877434.9807348,
+"laatst": 1798877434.9807348,
+"keer": 0,
+"fout": ""
+},
+"1839723": {
+"melding": {
+"titel": "Audi A3 (2022)",
+"bericht": "Limousine 30 TDI S-Line S-Tronic Matrix\n€ 10.900 · 51.014 km · diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-a3-limousine-30-tdi-s-line-s-tronic-matrix/o/1839723",
+"foto": "https://www.schadeautos.nl/cache/picture/998/1839723/465444bc8541ce7133764a6fa3cc90dd~v198877105.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798877435.165823,
+"laatst": 1798877435.165823,
+"keer": 0,
+"fout": ""
+},
+"1839722": {
+"melding": {
+"titel": "Audi A3 (2024)",
+"bericht": "Sportback 30 TFSI S line Daytonagrau\n€ 5.900 · 20.000 km · hybride",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-a3-sportback-30-tfsi-s-line-daytonagrau/o/1839722",
+"foto": "https://www.schadeautos.nl/cache/picture/998/1839722/ddcd251b750efa5f23170035ffdab701~v198877104.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798877435.3434286,
+"laatst": 1798877435.3434286,
 "keer": 0,
 "fout": ""
 }
