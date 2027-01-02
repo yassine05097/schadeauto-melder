@@ -16374,23 +16374,57 @@
 "1839715",
 "1839717",
 "1839718",
-"1776621"
+"1776621",
+"1839720",
+"1839721",
+"1800595"
 ],
 "gestart": {
 "personenautos": "2026-10-07 18:42:13"
 },
-"hoogste_id": 1839718,
+"hoogste_id": 1839721,
 "nulmeting_id": 1813787,
 "vorige_top": {
 "personenautos": [
-"1839708",
-"1839705",
-"1839704",
-"1839703",
-"1839702"
+"1839720",
+"1839721",
+"1800595",
+"1806043",
+"1830399"
 ]
 },
-"wachtrij": {},
+"wachtrij": {
+"1839720": {
+"melding": {
+"titel": "Audi Q5 (2022)",
+"bericht": "Sportback 35 TDI S-TRONIC S LINE SPORT\n€ 18.900 · 78.416 km · hybride diesel",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-q5-sportback-35-tdi-s-tronic-s-line-sport/o/1839720",
+"foto": "https://www.schadeautos.nl/cache/picture/998/1839720/e58075f40a0842a0d7ed918d791f74aa~v198875910.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798875952.7341862,
+"laatst": 1798875952.7341862,
+"keer": 0,
+"fout": ""
+},
+"1800595": {
+"melding": {
+"titel": "Opnieuw geplaatst: Audi Q5 (2022)",
+"bericht": "50 TFSI e Quattro advanced\n€ 16.900 · 97.654 km · hybride",
+"link": "https://www.schadeautos.nl/nl/schade/personenautos/audi-q5-50-tfsi-e-quattro-advanced/o/1800595",
+"foto": "https://www.schadeautos.nl/cache/picture/998/1800595/316769c6d16f5941ae231c13a1de602b~v198875902.jpg"
+},
+"kanalen": [
+"WhatsApp"
+],
+"sinds": 1798875952.9955611,
+"laatst": 1798875952.9955611,
+"keer": 0,
+"fout": ""
+}
+},
 "storing": {},
 "kanaal_storing": {
 "WhatsApp": {
