@@ -16425,21 +16425,6 @@
 ]
 },
 "wachtrij": {
-"1839665": {
-"melding": {
-"titel": "Seat Ibiza (2026)",
-"bericht": "1.0 TSI 95 PK NAVI-PDC-LED-AIRCO\nexportprijs € 8.750 · 4.206 km · benzine",
-"link": "https://www.schadeautos.nl/nl/schade/personenautos/seat-ibiza-1-0-tsi-95-pk-navi-pdc-led-airco/o/1839665",
-"foto": "https://www.schadeautos.nl/cache/picture/898/1839665/1b505e1401447d91c9561ca84bbe4e7e~v198716315.jpg"
-},
-"kanalen": [
-"WhatsApp"
-],
-"sinds": 1798888539.3730052,
-"laatst": 1798895737.8659043,
-"keer": 3,
-"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
-},
 "1839744": {
 "melding": {
 "titel": "Hyundai (2022)",
@@ -16451,9 +16436,9 @@
 "WhatsApp"
 ],
 "sinds": 1798889148.1164384,
-"laatst": 1798889148.1164384,
-"keer": 0,
-"fout": ""
+"laatst": 1798899635.9653594,
+"keer": 1,
+"fout": "CallMeBot zegt:  Your Account is Paused due to technical issues. Please send the word \" resume \" to your bot (+34 623 80 11 90) to re-enable the service for your number. Or, You can also use the button below: Thank you and sorry for the inconvenience. Example: (Stuur 'resume' via WhatsApp naar de CallMeBot-bot.)"
 },
 "1839745": {
 "melding": {
@@ -16505,10 +16490,10 @@
 "kanaal_storing": {
 "WhatsApp": {
 "sinds": 1791487272.8609586,
-"geprobeerd": 1798895734.4501915
+"geprobeerd": 1798899632.5480843
 }
 },
 "zoekpagina_leeg": {
-"personenautos": 1798895738.2734463
+"personenautos": 1798899636.3594396
 }
 }
